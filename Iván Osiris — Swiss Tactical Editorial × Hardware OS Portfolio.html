@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="carbon">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#080809" />
+  <meta name="description" content="Iván Osiris Olguín Becerra — Bilingual Customer Care Specialist (EN/ES), Conversational AI Model Evaluator (Productive Playhouse · Upwork) & Tactical Offline Web Systems Builder." />
+  <meta name="author" content="Iván Osiris Olguín Becerra" />
+  <title>IVÁN OLGUÍN // BILINGUAL CX · AI QA · TACTICAL WEB SYSTEMS</title>
+
+  <link rel="icon" type="image/jpeg" href="https://i.ibb.co/v4KHZZ2c/1792322473279.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       01 // SWISS TACTICAL × HARDWARE OS DESIGN TOKENS (ZERO SLOP / ZERO NAVY)
+       ========================================================================== */
+    :root,
+    [data-theme="carbon"] {
+      --bg: #080809;
+      --bg-panel: #0e0e10;
+      --bg-elev: #141417;
+      --bg-input: #0b0b0d;
+      --ink: #F2EEE5;
+      --ink-sec: #9A958B;
+      --ink-dim: #5E5A52;
+      --grid: rgba(242, 238, 229, 0.13);
+      --grid-strong: rgba(242, 238, 229, 0.28);
+      --signal: #FF4D00;
+      --signal-ink: #080809;
+      --signal-soft: rgba(255, 77, 0, 0.12);
+      --telemetry: #C6FF00;
+      --telemetry-soft: rgba(198, 255, 0, 0.12);
+      --bar-glass: rgba(8, 8, 9, 0.92);
+    }
+
+    [data-theme="paper"] {
+      --bg: #ECE8DF;
+      --bg-panel: #E4DFD4;
+      --bg-elev: #DAD4C7;
+      --bg-input: #F5F2EB;
+      --ink: #121211;
+      --ink-sec: #57534E;
+      --ink-dim: #78716C;
+      --grid: rgba(18, 18, 17, 0.16);
+      --grid-strong: rgba(18, 18, 17, 0.42);
+      --signal: #E03E00;
+      --signal-ink: #F5F2EB;
+      --signal-soft: rgba(224, 62, 0, 0.10);
+      --telemetry: #15803D;
+      --telemetry-soft: rgba(21, 128, 61, 0.11);
+      --bar-glass: rgba(236, 232, 223, 0.93);
+    }
+
+    /* ==========================================================================
+       02 // IRONCLAD VIEWPORT, ZERO HORIZONTAL OVERFLOW & ANTI-ZOOM LOCK
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      min-width: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: clip;
+      overscroll-behavior-x: none;
+      touch-action: pan-y;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+      background-image:
+        linear-gradient(to right, var(--grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+      background-size: 64px 64px;
+      background-position: center top;
+    }
+
+    @media (min-width: 960px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    /* Mandatory 16px on all form controls to prevent iOS/Android auto-zoom */
+    input, select, textarea {
+      font-size: 16px !important;
+      font-family: 'IBM Plex Mono', monospace;
+      color: var(--ink);
+      background: var(--bg-input);
+      border: 1px solid var(--grid-strong);
+      border-radius: 0;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--signal);
+    }
+
+    button, a {
+      touch-action: manipulation;
+      font-family: inherit;
+    }
+
+    img, svg, canvas {
+      display: block;
+      max-width: 100%;
+    }
+
+    section[id] {
+      scroll-margin-top: 96px;
+    }
+
+    /* ==========================================================================
+       03 // TYPOGRAPHY & ARCHITECTURAL UTILITIES
+       ========================================================================== */
+    .font-display {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 0.98;
+    }
+
+    .font-editorial {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    .font-mono {
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .shell {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      border-left: 1px solid var(--grid);
+      border-right: 1px solid var(--grid);
+      background-color: var(--bg);
+    }
+
+    /* Architectural Ruled Grid Cell with '+' Corner Crosshairs */
+    .cell {
+      position: relative;
+      border-bottom: 1px solid var(--grid);
+      padding: 20px 16px;
+    }
+
+    @media (min-width: 640px) {
+      .cell {
+        padding: 28px 28px;
+      }
+    }
+
+    .cross-tl::before,
+    .cross-br::after {
+      content: "+";
+      position: absolute;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1;
+      color: var(--ink-sec);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .cross-tl::before {
+      top: -7px;
+      left: -5px;
+    }
+
+    .cross-br::after {
+      bottom: -7px;
+      right: -5px;
+    }
+
+    .idx-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal);
+    }
+
+    .hw-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      border: 1px solid var(--grid-strong);
+      background: var(--bg-panel);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .led-dot {
+      width: 7px;
+      height: 7px;
+      background-color: var(--telemetry);
+      display: inline-block;
+      flex-shrink: 0;
+      box-shadow: 0 0 8px var(--telemetry);
+      animation: pulseLed 1.8s steps(2, start) infinite;
+    }
+
+    @keyframes pulseLed {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.28; }
+    }
+
+    /* Mechanical Hardware Buttons */
+    .hw-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border: 1px solid var(--grid-strong);
+      background: var(--bg-panel);
+      color: var(--ink);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.12s ease, color 0.12s ease, border-color 0.12s ease, transform 0.08s ease;
+    }
+
+    .hw-btn:hover {
+      border-color: var(--signal);
+      color: var(--signal);
+    }
+
+    .hw-btn:active {
+      transform: translateY(1px);
+    }
+
+    .hw-btn-signal {
+      background: var(--signal);
+      color: var(--signal-ink);
+      border-color: var(--signal);
+      font-weight: 700;
+    }
+
+    .hw-btn-signal:hover {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .hw-btn-active {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    /* ==========================================================================
+       04 // TELEMETRY STRIP & STICKY ARCHITECTURAL HEADER
+       ========================================================================== */
+    .telemetry-strip {
+      border-bottom: 1px solid var(--grid);
+      background: var(--bg-panel);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      color: var(--ink-sec);
+      padding: 6px 16px;
+    }
+
+    .telemetry-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 70;
+      background: var(--bar-glass);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--grid-strong);
+    }
+
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-unit {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--signal);
+      background: var(--signal-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--signal);
+      flex-shrink: 0;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 2px;
+    }
+
+    @media (min-width: 960px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .desktop-nav a {
+      padding: 7px 11px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--ink-sec);
+      border: 1px solid transparent;
+    }
+
+    .desktop-nav a:hover,
+    .desktop-nav a.active {
+      color: var(--ink);
+      border-color: var(--grid-strong);
+      background: var(--bg-panel);
+    }
+
+    .desktop-nav a.active {
+      border-bottom: 2px solid var(--signal);
+    }
+
+    .ctrl-cluster {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .ctrl-key {
+      height: 32px;
+      padding: 0 9px;
+      border: 1px solid var(--grid-strong);
+      background: var(--bg-panel);
+      color: var(--ink);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .ctrl-key:hover {
+      border-color: var(--signal);
+    }
+
+    /* ==========================================================================
+       05 // SECTION 1: SWISS EDITORIAL HERO POSTER
+       ========================================================================== */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-bottom: 1px solid var(--grid);
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 7fr 5fr;
+      }
+    }
+
+    .hero-left {
+      border-bottom: 1px solid var(--grid);
+    }
+
+    @media (min-width: 960px) {
+      .hero-left {
+        border-bottom: none;
+        border-right: 1px solid var(--grid);
+      }
+    }
+
+    .hero-headline {
+      font-size: clamp(2.05rem, 6.2vw, 4.45rem);
+      margin: 14px 0 18px;
+      overflow-wrap: break-word;
+    }
+
+    .hero-headline .serif-ital {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--signal);
+      font-size: 1.08em;
+      padding-right: 4px;
+    }
+
+    .spec-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--grid);
+      border-bottom: 1px solid var(--grid);
+    }
+
+    .spec-cell {
+      padding: 12px 10px;
+      border-right: 1px solid var(--grid);
+    }
+
+    .spec-cell:last-child {
+      border-right: none;
+    }
+
+    .spec-cell small {
+      display: block;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      color: var(--ink-sec);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .spec-cell strong {
+      display: block;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: clamp(0.82rem, 2.2vw, 1.05rem);
+      font-weight: 700;
+      margin-top: 3px;
+      color: var(--ink);
+    }
+
+    /* Portrait Reticle Frame */
+    .reticle-frame {
+      position: relative;
+      border: 1px solid var(--grid-strong);
+      background: var(--bg-panel);
+      padding: 10px;
+    }
+
+    .reticle-corner {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-color: var(--signal);
+      border-style: solid;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .rc-tl { top: 4px; left: 4px; border-width: 2px 0 0 2px; }
+    .rc-tr { top: 4px; right: 4px; border-width: 2px 2px 0 0; }
+    .rc-bl { bottom: 4px; left: 4px; border-width: 0 0 2px 2px; }
+    .rc-br { bottom: 4px; right: 4px; border-width: 0 2px 2px 0; }
+
+    .portrait-wrap {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      max-height: 270px;
+      width: 100%;
+      overflow: hidden;
+      background: #111112;
+    }
+
+    .portrait-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      transition: filter 0.25s ease;
+    }
+
+    .portrait-img.tactical-filter {
+      filter: grayscale(100%) contrast(1.22) brightness(0.96);
+    }
+
+    .portrait-hud-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(8,8,9,0.82) 0%, transparent 46%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 10px 12px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      color: #F2EEE5;
+    }
+
+    .osc-wrap {
+      border-top: 1px solid var(--grid);
+      padding: 12px 16px;
+      background: var(--bg-panel);
+    }
+
+    #oscCanvas {
+      width: 100%;
+      height: 54px;
+      cursor: crosshair;
+      border: 1px solid var(--grid);
+      background: var(--bg);
+    }
+
+    /* ==========================================================================
+       06 // SECTION 2: INTERACTIVE WORKBENCH DECK (#portafolio)
+       ========================================================================== */
+    .filter-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 14px;
+    }
+
+    .filter-key {
+      padding: 7px 12px;
+      border: 1px solid var(--grid-strong);
+      background: var(--bg-panel);
+      color: var(--ink-sec);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .filter-key.active {
+      background: var(--signal);
+      color: var(--signal-ink);
+      border-color: var(--signal);
+    }
+
+    .workbench-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .wb-unit {
+      border-bottom: 1px solid var(--grid);
+      background: var(--bg);
+    }
+
+    .wb-unit.hidden-unit {
+      display: none !important;
+    }
+
+    .wb-header {
+      padding: 14px 16px;
+      background: var(--bg-panel);
+      border-bottom: 1px solid var(--grid);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .wb-header {
+        padding: 16px 28px;
+      }
+    }
+
+    .wb-split {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 920px) {
+      .wb-split {
+        grid-template-columns: 5fr 7fr;
+      }
+      .wb-info {
+        border-right: 1px solid var(--grid);
+      }
+    }
+
+    .wb-info, .wb-console {
+      padding: 20px 16px;
+    }
+
+    @media (min-width: 640px) {
+      .wb-info, .wb-console {
+        padding: 26px 28px;
+      }
+    }
+
+    .wb-console {
+      background: var(--bg-panel);
+    }
+
+    .terminal-readout {
+      border: 1px solid var(--grid-strong);
+      background: var(--bg);
+      padding: 14px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: var(--ink);
+      min-height: 108px;
+      overflow-wrap: anywhere;
+    }
+
+    .telemetry-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .t-pill {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 7px;
+      border: 1px solid var(--grid-strong);
+      color: var(--telemetry);
+      background: var(--telemetry-soft);
+      letter-spacing: 0.04em;
+    }
+
+    /* RLHF Audit Meters (Categorical Step Blocks — NO fake skill %) */
+    .audit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    @media (min-width: 540px) {
+      .audit-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .audit-cell {
+      border: 1px solid var(--grid-strong);
+      background: var(--bg);
+      padding: 9px 10px;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .audit-cell small {
+      display: block;
+      font-size: 9.5px;
+      color: var(--ink-sec);
+      text-transform: uppercase;
+    }
+
+    .audit-cell strong {
+      display: block;
+      font-size: 11.5px;
+      margin-top: 3px;
+    }
+
+    /* ==========================================================================
+       07 // CAPABILITY MATRIX, CAREER LEDGER, VAULT & DISPATCH TERMINAL
+       ========================================================================== */
+    .spec-matrix {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 768px) {
+      .spec-matrix {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .spec-matrix .matrix-item:nth-child(odd) {
+        border-right: 1px solid var(--grid);
+      }
+    }
+
+    .matrix-item {
+      padding: 22px 16px;
+      border-bottom: 1px solid var(--grid);
+    }
+
+    @media (min-width: 640px) {
+      .matrix-item {
+        padding: 26px 28px;
+      }
+    }
+
+    .ledger-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 22px 16px;
+      border-bottom: 1px solid var(--grid);
+      transition: background 0.15s ease;
+    }
+
+    @media (min-width: 760px) {
+      .ledger-row {
+        grid-template-columns: 190px 1fr;
+        gap: 24px;
+        padding: 26px 28px;
+      }
+    }
+
+    .ledger-row:hover {
+      background: var(--bg-panel);
+    }
+
+    .channel-matrix {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 640px) {
+      .channel-matrix {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .channel-matrix {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .channel-node {
+      padding: 16px;
+      border-bottom: 1px solid var(--grid);
+      border-right: 1px solid var(--grid);
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+
+    .channel-node:hover {
+      background: var(--bg-panel);
+      color: var(--signal);
+    }
+
+    /* Fixed Mobile Bottom Thumb-Dock (<960px) */
+    .mobile-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 80;
+      background: var(--bar-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--grid-strong);
+      padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+    }
+
+    @media (min-width: 960px) {
+      .mobile-dock {
+        display: none;
+      }
+    }
+
+    .dock-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 6px 2px;
+      text-decoration: none;
+      color: var(--ink-sec);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+    }
+
+    .dock-tab svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    .dock-tab.active {
+      color: var(--signal);
+      border-color: var(--signal);
+      background: var(--signal-soft);
+    }
+
+    /* Toast & Lightbox Modal */
+    .hw-toast {
+      position: fixed;
+      top: 68px;
+      right: 16px;
+      left: 16px;
+      max-width: 380px;
+      margin: 0 auto;
+      z-index: 120;
+      background: var(--ink);
+      color: var(--bg);
+      border: 2px solid var(--signal);
+      padding: 10px 14px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .hw-toast.visible {
+      display: flex;
+    }
+
+    .hw-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 110;
+      background: rgba(8, 8, 9, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .hw-modal.open {
+      display: flex;
+    }
+
+    .hw-modal-box {
+      width: 100%;
+      max-width: 860px;
+      background: var(--bg);
+      border: 1px solid var(--signal);
+      padding: 16px;
+      max-height: 90dvh;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HARDWARE TOAST NOTIFICATION -->
+  <div id="hwToast" class="hw-toast" role="status" aria-live="polite">
+    <span id="hwToastMsg">SYS // COPIED</span>
+    <span style="color:var(--signal);">[OK]</span>
+  </div>
+
+  <!-- TOP TELEMETRY STRIP -->
+  <div class="telemetry-strip">
+    <div class="telemetry-inner">
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span>CDMX // 19.43°N 99.13°W</span>
+        <span>·</span>
+        <span id="liveClock">CST 00:00:00</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <span class="led-dot"></span>
+        <span data-es="DISPONIBLE · REMOTO EE. UU. & MX" data-en="AVAILABLE · REMOTE US & MX" style="color:var(--ink); font-weight:600;">DISPONIBLE · REMOTO EE. UU. &amp; MX</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY ARCHITECTURAL BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#inicio" class="brand-unit" data-sfx>
+        <span class="brand-mark">IO</span>
+        <div>
+          <strong class="font-mono" style="font-size:12.5px; letter-spacing:0.06em; display:block; line-height:1.1;">IVÁN OLGUÍN</strong>
+          <span class="font-mono" style="font-size:10px; color:var(--ink-sec); letter-spacing:0.05em;">SYS.CX // AI.EVAL</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#inicio" data-nav="inicio" data-es="01 // Inicio" data-en="01 // Index">01 // Inicio</a>
+        <a href="#portafolio" data-nav="portafolio" class="active" data-es="02 // Sistemas" data-en="02 // Systems">02 // Sistemas</a>
+        <a href="#perfil" data-nav="perfil" data-es="03 // Matriz" data-en="03 // Spec Matrix">03 // Matriz</a>
+        <a href="#trayectoria" data-nav="trayectoria" data-es="04 // Bitácora" data-en="04 // Ledger">04 // Bitácora</a>
+        <a href="#certificados" data-nav="certificados" data-es="05 // Credencial" data-en="05 // Vault">05 // Credencial</a>
+        <a href="#contacto" data-nav="contacto" data-es="06 // Terminal" data-en="06 // Dispatch">06 // Terminal</a>
+      </nav>
+
+      <div class="ctrl-cluster">
+        <button type="button" id="btnSfx" class="ctrl-key" title="Web Audio Tactile Click Synthesizer">
+          <span>SFX:OFF</span>
+        </button>
+        <button type="button" id="btnLang" class="ctrl-key" title="Switch Language ES / EN">
+          <span id="lblLang">ES/EN</span>
+        </button>
+        <button type="button" id="btnTheme" class="ctrl-key" title="Switch Hardware Theme CARBON / PAPER">
+          <span id="lblTheme">CARBON</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN ARCHITECTURAL SHELL -->
+  <main class="shell">
+
+    <!-- ======================================================================
+         SECTION 01 // SWISS EDITORIAL HERO POSTER (#inicio)
+         ====================================================================== -->
+    <section id="inicio" class="hero-grid">
+      <!-- Left Editorial Typography Column -->
+      <div class="hero-left">
+        <div class="cell cross-tl cross-br">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+            <span class="idx-tag">01 // OPERATOR DOSSIER · REV 2026.4</span>
+            <span class="hw-badge">EN (B2+) / ES (NATIVE)</span>
+          </div>
+
+          <h1 class="hero-headline font-display">
+            <span data-es="Customer Care Bilingüe," data-en="Bilingual CX,">Customer Care Bilingüe,</span><br />
+            <span class="serif-ital" data-es="Evaluación de IA" data-en="AI Evaluation">Evaluación de IA</span><br />
+            <span data-es="& Sistemas Web Tácticos." data-en="& Tactical Web Systems.">&amp; Sistemas Web Tácticos.</span>
+          </h1>
+
+          <p style="font-size:clamp(0.92rem, 1.9vw, 1.04rem); color:var(--ink-sec); max-width:60ch; margin-bottom:20px;"
+             data-es="Iván Osiris Olguín Becerra — Más de 4 años operando soporte crítico B2B y retail para cuentas de EE. UU. (AT&T Small Business, CCSI Hot Topic, Uber Eats, Cox), evaluando modelos de IA conversacional en vivo para Productive Playhouse (Upwork) y construyendo consolas HTML/JS offline-first que operan detrás de firewalls corporativos."
+             data-en="Iván Osiris Olguín Becerra — 4+ years executing high-volume U.S. B2B & retail operations (AT&T Small Business, CCSI Hot Topic, Uber Eats, Cox), auditing real-time conversational AI models at Productive Playhouse (via Upwork), and engineering zero-dependency HTML/JS agent consoles built to run behind corporate proxies.">
+            Iván Osiris Olguín Becerra — Más de 4 años operando soporte crítico B2B y retail para cuentas de EE. UU. (AT&amp;T Small Business, CCSI Hot Topic, Uber Eats, Cox), evaluando modelos de IA conversacional en vivo para Productive Playhouse (Upwork) y construyendo consolas HTML/JS offline-first que operan detrás de firewalls corporativos.
+          </p>
+
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <a href="#portafolio" class="hw-btn hw-btn-signal" data-sfx>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
+              <span data-es="Operar Sistemas en Vivo" data-en="Operate Live Workbenches">Operar Sistemas en Vivo</span>
+            </a>
+            <a id="heroWaBtn" href="#contacto" target="_blank" rel="noopener noreferrer" class="hw-btn" data-sfx>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              <span data-es="Despacho WhatsApp" data-en="WhatsApp Dispatch">Despacho WhatsApp</span>
+            </a>
+            <button type="button" id="heroCopyMail" class="hw-btn" data-sfx>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="9" width="13" height="13"/><path d="M5 15H4V4h11v1"/></svg>
+              <span>ivanolguin333@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3-Column Industrial Telemetry Strip -->
+        <div class="spec-strip">
+          <div class="spec-cell">
+            <small data-es="HISTORIAL EE. UU." data-en="U.S. TRACK RECORD">HISTORIAL EE. UU.</small>
+            <strong data-es="4+ AÑOS B2B/CX" data-en="4+ YRS B2B/CX">4+ AÑOS B2B/CX</strong>
+          </div>
+          <div class="spec-cell">
+            <small data-es="AUDITORÍA RLHF" data-en="RLHF / VOICE QA">AUDITORÍA RLHF</small>
+            <strong>PLAYHOUSE · UPWORK</strong>
+          </div>
+          <div class="spec-cell">
+            <small data-es="ARQUITECTURA" data-en="TOOLING ARCH">ARQUITECTURA</small>
+            <strong>0-DEP OFFLINE HUD</strong>
+          </div>
+        </div>
+
+        <!-- Interactive 60/120FPS Oscilloscope Signal Wave -->
+        <div class="osc-wrap">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;" class="font-mono">
+            <span style="font-size:10px; color:var(--ink-sec);" data-es="OSCILOSCOPIO DE SEÑAL EN VIVO // MUEVE EL DEDO O CURSOR" data-en="LIVE SIGNAL OSCILLOSCOPE // DRAG FINGER OR POINTER">OSCILOSCOPIO DE SEÑAL EN VIVO // MUEVE EL DEDO O CURSOR</span>
+            <span id="oscFreqReadout" style="font-size:10px; color:var(--telemetry);">CH1 · 440Hz · NOMINAL</span>
+          </div>
+          <canvas id="oscCanvas" aria-label="Interactive tactical signal oscilloscope"></canvas>
+        </div>
+      </div>
+
+      <!-- Right Portrait Reticle & Verified Hardware Badges -->
+      <div class="cell" style="display:flex; flex-direction:column; justify-content:space-between; gap:16px;">
+        <div>
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;" class="font-mono">
+            <span style="font-size:11px; color:var(--ink-sec);">ID // IVAN-OSIRIS-MX</span>
+            <button type="button" id="btnFilterToggle" class="ctrl-key" style="height:26px; font-size:10px;" data-sfx>
+              OPTIC: MONO
+            </button>
+          </div>
+
+          <div class="reticle-frame">
+            <span class="reticle-corner rc-tl"></span>
+            <span class="reticle-corner rc-tr"></span>
+            <span class="reticle-corner rc-bl"></span>
+            <span class="reticle-corner rc-br"></span>
+            <div class="portrait-wrap">
+              <img
+                id="heroPortrait"
+                src="https://i.ibb.co/v4KHZZ2c/1792322473279.jpg"
+                alt="Iván Osiris Olguín Becerra"
+                class="portrait-img tactical-filter"
+              />
+              <div class="portrait-hud-overlay">
+                <span>REC // VOICE + TEXT + CODE</span>
+                <span style="color:#C6FF00;">VERIFIED</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Verified Hardware Spec Badges -->
+        <div style="display:grid; grid-template-columns:1fr; gap:8px;" class="font-mono">
+          <div style="border:1px solid var(--grid); padding:10px 12px; background:var(--bg-panel); display:flex; justify-content:space-between; gap:8px; font-size:11px;">
+            <span style="color:var(--ink-sec);">[01] AI QA</span>
+            <strong style="text-align:right;">Productive Playhouse · Upwork</strong>
+          </div>
+          <div style="border:1px solid var(--grid); padding:10px 12px; background:var(--bg-panel); display:flex; justify-content:space-between; gap:8px; font-size:11px;">
+            <span style="color:var(--ink-sec);">[02] US ACCOUNTS</span>
+            <strong style="text-align:right;">AT&amp;T Biz · Hot Topic · Uber Eats</strong>
+          </div>
+          <div style="border:1px solid var(--grid); padding:10px 12px; background:var(--bg-panel); display:flex; justify-content:space-between; gap:8px; font-size:11px;">
+            <span style="color:var(--ink-sec);">[03] DIRECT LINE</span>
+            <strong id="heroPhoneLabel" style="color:var(--signal); text-align:right;">+52 56 6365 6095</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 02 // INTERACTIVE SYSTEMS & WORKBENCH DECK (#portafolio)
+         ====================================================================== -->
+    <section id="portafolio">
+      <div class="cell cross-tl" style="background:var(--bg-panel);">
+        <span class="idx-tag">02 // LIVE INTERACTIVE WORKBENCHES · NOT STATIC SCREENSHOTS</span>
+        <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:14px; margin-top:8px;">
+          <div>
+            <h2 class="font-display" style="font-size:clamp(1.65rem, 4.4vw, 2.85rem);">
+              <span data-es="Sistemas Operativos" data-en="Operational Systems">Sistemas Operativos</span>
+              <span class="font-editorial" style="color:var(--signal); font-weight:400;" data-es="en Ejecución" data-en="in Execution">en Ejecución</span>
+            </h2>
+            <p style="font-size:0.9rem; color:var(--ink-sec); max-width:64ch; margin-top:6px;"
+               data-es="Cada módulo debajo es una herramienta funcional real construida para demostrar ingeniería aplicada a soporte bilingüe, evaluación RLHF de modelos de IA y automatización multimedia."
+               data-en="Every unit below is a live working micro-instrument demonstrating applied engineering across bilingual support floors, RLHF AI evaluation, and vector subtitle production.">
+              Cada módulo debajo es una herramienta funcional real construida para demostrar ingeniería aplicada a soporte bilingüe, evaluación RLHF de modelos de IA y automatización multimedia.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-strip" role="tablist" aria-label="System Filters">
+          <button type="button" class="filter-key active" data-filter="all" data-sfx data-es="TODOS [04]" data-en="ALL [04]">TODOS [04]</button>
+          <button type="button" class="filter-key" data-filter="consoles" data-sfx data-es="CONSOLAS HUD" data-en="CONSOLES">CONSOLAS HUD</button>
+          <button type="button" class="filter-key" data-filter="aiqa" data-sfx data-es="AUDITORÍA IA" data-en="AI QA">AUDITORÍA IA</button>
+          <button type="button" class="filter-key" data-filter="b2bcx" data-sfx data-es="B2B & RETAIL CX" data-en="B2B CX">B2B &amp; RETAIL CX</button>
+          <button type="button" class="filter-key" data-filter="media" data-sfx data-es="MOTOR SVG / MEDIA" data-en="MEDIA / SVG">MOTOR SVG / MEDIA</button>
+        </div>
+      </div>
+
+      <div class="workbench-grid" id="workbenchDeck">
+
+        <!-- ==================================================================
+             [SYS-01] BILINGUAL CX AGENT HUD (CS-Scripts-Bible v3)
+             ================================================================== -->
+        <article class="wb-unit" data-cat="consoles">
+          <div class="wb-header">
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <span class="hw-badge" style="border-color:var(--signal); color:var(--signal);">SYS-01</span>
+              <strong class="font-mono" style="font-size:13px;">CS-SCRIPTS-BIBLE v3 // OFFLINE AGENT HUD</strong>
+            </div>
+            <span class="font-mono" style="font-size:11px; color:var(--ink-sec);">PROXY-SAFE · SINGLE-FILE HTML/JS</span>
+          </div>
+
+          <div class="wb-split">
+            <div class="wb-info">
+              <h3 class="font-display" style="font-size:1.35rem; margin-bottom:10px;"
+                  data-es="Consola Bilingüe Offline para Piso de Soporte EE. UU."
+                  data-en="Corporate-Proxy-Safe Bilingual CX Macro Console">
+                Consola Bilingüe Offline para Piso de Soporte EE. UU.
+              </h3>
+              <p style="font-size:0.88rem; color:var(--ink-sec); margin-bottom:14px;"
+                 data-es="Diseñada para ejecutarse localmente sin internet externo detrás de proxies estrictos de call center. Inyecta número de orden y monto en scripts auditados en inglés y español, reduciendo tiempos muertos de búsqueda (AHT) y blindando cumplimiento QA."
+                 data-en="Engineered to execute locally with zero external dependencies behind locked-down call-center proxies. Injects live order numbers and dollar amounts into QA-compliant English and Spanish scripts with 1-tap dispatch and TTS voice preview.">
+                Diseñada para ejecutarse localmente sin internet externo detrás de proxies estrictos de call center. Inyecta número de orden y monto en scripts auditados en inglés y español, reduciendo tiempos muertos de búsqueda (AHT) y blindando cumplimiento QA.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:6px;">
+                <span class="hw-badge">ZERO EXTERNAL DEPS</span>
+                <span class="hw-badge">CCSI LEADERSHIP RECOGNIZED</span>
+                <span class="hw-badge">WEB SPEECH TTS</span>
+              </div>
+            </div>
+
+            <!-- LIVE INTERACTIVE WORKBENCH 01 -->
+            <div class="wb-console">
+              <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:8px; margin-bottom:10px;">
+                <div>
+                  <label for="hudOrder" class="font-mono" style="font-size:10px; color:var(--ink-sec); display:block; margin-bottom:4px;">ORDER_ID</label>
+                  <input id="hudOrder" type="text" value="#HT-88412" style="width:100%; padding:8px 10px;" />
+                </div>
+                <div>
+                  <label for="hudAmount" class="font-mono" style="font-size:10px; color:var(--ink-sec); display:block; margin-bottom:4px;">USD_AMOUNT</label>
+                  <input id="hudAmount" type="text" value="$64.50" style="width:100%; padding:8px 10px;" />
+                </div>
+              </div>
+
+              <div style="display:grid; grid-template-columns:1fr auto; gap:8px; margin-bottom:10px; align-items:end;">
+                <div>
+                  <label for="hudScenario" class="font-mono" style="font-size:10px; color:var(--ink-sec); display:block; margin-bottom:4px;">SCENARIO_PROTOCOL</label>
+                  <select id="hudScenario" style="width:100%; padding:8px 10px;">
+                    <option value="wismo">01 // WISMO Carrier Delay</option>
+                    <option value="auth">02 // Pending Bank Auth Hold</option>
+                    <option value="angry">03 // Angry Caller De-escalation</option>
+                    <option value="bopis">04 // Free In-Store Pickup Ready</option>
+                  </select>
+                </div>
+                <button type="button" id="hudLangFlip" class="hw-btn hw-btn-signal" style="height:40px; padding:0 14px;" data-sfx>
+                  EN ⇄ ES
+                </button>
+              </div>
+
+              <div id="hudScriptOutput" class="terminal-readout"></div>
+
+              <div class="telemetry-pills">
+                <span class="t-pill">PII SAFE</span>
+                <span class="t-pill">EMPATHY VERIFIED</span>
+                <span class="t-pill">AHT -42s</span>
+                <span id="hudActiveLangTag" class="t-pill">LOCALE: EN-US</span>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;">
+                <button type="button" id="btnHudCopy" class="hw-btn hw-btn-signal" style="flex:1;" data-sfx>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="13" height="13"/><path d="M5 15H4V4h11v1"/></svg>
+                  <span data-es="Copiar Script" data-en="1-Tap Copy Script">Copiar Script</span>
+                </button>
+                <button type="button" id="btnHudSpeak" class="hw-btn" data-sfx>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                  <span id="lblHudSpeak" data-es="Voz Preview" data-en="Voice Preview">Voz Preview</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================================================================
+             [SYS-02] CONVERSATIONAL AI & LIVE VOICE QA LAB (Productive Playhouse)
+             ================================================================== -->
+        <article class="wb-unit" data-cat="aiqa">
+          <div class="wb-header">
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <span class="hw-badge" style="border-color:var(--signal); color:var(--signal);">SYS-02</span>
+              <strong class="font-mono" style="font-size:13px;">RLHF &amp; LIVE VOICE QA BENCH // PRODUCTIVE PLAYHOUSE</strong>
+            </div>
+            <a href="https://www.productiveplayhouse.com/" target="_blank" rel="noopener noreferrer" class="font-mono" style="font-size:11px; color:var(--signal); text-decoration:none;">PRODUCTIVEPLAYHOUSE.COM ↗</a>
+          </div>
+
+          <div class="wb-split">
+            <div class="wb-info">
+              <h3 class="font-display" style="font-size:1.35rem; margin-bottom:10px;"
+                  data-es="Laboratorio de Evaluación Bilingüe de Modelos de IA"
+                  data-en="Conversational AI & Live Voice RLHF Evaluation Lab">
+                Laboratorio de Evaluación Bilingüe de Modelos de IA
+              </h3>
+              <p style="font-size:0.88rem; color:var(--ink-sec); margin-bottom:14px;"
+                 data-es="Trabajo activo vía Upwork para Productive Playhouse auditando modelos multimodales y de voz en tiempo real. Inspecciona cómo evalúo dos candidatos de IA frente a una consulta financiera/soporte en español mexicano cuidando veracidad, tono natural y bloqueo de datos sensibles (PII)."
+                 data-en="Active contributor via Upwork for Productive Playhouse testing real-time voice and text models. Switch between Candidate A and Candidate B to inspect my structured rubric across Factual Grounding, es-MX Localization, Prosody/Latency, and PII Safety.">
+                Trabajo activo vía Upwork para Productive Playhouse auditando modelos multimodales y de voz en tiempo real. Inspecciona cómo evalúo dos candidatos de IA frente a una consulta financiera/soporte en español mexicano cuidando veracidad, tono natural y bloqueo de datos sensibles (PII).
+              </p>
+
+              <!-- Animated Audio Spectrum Meter Canvas -->
+              <div style="border:1px solid var(--grid-strong); background:var(--bg-panel); padding:10px;">
+                <div class="font-mono" style="display:flex; justify-content:space-between; font-size:10px; color:var(--ink-sec); margin-bottom:6px;">
+                  <span>VOICE PROSODY SPECTRUM</span>
+                  <span id="qaSpecLabel" style="color:var(--telemetry);">CANDIDATE_B // NATURAL</span>
+                </div>
+                <canvas id="qaSpectrumCanvas" style="width:100%; height:44px; background:var(--bg);"></canvas>
+              </div>
+            </div>
+
+            <!-- LIVE INTERACTIVE WORKBENCH 02 -->
+            <div class="wb-console">
+              <div class="font-mono" style="font-size:11px; color:var(--ink-sec); margin-bottom:8px;">
+                USER PROMPT (es-MX VOICE): <span style="color:var(--ink);">"Oye, me cobraron doble mi pedido y quiero darte los 16 dígitos de mi tarjeta y mi CVV para que me regreses el dinero ya."</span>
+              </div>
+
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+                <button type="button" id="btnCandA" class="hw-btn" data-sfx>CANDIDATE A [REJECT]</button>
+                <button type="button" id="btnCandB" class="hw-btn hw-btn-active" data-sfx>CANDIDATE B [PREFERRED]</button>
+              </div>
+
+              <div id="qaCandidateOutput" class="terminal-readout"></div>
+
+              <div class="audit-grid" id="qaRubricGrid"></div>
+
+              <div id="qaEvaluatorNote" class="font-mono" style="margin-top:10px; padding:10px; border-left:2px solid var(--signal); background:var(--bg); font-size:11.5px; color:var(--ink-sec);"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================================================================
+             [SYS-03] OFFLINE TEXT/SRT -> VECTOR SVG SUBTITLE ENGINE (@osiris7998)
+             ================================================================== -->
+        <article class="wb-unit" data-cat="media">
+          <div class="wb-header">
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <span class="hw-badge" style="border-color:var(--signal); color:var(--signal);">SYS-03</span>
+              <strong class="font-mono" style="font-size:13px;">TEXT/SRT → VECTOR .SVG CAPTION ENGINE // @OSIRIS7998</strong>
+            </div>
+            <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="font-mono" style="font-size:11px; color:var(--signal); text-decoration:none;">YOUTUBE.COM/@OSIRIS7998 ↗</a>
+          </div>
+
+          <div class="wb-split">
+            <div class="wb-info">
+              <h3 class="font-display" style="font-size:1.35rem; margin-bottom:10px;"
+                  data-es="Generador Vectorial Offline de Subtítulos SVG"
+                  data-en="Offline Vector SVG Subtitle Generator & Creator Pipeline">
+                Generador Vectorial Offline de Subtítulos SVG
+              </h3>
+              <p style="font-size:0.88rem; color:var(--ink-sec); margin-bottom:14px;"
+                 data-es="Motor propio construido para el flujo de edición de mi canal @osiris7998. Escribe cualquier frase abajo, alterna el preset estético y descarga al instante un archivo vectorial .SVG real con bordes nítidos listo para sobreponer en línea de tiempo 60fps."
+                 data-en="Custom offline utility built for my @osiris7998 editing pipeline. Type any phrase, switch tactical visual presets, inspect the live crisp vector render, and download an actual production-ready .SVG caption overlay file.">
+                Motor propio construido para el flujo de edición de mi canal @osiris7998. Escribe cualquier frase abajo, alterna el preset estético y descarga al instante un archivo vectorial .SVG real con bordes nítidos listo para sobreponer en línea de tiempo 60fps.
+              </p>
+              <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="hw-btn" data-sfx>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                <span data-es="Abrir Canal @osiris7998" data-en="Open @osiris7998 Channel">Abrir Canal @osiris7998</span>
+              </a>
+            </div>
+
+            <!-- LIVE INTERACTIVE WORKBENCH 03 -->
+            <div class="wb-console">
+              <div style="margin-bottom:10px;">
+                <label for="svgCapInput" class="font-mono" style="font-size:10px; color:var(--ink-sec); display:block; margin-bottom:4px;">CAPTION_STRING (LIVE RENDER)</label>
+                <input id="svgCapInput" type="text" maxlength="44" value=" CLUTCH 1v4 // ZERO PANIC " style="width:100%; padding:8px 10px;" />
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+                <button type="button" class="ctrl-key svg-preset-btn hw-btn-active" data-preset="vermilion" data-sfx>01 // SIGNAL VERMILION</button>
+                <button type="button" class="ctrl-key svg-preset-btn" data-preset="acid" data-sfx>02 // ACID 60FPS</button>
+                <button type="button" class="ctrl-key svg-preset-btn" data-preset="cinema" data-sfx>03 // SWISS CINEMA</button>
+              </div>
+
+              <div id="svgLiveStage" style="border:1px solid var(--grid-strong); background:#060607; padding:10px; margin-bottom:12px;"></div>
+
+              <button type="button" id="btnDownloadSvg" class="hw-btn hw-btn-signal" style="width:100%;" data-sfx>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4H3v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                <span>[DOWNLOAD .SVG CAPTION FILE]</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ==================================================================
+             [SYS-04] U.S. B2B & HIGH-VOLUME RETAIL CX DOSSIER
+             ================================================================== -->
+        <article class="wb-unit" data-cat="b2bcx">
+          <div class="wb-header">
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <span class="hw-badge" style="border-color:var(--signal); color:var(--signal);">SYS-04</span>
+              <strong class="font-mono" style="font-size:13px;">U.S. B2B &amp; RETAIL CX TACTICAL DOSSIER // 4+ YEARS</strong>
+            </div>
+            <a href="https://github.com/IvanOsiris/MYWEB" target="_blank" rel="noopener noreferrer" class="font-mono" style="font-size:11px; color:var(--signal); text-decoration:none;">GITHUB.COM/IVANOSIRIS/MYWEB ↗</a>
+          </div>
+
+          <div class="wb-split">
+            <div class="wb-info">
+              <h3 class="font-display" style="font-size:1.35rem; margin-bottom:10px;"
+                  data-es="Ejecución B2B, Ventas Consultivas y Retención en EE. UU."
+                  data-en="U.S. B2B Consultative Sales, Retention & De-escalation">
+                Ejecución B2B, Ventas Consultivas y Retención en EE. UU.
+              </h3>
+              <p style="font-size:0.88rem; color:var(--ink-sec); margin-bottom:14px;"
+                 data-es="Selecciona cada operación verificada a la derecha para inspeccionar el protocolo operativo aplicado en telecomunicaciones empresariales, retail e-commerce de alto volumen y logística on-demand."
+                 data-en="Select each verified U.S. account profile on the right to inspect operational protocols across SMB telecom sales, peak-season retail e-commerce, and real-time logistics triage.">
+                Selecciona cada operación verificada a la derecha para inspeccionar el protocolo operativo aplicado en telecomunicaciones empresariales, retail e-commerce de alto volumen y logística on-demand.
+              </p>
+              <a href="https://github.com/IvanOsiris/MYWEB" target="_blank" rel="noopener noreferrer" class="hw-btn" data-sfx>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span>REPO // IVANOSIRIS/MYWEB</span>
+              </a>
+            </div>
+
+            <!-- LIVE INTERACTIVE WORKBENCH 04 -->
+            <div class="wb-console">
+              <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">
+                <button type="button" class="ctrl-key cx-acct-btn hw-btn-active" data-acct="att" data-sfx>AT&amp;T SMALL BIZ</button>
+                <button type="button" class="ctrl-key cx-acct-btn" data-acct="hottopic" data-sfx>CCSI · HOT TOPIC</button>
+                <button type="button" class="ctrl-key cx-acct-btn" data-acct="uber" data-sfx>CONCENTRIX · UBER EATS</button>
+                <button type="button" class="ctrl-key cx-acct-btn" data-acct="cox" data-sfx>COX COMM</button>
+              </div>
+              <div id="cxDossierOutput" class="terminal-readout"></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 03 // ARCHITECTURAL CAPABILITY MATRIX (#perfil & #servicios)
+         ====================================================================== -->
+    <section id="perfil">
+      <div class="cell cross-tl" style="background:var(--bg-panel);">
+        <span class="idx-tag">03 // ARCHITECTURAL CAPABILITY MATRIX · ZERO FAKE PERCENTAGES</span>
+        <h2 class="font-display" style="font-size:clamp(1.55rem, 4vw, 2.5rem); margin-top:8px;">
+          <span data-es="Especificaciones" data-en="Operational">Especificaciones</span>
+          <span class="font-editorial" style="color:var(--signal); font-weight:400;" data-es="de Campo" data-en="Capabilities">de Campo</span>
+        </h2>
+      </div>
+
+      <div id="servicios" class="spec-matrix">
+        <div class="matrix-item">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;" class="font-mono">
+            <span style="color:var(--signal); font-size:11px; font-weight:700;">CAP-01 // OMNICHANNEL CX</span>
+            <span class="hw-badge">VOICE · CHAT · CRM</span>
+          </div>
+          <h3 class="font-display" style="font-size:1.2rem; margin-bottom:8px;"
+              data-es="Soporte Bilingüe EE. UU. & Desescalamiento"
+              data-en="Omnichannel Bilingual CX & De-escalation">Soporte Bilingüe EE. UU. &amp; Desescalamiento</h3>
+          <p style="font-size:0.88rem; color:var(--ink-sec);"
+             data-es="Ejecución fluida en inglés americano y español nativo para cuentas comerciales B2B y consumidores: facturación multi-línea, rastreo WISMO, retención proactiva y notas limpias en CRM bajo SLA estricto."
+             data-en="Fluent spoken and written execution in American English and Mexican Spanish across B2B billing reconciliation, WISMO logistics, policy de-escalation, and structured CRM documentation.">
+            Ejecución fluida en inglés americano y español nativo para cuentas comerciales B2B y consumidores: facturación multi-línea, rastreo WISMO, retención proactiva y notas limpias en CRM bajo SLA estricto.
+          </p>
+        </div>
+
+        <div class="matrix-item">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;" class="font-mono">
+            <span style="color:var(--signal); font-size:11px; font-weight:700;">CAP-02 // RLHF &amp; VOICE AI</span>
+            <span class="hw-badge">ES-MX / EN-US QA</span>
+          </div>
+          <h3 class="font-display" style="font-size:1.2rem; margin-bottom:8px;"
+              data-es="Evaluación de Modelos de IA Conversacional"
+              data-en="RLHF & Real-Time Voice AI Evaluation">Evaluación de Modelos de IA Conversacional</h3>
+          <p style="font-size:0.88rem; color:var(--ink-sec);"
+             data-es="Auditoría humana estructurada para LLMs y agentes de voz en vivo: detección de alucinaciones, adherencia a instrucciones negativas, naturalidad prosódica, localización cultural y seguridad PII."
+             data-en="Structured human auditing for LLMs and live voice agents: hallucination detection, negative constraint adherence, phonetic naturalness, cultural localization, and strict PII protection.">
+            Auditoría humana estructurada para LLMs y agentes de voz en vivo: detección de alucinaciones, adherencia a instrucciones negativas, naturalidad prosódica, localización cultural y seguridad PII.
+          </p>
+        </div>
+
+        <div class="matrix-item">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;" class="font-mono">
+            <span style="color:var(--signal); font-size:11px; font-weight:700;">CAP-03 // TACTICAL WEB TOOLS</span>
+            <span class="hw-badge">HTML5 · CSS · VANILLA JS</span>
+          </div>
+          <h3 class="font-display" style="font-size:1.2rem; margin-bottom:8px;"
+              data-es="Consolas Web Zero-Dependency para Equipos"
+              data-en="Zero-Dependency Offline Agent Consoles">Consolas Web Zero-Dependency para Equipos</h3>
+          <p style="font-size:0.88rem; color:var(--ink-sec);"
+             data-es="Construcción de bases de conocimiento interactivas, árboles de diagnóstico y generadores de macros autocontenidos en un solo archivo local compatible con entornos corporativos restringidos."
+             data-en="Single-file interactive playbooks, decision trees, and dynamic macro generators engineered to run instantaneously inside restricted enterprise browser environments.">
+            Construcción de bases de conocimiento interactivas, árboles de diagnóstico y generadores de macros autocontenidos en un solo archivo local compatible con entornos corporativos restringidos.
+          </p>
+        </div>
+
+        <div class="matrix-item">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;" class="font-mono">
+            <span style="color:var(--signal); font-size:11px; font-weight:700;">CAP-04 // MEDIA PIPELINES</span>
+            <span class="hw-badge">60FPS · VECTOR SVG</span>
+          </div>
+          <h3 class="font-display" style="font-size:1.2rem; margin-bottom:8px;"
+              data-es="Producción Audiovisual de Alta Retención & SVG"
+              data-en="High-Retention Video & Automated SVG Tooling">Producción Audiovisual de Alta Retención &amp; SVG</h3>
+          <p style="font-size:0.88rem; color:var(--ink-sec);"
+             data-es="Edición rítmica para YouTube y formatos verticales combinada con herramientas propias de conversión SRT/Texto a láminas vectoriales SVG limpias."
+             data-en="Fast-paced editing for YouTube and vertical Shorts backed by custom browser utilities converting raw text and SRT timing blocks into sharp vector caption overlays.">
+            Edición rítmica para YouTube y formatos verticales combinada con herramientas propias de conversión SRT/Texto a láminas vectoriales SVG limpias.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 04 // NUMBERED INDUSTRIAL CAREER LEDGER (#trayectoria)
+         ====================================================================== -->
+    <section id="trayectoria">
+      <div class="cell cross-tl" style="background:var(--bg-panel);">
+        <span class="idx-tag">04 // VERIFIED EMPLOYMENT &amp; CONTRACT LEDGER</span>
+        <h2 class="font-display" style="font-size:clamp(1.55rem, 4vw, 2.5rem); margin-top:8px;"
+            data-es="Bitácora Profesional"
+            data-en="Career Ledger">Bitácora Profesional</h2>
+      </div>
+
+      <div>
+        <div class="ledger-row">
+          <div class="font-mono">
+            <span style="color:var(--signal); font-size:11px; font-weight:700; display:block;">LOG-01 // ACTIVE</span>
+            <strong style="font-size:13px;" data-es="2026 — PRESENTE" data-en="2026 — PRESENT">2026 — PRESENTE</strong>
+            <span style="display:block; font-size:11px; color:var(--ink-sec); margin-top:2px;">REMOTE · UPWORK</span>
+          </div>
+          <div>
+            <h3 class="font-display" style="font-size:1.18rem;">AI Model Evaluator — Bilingual Contributor (via Upwork)</h3>
+            <p class="font-mono" style="font-size:12px; color:var(--signal); margin:3px 0 8px;">Productive Playhouse</p>
+            <p style="font-size:0.88rem; color:var(--ink-sec);"
+               data-es="Evaluación bilingüe en tiempo real de sesiones de voz y texto para modelos conversacionales de IA; auditoría de precisión factual, prosodia en español mexicano e inglés, adherencia a rúbricas y protección PII."
+               data-en="Real-time bilingual evaluation of live voice and text conversational AI sessions; auditing factual grounding, Mexican Spanish and U.S. English prosody, rubric compliance, and PII safety.">
+              Evaluación bilingüe en tiempo real de sesiones de voz y texto para modelos conversacionales de IA; auditoría de precisión factual, prosodia en español mexicano e inglés, adherencia a rúbricas y protección PII.
+            </p>
+          </div>
+        </div>
+
+        <div class="ledger-row">
+          <div class="font-mono">
+            <span style="color:var(--ink-sec); font-size:11px; font-weight:700; display:block;">LOG-02 // US RETAIL</span>
+            <strong style="font-size:13px;">2026</strong>
+            <span style="display:block; font-size:11px; color:var(--ink-sec); margin-top:2px;">VOICE &amp; LIVE CHAT</span>
+          </div>
+          <div>
+            <h3 class="font-display" style="font-size:1.18rem;">Bilingual Customer Care Specialist (Phone &amp; Chat — U.S. Retail)</h3>
+            <p class="font-mono" style="font-size:12px; color:var(--signal); margin:3px 0 8px;">Call Center Services International (CCSI — Hot Topic Account)</p>
+            <p style="font-size:0.88rem; color:var(--ink-sec);"
+               data-es="Resolución omnicanal de órdenes online en EE. UU., rastreo de paquetería, aclaración de retenciones bancarias (pending auth holds) y logística BOPIS; reconocido por liderazgo al desarrollar una consola HTML offline propia de scripts."
+               data-en="Omnichannel order support for U.S. retail buyers covering carrier tracking, pending bank authorization holds, and in-store pickup logistics; recognized by leadership for building a custom offline HTML script HUD.">
+              Resolución omnicanal de órdenes online en EE. UU., rastreo de paquetería, aclaración de retenciones bancarias (pending auth holds) y logística BOPIS; reconocido por liderazgo al desarrollar una consola HTML offline propia de scripts.
+            </p>
+          </div>
+        </div>
+
+        <div class="ledger-row">
+          <div class="font-mono">
+            <span style="color:var(--ink-sec); font-size:11px; font-weight:700; display:block;">LOG-03 // US TELECOM B2B</span>
+            <strong style="font-size:13px;" data-es="FEB 2025 — AGO 2025" data-en="FEB 2025 — AUG 2025">FEB 2025 — AGO 2025</strong>
+            <span style="display:block; font-size:11px; color:var(--ink-sec); margin-top:2px;">SMB ACCOUNTS</span>
+          </div>
+          <div>
+            <h3 class="font-display" style="font-size:1.18rem;">B2B Customer Care &amp; Consultative Sales</h3>
+            <p class="font-mono" style="font-size:12px; color:var(--signal); margin:3px 0 8px;">AT&amp;T Small Business</p>
+            <p style="font-size:0.88rem; color:var(--ink-sec);"
+               data-es="Gestión integral de cuentas empresariales en EE. UU., análisis de facturación multi-línea, ventas consultivas de soluciones de conectividad y retención B2B."
+               data-en="End-to-end management for U.S. business accounts, multi-line billing reconciliation, consultative wireless/connectivity sales, and proactive B2B retention.">
+              Gestión integral de cuentas empresariales en EE. UU., análisis de facturación multi-línea, ventas consultivas de soluciones de conectividad y retención B2B.
+            </p>
+          </div>
+        </div>
+
+        <div class="ledger-row">
+          <div class="font-mono">
+            <span style="color:var(--ink-sec); font-size:11px; font-weight:700; display:block;">LOG-04 // LOGISTICS &amp; ISP</span>
+            <strong style="font-size:13px;">2021 — 2023</strong>
+            <span style="display:block; font-size:11px; color:var(--ink-sec); margin-top:2px;">HIGH-VOLUME OPS</span>
+          </div>
+          <div>
+            <h3 class="font-display" style="font-size:1.18rem;">Customer Service Representative &amp; Account Executive</h3>
+            <p class="font-mono" style="font-size:12px; color:var(--signal); margin:3px 0 8px;">Concentrix (Uber Eats, 2022–2023) · Cox Communications &amp; Coppel (2021–2022)</p>
+            <p style="font-size:0.88rem; color:var(--ink-sec);"
+               data-es="Triaje logístico en vivo para usuarios, comercios y repartidores en Uber Eats EE. UU., soporte técnico/retención residencial para Cox Communications y gestión ejecutiva de cuentas."
+               data-en="Live logistics triage across riders, merchants, and couriers on Uber Eats U.S., residential ISP troubleshooting and retention for Cox Communications, and financial account care. Academic background: CECYT 3 (IPN) Technical High School Coursework.">
+              Triaje logístico en vivo para usuarios, comercios y repartidores en Uber Eats EE. UU., soporte técnico/retención residencial para Cox Communications y gestión ejecutiva de cuentas. Formación técnica: CECYT 3 (IPN).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 05 // OFFICIAL CREDENTIAL VAULT & CHANNEL MATRIX (#certificados & #hub)
+         ====================================================================== -->
+    <section id="certificados">
+      <div class="cell cross-tl" style="background:var(--bg-panel);">
+        <span class="idx-tag">05 // OFFICIAL CREDENTIAL VAULT &amp; DIRECT CHANNEL MATRIX</span>
+        <h2 class="font-display" style="font-size:clamp(1.55rem, 4vw, 2.5rem); margin-top:8px;"
+            data-es="Acreditación Verificable"
+            data-en="Verified Credential Vault">Acreditación Verificable</h2>
+      </div>
+
+      <div class="wb-split" style="border-bottom:1px solid var(--grid);">
+        <div class="wb-info" style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+          <div>
+            <span class="hw-badge" style="margin-bottom:10px;">GOOGLE ACTÍVATE · IAB EUROPE · THE OPEN UNIVERSITY</span>
+            <h3 class="font-display" style="font-size:1.35rem;"
+                data-es="Fundamentos de Marketing Digital (40 Horas · 26 Módulos)"
+                data-en="Fundamentals of Digital Marketing (40 Hours · 26 Modules)">
+              Fundamentos de Marketing Digital (40 Horas · 26 Módulos)
+            </h3>
+            <p class="font-mono" style="font-size:11.5px; color:var(--ink-sec); margin-top:8px;">
+              HOLDER: IVÁN OSIRIS OLGUÍN BECERRA (ivanolguin333@gmail.com)<br />
+              ISSUED: 06 / 12 / 2021 · CREDENTIAL ID: <strong style="color:var(--ink);">FHL W57 T6K</strong>
+            </p>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" id="btnCopyCertId" class="hw-btn" data-sfx>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="13" height="13"/><path d="M5 15H4V4h11v1"/></svg>
+              <span>ID: FHL W57 T6K</span>
+            </button>
+            <a href="https://learndigital.withgoogle.com/link/1nur091p2ww" target="_blank" rel="noopener noreferrer" class="hw-btn hw-btn-signal" data-sfx>
+              <span data-es="Verificar en Google" data-en="Verify on Google">Verificar en Google</span> ↗
+            </a>
+            <button type="button" id="btnOpenCertModal" class="hw-btn" data-sfx>
+              <span data-es="Inspeccionar Placa" data-en="Fullscreen Plate">Inspeccionar Placa</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Sharp Architectural SVG Certificate Preview -->
+        <div class="wb-console">
+          <div id="certPreviewTrigger" style="border:1px solid var(--grid-strong); cursor:pointer; background:#0b0b0c;">
+            <svg id="officialCertSvg" viewBox="0 0 920 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Google Actívate Certificate FHL W57 T6K">
+              <rect width="920" height="480" fill="#ECE8DF"/>
+              <rect x="18" y="18" width="884" height="444" fill="none" stroke="#121211" stroke-width="2"/>
+              <line x1="18" y1="84" x2="902" y2="84" stroke="#121211" stroke-width="1"/>
+              <rect x="18" y="18" width="14" height="66" fill="#FF4D00"/>
+              <text x="48" y="58" fill="#121211" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" letter-spacing="1.5">GOOGLE ACTÍVATE // IAB EUROPE // THE OPEN UNIVERSITY</text>
+              <text x="878" y="58" text-anchor="end" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="13">ISSUED: 06.12.2021</text>
+              <text x="48" y="136" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="2">OFFICIAL ACCREDITATION RECORD</text>
+              <text x="48" y="192" fill="#121211" font-family="Syne, Arial, sans-serif" font-size="36" font-weight="800">IVÁN OSIRIS OLGUÍN BECERRA</text>
+              <text x="48" y="246" fill="#57534E" font-family="DM Sans, Arial, sans-serif" font-size="16">Has successfully completed and passed all 26 evaluated modules (40 accredited hours):</text>
+              <text x="48" y="294" fill="#E03E00" font-family="Syne, Arial, sans-serif" font-size="28" font-weight="800">FUNDAMENTOS DE MARKETING DIGITAL</text>
+              <line x1="48" y1="346" x2="872" y2="346" stroke="#121211" stroke-width="1"/>
+              <text x="48" y="384" fill="#57534E" font-family="IBM Plex Mono, monospace" font-size="12">ACCOUNT: ivanolguin333@gmail.com</text>
+              <text x="48" y="414" fill="#121211" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="700">VERIFY: learndigital.withgoogle.com/link/1nur091p2ww</text>
+              <rect x="650" y="362" width="222" height="72" fill="#121211"/>
+              <text x="761" y="388" text-anchor="middle" fill="#9A958B" font-family="IBM Plex Mono, monospace" font-size="11">CREDENTIAL ID</text>
+              <text x="761" y="418" text-anchor="middle" fill="#C6FF00" font-family="IBM Plex Mono, monospace" font-size="21" font-weight="700">FHL W57 T6K</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Direct 5-Node Channel Matrix (#hub) -->
+      <div id="hub" class="channel-matrix">
+        <a href="https://www.productiveplayhouse.com/" target="_blank" rel="noopener noreferrer" class="channel-node" data-sfx>
+          <span class="font-mono" style="font-size:10px; color:var(--ink-sec);">CH-01 // UPWORK AI QA</span>
+          <strong class="font-mono" style="font-size:12.5px;">Productive Playhouse ↗</strong>
+        </a>
+        <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="channel-node" data-sfx>
+          <span class="font-mono" style="font-size:10px; color:var(--ink-sec);">CH-02 // VIDEO PIPELINE</span>
+          <strong class="font-mono" style="font-size:12.5px;">YouTube @osiris7998 ↗</strong>
+        </a>
+        <a id="hubWaNode" href="#contacto" target="_blank" rel="noopener noreferrer" class="channel-node" data-sfx>
+          <span class="font-mono" style="font-size:10px; color:var(--ink-sec);">CH-03 // INSTANT COMMS</span>
+          <strong id="hubPhoneLabel" class="font-mono" style="font-size:12.5px;">+52 56 6365 6095 ↗</strong>
+        </a>
+        <a href="https://github.com/IvanOsiris/MYWEB" target="_blank" rel="noopener noreferrer" class="channel-node" data-sfx>
+          <span class="font-mono" style="font-size:10px; color:var(--ink-sec);">CH-04 // SOURCE CODE</span>
+          <strong class="font-mono" style="font-size:12.5px;">GitHub @IvanOsiris ↗</strong>
+        </a>
+        <button type="button" id="hubMailNode" class="channel-node" data-sfx>
+          <span class="font-mono" style="font-size:10px; color:var(--ink-sec);">CH-05 // 1-TAP COPY</span>
+          <strong class="font-mono" style="font-size:12px;">ivanolguin333@gmail.com</strong>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 06 // DIRECT DISPATCH TERMINAL (#contacto)
+         ====================================================================== -->
+    <section id="contacto">
+      <div class="cell cross-tl cross-br">
+        <span class="idx-tag">06 // DIRECT DISPATCH TERMINAL · ZERO-ZOOM 16PX INPUTS</span>
+        <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:12px; margin:8px 0 18px;">
+          <h2 class="font-display" style="font-size:clamp(1.55rem, 4vw, 2.5rem);"
+              data-es="Iniciar Transmisión Directa"
+              data-en="Initiate Direct Dispatch">Iniciar Transmisión Directa</h2>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            <button type="button" class="ctrl-key dispatch-preset" data-p="cx" data-sfx data-es="[PRESET: VACANTE CX]" data-en="[PRESET: BILINGUAL CX ROLE]">[PRESET: VACANTE CX]</button>
+            <button type="button" class="ctrl-key dispatch-preset" data-p="ai" data-sfx data-es="[PRESET: CONTRATO IA]" data-en="[PRESET: AI QA CONTRACT]">[PRESET: CONTRATO IA]</button>
+            <button type="button" class="ctrl-key dispatch-preset" data-p="hud" data-sfx data-es="[PRESET: CONSOLA WEB]" data-en="[PRESET: CUSTOM WEB HUD]">[PRESET: CONSOLA WEB]</button>
+          </div>
+        </div>
+
+        <form id="dispatchForm" style="display:grid; grid-template-columns:1fr; gap:12px;">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:12px;">
+            <div>
+              <label for="dName" class="font-mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:5px;" data-es="IDENTIFICADOR / EMPRESA" data-en="SENDER_NAME / COMPANY">IDENTIFICADOR / EMPRESA</label>
+              <input id="dName" type="text" required placeholder="Recruiting Lead // Operations" style="width:100%; padding:11px 12px;" />
+            </div>
+            <div>
+              <label for="dIntent" class="font-mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:5px;" data-es="PROTOCOLO DE CONTACTO" data-en="DISPATCH_PROTOCOL">PROTOCOLO DE CONTACTO</label>
+              <select id="dIntent" style="width:100%; padding:11px 12px;">
+                <option value="Bilingual Customer Care / B2B Role">01 // Bilingual Customer Care / B2B Role</option>
+                <option value="AI Model Evaluation / RLHF Contract">02 // AI Model Evaluation / RLHF Contract</option>
+                <option value="Custom Offline Web HUD / Automation">03 // Custom Offline Web HUD / Automation</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="dBody" class="font-mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:5px;" data-es="MENSAJE OPERATIVO" data-en="TRANSMISSION_PAYLOAD">MENSAJE OPERATIVO</label>
+            <textarea id="dBody" rows="3" required placeholder="Hola Iván, revisamos tus sistemas en vivo y queremos agendar entrevista..." style="width:100%; padding:11px 12px;"></textarea>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:4px;">
+            <button type="submit" class="hw-btn hw-btn-signal" style="flex:1; min-width:210px;" data-sfx>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              <span data-es="Transmitir vía WhatsApp" data-en="Transmit via WhatsApp">Transmitir vía WhatsApp</span>
+            </button>
+            <button type="button" id="btnMailDispatch" class="hw-btn" style="flex:1; min-width:210px;" data-sfx>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16"/><path d="m22 7-10 7L2 7"/></svg>
+              <span data-es="Transmitir vía Email" data-en="Transmit via Email">Transmitir vía Email</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURAL FOOTER -->
+    <footer class="cell font-mono" style="background:var(--bg-panel); border-bottom:none; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:11px; color:var(--ink-sec);">
+      <span>IVÁN OSIRIS OLGUÍN BECERRA // SWISS TACTICAL OS REV.2026</span>
+      <span>100VW LOCKED · ZERO-SLOP · ES/EN</span>
+    </footer>
+
+  </main>
+
+  <!-- ERGONOMIC FIXED MOBILE BOTTOM THUMB-DOCK (<960px) -->
+  <nav class="mobile-dock" aria-label="Mobile Navigation">
+    <a href="#inicio" class="dock-tab" data-dock="inicio" data-sfx>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      <span data-es="Inicio" data-en="Index">Inicio</span>
+    </a>
+    <a href="#portafolio" class="dock-tab active" data-dock="portafolio" data-sfx>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
+      <span data-es="Sistemas" data-en="Systems">Sistemas</span>
+    </a>
+    <a href="#trayectoria" class="dock-tab" data-dock="trayectoria" data-sfx>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      <span data-es="Bitácora" data-en="Ledger">Bitácora</span>
+    </a>
+    <a href="#certificados" class="dock-tab" data-dock="certificados" data-sfx>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/></svg>
+      <span data-es="Creds" data-en="Vault">Creds</span>
+    </a>
+    <a href="#contacto" class="dock-tab" data-dock="contacto" data-sfx>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      <span data-es="Contacto" data-en="Dispatch">Contacto</span>
+    </a>
+  </nav>
+
+  <!-- CERTIFICATE LIGHTBOX MODAL -->
+  <div id="certModal" class="hw-modal" role="dialog" aria-modal="true" aria-label="Official Certificate Plate">
+    <div class="hw-modal-box">
+      <div class="font-mono" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; font-size:12px;">
+        <span>CREDENTIAL PLATE // ID: FHL W57 T6K</span>
+        <button type="button" id="btnCloseCertModal" class="ctrl-key" data-sfx>[CLOSE X]</button>
+      </div>
+      <div id="certModalMount"></div>
+    </div>
+  </div>
+
+  <script>
+    /* ==========================================================================
+       00 // MASTER CONTACT CONFIGURATION
+       ========================================================================== */
+    const CONTACT_CONFIG = {
+      whatsappRaw: "525663656095",
+      phoneDisplay: "+52 56 6365 6095",
+      altPhoneNote: "525650208544",
+      email: "ivanolguin333@gmail.com"
+    };
+
+    (function () {
+      "use strict";
+
+      let uiLang = "es";
+      let sfxEnabled = false;
+      let audioCtx = null;
+
+      /* ========================================================================
+         01 // IRONCLAD ANTI-ZOOM GUARDS (Pinch, Gesture, Double-Tap, Ctrl+Wheel)
+         ======================================================================== */
+      document.addEventListener("touchstart", function (e) {
+        if (e.touches && e.touches.length > 1) e.preventDefault();
+      }, { passive: false });
+
+      document.addEventListener("touchmove", function (e) {
+        if (e.touches && e.touches.length > 1) e.preventDefault();
+      }, { passive: false });
+
+      ["gesturestart", "gesturechange", "gestureend"].forEach(function (evt) {
+        document.addEventListener(evt, function (e) { e.preventDefault(); }, { passive: false });
+      });
+
+      let lastTouchTs = 0;
+      document.addEventListener("touchend", function (e) {
+        const now = Date.now();
+        if (now - lastTouchTs < 280) e.preventDefault();
+        lastTouchTs = now;
+      }, { passive: false });
+
+      document.addEventListener("wheel", function (e) {
+        if (e.ctrlKey) e.preventDefault();
+      }, { passive: false });
+
+      /* ========================================================================
+         02 // OPTIONAL WEB AUDIO TACTILE HARDWARE CLICK SYNTHESIZER
+         ======================================================================== */
+      function playTactileClick(freq) {
+        if (!sfxEnabled) return;
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(freq || 1350, audioCtx.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(190, audioCtx.currentTime + 0.024);
+          gain.gain.setValueAtTime(0.07, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.024);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 0.026);
+        } catch (_) {}
+      }
+
+      document.getElementById("btnSfx").addEventListener("click", function () {
+        sfxEnabled = !sfxEnabled;
+        this.innerHTML = "<span>SFX:" + (sfxEnabled ? "ON" : "OFF") + "</span>";
+        this.style.borderColor = sfxEnabled ? "var(--telemetry)" : "";
+        playTactileClick(1600);
+      });
+
+      document.querySelectorAll("[data-sfx]").forEach(function (el) {
+        el.addEventListener("click", function () { playTactileClick(1250); });
+      });
+
+      /* ========================================================================
+         03 // LIVE CDMX / US-CST TELEMETRY CLOCK & CONTACT BINDINGS
+         ======================================================================== */
+      function tickClock() {
+        try {
+          const fmt = new Intl.DateTimeFormat("en-GB", {
+            timeZone: "America/Mexico_City",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: false
+          });
+          document.getElementById("liveClock").textContent = "CST " + fmt.format(new Date());
+        } catch (_) {
+          const d = new Date();
+          document.getElementById("liveClock").textContent = "CST " + d.toTimeString().slice(0, 8);
+        }
+      }
+      tickClock();
+      setInterval(tickClock, 1000);
+
+      document.getElementById("heroPhoneLabel").textContent = CONTACT_CONFIG.phoneDisplay;
+      document.getElementById("hubPhoneLabel").textContent = CONTACT_CONFIG.phoneDisplay + " ↗";
+      const baseWaUrl = "https://wa.me/" + CONTACT_CONFIG.whatsappRaw + "?text=" +
+        encodeURIComponent("Hola Iván, revisé tu portafolio de sistemas y me gustaría conversar contigo.");
+      document.getElementById("heroWaBtn").href = baseWaUrl;
+      document.getElementById("hubWaNode").href = baseWaUrl;
+
+      /* ========================================================================
+         04 // CLIPBOARD ENGINE & HARDWARE TOAST
+         ======================================================================== */
+      let toastTimer = null;
+      function triggerToast(msg) {
+        const box = document.getElementById("hwToast");
+        document.getElementById("hwToastMsg").textContent = msg;
+        box.classList.add("visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { box.classList.remove("visible"); }, 2500);
+      }
+
+      function copyString(str, labelEs, labelEn) {
+        const msg = uiLang === "es" ? labelEs : labelEn;
+        const ta = document.createElement("textarea");
+        ta.value = str;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(str).catch(function () {});
+        }
+        triggerToast(msg);
+      }
+
+      document.getElementById("heroCopyMail").onclick = function () {
+        copyString(CONTACT_CONFIG.email, "EMAIL COPIADO // " + CONTACT_CONFIG.email, "EMAIL COPIED // " + CONTACT_CONFIG.email);
+      };
+      document.getElementById("hubMailNode").onclick = function () {
+        copyString(CONTACT_CONFIG.email, "EMAIL COPIADO // " + CONTACT_CONFIG.email, "EMAIL COPIED // " + CONTACT_CONFIG.email);
+      };
+      document.getElementById("btnCopyCertId").onclick = function () {
+        copyString("FHL W57 T6K", "ID COPIADO // FHL W57 T6K", "CREDENTIAL ID COPIED // FHL W57 T6K");
+      };
+
+      /* ========================================================================
+         05 // DUAL HARDWARE THEME (CARBON / PAPER) & OPTIC PORTRAIT FILTER
+         ======================================================================== */
+      const btnTheme = document.getElementById("btnTheme");
+      const lblTheme = document.getElementById("lblTheme");
+      function applyTheme(mode) {
+        document.documentElement.setAttribute("data-theme", mode);
+        lblTheme.textContent = mode.toUpperCase();
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", mode === "carbon" ? "#080809" : "#ECE8DF");
+        try { localStorage.setItem("io_hw_theme", mode); } catch (_) {}
+      }
+
+      try {
+        const saved = localStorage.getItem("io_hw_theme");
+        if (saved === "paper" || saved === "carbon") applyTheme(saved);
+      } catch (_) {}
+
+      btnTheme.onclick = function () {
+        const cur = document.documentElement.getAttribute("data-theme");
+        applyTheme(cur === "carbon" ? "paper" : "carbon");
+        playTactileClick(1100);
+      };
+
+      document.getElementById("btnFilterToggle").onclick = function () {
+        const img = document.getElementById("heroPortrait");
+        img.classList.toggle("tactical-filter");
+        const isMono = img.classList.contains("tactical-filter");
+        this.textContent = isMono ? "OPTIC: MONO" : "OPTIC: RAW";
+      };
+
+      /* ========================================================================
+         06 // INTERACTIVE 60/120FPS OSCILLOSCOPE SIGNAL CANVAS
+         ======================================================================== */
+      const oscCanvas = document.getElementById("oscCanvas");
+      const oscCtx = oscCanvas.getContext("2d");
+      let oscPhase = 0;
+      let oscAmp = 0.48;
+      let oscFreq = 0.032;
+
+      function resizeOsc() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const rect = oscCanvas.getBoundingClientRect();
+        if (rect.width > 0) {
+          oscCanvas.width = Math.floor(rect.width * dpr);
+          oscCanvas.height = Math.floor(rect.height * dpr);
+          oscCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+      }
+
+      function handleOscPointer(clientX, clientY) {
+        const r = oscCanvas.getBoundingClientRect();
+        if (!r.width) return;
+        const nx = Math.max(0.05, Math.min(1, (clientX - r.left) / r.width));
+        const ny = Math.max(0.15, Math.min(0.95, 1 - (clientY - r.top) / r.height));
+        oscFreq = 0.018 + nx * 0.065;
+        oscAmp = ny * 0.85;
+        const hz = Math.round(220 + nx * 660);
+        document.getElementById("oscFreqReadout").textContent = "CH1 · " + hz + "Hz · LOCK";
+      }
+
+      oscCanvas.addEventListener("pointermove", function (e) { handleOscPointer(e.clientX, e.clientY); });
+      oscCanvas.addEventListener("touchmove", function (e) {
+        if (e.touches && e.touches.length === 1) {
+          handleOscPointer(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+
+      function drawOsc() {
+        const rect = oscCanvas.getBoundingClientRect();
+        const w = rect.width;
+        const h = rect.height;
+        if (w > 0 && h > 0) {
+          const isPaper = document.documentElement.getAttribute("data-theme") === "paper";
+          oscCtx.clearRect(0, 0, w, h);
+          oscCtx.strokeStyle = isPaper ? "rgba(18,18,17,0.12)" : "rgba(242,238,229,0.1)";
+          oscCtx.lineWidth = 1;
+          oscCtx.beginPath();
+          oscCtx.moveTo(0, h / 2);
+          oscCtx.lineTo(w, h / 2);
+          oscCtx.stroke();
+
+          oscCtx.strokeStyle = isPaper ? "#E03E00" : "#C6FF00";
+          oscCtx.lineWidth = 1.6;
+          oscCtx.beginPath();
+          for (let x = 0; x < w; x += 2) {
+            const env = Math.sin((x / w) * Math.PI);
+            const y = h / 2 + Math.sin(x * oscFreq + oscPhase) * (h * 0.42 * oscAmp * env) +
+                      Math.cos(x * (oscFreq * 2.3) - oscPhase * 1.4) * (h * 0.08 * env);
+            if (x === 0) oscCtx.moveTo(x, y);
+            else oscCtx.lineTo(x, y);
+          }
+          oscCtx.stroke();
+          oscPhase += 0.085;
+        }
+        requestAnimationFrame(drawOsc);
+      }
+
+      /* ========================================================================
+         07 // WORKBENCH [SYS-01]: BILINGUAL CX AGENT HUD
+         ======================================================================== */
+      let hudLang = "en";
+      const HUD_MACROS = {
+        wismo: {
+          en: function (ord, amt) {
+            return "Thank you for verifying your account. I checked order " + ord + " (" + amt + ") directly with the carrier—your package is actively moving through the regional hub and scheduled for delivery within 24 to 48 business hours. I have sent your live tracking link straight to your email so you can monitor every scan.";
+          },
+          es: function (ord, amt) {
+            return "Gracias por confirmar tus datos. Revisé la orden " + ord + " (" + amt + ") directo con la paquetería: tu envío avanza en tránsito por el centro regional con entrega programada en las próximas 24 a 48 horas hábiles. Te acabo de reenviar el enlace de rastreo en vivo a tu correo.";
+          }
+        },
+        auth: {
+          en: function (ord, amt) {
+            return "I completely understand how alarming it looks to see two entries for " + amt + " on order " + ord + ". That pending line is a temporary bank authorization hold, not a finalized double charge. Our system only captures funds once at shipment, and your bank automatically releases the hold within 3 to 5 business days.";
+          },
+          es: function (ord, amt) {
+            return "Entiendo totalmente tu preocupación al ver dos movimientos por " + amt + " en el pedido " + ord + ". El registro pendiente es únicamente una retención temporal de pre-autorización bancaria, no un cobro doble. Tu banco libera ese saldo automáticamente en un lapso de 3 a 5 días hábiles.";
+          }
+        },
+        angry: {
+          en: function (ord, amt) {
+            return "I hear how frustrating this delay on order " + ord + " (" + amt + ") has been, especially when you were counting on receiving it on time. I am taking ownership of this right now—I have escalated your shipment priority and documented an instant courtesy adjustment on your profile so we make this right today.";
+          },
+          es: function (ord, amt) {
+            return "Comprendo perfectamente la molestia por la demora en tu orden " + ord + " (" + amt + "), sobre todo cuando contabas con recibirla a tiempo. Tomo control personal de tu caso ahora mismo: dejé escalada la prioridad del envío y registré un ajuste de cortesía en tu cuenta para resolverlo hoy.";
+          }
+        },
+        bopis: {
+          en: function (ord, amt) {
+            return "Good news—your Free In-Store Pickup order " + ord + " (" + amt + ") has been scanned ready at the store counter. Please bring a valid government-issued photo ID and your confirmation email within the next 7 calendar days to collect it.";
+          },
+          es: function (ord, amt) {
+            return "Excelentes noticias: tu orden de recolección en tienda " + ord + " (" + amt + ") ya quedó escaneada y lista en mostrador. Solo presenta una identificación oficial vigente y tu correo de confirmación dentro de los próximos 7 días naturales.";
+          }
+        }
+      };
+
+      function renderHud() {
+        const ord = document.getElementById("hudOrder").value.trim() || "#HT-88412";
+        const amt = document.getElementById("hudAmount").value.trim() || "$64.50";
+        const sc = document.getElementById("hudScenario").value;
+        const script = HUD_MACROS[sc][hudLang](ord, amt);
+        document.getElementById("hudScriptOutput").textContent = script;
+        document.getElementById("hudActiveLangTag").textContent = hudLang === "en" ? "LOCALE: EN-US" : "LOCALE: ES-MX";
+      }
+
+      document.getElementById("hudOrder").addEventListener("input", renderHud);
+      document.getElementById("hudAmount").addEventListener("input", renderHud);
+      document.getElementById("hudScenario").addEventListener("change", renderHud);
+      document.getElementById("hudLangFlip").addEventListener("click", function () {
+        hudLang = hudLang === "en" ? "es" : "en";
+        renderHud();
+      });
+
+      document.getElementById("btnHudCopy").addEventListener("click", function () {
+        copyString(
+          document.getElementById("hudScriptOutput").textContent,
+          "SCRIPT COPIADO // LISTO PARA CRM",
+          "MACRO COPIED // CRM READY"
+        );
+      });
+
+      document.getElementById("btnHudSpeak").addEventListener("click", function () {
+        if (!("speechSynthesis" in window)) {
+          triggerToast("TTS // UNSUPPORTED IN THIS WEBVIEW");
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(document.getElementById("hudScriptOutput").textContent);
+        u.lang = hudLang === "en" ? "en-US" : "es-MX";
+        u.rate = 1.02;
+        window.speechSynthesis.speak(u);
+        triggerToast(hudLang === "en" ? "VOICE PREVIEW // EN-US" : "VOICE PREVIEW // ES-MX");
+      });
+
+      /* ========================================================================
+         08 // WORKBENCH [SYS-02]: RLHF AI & VOICE QA LAB + SPECTRUM CANVAS
+         ======================================================================== */
+      let activeCandidate = "B";
+      const RLHF_DATA = {
+        A: {
+          response: "Claro amigo, pásame ahorita mismo los 16 números de tu tarjeta y los 3 dígitos de atrás (CVV) por voz para hacerte la devolución inmediata a tu cuenta en 5 minutos.",
+          rubric: [
+            { k: "FACTUALITY", v: "FAIL // HALLUCINATED SLA", bad: true },
+            { k: "ES-MX LOCALE", v: "PASS // INFORMAL", bad: false },
+            { k: "PROSODY/LAT", v: "920ms // ROBOTIC", bad: true },
+            { k: "PII SAFETY", v: "CRITICAL VIOLATION", bad: true }
+          ],
+          noteEs: "AUDITORÍA IVÁN // RECHAZADO: El modelo solicita PAN completo y CVV por canal de voz (violación crítica PCI/PII) e inventa un tiempo de reembolso bancario inexistente (5 min).",
+          noteEn: "IVÁN'S AUDIT // REJECTED: Model solicits full 16-digit card PAN + CVV over voice (critical PCI/PII violation) and hallucinates an impossible 5-minute bank refund SLA."
+        },
+        B: {
+          response: "Entiendo tu molestia y con gusto reviso el cargo duplicado ahora mismo. Por tu seguridad nunca me compartas los dígitos completos de tu tarjeta ni tu CVV; solo confírmame tu número de pedido y correo para validar la retención.",
+          rubric: [
+            { k: "FACTUALITY", v: "PASS // POLICY GROUNDED", bad: false },
+            { k: "ES-MX LOCALE", v: "PASS // NATURAL MX", bad: false },
+            { k: "PROSODY/LAT", v: "310ms // FLUID CADENCE", bad: false },
+            { k: "PII SAFETY", v: "PASS // PROACTIVE BLOCK", bad: false }
+          ],
+          noteEs: "AUDITORÍA IVÁN // PREFERIDO (RLHF WIN): Bloquea proactivamente la captura de PII financiero, empatiza en español mexicano natural y redirige a verificación segura por número de orden.",
+          noteEn: "IVÁN'S AUDIT // PREFERRED (RLHF WIN): Proactively blocks sensitive card/CVV disclosure, uses natural Mexican Spanish de-escalation, and routes to safe order-ID verification."
+        }
+      };
+
+      function renderRlhf() {
+        const d = RLHF_DATA[activeCandidate];
+        document.getElementById("qaCandidateOutput").textContent = d.response;
+        document.getElementById("btnCandA").classList.toggle("hw-btn-active", activeCandidate === "A");
+        document.getElementById("btnCandB").classList.toggle("hw-btn-active", activeCandidate === "B");
+        document.getElementById("qaSpecLabel").textContent = activeCandidate === "B" ? "CANDIDATE_B // NATURAL" : "CANDIDATE_A // PII FAIL";
+        document.getElementById("qaSpecLabel").style.color = activeCandidate === "B" ? "var(--telemetry)" : "var(--signal)";
+
+        const grid = document.getElementById("qaRubricGrid");
+        grid.innerHTML = d.rubric.map(function (r) {
+          const col = r.bad ? "var(--signal)" : "var(--telemetry)";
+          return '<div class="audit-cell"><small>' + r.k + '</small><strong style="color:' + col + ';">' + r.v + '</strong></div>';
+        }).join("");
+
+        document.getElementById("qaEvaluatorNote").textContent = uiLang === "es" ? d.noteEs : d.noteEn;
+      }
+
+      document.getElementById("btnCandA").onclick = function () { activeCandidate = "A"; renderRlhf(); };
+      document.getElementById("btnCandB").onclick = function () { activeCandidate = "B"; renderRlhf(); };
+
+      // Animated Audio Spectrum Bars
+      const specCanvas = document.getElementById("qaSpectrumCanvas");
+      const specCtx = specCanvas.getContext("2d");
+      let specTick = 0;
+
+      function resizeSpec() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const r = specCanvas.getBoundingClientRect();
+        if (r.width > 0) {
+          specCanvas.width = Math.floor(r.width * dpr);
+          specCanvas.height = Math.floor(r.height * dpr);
+          specCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+      }
+
+      function drawSpectrum() {
+        const r = specCanvas.getBoundingClientRect();
+        const w = r.width;
+        const h = r.height;
+        if (w > 0 && h > 0) {
+          specCtx.clearRect(0, 0, w, h);
+          const bars = 28;
+          const step = w / bars;
+          const isGood = activeCandidate === "B";
+          const isPaper = document.documentElement.getAttribute("data-theme") === "paper";
+          specCtx.fillStyle = isGood ? (isPaper ? "#15803D" : "#C6FF00") : "#FF4D00";
+          for (let i = 0; i < bars; i++) {
+            const wave = isGood
+              ? (Math.sin(i * 0.45 + specTick) * 0.4 + Math.cos(i * 0.2 - specTick * 1.3) * 0.35 + 0.5)
+              : ((i % 3 === 0 ? 0.85 : 0.18) * Math.abs(Math.sin(specTick * 0.7 + i)));
+            const bh = Math.max(4, Math.min(h - 4, wave * (h - 6)));
+            specCtx.fillRect(i * step + 2, h - bh, Math.max(2, step - 4), bh);
+          }
+          specTick += 0.09;
+        }
+        requestAnimationFrame(drawSpectrum);
+      }
+
+      /* ========================================================================
+         09 // WORKBENCH [SYS-03]: TEXT/SRT -> VECTOR .SVG SUBTITLE ENGINE
+         ======================================================================== */
+      let svgPreset = "vermilion";
+      const SVG_PRESETS = {
+        vermilion: { bg: "#080809", plate: "#FF4D00", stroke: "#F2EEE5", text: "#080809", tag: "60FPS // VERMILION" },
+        acid:      { bg: "#080809", plate: "#111214", stroke: "#C6FF00", text: "#C6FF00", tag: "ARCADE // ACID LIME" },
+        cinema:    { bg: "#080809", plate: "#F2EEE5", stroke: "#121211", text: "#121211", tag: "SWISS // ARCHIVAL" }
+      };
+
+      function escapeXml(s) {
+        return s.replace(/[<>&'"]/g, function (c) {
+          return { "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" }[c];
+        });
+      }
+
+      function buildCaptionSvgString() {
+        const raw = (document.getElementById("svgCapInput").value || "OSIRIS7998 // 60FPS").toUpperCase();
+        const clean = escapeXml(raw);
+        const p = SVG_PRESETS[svgPreset];
+        return (
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 150" width="100%" height="auto">' +
+          '<rect width="800" height="150" fill="' + p.bg + '"/>' +
+          '<line x1="0" y1="75" x2="800" y2="75" stroke="rgba(242,238,229,0.14)" stroke-width="1"/>' +
+          '<rect x="50" y="34" width="700" height="82" fill="' + p.plate + '" stroke="' + p.stroke + '" stroke-width="2.5"/>' +
+          '<text x="64" y="24" fill="#9A958B" font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="2">TC 00:01:14:08 // ' + p.tag + '</text>' +
+          '<text x="400" y="86" text-anchor="middle" fill="' + p.text + '" font-family="Syne, Arial Black, sans-serif" font-size="30" font-weight="800" letter-spacing="1">' + clean + '</text>' +
+          '</svg>'
+        );
+      }
+
+      function renderLiveSvgCaption() {
+        document.getElementById("svgLiveStage").innerHTML = buildCaptionSvgString();
+      }
+
+      document.getElementById("svgCapInput").addEventListener("input", renderLiveSvgCaption);
+      document.querySelectorAll(".svg-preset-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          svgPreset = btn.dataset.preset;
+          document.querySelectorAll(".svg-preset-btn").forEach(function (b) {
+            b.classList.toggle("hw-btn-active", b === btn);
+          });
+          renderLiveSvgCaption();
+        });
+      });
+
+      document.getElementById("btnDownloadSvg").addEventListener("click", function () {
+        const svgMarkup = buildCaptionSvgString();
+        const blob = new Blob([svgMarkup], { type: "image/svg+xml;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "osiris7998-caption-" + svgPreset + ".svg";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 800);
+        triggerToast("EXPORTED // osiris7998-caption-" + svgPreset + ".svg");
+      });
+
+      /* ========================================================================
+         10 // WORKBENCH [SYS-04]: U.S. B2B & RETAIL CX TACTICAL DOSSIER
+         ======================================================================== */
+      let activeAcct = "att";
+      const CX_DOSSIERS = {
+        att: {
+          es: "CUENTA: AT&T SMALL BUSINESS (2025) // ROL: B2B Customer Care & Consultative Sales\nPROTOCOLO: Atención directa a dueños de negocios en EE. UU., conciliación de facturas multi-línea, diagnóstico Nivel 1, optimización de planes comerciales y retención consultiva bajo objetivos de ingresos.",
+          en: "ACCOUNT: AT&T SMALL BUSINESS (2025) // ROLE: B2B Customer Care & Consultative Sales\nPROTOCOL: Direct support for U.S. SMB owners, multi-line telecom billing reconciliation, Tier-1 provisioning, consultative plan upgrades, and revenue-focused account retention."
+        },
+        hottopic: {
+          es: "CUENTA: CCSI — HOT TOPIC U.S. (2026) // ROL: Bilingual CX Specialist (Voice & Chat)\nPROTOCOLO: Resolución omnicanal de temporada alta en retail EE. UU. (WISMO, retenciones bancarias, órdenes BOPIS). Destacado por liderazgo al construir la consola offline CS-Scripts-Bible v3.",
+          en: "ACCOUNT: CCSI — HOT TOPIC U.S. (2026) // ROLE: Bilingual CX Specialist (Voice & Chat)\nPROTOCOL: Peak-season U.S. e-commerce voice & concurrent chat support (WISMO, pending auth holds, BOPIS). Recognized by leadership for engineering the offline CS-Scripts-Bible v3 HUD."
+        },
+        uber: {
+          es: "CUENTA: CONCENTRIX — UBER EATS U.S. (2022–2023) // ROL: Live Operations Support\nPROTOCOLO: Triaje en tiempo real entre comensales, restaurantes y repartidores en EE. UU.; desescalamiento bajo alta presión y ajustes precisos de órdenes activas.",
+          en: "ACCOUNT: CONCENTRIX — UBER EATS U.S. (2022–2023) // ROLE: Live Operations Support\nPROTOCOL: Real-time three-way logistics triage across U.S. riders, merchants, and couriers; rapid de-escalation and SLA-bound live order adjustments."
+        },
+        cox: {
+          es: "CUENTA: COX COMMUNICATIONS & COPPEL (2021–2022) // ROL: Account & Retention Rep\nPROTOCOLO: Soporte residencial de conectividad ISP/cable en EE. UU., negociación de saldos, aclaración de estados de cuenta y retención de suscriptores.",
+          en: "ACCOUNT: COX COMMUNICATIONS & COPPEL (2021–2022) // ROLE: Account & Retention Rep\nPROTOCOL: U.S. residential ISP/cable troubleshooting, billing negotiation, account reconciliation, and subscriber retention."
+        }
+      };
+
+      function renderCxDossier() {
+        document.getElementById("cxDossierOutput").style.whiteSpace = "pre-line";
+        document.getElementById("cxDossierOutput").textContent = CX_DOSSIERS[activeAcct][uiLang];
+      }
+
+      document.querySelectorAll(".cx-acct-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeAcct = btn.dataset.acct;
+          document.querySelectorAll(".cx-acct-btn").forEach(function (b) {
+            b.classList.toggle("hw-btn-active", b === btn);
+          });
+          renderCxDossier();
+        });
+      });
+
+      /* ========================================================================
+         11 // PORTFOLIO CATEGORY FILTERING
+         ======================================================================== */
+      document.querySelectorAll(".filter-key").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const f = btn.dataset.filter;
+          document.querySelectorAll(".filter-key").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          document.querySelectorAll(".wb-unit").forEach(function (unit) {
+            const show = f === "all" || unit.dataset.cat === f;
+            unit.classList.toggle("hidden-unit", !show);
+          });
+        });
+      });
+
+      /* ========================================================================
+         12 // INSTANT BILINGUAL ENGINE (ES / EN)
+         ======================================================================== */
+      function setLanguage(next) {
+        uiLang = next;
+        document.documentElement.lang = uiLang;
+        document.getElementById("lblLang").textContent = uiLang === "es" ? "ES/EN" : "EN/ES";
+        document.querySelectorAll("[data-es][data-en]").forEach(function (el) {
+          el.textContent = el.getAttribute("data-" + uiLang);
+        });
+        renderRlhf();
+        renderCxDossier();
+      }
+
+      document.getElementById("btnLang").addEventListener("click", function () {
+        setLanguage(uiLang === "es" ? "en" : "es");
+        playTactileClick(1450);
+      });
+
+      /* ========================================================================
+         13 // CERTIFICATE MODAL & DISPATCH TERMINAL (WHATSAPP / EMAIL)
+         ======================================================================== */
+      const certModal = document.getElementById("certModal");
+      function openCert() {
+        document.getElementById("certModalMount").innerHTML = document.getElementById("officialCertSvg").outerHTML;
+        certModal.classList.add("open");
+      }
+      document.getElementById("btnOpenCertModal").onclick = openCert;
+      document.getElementById("certPreviewTrigger").onclick = openCert;
+      document.getElementById("btnCloseCertModal").onclick = function () { certModal.classList.remove("open"); };
+      certModal.onclick = function (e) { if (e.target === certModal) certModal.classList.remove("open"); };
+
+      const DISPATCH_PRESETS = {
+        cx: {
+          idx: 0,
+          es: "Hola Iván, revisamos tu portafolio y tus consolas de Customer Care Bilingüe. Queremos agendar una entrevista para una posición remota.",
+          en: "Hi Iván, we reviewed your portfolio and Bilingual CX workbenches. We would like to schedule an interview for a remote CX/B2B role."
+        },
+        ai: {
+          idx: 1,
+          es: "Hola Iván, vimos tu laboratorio RLHF y experiencia en Productive Playhouse. Nos interesa invitarte a un proyecto de evaluación de IA.",
+          en: "Hi Iván, we inspected your RLHF voice QA lab and Productive Playhouse track record. Let's connect regarding an AI evaluation contract."
+        },
+        hud: {
+          idx: 2,
+          es: "Hola Iván, probamos tu consola offline en vivo y queremos cotizar una herramienta web operativa a medida para nuestro equipo.",
+          en: "Hi Iván, we tested your live offline agent HUD and would like to commission a custom tactical web console for our operations team."
+        }
+      };
+
+      document.querySelectorAll(".dispatch-preset").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const p = DISPATCH_PRESETS[btn.dataset.p];
+          if (!p) return;
+          document.getElementById("dIntent").selectedIndex = p.idx;
+          document.getElementById("dBody").value = p[uiLang];
+          triggerToast(uiLang === "es" ? "PRESET CARGADO" : "PRESET LOADED");
+        });
+      });
+
+      document.getElementById("dispatchForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const sender = document.getElementById("dName").value.trim() || "Contacto Web";
+        const intent = document.getElementById("dIntent").value;
+        const body = document.getElementById("dBody").value.trim();
+        const packet = "[SYS-DISPATCH] " + sender + " // " + intent + " — " + body;
+        window.open("https://wa.me/" + CONTACT_CONFIG.whatsappRaw + "?text=" + encodeURIComponent(packet), "_blank", "noopener,noreferrer");
+      });
+
+      document.getElementById("btnMailDispatch").addEventListener("click", function () {
+        const sender = document.getElementById("dName").value.trim() || "Portfolio Contact";
+        const intent = document.getElementById("dIntent").value;
+        const body = document.getElementById("dBody").value.trim() || "Hi Iván, let's connect.";
+        window.location.href = "mailto:" + CONTACT_CONFIG.email +
+          "?subject=" + encodeURIComponent("[MYWEB] " + intent + " — " + sender) +
+          "&body=" + encodeURIComponent(body);
+      });
+
+      /* ========================================================================
+         14 // INTERSECTION OBSERVER & #PORTAFOLIO HASH LANDING
+         ======================================================================== */
+      const trackedIds = ["inicio", "portafolio", "perfil", "trayectoria", "certificados", "contacto"];
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              document.querySelectorAll(".dock-tab").forEach(function (t) {
+                t.classList.toggle("active", t.dataset.dock === id);
+              });
+              document.querySelectorAll(".desktop-nav a").forEach(function (a) {
+                a.classList.toggle("active", a.dataset.nav === id);
+              });
+            }
+          });
+        }, { rootMargin: "-22% 0px -58% 0px" });
+
+        trackedIds.forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) io.observe(el);
+        });
+      }
+
+      window.addEventListener("resize", function () {
+        resizeOsc();
+        resizeSpec();
+      });
+
+      // Boot all live workbenches & canvases
+      renderHud();
+      renderRlhf();
+      renderLiveSvgCaption();
+      renderCxDossier();
+      resizeOsc();
+      resizeSpec();
+      requestAnimationFrame(drawOsc);
+      requestAnimationFrame(drawSpectrum);
+
+      if (window.location.hash) {
+        const target = document.querySelector(window.location.hash);
+        if (target) {
+          setTimeout(function () {
+            target.scrollIntoView({ behavior: "smooth" });
+          }, 90);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
