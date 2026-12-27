@@ -25,5 +25,5 @@ Este documento establece la hoja de ruta técnica y comercial para llevar **AURA
 
 ## 3. Estrategia Comercial y Autoridad Externa (Off-Page)
 1. **Verificación en Google Search Console y envío de `sitemap.xml`** siguiendo [`docs/search-console.md`](./search-console.md).
-2. **Activación de contenedor real GTM / GA4** para medir qué landing vertical (`salud`, `ecommerce`, `b2b-bilingue`, `crm-tickets`, `capacitacion-qa`) genera mayor tasa de clics a WhatsApp y solicitudes de piloto.
+2. **Activación de contenedor real GTM / GA4** para medir qué landing vertical (`ventas-retencion`, `ecommerce`, `b2b-bilingue`, `crm-tickets`, `capacitacion-qa`) genera mayor tasa de clics a WhatsApp y solicitudes de piloto.
 3. **Alta en directorios de software B2B y Google Business Profile** vinculando consistentemente el nombre **AURA**, la URL canónica y el teléfono oficial `+52 56 5020 8544`.

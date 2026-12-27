@@ -15,7 +15,7 @@ Debido a que el sitio se aloja actualmente bajo el dominio compartido de GitHub 
 1. **`robots.txt` accesible (`HTTP 200`):** `https://ivanosiris.github.io/MYWEB/robots.txt` permite `Allow: /` a `Googlebot`, protege `/docs/` de indexar archivos Markdown internos y declara `Sitemap: https://ivanosiris.github.io/MYWEB/sitemap.xml`.
 2. **`sitemap.xml` actualizado con 8 URLs canónicas (`HTTP 200`):**
    - `https://ivanosiris.github.io/MYWEB/`
-   - `https://ivanosiris.github.io/MYWEB/soluciones-salud-citas.html`
+   - `https://ivanosiris.github.io/MYWEB/soluciones-ventas-retencion.html`
    - `https://ivanosiris.github.io/MYWEB/soluciones-ecommerce-logistica.html`
    - `https://ivanosiris.github.io/MYWEB/soluciones-b2b-bilingue.html`
    - `https://ivanosiris.github.io/MYWEB/soluciones-crm-tickets-sla.html`
@@ -43,7 +43,7 @@ Debido a que el sitio se aloja actualmente bajo el dominio compartido de GitHub 
    - En la barra superior (**Inspeccionar cualquier URL**), pega una por una las **URLs prioritarias** en este orden y pulsa **Solicitar indexación**:
      1. `https://ivanosiris.github.io/MYWEB/`
      2. `https://ivanosiris.github.io/MYWEB/contacto.html`
-     3. `https://ivanosiris.github.io/MYWEB/soluciones-salud-citas.html`
+     3. `https://ivanosiris.github.io/MYWEB/soluciones-ventas-retencion.html`
      4. `https://ivanosiris.github.io/MYWEB/soluciones-ecommerce-logistica.html`
      5. `https://ivanosiris.github.io/MYWEB/soluciones-b2b-bilingue.html`
      6. `https://ivanosiris.github.io/MYWEB/soluciones-crm-tickets-sla.html`

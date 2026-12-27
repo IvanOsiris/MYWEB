@@ -15,7 +15,7 @@ Todos los cambios relevantes sobre el repositorio `IvanOsiris/MYWEB` se document
 - **Documentación empresarial (`Bloque 8`):** `docs/search-console.md`, `docs/CHANGELOG.md`, `docs/roadmap-comercial.md` y `docs/maintenance-checklist.md`.
 
 ### Mejorado y Corregido
-- **Enriquecimiento completo de las 3 verticales iniciales** (`soluciones-salud-citas.html`, `soluciones-ecommerce-logistica.html`, `soluciones-b2b-bilingue.html`) con diagnóstico de problema/solución, proceso de implementación en 4 etapas, preguntas frecuentes auténticas (`FAQPage` en JSON-LD), Twitter Cards y migas de pan visibles.
+- **Enriquecimiento completo de las 3 verticales iniciales** (`soluciones-ventas-retencion.html`, `soluciones-ecommerce-logistica.html`, `soluciones-b2b-bilingue.html`) con diagnóstico de problema/solución, proceso de implementación en 4 etapas, preguntas frecuentes auténticas (`FAQPage` en JSON-LD), Twitter Cards y migas de pan visibles.
 - **Corrección WCAG 2.5.3 (*Label in Name*):** Eliminado `aria-label` discrepante en `.brand-link` detectado mediante auditoría real con Google Lighthouse 11.7.1.
 - **Unificación canónica interna:** Reemplazadas las referencias `./index.html` por `./` en todas las páginas y `manifest.webmanifest` para evitar división de rastreo `/index.html` vs `/`.
 - **Consistencia de marca en `aura.html`:** Título corporativo alineado a AURA, Open Graph, Twitter Cards y marcado `WebApplication`.
@@ -23,7 +23,7 @@ Todos los cambios relevantes sobre el repositorio `IvanOsiris/MYWEB` se document
 
 ## [Fase 2 — v6.1.0] — 2026-12-26 (PR #2 · `ba644e0`)
 ### Añadido
-- Primer clúster vertical (`soluciones-salud-citas.html`, `soluciones-ecommerce-logistica.html`, `soluciones-b2b-bilingue.html`), página `404.html` (`noindex, follow`) y actualización de metadatos *About* del repositorio en GitHub.
+- Primer clúster vertical (`soluciones-ventas-retencion.html`, `soluciones-ecommerce-logistica.html`, `soluciones-b2b-bilingue.html`), página `404.html` (`noindex, follow`) y actualización de metadatos *About* del repositorio en GitHub.
 
 ## [Fase 1 — v6.0.0] — 2026-12-26 (PR #1 · `e5ed212`)
 ### Transformado
