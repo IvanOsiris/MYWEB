@@ -1,8 +1,8 @@
-# Estrategia SEO Integral y Posicionamiento Orgánico — AURA
+# Estrategia SEO Integral y Posicionamiento Orgánico — VOKTRIA
 
 ## 1. Investigación de Palabras Clave e Intención Comercial
 
-La arquitectura semántica de AURA fue estructurada alrededor de los grupos de búsqueda reales con mayor intención comercial y de evaluación B2B en el mercado hispanohablante (México, Latinoamérica y operaciones bilingües EE. UU.):
+La arquitectura semántica de VOKTRIA fue estructurada alrededor de los grupos de búsqueda reales con mayor intención comercial y de evaluación B2B en el mercado hispanohablante (México, Latinoamérica y operaciones bilingües EE. UU.):
 
 | Clúster Semántico | Palabras Clave Objetivo | Intención de Búsqueda | Sección en `index.html` que Responde la Intención |
 | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ La arquitectura semántica de AURA fue estructurada alrededor de los grupos de b
 1. **Metadatos principales:**
    - `<title>` único de 60 caracteres con palabra clave transaccional al inicio.
    - `<meta name="description">` de 156 caracteres orientada a clic (CTR) con beneficios verificables.
-   - `<link rel="canonical" href="https://ivanosiris.github.io/MYWEB/">` en la portada y canónica propia en `aura.html` para prevenir duplicidad por parámetros UTM o barras finales.
+   - `<link rel="canonical" href="https://ivanosiris.github.io/MYWEB/">` en la portada y canónica propia en `voktria.html` para prevenir duplicidad por parámetros UTM o barras finales.
    - Declaración regional `lang="es-MX"` y codificación `UTF-8`.
 2. **Jerarquía de encabezados limpia:**
    - Exactamente **un `<h1>`** en `index.html`.
@@ -38,10 +38,10 @@ La arquitectura semántica de AURA fue estructurada alrededor de los grupos de b
 
 Tener un SEO técnico impecable, Core Web Vitals rápidos y contenido alineado a intención comercial es la **base indispensable**, pero el posicionamiento orgánico real en consultas competitivas B2B depende además de señales externas y autoridad de dominio que deben ejecutarse de forma continua:
 
-1. **Dominio propio comercial (Alta prioridad):** Conectar un dominio dedicado (ej. `auracx.mx` o `aura-voice.com`) a GitHub Pages mediante registro DNS `A`/`CNAME` y HTTPS automático, configurando redirección 301 cuando aplique. Un dominio propio multiplica la autoridad de marca frente a un subdominio compartido `github.io`.
+1. **Dominio propio comercial (Alta prioridad):** Conectar un dominio dedicado (ej. `voktria.mx` o `voktria-voice.com`) a GitHub Pages mediante registro DNS `A`/`CNAME` y HTTPS automático, configurando redirección 301 cuando aplique. Un dominio propio multiplica la autoridad de marca frente a un subdominio compartido `github.io`.
 2. **Alta en Google Search Console:**
    - Registrar la propiedad URL `https://ivanosiris.github.io/MYWEB/` (o el dominio propio).
    - Verificar mediante etiqueta HTML `<meta name="google-site-verification" content="..." />` o DNS TXT.
-   - Enviar `https://ivanosiris.github.io/MYWEB/sitemap.xml` e inspeccionar indexación de `/` y `/aura.html`.
+   - Enviar `https://ivanosiris.github.io/MYWEB/sitemap.xml` e inspeccionar indexación de `/` y `/voktria.html`.
 3. **Páginas verticales por industria (Expansión semántica):** Crear páginas específicas bajo `/soluciones/` para sectores de alta conversión (*ventas, prospección y retención*, *logística y e-commerce*, *despachos y cobranza preventiva*, *soporte bilingüe nearshoring*).
 4. **Perfil de Negocio en Google y autoridad externa:** Vincular el número oficial `+52 56 5020 8544` en Google Business Profile, directorios de software B2B en México (Capterra MX, ComparaSoftware) y demostraciones en video en YouTube enlazando hacia la URL canónica.
