@@ -15,12 +15,12 @@ Debido a que el sitio se aloja actualmente bajo el dominio compartido de GitHub 
 1. **`robots.txt` accesible (`HTTP 200`):** `https://ivanosiris.github.io/MYWEB/robots.txt` permite `Allow: /` a `Googlebot`, protege `/docs/` de indexar archivos Markdown internos y declara `Sitemap: https://ivanosiris.github.io/MYWEB/sitemap.xml`.
 2. **`sitemap.xml` actualizado con 8 URLs canónicas (`HTTP 200`):**
    - `https://ivanosiris.github.io/MYWEB/`
-   - `https://ivanosiris.github.io/MYWEB/soluciones-ventas-retencion.html`
-   - `https://ivanosiris.github.io/MYWEB/soluciones-ecommerce-logistica.html`
-   - `https://ivanosiris.github.io/MYWEB/soluciones-b2b-bilingue.html`
-   - `https://ivanosiris.github.io/MYWEB/soluciones-crm-tickets-sla.html`
-   - `https://ivanosiris.github.io/MYWEB/soluciones-capacitacion-qa-agentes.html`
-   - `https://ivanosiris.github.io/MYWEB/contacto.html`
+   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-ventas-retencion.html`
+   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-ecommerce-logistica.html`
+   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-b2b-bilingue.html`
+   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-crm-tickets-sla.html`
+   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-capacitacion-qa-agentes.html`
+   - `https://ivanosiris.github.io/MYWEB/aura/contacto.html`
    - `https://ivanosiris.github.io/MYWEB/aura.html`
 3. **Eliminación de URLs duplicadas internas:** Todos los enlaces internos hacia la portada apuntan a `./` (`https://ivanosiris.github.io/MYWEB/`) en lugar de `./index.html`, coincidiendo al 100% con `<link rel="canonical" href="https://ivanosiris.github.io/MYWEB/" />`.
 4. **Página `404.html` protegida:** Incluye `<meta name="robots" content="noindex, follow" />` para no contaminar el índice con rutas inexistentes.
@@ -42,12 +42,12 @@ Debido a que el sitio se aloja actualmente bajo el dominio compartido de GitHub 
    - En el menú izquierdo abre **Sitemaps**, escribe `sitemap.xml` tras el prefijo `https://ivanosiris.github.io/MYWEB/` y pulsa **Enviar**.
    - En la barra superior (**Inspeccionar cualquier URL**), pega una por una las **URLs prioritarias** en este orden y pulsa **Solicitar indexación**:
      1. `https://ivanosiris.github.io/MYWEB/`
-     2. `https://ivanosiris.github.io/MYWEB/contacto.html`
-     3. `https://ivanosiris.github.io/MYWEB/soluciones-ventas-retencion.html`
-     4. `https://ivanosiris.github.io/MYWEB/soluciones-ecommerce-logistica.html`
-     5. `https://ivanosiris.github.io/MYWEB/soluciones-b2b-bilingue.html`
-     6. `https://ivanosiris.github.io/MYWEB/soluciones-crm-tickets-sla.html`
-     7. `https://ivanosiris.github.io/MYWEB/soluciones-capacitacion-qa-agentes.html`
+     2. `https://ivanosiris.github.io/MYWEB/aura/contacto.html`
+     3. `https://ivanosiris.github.io/MYWEB/aura/soluciones-ventas-retencion.html`
+     4. `https://ivanosiris.github.io/MYWEB/aura/soluciones-ecommerce-logistica.html`
+     5. `https://ivanosiris.github.io/MYWEB/aura/soluciones-b2b-bilingue.html`
+     6. `https://ivanosiris.github.io/MYWEB/aura/soluciones-crm-tickets-sla.html`
+     7. `https://ivanosiris.github.io/MYWEB/aura/soluciones-capacitacion-qa-agentes.html`
      8. `https://ivanosiris.github.io/MYWEB/aura.html`
 
 > **Nota técnica importante:** Que una URL devuelva `HTTP 200` y tenga un `sitemap.xml` válido garantiza que es **rastreable e indexable**, pero Google decide de forma autónoma cuándo rastrear e incorporar cada página a su índice tras tu solicitud en Search Console.
