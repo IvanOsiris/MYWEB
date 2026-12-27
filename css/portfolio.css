@@ -236,7 +236,7 @@
     }
 
     /* ==========================================================================
-       04 // STICKY TOP HEADER & PAGE VIEW SWITCHER (PERSONAL vs CALL CENTER)
+       04 // STICKY TOP HEADER & 2-VIEW SWITCHER (01 PERFIL | 02 VOKTRIA OS)
        ========================================================================== */
     .topbar {
       position: sticky;
@@ -354,7 +354,6 @@
       border-color: var(--accent);
     }
 
-    /* Two-Page Architectural Switcher Strip */
     .view-switcher-bar {
       border-top: 1px solid var(--line);
       background: var(--bg-panel);
@@ -364,7 +363,7 @@
       max-width: 1160px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .view-tab {
@@ -412,7 +411,7 @@
     }
 
     /* ==========================================================================
-       05 // VIEW 1: PERSONAL EXECUTIVE SUMMARY STYLES
+       05 // VIEW 1: PERSONAL PROFILE & PORTFOLIO STYLES
        ========================================================================== */
     .hero-layout {
       display: grid;
@@ -454,7 +453,7 @@
     }
 
     .hero-h1 {
-      font-size: clamp(1.65rem, 4.4vw, 2.65rem);
+      font-size: clamp(1.62rem, 4.2vw, 2.52rem);
       font-weight: 800;
       line-height: 1.13;
       letter-spacing: -0.03em;
@@ -496,7 +495,7 @@
 
     .metric-cell strong {
       display: block;
-      font-size: 1.08rem;
+      font-size: 1.04rem;
       font-weight: 800;
       margin-top: 3px;
       color: var(--ink);
@@ -524,7 +523,7 @@
       border: 1px solid var(--line);
     }
 
-    /* Sobre Mí & Competency Bars (Zero Percentages) */
+    /* Qué Hago & Capabilities */
     .split-2 {
       display: grid;
       grid-template-columns: 1fr;
@@ -533,7 +532,7 @@
 
     @media (min-width: 860px) {
       .split-2 {
-        grid-template-columns: 1.05fr 0.95fr;
+        grid-template-columns: 0.95fr 1.05fr;
         gap: 28px;
       }
     }
@@ -555,9 +554,16 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin-bottom: 8px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      margin-bottom: 5px;
+    }
+
+    .comp-desc {
+      font-size: 0.81rem;
+      color: var(--ink-sec);
+      line-height: 1.5;
+      margin-bottom: 9px;
     }
 
     .comp-tag {
@@ -573,7 +579,7 @@
 
     .comp-rail {
       width: 100%;
-      height: 4px;
+      height: 3px;
       background: var(--bg-elev);
       position: relative;
       overflow: hidden;
@@ -586,73 +592,7 @@
       background: linear-gradient(90deg, var(--accent), var(--emerald));
     }
 
-    /* Scannable Timeline */
-    .timeline-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-top: 18px;
-    }
-
-    .tl-card {
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--accent);
-      background: var(--bg-panel);
-      padding: 16px 18px;
-    }
-
-    .tl-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .tl-period {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border: 1px solid var(--line-strong);
-      background: var(--bg);
-      color: var(--ink-sec);
-    }
-
-    /* Exact Original Certificates Grid */
-    .certs-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      margin-top: 18px;
-    }
-
-    @media (min-width: 820px) {
-      .certs-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    .cert-frame {
-      border: 1px solid var(--line-strong);
-      background: var(--bg-panel);
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .cert-canvas {
-      background: #ffffff;
-      border: 1px solid #dadce0;
-      border-radius: 4px;
-      overflow: hidden;
-      cursor: pointer;
-    }
-
-    /* Clean Portfolio Summary Cards & Dedicated Call Center Banner */
+    /* Portfolio Filters & Cards */
     .filter-row {
       display: flex;
       flex-wrap: wrap;
@@ -705,7 +645,7 @@
     }
 
     /* ==========================================================================
-       VOKTRIA CX-OS // SWISS TACTICAL EDITORIAL × HARDWARE OS SHOWCASE (ZERO NAVY)
+       VOKTRIA OS·5.0 // SWISS TACTICAL × HARDWARE OS SHOWCASE
        ========================================================================== */
     .voktria-showcase {
       border: 1px solid var(--line-strong);
@@ -880,16 +820,80 @@
       padding: 14px;
     }
 
-    .standalone-banner {
+    /* Scannable Timeline & Compact Verified Credential Bar */
+    .timeline-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
       margin-top: 18px;
-      border: 1px solid var(--accent);
-      background: linear-gradient(135deg, var(--accent-soft), transparent 75%);
-      padding: 20px;
+    }
+
+    .tl-card {
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      background: var(--bg-panel);
+      padding: 16px 18px;
+    }
+
+    .tl-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .tl-period {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      color: var(--ink-sec);
+    }
+
+    .cred-compact-bar {
+      margin-top: 14px;
+      border: 1px solid var(--line-strong);
+      border-left: 3px solid #4285F4;
+      background: var(--bg-panel);
+      padding: 14px 16px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
+    }
+
+    .cred-compact-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1 1 320px;
+    }
+
+    .cred-thumb {
+      width: 116px;
+      flex-shrink: 0;
+      background: #ffffff;
+      border: 1px solid #dadce0;
+      border-radius: 4px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .cred-thumb:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 520px) {
+      .cred-thumb {
+        width: 88px;
+      }
     }
 
     /* Official Links & Contact */
@@ -930,8 +934,25 @@
       border-color: var(--accent);
     }
 
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-nav a {
+      color: var(--ink-sec);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .footer-nav a:hover {
+      color: var(--accent);
+    }
+
     /* ==========================================================================
-       06 // VIEW 2: DEDICATED CALL CENTER SUB-PAGE STYLES
+       06 // INTERACTIVE SUB-VIEW: MICRO-APPS & GROWTH TOOLING STYLES
        ========================================================================== */
     .subpage-banner {
       background: var(--bg-panel);
@@ -987,7 +1008,7 @@
     }
 
     /* ==========================================================================
-       07 // MOBILE ERGONOMIC BOTTOM DOCK, LIGHTBOX & TOAST
+       07 // MOBILE ERGONOMIC BOTTOM DOCK (5 ITEMS), LIGHTBOX & TOAST
        ========================================================================== */
     .mobile-dock {
       position: fixed;
@@ -1001,7 +1022,7 @@
       border-top: 1px solid var(--line-strong);
       padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
       display: grid;
-      grid-template-columns: repeat(6, 1fr);
+      grid-template-columns: repeat(5, 1fr);
       gap: 3px;
     }
 

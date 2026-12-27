@@ -3,8 +3,10 @@
 
       const EMAIL = "ivanolguin333@gmail.com";
       const WA_NUMBER = "525650208544";
+      const VOKTRIA_URL = "./voktria.html";
       let lang = "es";
       let currentView = "personal";
+      let activePresetKey = null;
 
       document.getElementById("yrSpan").textContent = new Date().getFullYear();
 
@@ -35,33 +37,31 @@
       }, { passive: false });
 
       /* ========================================================================
-         2. THREE-VIEW ROUTER (01 PERSONAL | 02 CALL CENTER | 03 VOKTRIA CX-OS)
+         2. VIEW ROUTER (01 PERFIL & PORTAFOLIO | 02 VOKTRIA OS + MICRO-APPS SUBVIEW)
          ======================================================================== */
       const viewPersonal = document.getElementById("viewPersonal");
       const viewCallCenter = document.getElementById("viewCallCenter");
       const viewVoktria = document.getElementById("viewVoktria");
       const tabPersonal = document.getElementById("tabViewPersonal");
-      const tabCallCenter = document.getElementById("tabViewCallCenter");
       const tabVoktria = document.getElementById("tabViewVoktria");
       const desktopNav = document.getElementById("personalDesktopNav");
 
       function showView(targetView, targetHash) {
         currentView = targetView;
         const isPersonal = targetView === "personal";
-        const isCallCenter = targetView === "callcenter";
+        const isMicroApps = targetView === "callcenter";
         const isVoktria = targetView === "voktria";
 
         viewPersonal.classList.toggle("active", isPersonal);
-        viewCallCenter.classList.toggle("active", isCallCenter);
+        viewCallCenter.classList.toggle("active", isMicroApps);
         viewVoktria.classList.toggle("active", isVoktria);
 
-        tabPersonal.classList.toggle("active", isPersonal);
-        tabCallCenter.classList.toggle("active", isCallCenter);
+        tabPersonal.classList.toggle("active", isPersonal || isMicroApps);
         tabVoktria.classList.toggle("active", isVoktria);
         desktopNav.style.visibility = isPersonal ? "visible" : "hidden";
 
-        if (isCallCenter) {
-          if (history.replaceState) history.replaceState(null, "", "#proyecto-callcenter");
+        if (isMicroApps) {
+          if (history.replaceState) history.replaceState(null, "", "#micro-apps");
           window.scrollTo({ top: 0, behavior: "smooth" });
         } else if (isVoktria) {
           if (history.replaceState) history.replaceState(null, "", "#voktria");
@@ -80,7 +80,6 @@
       }
 
       tabPersonal.onclick = function () { showView("personal", "#inicio"); };
-      tabCallCenter.onclick = function () { showView("callcenter"); };
       tabVoktria.onclick = function () { showView("voktria"); };
       document.getElementById("btnOpenCallCenterBanner").onclick = function () { showView("callcenter"); };
       document.getElementById("btnBackToPersonalTop").onclick = function () { showView("personal", "#portafolio"); };
@@ -91,7 +90,7 @@
       document.getElementById("btnPreviewOpenVoktria").onclick = function () { showView("voktria"); };
       document.getElementById("btnReloadVoktriaFrame").onclick = function () {
         const fr = document.getElementById("voktriaEmbeddedIframe");
-        if (fr) fr.src = "./voktria.html?t=" + Date.now();
+        if (fr) fr.src = VOKTRIA_URL + "?t=" + Date.now();
       };
       document.getElementById("brandHomeBtn").onclick = function (e) {
         if (currentView !== "personal") {
@@ -100,8 +99,7 @@
         }
       };
 
-      // Ensure mobile dock & desktop nav switch back to Personal View if clicked from View 2
-      document.querySelectorAll('#mobilePersonalDock a, #personalDesktopNav a').forEach(function (link) {
+      document.querySelectorAll("#mobilePersonalDock a, #personalDesktopNav a, #footerPersonalNav a").forEach(function (link) {
         link.addEventListener("click", function (e) {
           const h = link.getAttribute("href");
           if (currentView !== "personal") {
@@ -146,12 +144,30 @@
         copyToClipboard(EMAIL, lang === "es" ? "Correo copiado: " + EMAIL : "Email copied: " + EMAIL);
       };
       document.getElementById("btnCopyCert").onclick = function () {
-        copyToClipboard("FHL W57 T6K", lang === "es" ? "ID copiado: FHL W57 T6K" : "Certificate ID copied: FHL W57 T6K");
+        copyToClipboard("FHL W57 T6K", lang === "es" ? "ID copiado: FHL W57 T6K" : "Credential ID copied: FHL W57 T6K");
       };
 
       /* ========================================================================
-         4. THEME (DARK OBSIDIAN / PAPER EDITORIAL) & LIVE BILINGUAL (ES / EN)
+         4. CONTACT PRESETS & LIVE BILINGUAL (ES / EN) + THEME (DARK / PAPER)
          ======================================================================== */
+      const PRESETS = {
+        web: {
+          idx: 0,
+          es: "Hola Iván, vi tu portafolio y me interesa cotizar o desarrollar una aplicación o herramienta web.",
+          en: "Hi Iván, I checked out your portfolio and would like to discuss building a web application or custom tool."
+        },
+        media: {
+          idx: 1,
+          es: "Hola Iván, revisé tu trabajo en @osiris7998 y me interesa colaborar en contenido digital o estrategia de marketing.",
+          en: "Hi Iván, I saw your digital media work at @osiris7998 and would like to collaborate on content or conversion marketing."
+        },
+        ai: {
+          idx: 2,
+          es: "Hola Iván, vi tu experiencia en evaluación técnica de IA (Productive Playhouse · Upwork) y automatización, y quiero platicar sobre un proyecto.",
+          en: "Hi Iván, I saw your work in technical AI evaluation (Productive Playhouse · Upwork) and automation, and would like to discuss a project."
+        }
+      };
+
       const themeLabel = document.getElementById("themeLabel");
       function applyTheme(t) {
         document.documentElement.setAttribute("data-theme", t);
@@ -171,11 +187,30 @@
       };
 
       function applyLang(nextLang) {
+        const prevLang = lang;
         lang = nextLang;
         document.documentElement.lang = lang;
+        document.title = lang === "es"
+          ? "Iván Osiris | Web Apps, Sistemas con IA & Contenido Digital"
+          : "Iván Osiris | Web Apps, AI Systems & Digital Content";
+
         document.querySelectorAll("[data-es][data-en]").forEach(function (el) {
-          el.textContent = el.getAttribute("data-" + lang);
+          const val = el.getAttribute("data-" + lang);
+          el.textContent = val;
+          if (el.tagName === "OPTION") {
+            el.value = val;
+          }
         });
+
+        document.querySelectorAll("[data-ph-es][data-ph-en]").forEach(function (inp) {
+          inp.setAttribute("placeholder", inp.getAttribute("data-ph-" + lang));
+        });
+
+        const msgBox = document.getElementById("cMessage");
+        if (activePresetKey && PRESETS[activePresetKey] && msgBox.value === PRESETS[activePresetKey][prevLang]) {
+          msgBox.value = PRESETS[activePresetKey][lang];
+        }
+
         try { localStorage.setItem("ivan_lang_pref", lang); } catch (_) {}
       }
 
@@ -189,7 +224,7 @@
       } catch (_) {}
 
       /* ========================================================================
-         5. PORTFOLIO SUMMARY FILTERS & CERTIFICATE LIGHTBOX
+         5. PORTFOLIO FILTERS & MODALS (CERTIFICATE LIGHTBOX + VOKTRIA TECH SPEC)
          ======================================================================== */
       document.querySelectorAll("[data-pfilter]").forEach(function (btn) {
         btn.onclick = function () {
@@ -198,7 +233,8 @@
             b.classList.toggle("active", b === btn);
           });
           document.querySelectorAll(".p-card").forEach(function (card) {
-            card.classList.toggle("hidden-item", !(f === "all" || card.dataset.pcat === f));
+            const cats = (card.dataset.pcat || "").split(/\s+/);
+            card.classList.toggle("hidden-item", !(f === "all" || cats.indexOf(f) !== -1));
           });
         };
       });
@@ -215,6 +251,8 @@
         };
       });
       document.getElementById("btnCloseLightbox").onclick = function () { lightbox.classList.remove("open"); };
+      lightbox.onclick = function (e) { if (e.target === lightbox) lightbox.classList.remove("open"); };
+
       const voktriaArchModal = document.getElementById("voktriaArchModal");
       document.getElementById("btnOpenVoktriaArch").onclick = function () { voktriaArchModal.classList.add("open"); };
       document.getElementById("btnCloseVoktriaArch").onclick = function () { voktriaArchModal.classList.remove("open"); };
@@ -223,94 +261,77 @@
         showView("voktria");
       };
       voktriaArchModal.onclick = function (e) { if (e.target === voktriaArchModal) voktriaArchModal.classList.remove("open"); };
-      lightbox.onclick = function (e) { if (e.target === lightbox) lightbox.classList.remove("open"); };
 
       /* ========================================================================
-         6. PERSONAL CONTACT FORM PRESETS
+         6. DIRECT CONTACT FORM HANDLERS
          ======================================================================== */
-      const PRESETS = {
-        cx: {
-          idx: 0,
-          es: "Hola Iván, revisé tu página personal y experiencia en Customer Care Bilingüe. Me gustaría contactarte por una vacante.",
-          en: "Hi Iván, I reviewed your personal summary and Bilingual CX track record. I would love to connect regarding an open role."
-        },
-        ai: {
-          idx: 1,
-          es: "Hola Iván, vi tu perfil como Evaluador de Modelos de IA en Productive Playhouse (Upwork) y quiero invitarte a un proyecto.",
-          en: "Hi Iván, I saw your work as an AI Model Evaluator at Productive Playhouse (Upwork) and would like to invite you to a project."
-        },
-        web: {
-          idx: 2,
-          es: "Hola Iván, exploré tu portafolio y me interesa platicar contigo sobre una herramienta web o colaboración.",
-          en: "Hi Iván, I explored your portfolio and would like to discuss a custom web tool or collaboration."
-        }
-      };
-
       document.querySelectorAll(".preset-btn").forEach(function (b) {
         b.onclick = function () {
-          const p = PRESETS[b.dataset.preset];
+          const key = b.dataset.preset;
+          const p = PRESETS[key];
           if (!p) return;
+          activePresetKey = key;
           document.getElementById("cTopic").selectedIndex = p.idx;
           document.getElementById("cMessage").value = p[lang];
-          showToast(lang === "es" ? "Plantilla cargada" : "Preset loaded");
+          showToast(lang === "es" ? "Asunto cargado" : "Preset loaded");
         };
       });
 
       document.getElementById("personalContactForm").onsubmit = function (e) {
         e.preventDefault();
-        const name = document.getElementById("cName").value.trim() || "Contacto Web";
+        const name = document.getElementById("cName").value.trim() || (lang === "es" ? "Contacto Web" : "Web Inquiry");
         const topic = document.getElementById("cTopic").value;
         const msg = document.getElementById("cMessage").value.trim();
-        const text = "Hola Iván, soy " + name + " (" + topic + "). " + msg;
+        const text = (lang === "es" ? "Hola Iván, soy " : "Hi Iván, I'm ") + name + " (" + topic + "). " + msg;
         window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text), "_blank", "noopener,noreferrer");
       };
 
       document.getElementById("btnSendMailForm").onclick = function () {
-        const name = document.getElementById("cName").value.trim() || "Contacto Web";
+        const name = document.getElementById("cName").value.trim() || (lang === "es" ? "Contacto Web" : "Web Inquiry");
         const topic = document.getElementById("cTopic").value;
-        const msg = document.getElementById("cMessage").value.trim() || "Hola Iván, me gustaría conversar contigo.";
+        const msg = document.getElementById("cMessage").value.trim() || (lang === "es" ? "Hola Iván, me gustaría platicar sobre un proyecto." : "Hi Iván, I'd like to discuss a project.");
         window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(topic + " - " + name) + "&body=" + encodeURIComponent(msg);
       };
 
       /* ========================================================================
-         7. VIEW 2 ENGINE: OFFLINE AGENT CONSOLE + ZERO-HOLD DESK + ROI
+         7. MICRO-APPS SUB-VIEW ENGINE: WORKFLOW GENERATOR + ROI SIMULATOR
          ======================================================================== */
       let ccScriptLang = "en";
       const CC_SCRIPTS = {
         wismo: {
-          policy: "POLICY: Verify Full Name + Order #/ZIP before sharing live carrier tracking.",
+          policy: "RULE: Validate 2 order identifiers before dispatching live carrier tracking.",
           en: function (o, a) {
-            return "Thank you for verifying that! I checked order " + o + " (" + a + ") right now—it is moving in transit with the carrier and scheduled for delivery within 24 to 48 business hours. I just sent your live tracking link straight to your email.";
+            return "Order " + o + " (" + a + ") verified: shipment is active in transit with the carrier and scheduled for delivery within 24 to 48 business hours. Live tracking link has been dispatched to the registered email.";
           },
           es: function (o, a) {
-            return "¡Gracias por confirmar tus datos! Revisé la orden " + o + " (" + a + ") en este momento: avanza en tránsito con la paquetería con entrega estimada en 24 a 48 horas hábiles. Te acabo de enviar el enlace de rastreo en vivo a tu correo.";
+            return "Orden " + o + " (" + a + ") validada: envío activo en tránsito con entrega programada en 24 a 48 horas hábiles. El enlace de rastreo en vivo fue despachado automáticamente al correo registrado.";
           }
         },
         hold: {
-          policy: "POLICY: Pending bank authorization holds drop automatically in 3–5 business days.",
+          policy: "RULE: Temporary gateway pre-authorization holds release automatically in 3–5 business days.",
           en: function (o, a) {
-            return "I completely understand why seeing two entries for " + a + " on order " + o + " looks concerning. That second line is only a temporary bank authorization hold, not a final charge—your bank releases it automatically within 3 to 5 business days.";
+            return "Payment check for order " + o + " (" + a + "): the duplicate pending entry is a temporary gateway authorization hold, not a second capture—the issuing bank releases it automatically within 3 to 5 business days.";
           },
           es: function (o, a) {
-            return "Entiendo totalmente tu duda al ver dos registros por " + a + " en la orden " + o + ". El movimiento pendiente es solo una retención temporal de pre-autorización bancaria, no un cobro doble; tu banco lo libera en 3 a 5 días hábiles.";
+            return "Verificación de pago en orden " + o + " (" + a + "): el registro en espera corresponde a una pre-autorización temporal de pasarela, no a un cargo duplicado; el banco emisor lo libera en 3 a 5 días hábiles.";
           }
         },
         pickup: {
-          policy: "POLICY: Free In-Store Pickup orders are held for 7 calendar days; valid photo ID required.",
+          policy: "RULE: Fulfillment counter holds remain active for 7 calendar days with valid photo ID.",
           en: function (o, a) {
-            return "Good news! Your In-Store Pickup order " + o + " (" + a + ") is ready at the store counter. Please bring a valid government photo ID and your confirmation email within the next 7 days to pick it up.";
+            return "Fulfillment ready! Order " + o + " (" + a + ") is staged for pickup. Present a valid photo ID and confirmation QR within the next 7 calendar days.";
           },
           es: function (o, a) {
-            return "¡Buenas noticias! Tu pedido " + o + " (" + a + ") ya está listo para recolección en tienda. Solo presenta una identificación oficial vigente y tu correo de confirmación dentro de los próximos 7 días.";
+            return "¡Pedido listo! La orden " + o + " (" + a + ") ya está disponible para recolección. Presenta identificación vigente y código de confirmación dentro de los próximos 7 días naturales.";
           }
         },
         returns: {
-          policy: "POLICY: 30-day return window in original condition; refunds post in 5–7 business days.",
+          policy: "RULE: 30-day automated RMA window; refund webhook triggers within 5–7 business days post-scan.",
           en: function (o, a) {
-            return "We can certainly help with order " + o + " (" + a + "). Since it is within our 30-day return window, I have generated your prepaid return label link—once scanned, your refund posts within 5 to 7 business days.";
+            return "RMA approved for order " + o + " (" + a + ") within the 30-day window. Prepaid return label generated—once carrier scan triggers, the refund posts within 5 to 7 business days.";
           },
           es: function (o, a) {
-            return "Con gusto te apoyo con la orden " + o + " (" + a + "). Al estar dentro de nuestra ventana de 30 días, ya generé tu guía de devolución; una vez recibida, el reembolso se refleja en 5 a 7 días hábiles.";
+            return "RMA aprobado para la orden " + o + " (" + a + ") dentro de la ventana de 30 días. Guía prepagada generada; tras el escaneo logístico, el reembolso se procesa en 5 a 7 días hábiles.";
           }
         }
       };
@@ -331,11 +352,14 @@
         renderCcConsole();
       };
       document.getElementById("btnCcCopy").onclick = function () {
-        copyToClipboard(document.getElementById("ccScriptBox").textContent, "Script copiado al portapapeles");
+        copyToClipboard(
+          document.getElementById("ccScriptBox").textContent,
+          lang === "es" ? " Flujo copiado al portapapeles" : "Workflow payload copied"
+        );
       };
       document.getElementById("btnCcSpeak").onclick = function () {
         if (!("speechSynthesis" in window)) {
-          showToast("TTS no disponible en este navegador");
+          showToast(lang === "es" ? "TTS no disponible en este navegador" : "TTS unavailable in this browser");
           return;
         }
         window.speechSynthesis.cancel();
@@ -344,7 +368,6 @@
         window.speechSynthesis.speak(u);
       };
 
-      // Zero-Hold Ticket Translator
       let selectedTk = 0;
       const TK_ITEMS = [
         { name: "Marcus", order: "#LS-4829", store: "Lone Star Outfitters" },
@@ -356,11 +379,11 @@
         const item = TK_ITEMS[selectedTk];
         let sms = "";
         if (currentAction === "replace") {
-          sms = "Hi " + item.name + ", Supervisor Support at " + item.store + " here! We approved a free priority replacement for order " + item.order + "—no need to wait for a return scan. Your new tracking link will arrive via text shortly.";
+          sms = "Hi " + item.name + ", automated dispatch from " + item.store + ": priority replacement approved for order " + item.order + " with no return-scan wait. Your new tracking link arrives shortly.";
         } else if (currentAction === "refund") {
-          sms = "Hi " + item.name + ", " + item.store + " Care Desk confirming we issued a full refund to your original payment method for order " + item.order + ". Expect it reflected within 3–5 business days.";
+          sms = "Hi " + item.name + ", " + item.store + " billing update: full refund issued to your original payment method for order " + item.order + ". Expect settlement within 3–5 business days.";
         } else {
-          sms = "Hi " + item.name + "! Confirming from " + item.store + " that we updated your apartment number to #14B on order " + item.order + " right before fulfillment. You're all set!";
+          sms = "Hi " + item.name + "! Confirming from " + item.store + " that unit #14B is updated on order " + item.order + " prior to carrier dispatch. All set!";
         }
         document.getElementById("ccSmsOutput").textContent = sms;
       }
@@ -382,10 +405,12 @@
       });
 
       document.getElementById("btnCopySmsOut").onclick = function () {
-        copyToClipboard(document.getElementById("ccSmsOutput").textContent, "SMS en inglés nativo copiado");
+        copyToClipboard(
+          document.getElementById("ccSmsOutput").textContent,
+          lang === "es" ? "Mensaje transaccional copiado" : "Transactional SMS copied"
+        );
       };
 
-      // ROI Calculator
       function renderRoi() {
         const calls = Number(document.getElementById("rngRoiCalls").value);
         const missed = Number(document.getElementById("rngRoiMissed").value);
@@ -402,9 +427,9 @@
       });
 
       /* ========================================================================
-         8. ACTIVE SECTION OBSERVER & CLEAN INITIAL HASH HANDLING (#portafolio)
+         8. ACTIVE SECTION OBSERVER (NEW 5-SECTION ORDER) & INITIAL HASH ROUTING
          ======================================================================== */
-      const secIds = ["inicio", "perfil", "trayectoria", "certificados", "portafolio", "contacto"];
+      const secIds = ["inicio", "perfil", "portafolio", "trayectoria", "contacto"];
       if ("IntersectionObserver" in window) {
         const obs = new IntersectionObserver(function (entries) {
           if (currentView !== "personal") return;
@@ -431,15 +456,23 @@
       renderZeroHoldSms();
       renderRoi();
 
-      // Handle direct landing on #portafolio or #proyecto-callcenter
-      const initHash = window.location.hash;
-      if (initHash === "#proyecto-callcenter") {
-        showView("callcenter");
-      } else if (initHash === "#voktria") {
-        showView("voktria");
-      } else if (initHash && document.querySelector(initHash)) {
-        setTimeout(function () {
-          document.querySelector(initHash).scrollIntoView({ behavior: "smooth" });
-        }, 80);
+      function routeFromHash(h) {
+        if (h === "#micro-apps" || h === "#proyecto-callcenter") {
+          showView("callcenter");
+        } else if (h === "#voktria" || h === "#aura") {
+          showView("voktria");
+        } else if (h && document.querySelector(h)) {
+          if (currentView !== "personal") {
+            showView("personal", h);
+          } else {
+            setTimeout(function () {
+              document.querySelector(h).scrollIntoView({ behavior: "smooth" });
+            }, 60);
+          }
+        }
       }
+      routeFromHash(window.location.hash);
+      window.addEventListener("hashchange", function () {
+        routeFromHash(window.location.hash);
+      });
     })();
