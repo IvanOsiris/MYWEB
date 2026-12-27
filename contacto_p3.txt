@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto Comercial, Diagnóstico B2B y Alcance Técnico | AURA</title>
+  <meta name="description" content="Solicita una demostración guiada de AURA Call Center Automatizado. Consulta canales oficiales (+52 56 5020 8544) y la matriz transparente de capacidades actuales." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#080a0f" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/contacto.html" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="AURA" />
+  <meta property="og:title" content="Contacto Comercial y Diagnóstico Operativo B2B | AURA" />
+  <meta property="og:description" content="Agenda una demostración técnica de AURA para automatizar atención telefónica, CRM 360, tickets SLA y operación bilingüe." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/contacto.html" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-aura-social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Contacto comercial y diagnóstico técnico de AURA Call Center Automatizado" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contacto Comercial y Diagnóstico B2B | AURA" />
+  <meta name="twitter:description" content="Comunícate al +52 56 5020 8544 o solicita un diagnóstico operativo para tu call center." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-aura-social.jpg" />
+
+  <link rel="stylesheet" href="./assets/fonts/font-metrics.css" />
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/typography.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AURA Inicio",
+          "item": "https://ivanosiris.github.io/MYWEB/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contacto Comercial y Diagnóstico B2B",
+          "item": "https://ivanosiris.github.io/MYWEB/contacto.html"
+        }
+      ]
+    },
+    {
+      "@type": "ContactPage",
+      "name": "Contacto Comercial, Diagnóstico B2B y Estado Técnico | AURA",
+      "url": "https://ivanosiris.github.io/MYWEB/contacto.html",
+      "mainEntity": {
+        "@type": "Organization",
+        "name": "AURA",
+        "url": "https://ivanosiris.github.io/MYWEB/",
+        "telephone": "+525650208544",
+        "email": "ivanolguin333@gmail.com"
+      }
+    }
+  ]
+}
+  </script>
+
+  <script src="./js/main.js" defer></script>
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/animations.js" defer></script>
+  <script src="./js/forms.js" defer></script>
+</head>
+<body class="bg-architectural-grid">
+  <a href="#contenido-contacto" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status mono">
+        <a href="./">← AURA Plataforma Principal</a>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+525650208544">Atención Comercial: +52 56 5020 8544</a>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Selector de dirección visual AURA">
+        <button type="button" class="theme-pill" data-set-theme="obsidian" aria-pressed="true">B · Premium AI</button>
+        <button type="button" class="theme-pill" data-set-theme="paper" aria-pressed="false">A · Paper</button>
+        <button type="button" class="theme-pill" data-set-theme="experimental" aria-pressed="false">C · Next-Gen</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./" class="brand-link">
+        <img src="./assets/images/logo/aura-mark.svg" alt="Isotipo AURA" width="38" height="38" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-name">AURA</span>
+          <span class="brand-tag">CALL CENTER AUTOMATIZADO</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="./">Inicio</a></li>
+          <li><a href="./soluciones-salud-citas.html">Clínicas</a></li>
+          <li><a href="./soluciones-ecommerce-logistica.html">E-Commerce</a></li>
+          <li><a href="./soluciones-b2b-bilingue.html">B2B Bilingüe</a></li>
+          <li><a href="./soluciones-crm-tickets-sla.html">CRM &amp; SLA</a></li>
+          <li><a href="./soluciones-capacitacion-qa-agentes.html">Simulador &amp; QA</a></li>
+          <li><a href="./contacto.html" class="is-active">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="./aura.html" class="btn btn-secondary btn-sm header-cta-desktop">Consola Demo</a>
+        <a href="#diagnostico" class="btn btn-primary btn-sm header-cta-desktop">Iniciar Diagnóstico</a>
+        <button type="button" id="mobileMenuBtn" class="menu-toggle-btn" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span id="mobileMenuLabel">MENÚ</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Menú móvil" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="./"><span>Inicio AURA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-salud-citas.html"><span>Clínicas y Citas 24/7</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-ecommerce-logistica.html"><span>E-Commerce y Logística</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-b2b-bilingue.html"><span>Soporte B2B Bilingüe</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-crm-tickets-sla.html"><span>CRM 360 y Tickets SLA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-capacitacion-qa-agentes.html"><span>Simulador IA y Auditoría QA</span><span aria-hidden="true">→</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido-contacto">
+    <section id="diagnostico" class="section hero-section">
+      <div class="container">
+        <nav class="breadcrumb-nav" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="./">AURA Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Contacto Comercial y Alcance Técnico</li>
+          </ol>
+        </nav>
+
+        <div class="split-grid">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>CANAL COMERCIAL DIRECTO · MÉXICO Y OPERACIONES BILINGÜES</span></p>
+            <h1 style="margin-top: 0.85rem;">Hablemos de tu Operación Telefónica y <span class="text-accent">Diseñemos tu Piloto AURA</span>.</h1>
+            <p class="lead-copy" style="margin-top: 1rem;">
+              Sin intermediarios ni formularios que desaparecen en buzones sin respuesta: estructura los datos clave de tu operación y comunícate directamente con ingeniería de soluciones.
+            </p>
+
+            <div class="card" style="margin-top: 1.5rem;">
+              <span class="card-tag">CANALES VERIFICADOS</span>
+              <h2>Medios de Contacto Inmediato</h2>
+              <ul class="feature-checklist">
+                <li><span class="check-icon" aria-hidden="true">☎</span><span><strong>Teléfono directo:</strong> <a href="tel:+525650208544" class="mono text-accent">+52 56 5020 8544</a> (56 5020 8544)</span></li>
+                <li><span class="check-icon" aria-hidden="true">💬</span><span><strong>WhatsApp empresarial:</strong> <a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20informaci%C3%B3n%20comercial%20sobre%20AURA." target="_blank" rel="noopener noreferrer" class="mono text-emerald">wa.me/525650208544</a></span></li>
+                <li><span class="check-icon" aria-hidden="true">✉</span><span><strong>Correo electrónico:</strong> <a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></span></li>
+                <li><span class="check-icon" aria-hidden="true">⚡</span><span><strong>Evaluación autónoma:</strong> <a href="./aura.html" class="text-accent">Explorar Consola Sandbox de 12 Módulos →</a></span></li>
+              </ul>
+            </div>
+          </div>
+
+          <form id="auraDemoForm" class="demo-form" novalidate aria-label="Formulario de diagnóstico comercial B2B">
+            <h2>Diagnóstico Rápido de Operación</h2>
+            <p style="font-size: 0.86rem;">
+              Protección de datos: este formulario valida tu resumen localmente y abre tu canal elegido (WhatsApp oficial o cliente de correo) para que tengas control total de la conversación; no almacenamos datos personales ocultos en servidores de terceros.
+            </p>
+
+            <div class="hp-trap" aria-hidden="true">
+              <label for="companyWebsiteTrap">No llenar este campo</label>
+              <input type="text" id="companyWebsiteTrap" name="companyWebsiteTrap" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="leadName">Nombre y cargo *</label>
+                <input type="text" id="leadName" name="leadName" class="form-control" autocomplete="name" placeholder="Ej. Laura Méndez · Dir. Operaciones" required />
+                <span class="field-error" id="errLeadName" role="alert"></span>
+              </div>
+              <div class="field-group">
+                <label for="leadCompany">Empresa u organización *</label>
+                <input type="text" id="leadCompany" name="leadCompany" class="form-control" autocomplete="organization" placeholder="Ej. Clínica Santa Fe" required />
+                <span class="field-error" id="errLeadCompany" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="leadPhone">Teléfono o WhatsApp (10+ dígitos) *</label>
+                <input type="tel" id="leadPhone" name="leadPhone" class="form-control" autocomplete="tel" placeholder="Ej. 56 5020 8544" required />
+                <span class="field-error" id="errLeadPhone" role="alert"></span>
+              </div>
+              <div class="field-group">
+                <label for="leadVolume">Volumen mensual estimado</label>
+                <select id="leadVolume" name="leadVolume" class="form-control">
+                  <option value="Menos de 1,000 llamadas/mes">Menos de 1,000 llamadas/mes</option>
+                  <option value="1,000 a 5,000 llamadas/mes" selected>1,000 a 5,000 llamadas/mes</option>
+                  <option value="5,000 a 20,000 llamadas/mes">5,000 a 20,000 llamadas/mes</option>
+                  <option value="Más de 20,000 llamadas/mes">Más de 20,000 llamadas/mes</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="leadUseCase">Objetivo prioritario (citas, soporte SLA, CRM, capacitación o bilingüe)</label>
+              <textarea id="leadUseCase" name="leadUseCase" rows="3" class="form-control" placeholder="Describe brevemente qué flujo telefónico o módulo te interesa evaluar..."></textarea>
+            </div>
+
+            <div id="demoFormStatus" class="form-status" role="status" aria-live="polite"></div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <button type="submit" class="btn btn-whatsapp" style="flex: 1 1 14rem;">Iniciar Conversación por WhatsApp →</button>
+              <button type="button" id="sendViaEmailBtn" class="btn btn-secondary" style="flex: 1 1 11rem;">Enviar Resumen por Correo</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Capability Maturity Matrix (Bloque 5 Requirement) -->
+    <section id="madurez-tecnica" class="section section-alt reveal-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">TRANSPARENCIA DE INGENIERÍA Y AUTORIDAD DE MARCA</p>
+          <h2>Alcance Real de Capacidades: Demo Pública vs. Despliegue Dedicado</h2>
+          <p class="lead-copy">
+            Para que tu equipo técnico y comercial evalúe AURA con total certeza, mantenemos una separación estricta entre lo que puedes probar hoy en el navegador, los módulos en consolidación backend y las integraciones que se habilitan por proyecto.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="card">
+            <span class="card-tag">1 · DISPONIBLE HOY EN SITIO PÚBLICO</span>
+            <h3>Demostración Interactiva y Sandbox</h3>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Consola navegable de 12 módulos (<a href="./aura.html" class="text-accent">aura.html</a>) con estado relacional en navegador y datos de prueba etiquetados.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Simulador de llamadas automatizadas bilingüe (ES-MX / EN-US) con Web Speech API y tonos DTMF ITU-T Q.23.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Vistas por rol RBAC (Admin, Supervisor, Agente, QA), matriz SLA, rúbrica QA de 4 ejes y exportación CSV.</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">2 · EN CONSOLIDACIÓN PRODUCTIVA (FASE 4)</span>
+            <h3>Backend Dedicado y Persistencia Multi-Tenant</h3>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">◐</span><span>Despliegue de API Node.js/Express + Socket.IO con base de datos PostgreSQL y Prisma ORM en servidor dedicado.</span></li>
+              <li><span class="check-icon" aria-hidden="true">◐</span><span>Autenticación corporativa persistente con control de sesiones JWT y bitácoras de auditoría multiusuario.</span></li>
+              <li><span class="check-icon" aria-hidden="true">◐</span><span>Entorno de prueba aislado por prospecto empresarial con credenciales temporales.</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">3 · INTEGRACIÓN POR PROYECTO CLIENTE</span>
+            <h3>Telefonía Carrier, Voces Dedicadas y ERP/CRM</h3>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">→</span><span>Conexión a números telefónicos reales vía troncales SIP/WebRTC (Twilio, Genesys Cloud u operador IP del cliente).</span></li>
+              <li><span class="check-icon" aria-hidden="true">→</span><span>Síntesis neuronal de baja latencia y flujos conversacionales entrenados con reglas propias del cliente.</span></li>
+              <li><span class="check-icon" aria-hidden="true">→</span><span>Webhooks bidireccionales hacia sistemas ERP, agendas médicas o plataformas de comercio electrónico externas.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
+      <span>© <span id="currentYear">2026</span> AURA · <a href="./" class="text-accent">Sistema de Call Center Automatizado</a></span>
+      <span class="mono"><a href="tel:+525650208544">Tel / WhatsApp Oficial: +52 56 5020 8544</a></span>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky B2B Conversion Dock (< 768px) -->
+  <div class="mobile-sticky-cta" role="region" aria-label="Acciones rápidas de contacto">
+    <a href="https://wa.me/525650208544?text=Hola%2C%20quiero%20agendar%20un%20diagn%C3%B3stico%20comercial%20de%20AURA%20Call%20Center%20Automatizado." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-cta-loc="mobile_sticky_wa">WhatsApp Directo</a>
+    <a href="#diagnostico" class="btn btn-primary btn-sm" data-cta-loc="mobile_sticky_demo">Solicitar Demo</a>
+  </div>
+
+  <!-- Privacy-First Analytics Consent Banner (Consent Mode v2 Ready) -->
+  <aside id="auraConsentBanner" class="consent-banner" aria-label="Preferencias de privacidad y analítica" hidden>
+    <p style="font-size: 0.82rem; color: var(--text-secondary);">
+      <strong>Privacidad y medición responsable:</strong> utilizamos almacenamiento local únicamente para recordar tu tema visual y, si lo autorizas, medir eventos comerciales anónimos (fuente de visita y clics de contacto) sin rastreadores publicitarios invasivos.
+    </p>
+    <div class="consent-actions">
+      <button type="button" id="consentAcceptBtn" class="btn btn-primary btn-sm">Aceptar medición</button>
+      <button type="button" id="consentEssentialBtn" class="btn btn-secondary btn-sm">Solo esenciales</button>
+    </div>
+  </aside>
+
+</body>
+</html>
