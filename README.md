@@ -14,7 +14,7 @@ Sitio comercial B2B, arquitectura SEO Hub & Spoke y entorno demostrativo interac
 | Archivo | URL Canónica / Rol | Intención Comercial / Función |
 | :--- | :--- | :--- |
 | `index.html` | `https://ivanosiris.github.io/MYWEB/` | Hub principal: Call center automatizado, simulador de voz IA en vivo, tonos DTMF Q.23 y calculadora de concurrencia. |
-| `soluciones-salud-citas.html` | `.../soluciones-salud-citas.html` | Recepción telefónica automatizada, confirmación y reagendado de citas 24/7 para clínicas y servicios. |
+| `soluciones-ventas-retencion.html` | `.../soluciones-ventas-retencion.html` | Recepción telefónica automatizada, confirmación y reagendado de citas 24/7 para ventas B2B, retención y servicios. |
 | `soluciones-ecommerce-logistica.html` | `.../soluciones-ecommerce-logistica.html` | Atención postventa, estatus de pedidos (WISMO), coordinación de última milla y tickets SLA. |
 | `soluciones-b2b-bilingue.html` | `.../soluciones-b2b-bilingue.html` | Operaciones B2B, nearshoring bilingüe (ES-MX / EN-US), copiloto táctico, Whisper y RBAC. |
 | `soluciones-crm-tickets-sla.html` | `.../soluciones-crm-tickets-sla.html` | CRM 360 integrado a la operación telefónica y matriz de tickets con semáforo SLA. |
@@ -30,7 +30,7 @@ Sitio comercial B2B, arquitectura SEO Hub & Spoke y entorno demostrativo interac
 ```text
 MYWEB/
 ├── index.html
-├── soluciones-salud-citas.html
+├── soluciones-ventas-retencion.html
 ├── soluciones-ecommerce-logistica.html
 ├── soluciones-b2b-bilingue.html
 ├── soluciones-crm-tickets-sla.html
