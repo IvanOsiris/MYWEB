@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulador de Llamadas con IA y Auditoría QA para Agentes | VOKTRIA</title>
+  <meta name="description" content="Entrena agentes de call center con simulador de clientes IA bilingüe (ES/EN), laboratorio acústico, Whisper Coaching y rúbrica de calidad QA sobre 4 ejes." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#080a0f" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/voktria/soluciones-capacitacion-qa-agentes.html" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="VOKTRIA" />
+  <meta property="og:title" content="Simulador de Llamadas con IA y Auditoría QA para Agentes | VOKTRIA" />
+  <meta property="og:description" content="Entrena agentes de call center con simulador de clientes IA bilingüe (ES/EN), laboratorio acústico, Whisper Coaching y rúbrica de calidad QA sobre 4 ejes." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/voktria/soluciones-capacitacion-qa-agentes.html" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-voktria-social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Laboratorio acústico y auditoría de calidad QA de 4 ejes para entrenamiento de agentes de call center en VOKTRIA" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Simulador de Llamadas con IA y Auditoría QA para Agentes | VOKTRIA" />
+  <meta name="twitter:description" content="Entrena agentes de call center con simulador de clientes IA bilingüe (ES/EN), laboratorio acústico, Whisper Coaching y rúbrica de calidad QA sobre 4 ejes." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-voktria-social.jpg" />
+
+  <link rel="stylesheet" href="../assets/fonts/font-metrics.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/typography.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "VOKTRIA Inicio",
+          "item": "https://ivanosiris.github.io/MYWEB/voktria/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Capacitación IA y QA",
+          "item": "https://ivanosiris.github.io/MYWEB/voktria/soluciones-capacitacion-qa-agentes.html"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Simulador de Llamadas con IA y Auditoría QA para Agentes",
+      "description": "Entrena agentes de call center con simulador de clientes IA bilingüe (ES/EN), laboratorio acústico, Whisper Coaching y rúbrica de calidad QA sobre 4 ejes.",
+      "url": "https://ivanosiris.github.io/MYWEB/voktria/soluciones-capacitacion-qa-agentes.html",
+      "provider": {
+        "@type": "Organization",
+        "name": "VOKTRIA",
+        "url": "https://ivanosiris.github.io/MYWEB/voktria/",
+        "telephone": "+525650208544"
+      },
+      "areaServed": [
+        "MX",
+        "US"
+      ],
+      "availableLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué evalúa exactamente la rúbrica QA de 4 ejes en VOKTRIA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evalúa cuatro dimensiones operativas verificables: 1) Protocolo y empatía inicial, 2) Cumplimiento normativo y verificación, 3) Resolución efectiva en primer contacto/SLA, y 4) Precisión idiomática y claridad (ES/EN)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Este módulo sirve tanto para equipos internos como para operaciones BPO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Es útil tanto para empresas con mesa de atención propia de 5 a 50 agentes como para centros de contacto bilingües que buscan estandarizar inducción y supervisión."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo explorar hoy los módulos de Simulador y QA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Ingresa a la consola VOKTRIA CX-OS y selecciona los canales 05 (Laboratorio Acústico), 10 (Auditoría QA 4-Ejes) y 11 (Simulador Clientes EE. UU.)."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+</head>
+<body class="bg-architectural-grid">
+  <a href="#contenido-vertical" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status mono">
+        <a href="../" style="color: var(--accent-primary); font-weight: 700;">← Portafolio Iván Olguín</a><span aria-hidden="true">·</span><a href="./">Inicio VOKTRIA</a>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+525650208544" data-cta-loc="vertical_utility_tel">Línea Directa: +52 56 5020 8544</a>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Selector de dirección visual VOKTRIA">
+        <button type="button" class="theme-pill" data-set-theme="obsidian" aria-pressed="true">B · Premium AI</button>
+        <button type="button" class="theme-pill" data-set-theme="paper" aria-pressed="false">A · Paper</button>
+        <button type="button" class="theme-pill" data-set-theme="experimental" aria-pressed="false">C · Next-Gen</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./" class="brand-link">
+        <img src="../assets/images/logo/voktria-mark.svg" alt="Isotipo VOKTRIA" width="38" height="38" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-name">VOKTRIA</span>
+          <span class="brand-tag">CALL CENTER AUTOMATIZADO</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación de soluciones">
+        <ul>
+          <li><a href="./">Inicio</a></li>
+          <li><a href="./soluciones-ventas-retencion.html">Ventas & Retención</a></li>
+          <li><a href="./soluciones-ecommerce-logistica.html">E-Commerce</a></li>
+          <li><a href="./soluciones-b2b-bilingue.html">B2B Bilingüe</a></li>
+          <li><a href="./soluciones-crm-tickets-sla.html">CRM & SLA</a></li>
+          <li><a href="./soluciones-capacitacion-qa-agentes.html" class="is-active">Simulador & QA</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="../voktria.html" class="btn btn-secondary btn-sm header-cta-desktop" data-cta-loc="vertical_header_console">Consola Demo</a>
+        <a href="./contacto.html#diagnostico" class="btn btn-primary btn-sm header-cta-desktop" data-cta-loc="vertical_header_demo">Solicitar Piloto</a>
+        <button type="button" id="mobileMenuBtn" class="menu-toggle-btn" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span id="mobileMenuLabel">MENÚ</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Menú móvil" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="./"><span>Inicio</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-ventas-retencion.html"><span>Ventas & Retención</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-ecommerce-logistica.html"><span>E-Commerce</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-b2b-bilingue.html"><span>B2B Bilingüe</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-crm-tickets-sla.html"><span>CRM & SLA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-capacitacion-qa-agentes.html"><span>Simulador & QA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./contacto.html"><span>Contacto</span><span aria-hidden="true">→</span></a></li>
+      </ul>
+      <div class="mobile-nav-actions">
+        <a href="../voktria.html" class="btn btn-secondary" data-cta-loc="vertical_drawer_console">Abrir Consola VOKTRIA CX-OS (12 Módulos)</a>
+        <a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20el%20simulador%20de%20capacitaci%C3%B3n%20de%20agentes%20y%20auditor%C3%ADa%20QA%20de%20VOKTRIA." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="vertical_drawer_wa">WhatsApp 56 5020 8544</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-vertical">
+    <section class="section hero-section">
+      <div class="container">
+        <nav class="breadcrumb-nav" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="./">VOKTRIA Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Capacitación IA y QA</li>
+          </ol>
+        </nav>
+
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>SOLUCIÓN OPERATIVA · SIMULADOR DE LLAMADAS, ENTRENAMIENTO BILINGÜE Y AUDITORÍA QA</span></p>
+            <h1 style="margin-top: 0.85rem;">Simulador de Llamadas con IA, <span class="text-accent">Capacitación Bilingüe y Auditoría QA</span> para Equipos de Atención.</h1>
+            <p class="lead-copy" style="margin-top: 1.1rem;">Un agente nuevo no debería practicar por primera vez frente a un cliente real molesto. VOKTRIA incorpora simulación interactiva de escenarios críticos, laboratorio acústico de voz, acompañamiento Whisper en vivo y evaluación objetiva de calidad sobre 4 ejes.</p>
+            <div class="hero-actions">
+              <a href="./contacto.html#diagnostico" class="btn btn-primary" data-cta-loc="vertical_hero_form">Solicitar Diagnóstico Operativo</a>
+              <a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20el%20simulador%20de%20capacitaci%C3%B3n%20de%20agentes%20y%20auditor%C3%ADa%20QA%20de%20VOKTRIA." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="vertical_hero_wa">WhatsApp 56 5020 8544</a>
+              <a href="../voktria.html" class="btn btn-secondary" data-cta-loc="vertical_hero_console">Explorar Consola Demo →</a>
+            </div>
+          </div>
+
+          <div class="hero-visual-card">
+            <div class="hero-visual-bar">
+              <span class="text-emerald">● SIMULADOR IA + RÚBRICA QA 4-EJES</span>
+              <span>COACHING BILINGÜE</span>
+            </div>
+            <div class="hero-media-frame">
+              <img
+                src="../assets/images/services/acoustic-qa-telemetry.jpg"
+                srcset="../assets/images/services/acoustic-qa-telemetry-560w.jpg 560w, ../assets/images/services/acoustic-qa-telemetry.jpg 880w"
+                sizes="(max-width: 767px) 92vw, 46vw"
+                alt="Laboratorio acústico y auditoría de calidad QA de 4 ejes para entrenamiento de agentes de call center en VOKTRIA"
+                width="880"
+                height="660"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Problem vs Proposed Solution -->
+    <section class="section section-alt reveal-block">
+      <div class="container split-grid">
+        <article class="card">
+          <span class="card-tag">DIAGNÓSTICO DE NEGOCIO</span>
+          <h2>El Riesgo de la Curva de Aprendizaje y el Muestreo QA Manual</h2>
+          <p>La rotación en centros de contacto y la revisión manual de apenas una fracción mínima de llamadas provocan criterios dispares entre supervisores, errores de cumplimiento en llamadas difíciles y lentitud al incorporar talento bilingüe.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">ARQUITECTURA PROPUESTA</span>
+          <h2>Entrenamiento Práctico Previo + Estándar Único de Calidad</h2>
+          <p>Con VOKTRIA, los asesores practican objeciones, reclamos y pronunciación bilingüe en un entorno controlado antes de salir a línea, mientras que calidad evalúa bajo una matriz transparente de 4 ejes.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Verified Functionalities -->
+    <section class="section reveal-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">CAPACIDADES DISPONIBLES Y VERIFICADAS EN VOKTRIA</p>
+          <h2>Módulos Operativos Aplicados a Capacitación IA y QA</h2>
+        </div>
+        <div class="cards-grid-3">
+          <article class="card">
+            <span class="card-tag">01 · PRÁCTICA SIN RIESGO</span>
+            <h3>Simulador de Escenarios y Clientes EE. UU.</h3>
+            <p>Reproduce situaciones de reclamo, retención, soporte técnico y atención en inglés para acelerar la inducción operativa.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">02 · LABORATORIO DE VOZ</span>
+            <h3>Pruebas Acústicas ES-MX / EN-US</h3>
+            <p>Permite ensayar fluidez, claridad de guiones y respuestas recomendadas con síntesis bilingüe integrada.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">03 · CALIDAD OBJETIVA</span>
+            <h3>Auditoría QA de 4 Ejes y Whisper Coaching</h3>
+            <p>Califica empatía/protocolo, apego a cumplimiento, efectividad de resolución y precisión comunicativa con retroalimentación accionable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Implementation Process -->
+    <section class="section section-alt reveal-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">METODOLOGÍA DE DESPLIEGUE SIN FRICCIÓN</p>
+          <h2>Proceso de Implementación en 4 Etapas</h2>
+        </div>
+        <div class="process-grid-4">
+          <article class="step-card">
+            <span class="step-num">ETAPA 01</span>
+            <h3>Diseño de Pauta QA y Escenarios</h3>
+            <p>Adaptamos los 4 ejes de evaluación y los casos de simulación a las objeciones reales de tu negocio.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">ETAPA 02</span>
+            <h3>Sesiones de Simulación Guiada</h3>
+            <p>Los agentes en inducción practican protocolos de contención, verificación y cierre sin exponer clientes reales.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">ETAPA 03</span>
+            <h3>Acompañamiento en Línea (Whisper)</h3>
+            <p>Durante las primeras semanas activas, los supervisores apoyan en tiempo real con el radar y el copiloto táctico.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">ETAPA 04</span>
+            <h3>Calibración Continua por Indicadores</h3>
+            <p>Identificamos brechas específicas por agente o turno para enfocar el coaching donde genera mayor impacto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Industry FAQs + B2B Conversion CTA -->
+    <section class="section reveal-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">PREGUNTAS FRECUENTES DEL SECTOR</p>
+          <h2>Respuestas Claras antes de Implementar</h2>
+        </div>
+        <div class="faq-list" style="margin-bottom: 2.5rem;">
+          <details class="faq-item" open>
+            <summary>
+              <span>¿Qué evalúa exactamente la rúbrica QA de 4 ejes en VOKTRIA?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer"><p>Evalúa cuatro dimensiones operativas verificables: 1) Protocolo y empatía inicial, 2) Cumplimiento normativo y verificación, 3) Resolución efectiva en primer contacto/SLA, y 4) Precisión idiomática y claridad (ES/EN).</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>¿Este módulo sirve tanto para equipos internos como para operaciones BPO?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer"><p>Sí. Es útil tanto para empresas con mesa de atención propia de 5 a 50 agentes como para centros de contacto bilingües que buscan estandarizar inducción y supervisión.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>¿Puedo explorar hoy los módulos de Simulador y QA?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer"><p>Sí. Ingresa a la consola VOKTRIA CX-OS y selecciona los canales 05 (Laboratorio Acústico), 10 (Auditoría QA 4-Ejes) y 11 (Simulador Clientes EE. UU.).</p></div>
+          </details>
+        </div>
+
+        <div class="cta-banner-box">
+          <div>
+            <p class="eyebrow">SIGUIENTE PASO COMERCIAL</p>
+            <h2 style="margin-top: 0.45rem;">Evalúa un Flujo Piloto de VOKTRIA para tu Operación</h2>
+            <p style="margin-top: 0.55rem; max-width: 62ch;">
+              Agenda una sesión técnica donde revisamos tu volumen actual de llamadas, reglas de escalamiento y alcances reales entre la consola sandbox y una integración dedicada.
+            </p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <a href="./contacto.html#diagnostico" class="btn btn-primary" data-cta-loc="vertical_bottom_form">Completar Solicitud B2B</a>
+            <a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20el%20simulador%20de%20capacitaci%C3%B3n%20de%20agentes%20y%20auditor%C3%ADa%20QA%20de%20VOKTRIA." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="vertical_bottom_wa">WhatsApp Directo · 56 5020 8544</a>
+            <a href="tel:+525650208544" class="btn btn-secondary" data-cta-loc="vertical_bottom_tel">Llamar al +52 56 5020 8544</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="../assets/images/logo/voktria-logo.svg" alt="VOKTRIA — Sistema de Call Center Automatizado" width="184" height="42" loading="lazy" />
+          <p style="margin-top: 0.85rem; font-size: 0.9rem;">Plataforma de automatización telefónica, agentes de voz con IA bilingües, CRM 360 y auditoría QA.</p>
+        </div>
+        <div>
+          <h3 style="font-size: 0.95rem;">Otras Soluciones</h3>
+          <ul class="footer-links">
+            <li><a href="./soluciones-ventas-retencion.html">Ventas y Retención</a></li>
+            <li><a href="./soluciones-ecommerce-logistica.html">E-Commerce y Logística</a></li>
+            <li><a href="./soluciones-b2b-bilingue.html">Soporte B2B Bilingüe</a></li>
+            <li><a href="./soluciones-crm-tickets-sla.html">CRM 360 y Tickets SLA</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-size: 0.95rem;">Explorar Producto</h3>
+          <ul class="footer-links">
+            <li><a href="./">Página Principal VOKTRIA</a></li>
+            <li><a href="./#simulador">Simulador de Voz en Vivo</a></li>
+            <li><a href="../voktria.html">Consola SaaS (12 Módulos)</a></li>
+            <li><a href="./contacto.html">Matriz de Estado Técnico</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-size: 0.95rem;">Contacto Comercial</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+525650208544" class="mono">Tel: +52 56 5020 8544</a></li>
+            <li><a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20el%20simulador%20de%20capacitaci%C3%B3n%20de%20agentes%20y%20auditor%C3%ADa%20QA%20de%20VOKTRIA." target="_blank" rel="noopener noreferrer">WhatsApp: 56 5020 8544</a></li>
+            <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> VOKTRIA · Sistema de Call Center Automatizado.</span>
+        <span class="mono">Tel. Oficial: 5650208544 (+525650208544)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky B2B Conversion Dock (< 768px) -->
+  <div class="mobile-sticky-cta" role="region" aria-label="Acciones rápidas de contacto">
+    <a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20el%20simulador%20de%20capacitaci%C3%B3n%20de%20agentes%20y%20auditor%C3%ADa%20QA%20de%20VOKTRIA." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-cta-loc="mobile_sticky_wa">WhatsApp Directo</a>
+    <a href="./contacto.html#diagnostico" class="btn btn-primary btn-sm" data-cta-loc="mobile_sticky_demo">Solicitar Demo</a>
+  </div>
+
+  <!-- Privacy-First Analytics Consent Banner (Consent Mode v2 Ready) -->
+  <aside id="voktriaConsentBanner" class="consent-banner" aria-label="Preferencias de privacidad y analítica" hidden>
+    <p style="font-size: 0.82rem; color: var(--text-secondary);">
+      <strong>Privacidad y medición responsable:</strong> utilizamos almacenamiento local únicamente para recordar tu tema visual y, si lo autorizas, medir eventos comerciales anónimos (fuente de visita y clics de contacto) sin rastreadores publicitarios invasivos.
+    </p>
+    <div class="consent-actions">
+      <button type="button" id="consentAcceptBtn" class="btn btn-primary btn-sm">Aceptar medición</button>
+      <button type="button" id="consentEssentialBtn" class="btn btn-secondary btn-sm">Solo esenciales</button>
+    </div>
+  </aside>
+
+</body>
+</html>

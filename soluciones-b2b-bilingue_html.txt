@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call Center Bilingüe con IA (ES/EN) y Soporte B2B con SLA | VOKTRIA</title>
+  <meta name="description" content="Software de call center bilingüe español-inglés con agentes de voz con IA, consola CTI, copiloto en vivo, Whisper Coaching y auditoría QA para empresas B2B." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#080a0f" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/voktria/soluciones-b2b-bilingue.html" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="VOKTRIA" />
+  <meta property="og:title" content="Call Center Bilingüe con IA (ES/EN) y Soporte B2B con SLA | VOKTRIA" />
+  <meta property="og:description" content="Software de call center bilingüe español-inglés con agentes de voz con IA, consola CTI, copiloto en vivo, Whisper Coaching y auditoría QA para empresas B2B." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/voktria/soluciones-b2b-bilingue.html" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-voktria-social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Supervisión acústica y telemetría de calidad QA en tiempo real para operaciones B2B bilingües en VOKTRIA" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Call Center Bilingüe con IA (ES/EN) y Soporte B2B con SLA | VOKTRIA" />
+  <meta name="twitter:description" content="Software de call center bilingüe español-inglés con agentes de voz con IA, consola CTI, copiloto en vivo, Whisper Coaching y auditoría QA para empresas B2B." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-voktria-social.jpg" />
+
+  <link rel="stylesheet" href="../assets/fonts/font-metrics.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/typography.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "VOKTRIA Inicio",
+          "item": "https://ivanosiris.github.io/MYWEB/voktria/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Soporte B2B Bilingüe",
+          "item": "https://ivanosiris.github.io/MYWEB/voktria/soluciones-b2b-bilingue.html"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Call Center Bilingüe con IA (ES/EN) y Soporte B2B con SLA",
+      "description": "Software de call center bilingüe español-inglés con agentes de voz con IA, consola CTI, copiloto en vivo, Whisper Coaching y auditoría QA para empresas B2B.",
+      "url": "https://ivanosiris.github.io/MYWEB/voktria/soluciones-b2b-bilingue.html",
+      "provider": {
+        "@type": "Organization",
+        "name": "VOKTRIA",
+        "url": "https://ivanosiris.github.io/MYWEB/voktria/",
+        "telephone": "+525650208544"
+      },
+      "areaServed": [
+        "MX",
+        "US"
+      ],
+      "availableLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo apoya VOKTRIA a los agentes durante llamadas complejas en inglés?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El módulo de Copiloto Táctico IA y el modo Whisper Coaching del supervisor proporcionan guías de respuesta estructurada y protocolos de desescalada en tiempo real sin que el cliente escuche la instrucción interna."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede restringir lo que ve cada perfil dentro de la plataforma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La matriz RBAC de 4 niveles controla el acceso a módulos administrativos, supervisión, operación de línea y auditoría de calidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué módulos están disponibles hoy en la demo interactiva frente a un despliegue dedicado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la consola pública puedes probar los 12 módulos frontend con datos sandbox; en nuestra página de Contacto B2B detallamos con transparencia cómo se conectan las troncales SIP/WebRTC y PostgreSQL en producción."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+</head>
+<body class="bg-architectural-grid">
+  <a href="#contenido-vertical" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status mono">
+        <a href="../" style="color: var(--accent-primary); font-weight: 700;">← Portafolio Iván Olguín</a><span aria-hidden="true">·</span><a href="./">Inicio VOKTRIA</a>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+525650208544" data-cta-loc="vertical_utility_tel">Línea Directa: +52 56 5020 8544</a>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Selector de dirección visual VOKTRIA">
+        <button type="button" class="theme-pill" data-set-theme="obsidian" aria-pressed="true">B · Premium AI</button>
+        <button type="button" class="theme-pill" data-set-theme="paper" aria-pressed="false">A · Paper</button>
+        <button type="button" class="theme-pill" data-set-theme="experimental" aria-pressed="false">C · Next-Gen</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./" class="brand-link">
+        <img src="../assets/images/logo/voktria-mark.svg" alt="Isotipo VOKTRIA" width="38" height="38" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-name">VOKTRIA</span>
+          <span class="brand-tag">CALL CENTER AUTOMATIZADO</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación de soluciones">
+        <ul>
+          <li><a href="./">Inicio</a></li>
+          <li><a href="./soluciones-ventas-retencion.html">Ventas & Retención</a></li>
+          <li><a href="./soluciones-ecommerce-logistica.html">E-Commerce</a></li>
+          <li><a href="./soluciones-b2b-bilingue.html" class="is-active">B2B Bilingüe</a></li>
+          <li><a href="./soluciones-crm-tickets-sla.html">CRM & SLA</a></li>
+          <li><a href="./soluciones-capacitacion-qa-agentes.html">Simulador & QA</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="../voktria.html" class="btn btn-secondary btn-sm header-cta-desktop" data-cta-loc="vertical_header_console">Consola Demo</a>
+        <a href="./contacto.html#diagnostico" class="btn btn-primary btn-sm header-cta-desktop" data-cta-loc="vertical_header_demo">Solicitar Piloto</a>
+        <button type="button" id="mobileMenuBtn" class="menu-toggle-btn" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span id="mobileMenuLabel">MENÚ</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Menú móvil" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="./"><span>Inicio</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-ventas-retencion.html"><span>Ventas & Retención</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-ecommerce-logistica.html"><span>E-Commerce</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-b2b-bilingue.html"><span>B2B Bilingüe</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-crm-tickets-sla.html"><span>CRM & SLA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-capacitacion-qa-agentes.html"><span>Simulador & QA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./contacto.html"><span>Contacto</span><span aria-hidden="true">→</span></a></li>
+      </ul>
+      <div class="mobile-nav-actions">
+        <a href="../voktria.html" class="btn btn-secondary" data-cta-loc="vertical_drawer_console">Abrir Consola VOKTRIA CX-OS (12 Módulos)</a>
+        <a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20informaci%C3%B3n%20de%20VOKTRIA%20para%20operaci%C3%B3n%20B2B%20y%20call%20center%20biling%C3%BCe." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="vertical_drawer_wa">WhatsApp 56 5020 8544</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-vertical">
+    <section class="section hero-section">
+      <div class="container">
+        <nav class="breadcrumb-nav" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="./">VOKTRIA Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">Soporte B2B Bilingüe</li>
+          </ol>
+        </nav>
+
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>SOLUCIÓN VERTICAL · CALL CENTERS BILINGÜES, NEARSHORING Y MESAS DE AYUDA B2B</span></p>
+            <h1 style="margin-top: 0.85rem;">Call Center Bilingüe (ES/EN) con <span class="text-accent">Triaje IA, Copiloto Táctico y Gobernanza SLA</span>.</h1>
+            <p class="lead-copy" style="margin-top: 1.1rem;">Para empresas B2B, operaciones nearshoring y mesas de servicio técnico que atienden cuentas en México y Estados Unidos, VOKTRIA unifica recepción automatizada bilingüe, consola softphone CTI, asistencia contextual al agente y control de calidad estandarizado.</p>
+            <div class="hero-actions">
+              <a href="./contacto.html#diagnostico" class="btn btn-primary" data-cta-loc="vertical_hero_form">Solicitar Diagnóstico Operativo</a>
+              <a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20informaci%C3%B3n%20de%20VOKTRIA%20para%20operaci%C3%B3n%20B2B%20y%20call%20center%20biling%C3%BCe." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="vertical_hero_wa">WhatsApp 56 5020 8544</a>
+              <a href="../voktria.html" class="btn btn-secondary" data-cta-loc="vertical_hero_console">Explorar Consola Demo →</a>
+            </div>
+          </div>
+
+          <div class="hero-visual-card">
+            <div class="hero-visual-bar">
+              <span class="text-emerald">● OPERACIÓN BILINGÜE ES-MX / EN-US</span>
+              <span>CTI + WHISPER + RBAC</span>
+            </div>
+            <div class="hero-media-frame">
+              <img
+                src="../assets/images/services/acoustic-qa-telemetry.jpg"
+                srcset="../assets/images/services/acoustic-qa-telemetry-560w.jpg 560w, ../assets/images/services/acoustic-qa-telemetry.jpg 880w"
+                sizes="(max-width: 767px) 92vw, 46vw"
+                alt="Supervisión acústica y telemetría de calidad QA en tiempo real para operaciones B2B bilingües en VOKTRIA"
+                width="880"
+                height="660"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Problem vs Proposed Solution -->
+    <section class="section section-alt reveal-block">
+      <div class="container split-grid">
+        <article class="card">
+          <span class="card-tag">DIAGNÓSTICO DE NEGOCIO</span>
+          <h2>El Reto en Operaciones B2B y Nearshoring Bilingüe</h2>
+          <p>Atender contratos empresariales con niveles de servicio estrictos exige disponibilidad continua, dominio consistente en inglés y español, transferencia sin pérdida de datos técnicos y visibilidad ejecutiva en tiempo real sobre cada agente.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">ARQUITECTURA PROPUESTA</span>
+          <h2>Arquitectura Híbrida IA + Especialistas Bilingües</h2>
+          <p>VOKTRIA automatiza la identificación de cuenta y clasificación inicial del incidente en ambos idiomas, equipa a tus agentes con un copiloto táctico de respuesta y brinda a los supervisores radar en vivo, Whisper Coaching y permisos RBAC.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Verified Functionalities -->
+    <section class="section reveal-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">CAPACIDADES DISPONIBLES Y VERIFICADAS EN VOKTRIA</p>
+          <h2>Módulos Operativos Aplicados a Soporte B2B Bilingüe</h2>
+        </div>
+        <div class="cards-grid-3">
+          <article class="card">
+            <span class="card-tag">01 · TRIAJE CORPORATIVO</span>
+            <h3>Atención Inicial Bilingüe ES / EN</h3>
+            <p>Recibe llamadas técnicas o comerciales, valida identificador de cuenta y clasifica severidad antes de asignar ingeniero o ejecutivo.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">02 · CONSOLA CTI & COPILOTO</span>
+            <h3>Transferencia con Contexto y Asistencia</h3>
+            <p>Incluye controles softphone, señalización DTMF Q.23 y sugerencias tácticas en tiempo real para desescalada y precisión terminológica.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">03 · SEGURIDAD RBAC</span>
+            <h3>Aislamiento por Rol Operativo</h3>
+            <p>Separa permisos y tableros entre Administrador, Supervisor de piso, Agente telefónico y Analista de Calidad (QA).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Implementation Process -->
+    <section class="section section-alt reveal-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">METODOLOGÍA DE DESPLIEGUE SIN FRICCIÓN</p>
+          <h2>Proceso de Implementación en 4 Etapas</h2>
+        </div>
+        <div class="process-grid-4">
+          <article class="step-card">
+            <span class="step-num">ETAPA 01</span>
+            <h3>Auditoría de Contratos SLA</h3>
+            <p>Revisamos tus niveles de servicio comprometidos, horarios de cobertura binacional y matriz de escalamiento técnico.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">ETAPA 02</span>
+            <h3>Diseño de Protocolos ES / EN</h3>
+            <p>Estructuramos guiones bilingües, plantillas del copiloto y categorías de tickets alineadas a tu operación B2B.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">ETAPA 03</span>
+            <h3>Pruebas de Piso y Roles RBAC</h3>
+            <p>Configuramos perfiles por nivel jerárquico y validamos flujos completos desde el triaje hasta el cierre de ticket.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">ETAPA 04</span>
+            <h3>Supervisión Continua y Exportación</h3>
+            <p>Habilitamos monitoreo de AHT, CSAT, cumplimiento SLA y descarga de reportes CSV para revisiones ejecutivas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Industry FAQs + B2B Conversion CTA -->
+    <section class="section reveal-block">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">PREGUNTAS FRECUENTES DEL SECTOR</p>
+          <h2>Respuestas Claras antes de Implementar</h2>
+        </div>
+        <div class="faq-list" style="margin-bottom: 2.5rem;">
+          <details class="faq-item" open>
+            <summary>
+              <span>¿Cómo apoya VOKTRIA a los agentes durante llamadas complejas en inglés?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer"><p>El módulo de Copiloto Táctico IA y el modo Whisper Coaching del supervisor proporcionan guías de respuesta estructurada y protocolos de desescalada en tiempo real sin que el cliente escuche la instrucción interna.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>¿Se puede restringir lo que ve cada perfil dentro de la plataforma?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer"><p>Sí. La matriz RBAC de 4 niveles controla el acceso a módulos administrativos, supervisión, operación de línea y auditoría de calidad.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>¿Qué módulos están disponibles hoy en la demo interactiva frente a un despliegue dedicado?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer"><p>En la consola pública puedes probar los 12 módulos frontend con datos sandbox; en nuestra página de Contacto B2B detallamos con transparencia cómo se conectan las troncales SIP/WebRTC y PostgreSQL en producción.</p></div>
+          </details>
+        </div>
+
+        <div class="cta-banner-box">
+          <div>
+            <p class="eyebrow">SIGUIENTE PASO COMERCIAL</p>
+            <h2 style="margin-top: 0.45rem;">Evalúa un Flujo Piloto de VOKTRIA para tu Operación</h2>
+            <p style="margin-top: 0.55rem; max-width: 62ch;">
+              Agenda una sesión técnica donde revisamos tu volumen actual de llamadas, reglas de escalamiento y alcances reales entre la consola sandbox y una integración dedicada.
+            </p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <a href="./contacto.html#diagnostico" class="btn btn-primary" data-cta-loc="vertical_bottom_form">Completar Solicitud B2B</a>
+            <a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20informaci%C3%B3n%20de%20VOKTRIA%20para%20operaci%C3%B3n%20B2B%20y%20call%20center%20biling%C3%BCe." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="vertical_bottom_wa">WhatsApp Directo · 56 5020 8544</a>
+            <a href="tel:+525650208544" class="btn btn-secondary" data-cta-loc="vertical_bottom_tel">Llamar al +52 56 5020 8544</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="../assets/images/logo/voktria-logo.svg" alt="VOKTRIA — Sistema de Call Center Automatizado" width="184" height="42" loading="lazy" />
+          <p style="margin-top: 0.85rem; font-size: 0.9rem;">Plataforma de automatización telefónica, agentes de voz con IA bilingües, CRM 360 y auditoría QA.</p>
+        </div>
+        <div>
+          <h3 style="font-size: 0.95rem;">Otras Soluciones</h3>
+          <ul class="footer-links">
+            <li><a href="./soluciones-ventas-retencion.html">Ventas y Retención</a></li>
+            <li><a href="./soluciones-ecommerce-logistica.html">E-Commerce y Logística</a></li>
+            <li><a href="./soluciones-crm-tickets-sla.html">CRM 360 y Tickets SLA</a></li>
+            <li><a href="./soluciones-capacitacion-qa-agentes.html">Capacitación IA y QA</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-size: 0.95rem;">Explorar Producto</h3>
+          <ul class="footer-links">
+            <li><a href="./">Página Principal VOKTRIA</a></li>
+            <li><a href="./#simulador">Simulador de Voz en Vivo</a></li>
+            <li><a href="../voktria.html">Consola SaaS (12 Módulos)</a></li>
+            <li><a href="./contacto.html">Matriz de Estado Técnico</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-size: 0.95rem;">Contacto Comercial</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+525650208544" class="mono">Tel: +52 56 5020 8544</a></li>
+            <li><a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20informaci%C3%B3n%20de%20VOKTRIA%20para%20operaci%C3%B3n%20B2B%20y%20call%20center%20biling%C3%BCe." target="_blank" rel="noopener noreferrer">WhatsApp: 56 5020 8544</a></li>
+            <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> VOKTRIA · Sistema de Call Center Automatizado.</span>
+        <span class="mono">Tel. Oficial: 5650208544 (+525650208544)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky B2B Conversion Dock (< 768px) -->
+  <div class="mobile-sticky-cta" role="region" aria-label="Acciones rápidas de contacto">
+    <a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20informaci%C3%B3n%20de%20VOKTRIA%20para%20operaci%C3%B3n%20B2B%20y%20call%20center%20biling%C3%BCe." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-cta-loc="mobile_sticky_wa">WhatsApp Directo</a>
+    <a href="./contacto.html#diagnostico" class="btn btn-primary btn-sm" data-cta-loc="mobile_sticky_demo">Solicitar Demo</a>
+  </div>
+
+  <!-- Privacy-First Analytics Consent Banner (Consent Mode v2 Ready) -->
+  <aside id="voktriaConsentBanner" class="consent-banner" aria-label="Preferencias de privacidad y analítica" hidden>
+    <p style="font-size: 0.82rem; color: var(--text-secondary);">
+      <strong>Privacidad y medición responsable:</strong> utilizamos almacenamiento local únicamente para recordar tu tema visual y, si lo autorizas, medir eventos comerciales anónimos (fuente de visita y clics de contacto) sin rastreadores publicitarios invasivos.
+    </p>
+    <div class="consent-actions">
+      <button type="button" id="consentAcceptBtn" class="btn btn-primary btn-sm">Aceptar medición</button>
+      <button type="button" id="consentEssentialBtn" class="btn btn-secondary btn-sm">Solo esenciales</button>
+    </div>
+  </aside>
+
+</body>
+</html>
