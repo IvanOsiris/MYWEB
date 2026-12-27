@@ -1,6 +1,6 @@
 {
-  "name": "AURA — Call Center Automatizado y Agentes de Voz con IA",
-  "short_name": "AURA",
+  "name": "VOKTRIA — Call Center Automatizado y Agentes de Voz con IA",
+  "short_name": "VOKTRIA",
   "description": "Sistema empresarial de automatización de llamadas, agentes de voz con inteligencia artificial bilingües (ES/EN), CRM 360, control SLA y supervisión QA.",
   "lang": "es-MX",
   "start_url": "./",

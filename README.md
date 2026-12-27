@@ -1,10 +1,10 @@
-# AURA — Plataforma de Call Center Automatizado, Agentes de Voz con IA y CRM 360
+# VOKTRIA — Plataforma de Call Center Automatizado, Agentes de Voz con IA y CRM 360
 
-Sitio comercial B2B, arquitectura SEO Hub & Spoke y entorno demostrativo interactivo de **AURA**, plataforma enfocada en **automatización de call centers, atención telefónica 24/7 con agentes de voz con inteligencia artificial bilingües (ES/EN), consola CTI, CRM 360, tickets con SLA, capacitación de agentes y supervisión QA**.
+Sitio comercial B2B, arquitectura SEO Hub & Spoke y entorno demostrativo interactivo de **VOKTRIA**, plataforma enfocada en **automatización de call centers, atención telefónica 24/7 con agentes de voz con inteligencia artificial bilingües (ES/EN), consola CTI, CRM 360, tickets con SLA, capacitación de agentes y supervisión QA**.
 
 - **Sitio en Producción (GitHub Pages):** `https://ivanosiris.github.io/MYWEB/`
-- **Consola SaaS Interactiva (12 Módulos):** `https://ivanosiris.github.io/MYWEB/aura.html`
-- **Diagnóstico B2B y Estado Técnico:** `https://ivanosiris.github.io/MYWEB/aura/contacto.html`
+- **Consola SaaS Interactiva (12 Módulos):** `https://ivanosiris.github.io/MYWEB/voktria.html`
+- **Diagnóstico B2B y Estado Técnico:** `https://ivanosiris.github.io/MYWEB/voktria/contacto.html`
 - **Teléfono y WhatsApp Comercial Oficial:** `56 5020 8544` (`+525650208544`)
 
 ---
@@ -14,13 +14,13 @@ Sitio comercial B2B, arquitectura SEO Hub & Spoke y entorno demostrativo interac
 | Archivo | URL Canónica / Rol | Intención Comercial / Función |
 | :--- | :--- | :--- |
 | `index.html` | `https://ivanosiris.github.io/MYWEB/` | Hub principal: Call center automatizado, simulador de voz IA en vivo, tonos DTMF Q.23 y calculadora de concurrencia. |
-| `soluciones-ventas-retencion.html` | `.../aura/soluciones-ventas-retencion.html` | Recepción telefónica automatizada, confirmación y reagendado de citas 24/7 para ventas B2B, retención y servicios. |
-| `soluciones-ecommerce-logistica.html` | `.../aura/soluciones-ecommerce-logistica.html` | Atención postventa, estatus de pedidos (WISMO), coordinación de última milla y tickets SLA. |
-| `soluciones-b2b-bilingue.html` | `.../aura/soluciones-b2b-bilingue.html` | Operaciones B2B, nearshoring bilingüe (ES-MX / EN-US), copiloto táctico, Whisper y RBAC. |
-| `soluciones-crm-tickets-sla.html` | `.../aura/soluciones-crm-tickets-sla.html` | CRM 360 integrado a la operación telefónica y matriz de tickets con semáforo SLA. |
-| `soluciones-capacitacion-qa-agentes.html` | `.../aura/soluciones-capacitacion-qa-agentes.html` | Simulador de llamadas con IA para inducción de agentes y auditoría QA sobre 4 ejes. |
-| `contacto.html` | `.../aura/contacto.html` | Página de contacto corporativo B2B, formulario de diagnóstico y matriz transparente de madurez tecnológica. |
-| `aura.html` | `.../aura.html` | Consola SaaS interactiva navegable con 12 módulos en entorno sandbox etiquetado. |
+| `soluciones-ventas-retencion.html` | `.../voktria/soluciones-ventas-retencion.html` | Recepción telefónica automatizada, confirmación y reagendado de citas 24/7 para ventas B2B, retención y servicios. |
+| `soluciones-ecommerce-logistica.html` | `.../voktria/soluciones-ecommerce-logistica.html` | Atención postventa, estatus de pedidos (WISMO), coordinación de última milla y tickets SLA. |
+| `soluciones-b2b-bilingue.html` | `.../voktria/soluciones-b2b-bilingue.html` | Operaciones B2B, nearshoring bilingüe (ES-MX / EN-US), copiloto táctico, Whisper y RBAC. |
+| `soluciones-crm-tickets-sla.html` | `.../voktria/soluciones-crm-tickets-sla.html` | CRM 360 integrado a la operación telefónica y matriz de tickets con semáforo SLA. |
+| `soluciones-capacitacion-qa-agentes.html` | `.../voktria/soluciones-capacitacion-qa-agentes.html` | Simulador de llamadas con IA para inducción de agentes y auditoría QA sobre 4 ejes. |
+| `contacto.html` | `.../voktria/contacto.html` | Página de contacto corporativo B2B, formulario de diagnóstico y matriz transparente de madurez tecnológica. |
+| `voktria.html` | `.../voktria.html` | Consola SaaS interactiva navegable con 12 módulos en entorno sandbox etiquetado. |
 | `404.html` | *(noindex, follow)* | Recuperación de rutas inexistentes en GitHub Pages hacia el hub y soluciones comerciales. |
 
 ---
@@ -36,7 +36,7 @@ MYWEB/
 ├── soluciones-crm-tickets-sla.html
 ├── soluciones-capacitacion-qa-agentes.html
 ├── contacto.html
-├── aura.html
+├── voktria.html
 ├── 404.html
 ├── README.md
 ├── .gitignore
@@ -48,10 +48,10 @@ MYWEB/
 │   ├── fonts/font-metrics.css        # Métricas ajustadas contra saltos CLS
 │   ├── icons/                        # favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.png
 │   ├── images/
-│   │   ├── logo/                     # aura-logo.svg, aura-mark.svg
-│   │   ├── hero/                     # aura-voice-core.jpg + variante móvil -560w.jpg
+│   │   ├── logo/                     # voktria-logo.svg, voktria-mark.svg
+│   │   ├── hero/                     # voktria-voice-core.jpg + variante móvil -560w.jpg
 │   │   ├── services/                 # neural-routing.jpg, acoustic-qa-telemetry.jpg + variantes -560w.jpg
-│   │   └── general/                  # og-aura-social.jpg (1200x630), specialist-profile.jpg + -280w.jpg
+│   │   └── general/                  # og-voktria-social.jpg (1200x630), specialist-profile.jpg + -280w.jpg
 │   └── media/scenarios.json          # Diálogos estructurados del simulador bilingüe
 │
 ├── css/                              # 8 hojas modulares reutilizadas por todas las páginas comerciales (0 duplicación)
