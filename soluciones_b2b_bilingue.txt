@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call Center Bilingüe con IA (ES/EN) y Soporte B2B con SLA | AURA</title>
+  <meta name="description" content="Plataforma de agentes de voz con inteligencia artificial bilingües (español e inglés), consola CTI, Whisper Coaching y auditoría QA de 4 ejes para soporte B2B." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#080a0f" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/soluciones-b2b-bilingue.html" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="AURA" />
+  <meta property="og:title" content="Agentes de Voz con IA Bilingües (ES/EN) y Mesa de Ayuda B2B | AURA" />
+  <meta property="og:description" content="Unifica atención telefónica bilingüe México / EE. UU., copiloto táctico para agentes, supervisión Whisper y auditoría QA automatizada." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/soluciones-b2b-bilingue.html" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-aura-social.jpg" />
+
+  <link rel="stylesheet" href="./assets/fonts/font-metrics.css" />
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/typography.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "AURA Inicio", "item": "https://ivanosiris.github.io/MYWEB/" },
+          { "@type": "ListItem", "position": 2, "name": "Soporte B2B Bilingüe y Nearshoring", "item": "https://ivanosiris.github.io/MYWEB/soluciones-b2b-bilingue.html" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Software de Call Center Bilingüe con IA y Supervisión QA Empresarial",
+        "serviceType": "Sistemas de comunicación empresarial bilingües y mesa de ayuda con SLA",
+        "provider": {
+          "@type": "Organization",
+          "name": "AURA",
+          "url": "https://ivanosiris.github.io/MYWEB/",
+          "telephone": "+525650208544"
+        },
+        "areaServed": ["MX", "US"],
+        "availableLanguage": ["es", "en"]
+      }
+    ]
+  }
+  </script>
+
+  <script src="./js/main.js" defer></script>
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/animations.js" defer></script>
+</head>
+<body class="bg-architectural-grid">
+  <a href="#contenido-vertical" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status mono">
+        <a href="./index.html">← AURA Plataforma Principal</a>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+525650208544" data-cta-loc="b2b_utility">Tel: +52 56 5020 8544</a>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Selector de dirección visual AURA">
+        <button type="button" class="theme-pill" data-set-theme="obsidian" aria-pressed="true">B · Premium AI</button>
+        <button type="button" class="theme-pill" data-set-theme="paper" aria-pressed="false">A · Paper</button>
+        <button type="button" class="theme-pill" data-set-theme="experimental" aria-pressed="false">C · Next-Gen</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="AURA — Ir al inicio">
+        <img src="./assets/images/logo/aura-mark.svg" alt="Isotipo AURA" width="38" height="38" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-name">AURA</span>
+          <span class="brand-tag">SOLUCIONES · B2B BILINGÜE &amp; QA</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Soluciones verticales">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./soluciones-salud-citas.html">Clínicas y Citas</a></li>
+          <li><a href="./soluciones-ecommerce-logistica.html">E-Commerce y Logística</a></li>
+          <li><a href="./soluciones-b2b-bilingue.html" class="is-active">Soporte B2B Bilingüe</a></li>
+          <li><a href="./aura.html">Consola Demo</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="./index.html#solicitar-demo" class="btn btn-primary btn-sm header-cta-desktop">Solicitar Piloto</a>
+        <button type="button" id="mobileMenuBtn" class="menu-toggle-btn" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span id="mobileMenuLabel">MENÚ</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Menú móvil" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="./index.html"><span>Inicio AURA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-salud-citas.html"><span>Clínicas y Citas 24/7</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-ecommerce-logistica.html"><span>E-Commerce y Logística</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./aura.html"><span>Consola Interactiva (12 Módulos)</span><span aria-hidden="true">→</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido-vertical">
+    <section class="section hero-section">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>SOLUCIÓN VERTICAL · MESA DE AYUDA B2B, SAAS Y NEARSHORING</span></p>
+          <h1 style="margin-top: 0.85rem;">Software de Call Center Bilingüe (ES/EN) con <span class="text-accent">Copiloto Táctico y Auditoría QA</span>.</h1>
+          <p class="lead-copy" style="margin-top: 1.1rem;">
+            Diseñado para operaciones corporativas, telecomunicaciones y centros de servicio entre México y Estados Unidos que exigen respuesta inmediata en inglés y español, gobernanza RBAC por rol y evaluación rigurosa de calidad.
+          </p>
+          <div class="hero-actions">
+            <a href="./aura.html" class="btn btn-primary" data-cta-loc="b2b_hero_console">Probar Consola Bilingüe de 12 Módulos →</a>
+            <a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20una%20demo%20de%20AURA%20para%20operaci%C3%B3n%20B2B%20biling%C3%BCe." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="b2b_hero_wa">WhatsApp 56 5020 8544</a>
+          </div>
+        </div>
+        <div class="hero-visual-card">
+          <div class="hero-visual-bar">
+            <span class="text-emerald">● TELEMETRÍA QA 4-EJES · RBAC</span>
+            <span>ES-MX / EN-US</span>
+          </div>
+          <div class="hero-media-frame">
+            <img src="./assets/images/services/acoustic-qa-telemetry.jpg" alt="Telemetría acústica y supervisión de calidad QA para centros de contacto B2B bilingües" width="880" height="660" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">GOBERNANZA PARA OPERACIONES DE MISIÓN CRÍTICA</p>
+          <h2>Triaje Automatizado, Asistencia al Agente y Control Ejecutivo</h2>
+        </div>
+        <div class="cards-grid-3">
+          <article class="card">
+            <span class="card-tag">01 · TRIAJE TÉCNICO BILINGÜE</span>
+            <h3>Identificación y Diagnóstico Nivel 1</h3>
+            <p>Autentica cuentas corporativas, clasifica severidad del incidente en inglés o español y asigna prioridad SLA antes de involucrar a ingeniería.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">02 · COPILOTO &amp; WHISPER</span>
+            <h3>Guía en Vivo y Entrenamiento Acústico</h3>
+            <p>Asiste a los agentes con sugerencias contextuales de desescalada, simulador de clientes estadounidenses y supervisión Whisper en tiempo real.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">03 · QA 4-EJES &amp; RBAC</span>
+            <h3>Auditoría Estandarizada y Exportación CSV</h3>
+            <p>Evalúa protocolo, cumplimiento normativo, resolución y precisión idiomática con aislamiento de vistas para Admin, Supervisor, Agente y QA.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
+      <span>© <span id="currentYear">2026</span> AURA · <a href="./index.html" class="text-accent">Call Center Automatizado</a></span>
+      <span class="mono"><a href="tel:+525650208544">Tel / WhatsApp: +52 56 5020 8544</a></span>
+    </div>
+  </footer>
+</body>
+</html>

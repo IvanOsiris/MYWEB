@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call Center Automatizado para E-Commerce y Logística | AURA</title>
+  <meta name="description" content="Automatiza consultas de estatus de envío, cambios de entrega, devoluciones y tickets con SLA para tiendas en línea y operadores logísticos con voz IA 24/7." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#080a0f" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/soluciones-ecommerce-logistica.html" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="AURA" />
+  <meta property="og:title" content="Automatización de Atención al Cliente para E-Commerce y Logística | AURA" />
+  <meta property="og:description" content="Absorbe picos de llamadas en campañas comerciales, rastreo de guías e incidencias de entrega con agentes de voz con IA y tickets SLA." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/soluciones-ecommerce-logistica.html" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-aura-social.jpg" />
+
+  <link rel="stylesheet" href="./assets/fonts/font-metrics.css" />
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/typography.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "AURA Inicio", "item": "https://ivanosiris.github.io/MYWEB/" },
+          { "@type": "ListItem", "position": 2, "name": "E-Commerce y Logística", "item": "https://ivanosiris.github.io/MYWEB/soluciones-ecommerce-logistica.html" }
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Call Center Automatizado para E-Commerce, Retail y Logística",
+        "serviceType": "Automatización de atención al cliente postventa y seguimiento logístico",
+        "provider": {
+          "@type": "Organization",
+          "name": "AURA",
+          "url": "https://ivanosiris.github.io/MYWEB/",
+          "telephone": "+525650208544"
+        },
+        "areaServed": ["MX", "US"]
+      }
+    ]
+  }
+  </script>
+
+  <script src="./js/main.js" defer></script>
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/animations.js" defer></script>
+</head>
+<body class="bg-architectural-grid">
+  <a href="#contenido-vertical" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status mono">
+        <a href="./index.html">← AURA Plataforma Principal</a>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+525650208544" data-cta-loc="ecom_utility">Tel: +52 56 5020 8544</a>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Selector de dirección visual AURA">
+        <button type="button" class="theme-pill" data-set-theme="obsidian" aria-pressed="true">B · Premium AI</button>
+        <button type="button" class="theme-pill" data-set-theme="paper" aria-pressed="false">A · Paper</button>
+        <button type="button" class="theme-pill" data-set-theme="experimental" aria-pressed="false">C · Next-Gen</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="AURA — Ir al inicio">
+        <img src="./assets/images/logo/aura-mark.svg" alt="Isotipo AURA" width="38" height="38" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-name">AURA</span>
+          <span class="brand-tag">SOLUCIONES · E-COMMERCE &amp; LOGÍSTICA</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Soluciones verticales">
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./soluciones-salud-citas.html">Clínicas y Citas</a></li>
+          <li><a href="./soluciones-ecommerce-logistica.html" class="is-active">E-Commerce y Logística</a></li>
+          <li><a href="./soluciones-b2b-bilingue.html">Soporte B2B Bilingüe</a></li>
+          <li><a href="./aura.html">Consola Demo</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="./index.html#solicitar-demo" class="btn btn-primary btn-sm header-cta-desktop">Solicitar Piloto</a>
+        <button type="button" id="mobileMenuBtn" class="menu-toggle-btn" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span id="mobileMenuLabel">MENÚ</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Menú móvil" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="./index.html"><span>Inicio AURA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-salud-citas.html"><span>Clínicas y Citas 24/7</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-b2b-bilingue.html"><span>Soporte B2B Bilingüe</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./aura.html"><span>Consola Interactiva (12 Módulos)</span><span aria-hidden="true">→</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido-vertical">
+    <section class="section hero-section">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>SOLUCIÓN VERTICAL · RETAIL, E-COMMERCE Y ÚLTIMA MILLA</span></p>
+          <h1 style="margin-top: 0.85rem;">Automatización de Atención al Cliente para <span class="text-accent">E-Commerce y Operaciones Logísticas</span>.</h1>
+          <p class="lead-copy" style="margin-top: 1.1rem;">
+            Durante temporadas altas como Buen Fin, Hot Sale o entregas críticas de última milla, el volumen de consultas "¿dónde está mi pedido?" satura las líneas telefónicas. AURA responde simultáneamente, valida números de orden, coordina ventanas de entrega y levanta tickets prioritarios con control SLA.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/525650208544?text=Hola%2C%20quiero%20automatizar%20atenci%C3%B3n%20telef%C3%B3nica%20de%20E-Commerce%20y%20Log%C3%ADstica%20con%20AURA." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="ecom_hero_wa">Hablar por WhatsApp · 56 5020 8544</a>
+            <a href="./aura.html" class="btn btn-secondary">Explorar Matriz de Tickets SLA →</a>
+          </div>
+        </div>
+        <div class="hero-visual-card">
+          <div class="hero-visual-bar">
+            <span class="text-emerald">● POSTVENTA &amp; ÚLTIMA MILLA</span>
+            <span>CONCURRENCIA ELÁSTICA</span>
+          </div>
+          <div class="hero-media-frame">
+            <img src="./assets/images/hero/aura-voice-core.jpg" alt="Núcleo de procesamiento de llamadas simultáneas AURA para comercio electrónico y logística" width="1120" height="630" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">FLUJOS DE ALTA DEMANDA EN COMERCIO Y DISTRIBUCIÓN</p>
+          <h2>Resolución al Primer Contacto sin Congestión en Temporada Alta</h2>
+        </div>
+        <div class="cards-grid-3">
+          <article class="card">
+            <span class="card-tag">01 · WISMO (RASTREO)</span>
+            <h3>Consulta Instantánea de Guías y Pedidos</h3>
+            <p>Identifica al comprador por teléfono o folio de orden y comunica la ventana estimada de entrega en español o inglés sin esperas.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">02 · COORDINACIÓN DE ENTREGA</span>
+            <h3>Confirmación de Domicilio en Última Milla</h3>
+            <p>Realiza llamadas preventivas antes del despacho para validar referencias de entrega y disminuir intentos fallidos de reparto.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">03 · GARANTÍAS Y RECLAMOS</span>
+            <h3>Apertura Estructurada de Tickets SLA</h3>
+            <p>Registra incidencias por producto dañado o devolución directamente en la matriz SLA y escala casos sensibles al supervisor de retención.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="margin-top: 0; border-top: none; padding-top: 0;">
+      <span>© <span id="currentYear">2026</span> AURA · <a href="./index.html" class="text-accent">Call Center Automatizado</a></span>
+      <span class="mono"><a href="tel:+525650208544">Tel / WhatsApp: +52 56 5020 8544</a></span>
+    </div>
+  </footer>
+</body>
+</html>
