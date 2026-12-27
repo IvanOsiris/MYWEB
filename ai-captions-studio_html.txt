@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Captions Live &amp; Video Captions Studio v3.0 — ASR Whisper ONNX &amp; Traducción en Tiempo Real</title>
+  <meta name="description" content="Suite profesional de subtitulado automático en vivo (Captions Live) y edición de subtítulos para video (Video Captions Studio) con motor neuronal Whisper ONNX en navegador, timestamps reales por palabra y traducción dinámica independiente.">
+  <meta name="theme-color" content="#080a0f">
+  <link rel="manifest" href="./captions-pwa/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./captions-pwa/icon.svg">
+  <link rel="apple-touch-icon" href="./captions-pwa/icon-192.png">
+  <link rel="stylesheet" href="./captions-live/captions-live.css">
+</head>
+<body>
+
+  <!-- ================= TOP SAAS SHELL & MODE SELECTOR ================= -->
+  <header class="app-topbar">
+    <div class="topbar-main">
+      <div class="brand-group">
+        <span class="brand-badge" aria-hidden="true">CL</span>
+        <div>
+          <span class="brand-name">Captions Live &amp; Video Studio <span style="color:var(--accent);font-family:var(--mono);font-size:11px;">v3.0</span></span>
+          <span class="brand-tagline" data-i18n="brand_tagline">ASR Real con Whisper ONNX · Traducción Simultánea · Video Studio v3.0</span>
+        </div>
+      </div>
+
+      <nav class="mode-selector" aria-label="Selector de modo de trabajo">
+        <button type="button" id="btnModeLive" class="mode-btn active">
+          <span class="mode-dot" aria-hidden="true"></span>
+          <span data-i18n="mode_live">Modo A · Captions Live</span>
+        </button>
+        <button type="button" id="btnModeStudio" class="mode-btn">
+          <span class="mode-dot" aria-hidden="true"></span>
+          <span data-i18n="mode_studio">Modo B · Video Studio</span>
+        </button>
+      </nav>
+
+      <div class="top-actions">
+        <button type="button" id="btnOpenSettings" class="btn btn-sm btn-primary" data-i18n="btn_settings">⚙ Motores IA y Ajustes</button>
+        <button type="button" id="btnLangSwitch" class="btn btn-sm" aria-label="Cambiar idioma ES / EN">ES / EN</button>
+        <button type="button" id="btnThemeSwitch" class="btn btn-sm" data-i18n="btn_theme">Tema</button>
+        <a href="./Captions-Live-Technical-Manual.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-cyan">📄 Manual PDF</a>
+        <a href="./index.html" class="btn btn-sm" data-i18n="btn_portfolio">← Portafolio</a>
+      </div>
+    </div>
+
+    <!-- REAL-TIME ENGINE TELEMETRY BAR -->
+    <div class="telemetry-bar">
+      <div class="telemetry-inner">
+        <div class="telemetry-cluster">
+          <span id="hudAsrPill" class="hud-pill">ASR: whisper-tiny-local</span>
+          <span id="hudTransPill" class="hud-pill">TRAD: mymemory-rest</span>
+          <span id="hudDevicePill" class="hud-pill">HW: WEBGPU/WASM</span>
+        </div>
+        <div class="telemetry-cluster">
+          <span id="hudStatusPill" class="hud-pill ok" data-i18n="hud_ready">Motores listos</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- REAL PROGRESS BAR (ONNX DOWNLOAD / ASR / TRANSLATION / BURN) -->
+    <div id="modelProgressStrip" class="model-progress-strip" role="status" aria-live="polite">
+      <div class="model-progress-inner">
+        <span id="modelProgressLabel">Procesando…</span>
+        <div class="progress-track">
+          <div id="modelProgressFill" class="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       MODO A: CAPTIONS LIVE (REAL-TIME CONTINUOUS ASR & SIMULTANEOUS TRANSLATION)
+       ========================================================================= -->
+  <main id="workspaceLive" class="mode-workspace active" aria-label="Modo A: Captions Live">
+    <div class="live-grid">
+
+      <!-- LEFT COLUMN: AUDIO SOURCES, METER, CONTROLS & HISTORY -->
+      <div>
+        <section class="card">
+          <div class="card-header">
+            <h2 class="card-title" data-i18n="live_src_card">1. Fuente de Audio en Vivo e Idiomas</h2>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+            <button type="button" id="btnLiveMic" class="btn btn-primary" data-i18n="live_mic_btn">🎙 Micrófono</button>
+            <button type="button" id="btnLiveTab" class="btn btn-cyan" data-i18n="live_tab_btn">🖥 Audio Pestaña</button>
+            <button type="button" id="btnLiveSampleEs" class="btn btn-sm" data-i18n="live_sample_es">▶ Muestra Voz Real ES</button>
+            <button type="button" id="btnLiveSampleEn" class="btn btn-sm" data-i18n="live_sample_en">▶ Muestra Voz Real EN</button>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+            <button type="button" id="btnLivePause" class="btn btn-sm" disabled data-i18n="btn_pause">⏸ Pausar</button>
+            <button type="button" id="btnLiveStop" class="btn btn-sm btn-danger" disabled data-i18n="live_stop_btn">⏹ Detener y Guardar</button>
+            <button type="button" id="btnLiveClear" class="btn btn-sm" data-i18n="live_clear_btn">Limpiar</button>
+          </div>
+
+          <!-- REAL dBFS AUDIO METER & VOICE GATE -->
+          <div class="vu-meter-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:11px;">
+              <span id="liveVuGate" style="color:var(--muted);" data-i18n="vad_silence">○ Silencio</span>
+              <span id="liveVuDb" style="color:var(--text-sub);">-60.0 dBFS</span>
+            </div>
+            <div class="vu-track">
+              <div id="liveVuFill" class="vu-fill"></div>
+            </div>
+          </div>
+
+          <div class="form-grid-2" style="margin-top:10px;">
+            <div>
+              <label class="field-lbl" for="liveSrcLang" data-i18n="live_src_lang">Idioma Hablado</label>
+              <select id="liveSrcLang" style="width:100%;">
+                <option value="es">Español (ES)</option>
+                <option value="en">English (EN)</option>
+                <option value="pt">Português (PT)</option>
+                <option value="fr">Français (FR)</option>
+                <option value="de">Deutsch (DE)</option>
+                <option value="it">Italiano (IT)</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-lbl" for="liveTgtLang" data-i18n="live_tgt_lang">Traducir a</label>
+              <select id="liveTgtLang" style="width:100%;">
+                <option value="en">English (EN)</option>
+                <option value="es">Español (ES)</option>
+                <option value="pt">Português (PT)</option>
+                <option value="fr">Français (FR)</option>
+                <option value="de">Deutsch (DE)</option>
+                <option value="it">Italiano (IT)</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-top:10px;display:flex;align-items:center;gap:8px;">
+            <input type="checkbox" id="liveTranslateToggle" checked style="width:18px;height:18px;">
+            <label for="liveTranslateToggle" style="font-size:13.5px;font-weight:600;" data-i18n="live_simul_toggle">Traducción simultánea activa</label>
+          </div>
+
+          <div style="margin-top:10px;">
+            <label class="field-lbl" for="liveStageFontRange" data-i18n="live_font_lbl">Tamaño Escenario (%)</label>
+            <input type="range" id="liveStageFontRange" min="75" max="165" value="100" style="width:100%;padding:0;accent-color:var(--accent);">
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <h2 class="card-title" data-i18n="live_export_card">Exportación Rápida e Integración</h2>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+            <button type="button" id="btnLiveExpSrt" class="btn btn-sm">.SRT</button>
+            <button type="button" id="btnLiveExpVtt" class="btn btn-sm">.VTT</button>
+            <button type="button" id="btnLiveExpTxt" class="btn btn-sm">.TXT</button>
+            <button type="button" id="btnLiveExpJson" class="btn btn-sm">.JSON</button>
+          </div>
+          <button type="button" id="btnLiveToStudio" class="btn btn-emerald" style="width:100%;" data-i18n="live_to_studio_btn">🎬 Enviar a Video Studio</button>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <h2 class="card-title" data-i18n="live_history_card">Historial de Sesiones en Vivo</h2>
+          </div>
+          <div id="liveHistoryList" class="feed-list" style="max-height:220px;"></div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN: LIVE STAGE PROMPTER & DUAL TRANSCRIPT FEEDS -->
+      <div>
+        <section class="card">
+          <div class="card-header">
+            <h2 class="card-title" data-i18n="live_stage_card">2. Monitor Escenario en Vivo</h2>
+            <button type="button" id="btnLiveFullscreen" class="btn btn-sm" data-i18n="live_fullscreen_btn">⛶ Modo Prompter</button>
+          </div>
+
+          <div id="liveStageMonitor" class="live-stage-monitor">
+            <button type="button" id="btnExitLiveFullscreen" class="btn btn-sm" style="display:none;position:absolute;top:16px;right:16px;">✕ Salir Prompter</button>
+            <div id="liveStageOrigText" class="live-stage-orig">Selecciona Micrófono, Audio de Pestaña o una Muestra de Voz Real para subtitular en vivo.</div>
+            <div id="liveStageTransText" class="live-stage-trans"></div>
+            <div id="liveStageMeta" style="margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--muted);"></div>
+          </div>
+
+          <div class="live-feed-columns">
+            <div>
+              <span class="field-lbl" data-i18n="live_col_orig">Transcripción Original (Editable)</span>
+              <div id="liveOrigFeed" class="feed-list"></div>
+            </div>
+            <div>
+              <span class="field-lbl" style="color:var(--cyan);" data-i18n="live_col_trans">Traducción Simultánea (Editable)</span>
+              <div id="liveTransFeed" class="feed-list"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- =========================================================================
+       MODO B: VIDEO CAPTIONS STUDIO (AUTOMATIC WHISPER VIDEO/AUDIO CAPTIONING)
+       ========================================================================= -->
+  <section id="workspaceStudio" class="mode-workspace" aria-label="Modo B: Video Captions Studio">
+    <div class="studio-grid">
+
+      <!-- LEFT PANE: VIDEO/AUDIO STAGE, SCRUBBER & ACOUSTIC WAVEFORM + VAD -->
+      <div>
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title" data-i18n="studio_preview_card">Monitor de Video, Forma de Onda y VAD</h2>
+          </div>
+
+          <input type="file" id="studioFileInput" accept="video/*,audio/*" style="display:none;">
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+            <button type="button" id="btnStudioUpload" class="btn btn-sm btn-primary" data-i18n="studio_upload_btn">📁 Subir Video / Audio</button>
+            <button type="button" id="btnStudioSampleEs" class="btn btn-sm" data-i18n="studio_sample_es_btn">🔊 Cargar Voz Real ES</button>
+            <button type="button" id="btnStudioSampleEn" class="btn btn-sm" data-i18n="studio_sample_en_btn">🔊 Cargar Voz Real EN</button>
+          </div>
+
+          <div id="studioStageWrap" class="stage-wrap ratio-9-16">
+            <video id="videoEl" playsinline style="display:none;"></video>
+            <canvas id="demoCanvas" width="360" height="640"></canvas>
+            <div class="caption-overlay">
+              <div id="studioCaptionBox" class="caption-box"></div>
+            </div>
+          </div>
+
+          <div class="scrubber-row">
+            <button type="button" id="btnStudioPlay" class="btn btn-sm" aria-label="Reproducir o pausar">▶</button>
+            <input type="range" id="studioScrubber" min="0" max="1000" value="0" aria-label="Línea de tiempo">
+            <span id="studioTimeLabel" style="font-family:var(--mono);font-size:11px;color:var(--muted);">0.00s / 0.00s</span>
+          </div>
+
+          <div class="waveform-box">
+            <canvas id="waveformCanvas" width="600" height="54"></canvas>
+            <div id="studioVadSummary" style="margin-top:4px;font-family:var(--mono);font-size:10.5px;color:var(--muted);">
+              Onda acústica RMS (200 bloques) + Detector VAD adaptativo (20 ms)
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT PANE: STUDIO TABS (1. ASR & SEGMENTS | 2. VISUAL STYLE | 3. EXPORT & BURN) -->
+      <div>
+        <div class="card">
+          <div class="studio-tabs" role="tablist">
+            <button type="button" class="tab-btn active" data-studio-tab="asr" data-i18n="tab_asr">1. IA Transcripción &amp; Segmentos</button>
+            <button type="button" class="tab-btn" data-studio-tab="style" data-i18n="tab_style">2. Estilo Visual</button>
+            <button type="button" class="tab-btn" data-studio-tab="export" data-i18n="tab_export">3. Exportar &amp; Quemar Video</button>
+          </div>
+
+          <!-- PANE 1: WHISPER ASR, DYNAMIC TRANSLATION & SEGMENT EDITOR -->
+          <div class="tab-pane active" data-studio-pane="asr">
+            <div class="form-grid-2" style="margin-bottom:10px;">
+              <div>
+                <label class="field-lbl" for="studioSrcLang" data-i18n="studio_src_lang">Idioma del Audio</label>
+                <select id="studioSrcLang" style="width:100%;">
+                  <option value="es">Español (ES)</option>
+                  <option value="en">English (EN)</option>
+                  <option value="pt">Português (PT)</option>
+                  <option value="fr">Français (FR)</option>
+                  <option value="de">Deutsch (DE)</option>
+                  <option value="it">Italiano (IT)</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-lbl" for="studioTgtLang" data-i18n="studio_tgt_lang">Idioma Destino Traducción</label>
+                <select id="studioTgtLang" style="width:100%;">
+                  <option value="en">English (EN)</option>
+                  <option value="es">Español (ES)</option>
+                  <option value="pt">Português (PT)</option>
+                  <option value="fr">Français (FR)</option>
+                  <option value="de">Deutsch (DE)</option>
+                  <option value="it">Italiano (IT)</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+              <button type="button" id="btnRunWhisperAsr" class="btn btn-primary" data-i18n="btn_run_asr">⚡ Transcribir Audio con IA (Whisper)</button>
+              <button type="button" id="btnRunStudioTranslate" class="btn btn-cyan" data-i18n="btn_run_trans">🌐 Traducir Subtítulos</button>
+              <button type="button" id="btnAddSegment" class="btn btn-sm" data-i18n="btn_add_seg">+ Añadir Segmento</button>
+            </div>
+
+            <div id="studioSegmentsList" class="segments-list"></div>
+
+            <!-- SECONDARY COLLAPSIBLE MANUAL SCRIPT FALLBACK (HONESTLY LABELED) -->
+            <details style="margin-top:14px;border-top:1px solid var(--border);padding-top:10px;">
+              <summary style="cursor:pointer;font-family:var(--mono);font-size:11.5px;color:var(--muted);font-weight:700;" data-i18n="manual_script_summary">
+                Herramienta Secundaria: Alinear Guion Manual sobre VAD [GUION-APROX]
+              </summary>
+              <div style="margin-top:8px;">
+                <textarea id="manualScriptTextarea" rows="3" style="width:100%;margin-bottom:8px;" placeholder="Pega aquí un guion externo solo si deseas distribuirlo aproximadamente en los intervalos de voz detectados (no simula reconocimiento por palabra)…"></textarea>
+                <button type="button" id="btnManualVadAlign" class="btn btn-sm" data-i18n="manual_script_btn">Distribuir Guion en Intervalos VAD (Aproximado)</button>
+              </div>
+            </details>
+          </div>
+
+          <!-- PANE 2: VISUAL STYLING & PRESETS -->
+          <div class="tab-pane" data-studio-pane="style">
+            <div class="form-grid-2">
+              <div>
+                <label class="field-lbl" for="stylePresetSelect" data-i18n="style_preset_lbl">Preset Visual</label>
+                <select id="stylePresetSelect" style="width:100%;"></select>
+              </div>
+              <div>
+                <label class="field-lbl" for="styleAspectSelect" data-i18n="style_aspect_lbl">Relación de Aspecto</label>
+                <select id="styleAspectSelect" style="width:100%;">
+                  <option value="9:16">9:16 Vertical (TikTok / Reels / Shorts)</option>
+                  <option value="16:9">16:9 Horizontal (YouTube / Web)</option>
+                  <option value="1:1">1:1 Cuadrado (Feed Social)</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-lbl" for="styleFontSize" data-i18n="style_fontsize_lbl">Tamaño Fuente Base (px @ 1080p)</label>
+                <input type="number" id="styleFontSize" min="28" max="105" value="66" style="width:100%;">
+              </div>
+              <div>
+                <label class="field-lbl" for="styleMarginV" data-i18n="style_margin_lbl">Margen Inferior (%)</label>
+                <input type="number" id="styleMarginV" min="4" max="45" value="16" style="width:100%;">
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px;">
+              <div>
+                <label class="field-lbl" for="stylePrimaryColor" data-i18n="style_primary_lbl">Color Texto Base</label>
+                <input type="color" id="stylePrimaryColor" value="#FFFFFF" style="width:100%;height:38px;padding:2px;">
+              </div>
+              <div>
+                <label class="field-lbl" for="styleHighlightColor" data-i18n="style_highlight_lbl">Color Palabra Activa</label>
+                <input type="color" id="styleHighlightColor" value="#FACC15" style="width:100%;height:38px;padding:2px;">
+              </div>
+              <div>
+                <label class="field-lbl" for="styleOutlineColor" data-i18n="style_outline_lbl">Color Contorno</label>
+                <input type="color" id="styleOutlineColor" value="#000000" style="width:100%;height:38px;padding:2px;">
+              </div>
+            </div>
+
+            <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px;">
+              <label style="display:flex;align-items:center;gap:8px;font-size:13.5px;">
+                <input type="checkbox" id="styleUppercase" checked style="width:18px;height:18px;">
+                <span data-i18n="style_upper_lbl">Forzar MAYÚSCULAS</span>
+              </label>
+              <label style="display:flex;align-items:center;gap:8px;font-size:13.5px;">
+                <input type="checkbox" id="styleWordHighlight" checked style="width:18px;height:18px;">
+                <span data-i18n="style_wordhl_lbl">Resaltar palabra activa (solo con Word Timestamps reales)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- PANE 3: VALIDATED EXPORTERS & FULL-DURATION BURNED-IN VIDEO -->
+          <div class="tab-pane" data-studio-pane="export">
+            <div class="export-grid" style="margin-bottom:14px;">
+              <button type="button" id="btnExpSrt" class="btn">⬇ SubRip (.SRT)</button>
+              <button type="button" id="btnExpVtt" class="btn">⬇ WebVTT Karaoke (.VTT)</button>
+              <button type="button" id="btnExpAss" class="btn">⬇ SubStation Alpha (.ASS \kf)</button>
+              <button type="button" id="btnExpCapCut" class="btn btn-cyan">📦 Paquete CapCut (.ZIP JSON+SRT)</button>
+              <button type="button" id="btnExpPowerDirector" class="btn btn-cyan">📦 CyberLink PowerDirector (.ZIP BOM)</button>
+              <button type="button" id="btnExpProjectJson" class="btn">💾 Exportar Proyecto (.JSON)</button>
+            </div>
+
+            <div style="margin-bottom:16px;">
+              <input type="file" id="inpImportProjectJson" accept=".json,application/json" style="display:none;">
+              <button type="button" id="btnImportProjectJson" class="btn btn-sm">📂 Importar Proyecto (.JSON)</button>
+            </div>
+
+            <div class="card" style="background:var(--panel-alt);margin-bottom:0;">
+              <div class="card-header">
+                <h3 class="card-title" data-i18n="burn_card_title">Renderizado de Video con Subtítulos Quemados (Duración Completa)</h3>
+              </div>
+              <p style="font-size:13px;color:var(--text-sub);margin:0 0 10px;">
+                Renderiza el video completo sin recorte de 30 segundos sobre HTML5 Canvas + Web Audio API + MediaRecorder conservando la pista de audio original.
+              </p>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+                <button type="button" id="btnBurnVideoStart" class="btn btn-emerald" data-i18n="btn_burn_start">🎥 Renderizar Video Quemado (.WEBM / .MP4)</button>
+                <button type="button" id="btnBurnVideoCancel" class="btn btn-danger" style="display:none;" data-i18n="btn_burn_cancel">✕ Cancelar Renderizado</button>
+              </div>
+              <div id="burnVideoStatus" style="margin-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted);"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= ENGINE & PRIVACY SETTINGS MODAL ================= -->
+  <div id="settingsModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+    <div class="modal-box">
+      <div class="card-header">
+        <h2 id="settingsModalTitle" class="card-title" data-i18n="settings_title">Configuración de Motores ASR, Traducción y Privacidad</h2>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        <div>
+          <label class="field-lbl" for="setAsrProvider" data-i18n="settings_asr_lbl">Motor de Reconocimiento de Voz (ASR)</label>
+          <select id="setAsrProvider" style="width:100%;"></select>
+        </div>
+
+        <div class="form-grid-2">
+          <div>
+            <label class="field-lbl" for="setDevicePref" data-i18n="settings_device_lbl">Aceleración Hardware Local</label>
+            <select id="setDevicePref" style="width:100%;">
+              <option value="auto">Auto (WebGPU con respaldo WASM)</option>
+              <option value="webgpu">Forzar WebGPU</option>
+              <option value="wasm">Forzar WebAssembly (CPU WASM)</option>
+            </select>
+          </div>
+          <div style="display:flex;align-items:flex-end;">
+            <button type="button" id="btnPreloadAsr" class="btn btn-sm btn-cyan" style="width:100%;height:38px;" data-i18n="btn_preload_model">⬇ Precargar Modelo ONNX Local</button>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div>
+            <label class="field-lbl" for="setChunkWindow" data-i18n="settings_window_lbl">Ventana Streaming (seg)</label>
+            <input type="number" id="setChunkWindow" step="0.2" min="2.4" max="8.0" value="4.2" style="width:100%;">
+          </div>
+          <div>
+            <label class="field-lbl" for="setChunkOverlap" data-i18n="settings_overlap_lbl">Solapamiento Reconciliación (seg)</label>
+            <input type="number" id="setChunkOverlap" step="0.1" min="0.6" max="2.2" value="1.2" style="width:100%;">
+          </div>
+        </div>
+
+        <div>
+          <label class="field-lbl" for="setTransProvider" data-i18n="settings_trans_lbl">Motor de Traducción Independiente</label>
+          <select id="setTransProvider" style="width:100%;"></select>
+        </div>
+
+        <div>
+          <label class="field-lbl" for="setByokKey" data-i18n="settings_byok_lbl">API Key Opcional (Groq gsk_... u OpenAI sk-... · Solo en sessionStorage)</label>
+          <div style="display:flex;gap:6px;">
+            <input type="password" id="setByokKey" autocomplete="off" placeholder="gsk_... o sk-... (nunca se envía a GitHub ni servidores propios)" style="flex:1;">
+            <button type="button" id="btnClearByokKey" class="btn btn-sm" data-i18n="btn_clear_key">Borrar Key</button>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:flex-end;padding-top:8px;border-top:1px solid var(--border);">
+          <button type="button" id="btnCloseSettings" class="btn btn-primary" data-i18n="btn_close">Guardar y Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <script src="./captions-live/captions-samples.js"></script>
+  <script src="./captions-live/captions-live-core.js"></script>
+</body>
+</html>

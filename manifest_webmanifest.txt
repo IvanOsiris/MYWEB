@@ -1,0 +1,33 @@
+{
+  "id": "/MYWEB/ai-captions-studio.html",
+  "name": "Captions Live & Video Captions Studio v3.0",
+  "short_name": "Captions Live",
+  "description": "Subtitulado automático en vivo con Whisper ONNX en navegador, traducción simultánea independiente y estudio de subtítulos para video con exportación a CapCut y PowerDirector.",
+  "lang": "es-MX",
+  "start_url": "../ai-captions-studio.html",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080a0f",
+  "theme_color": "#080a0f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
