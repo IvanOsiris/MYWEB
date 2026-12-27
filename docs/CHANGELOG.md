@@ -1,5 +1,12 @@
 # Registro de Cambios (CHANGELOG) — VOKTRIA
 
+## [2026-12-27] — Integración de AI Captions Studio PWA & Reposicionamiento de Portafolio (PR #5 / #6)
+
+- **Reposicionamiento del Portafolio Principal (`index.html`, `css/portfolio.css`, `js/portfolio.js`):** Actualizada la jerarquía hacia **Web Apps, Sistemas con IA & Contenido Digital** (`WEB APPS · AI · DIGITAL MEDIA`) con paridad completa `ES / EN`, navegación en 5 bloques (`Inicio → Qué Hago → Portafolio → Trayectoria → Contacto`), barra superior de 2 vistas (`01 // PERFIL & PORTAFOLIO` y `02 // DEMO EN VIVO: VOKTRIA OS ✦`), compatibilidad dinámica `hashchange` con `#aura` y `#voktria`, y barra compacta verificable de Google Actívate (`FHL W57 T6K`).
+- **Nueva Aplicación Web Independiente (`ai-captions-studio.html`):** Integrado el subtitulador palabra por palabra con procesamiento Web Audio DSP, quemado de video subtitulado en navegador (`MediaRecorder`), paquetes `.ZIP` nativos en JavaScript para CapCut y PowerDirector, auto-guardado en `localStorage` e interfaz Dark/Light.
+- **Infraestructura PWA Android con Alcance Aislado (`ai-captions-sw.js` y `captions-pwa/`):** Añadido manifiesto W3C con iconos `192×192` y `512×512` PNG + SVG y Service Worker en raíz con filtro estricto de rutas para habilitar soporte offline en `ai-captions-studio.html` sin interferir con `index.html` ni `voktria`.
+- **Documentación y SEO (`README.md`, `404.html`, `sitemap.xml`):** Ampliado `sitemap.xml` a 10 URLs canónicas y actualizados `README.md` y `404.html` para reflejar los proyectos independientes del ecosistema.
+
 Todos los cambios relevantes sobre el repositorio `IvanOsiris/MYWEB` se documentan de forma cronológica verificable.
 
 ## [Fase 3 — v6.2.0] — 2026-12-26

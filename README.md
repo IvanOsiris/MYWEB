@@ -1,27 +1,34 @@
-# VOKTRIA — Plataforma de Call Center Automatizado, Agentes de Voz con IA y CRM 360
+# Iván Osiris — Web Apps, Sistemas con IA & Contenido Digital (`MYWEB`)
 
-Sitio comercial B2B, arquitectura SEO Hub & Spoke y entorno demostrativo interactivo de **VOKTRIA**, plataforma enfocada en **automatización de call centers, atención telefónica 24/7 con agentes de voz con inteligencia artificial bilingües (ES/EN), consola CTI, CRM 360, tickets con SLA, capacitación de agentes y supervisión QA**.
+Repositorio oficial del portafolio profesional de **Iván Osiris Olguín Becerra** (`WEB APPS · AI · DIGITAL MEDIA`) y sus aplicaciones web independientes desplegadas sobre **GitHub Pages**.
 
-- **Sitio en Producción (GitHub Pages):** `https://ivanosiris.github.io/MYWEB/`
-- **Consola SaaS Interactiva (12 Módulos):** `https://ivanosiris.github.io/MYWEB/voktria.html`
-- **Diagnóstico B2B y Estado Técnico:** `https://ivanosiris.github.io/MYWEB/voktria/contacto.html`
-- **Teléfono y WhatsApp Comercial Oficial:** `56 5020 8544` (`+525650208544`)
+- **Portafolio Principal (Marca Personal — Raíz `/`):** `https://ivanosiris.github.io/MYWEB/`
+- **AI Captions Studio (Web App Independiente & PWA):** `https://ivanosiris.github.io/MYWEB/ai-captions-studio.html`
+- **VOKTRIA OS·5.0 (Consola Interactiva de 12 Módulos):** `https://ivanosiris.github.io/MYWEB/voktria.html`
+- **VOKTRIA Sitio Comercial (`/voktria/`):** `https://ivanosiris.github.io/MYWEB/voktria/`
+- **Contacto Directo:** `ivanolguin333@gmail.com` · `+52 56 5020 8544` · YouTube `@osiris7998`
 
 ---
 
-## Inventario Completo de Páginas Publicadas
+## Pilares del Ecosistema
 
-| Archivo | URL Canónica / Rol | Intención Comercial / Función |
+1. **Construcción de Aplicaciones & Herramientas Web (`Full-Stack / Micro-Apps`):** Aplicaciones interactivas en tiempo real, herramientas offline-first, PWAs instalables y automatización de flujos operativos.
+2. **Contenido Digital & Tooling Creativo (`@osiris7998 / Growth`):** Producción audiovisual de alta retención respaldada por software propio de subtitulado palabra por palabra, generación vectorial y páginas orientadas a conversión.
+3. **Evaluación Técnica & Flujos de Inteligencia Artificial (`AI QA`):** Auditoría técnica en tiempo real de modelos conversacionales de voz y texto (*Productive Playhouse · Upwork*), validación factual, adherencia a instrucciones y privacidad (PII).
+
+---
+
+## Inventario de Superficies Publicadas (10 URLs Canónicas en `sitemap.xml`)
+
+| Ruta en Producción | Rol dentro del Ecosistema | Descripción Técnica |
 | :--- | :--- | :--- |
-| `index.html` | `https://ivanosiris.github.io/MYWEB/` | Hub principal: Call center automatizado, simulador de voz IA en vivo, tonos DTMF Q.23 y calculadora de concurrencia. |
-| `soluciones-ventas-retencion.html` | `.../voktria/soluciones-ventas-retencion.html` | Recepción telefónica automatizada, confirmación y reagendado de citas 24/7 para ventas B2B, retención y servicios. |
-| `soluciones-ecommerce-logistica.html` | `.../voktria/soluciones-ecommerce-logistica.html` | Atención postventa, estatus de pedidos (WISMO), coordinación de última milla y tickets SLA. |
-| `soluciones-b2b-bilingue.html` | `.../voktria/soluciones-b2b-bilingue.html` | Operaciones B2B, nearshoring bilingüe (ES-MX / EN-US), copiloto táctico, Whisper y RBAC. |
-| `soluciones-crm-tickets-sla.html` | `.../voktria/soluciones-crm-tickets-sla.html` | CRM 360 integrado a la operación telefónica y matriz de tickets con semáforo SLA. |
-| `soluciones-capacitacion-qa-agentes.html` | `.../voktria/soluciones-capacitacion-qa-agentes.html` | Simulador de llamadas con IA para inducción de agentes y auditoría QA sobre 4 ejes. |
-| `contacto.html` | `.../voktria/contacto.html` | Página de contacto corporativo B2B, formulario de diagnóstico y matriz transparente de madurez tecnológica. |
-| `voktria.html` | `.../voktria.html` | Consola SaaS interactiva navegable con 12 módulos en entorno sandbox etiquetado. |
-| `404.html` | *(noindex, follow)* | Recuperación de rutas inexistentes en GitHub Pages hacia el hub y soluciones comerciales. |
+| `/` (`index.html`) | **Portafolio Principal (Marca Personal)** | Perfil profesional bilingüe (`ES / EN`), secciones `Inicio → Qué Hago → Portafolio → Trayectoria → Contacto`, Micro-Apps Web y credencial Google Actívate (`FHL W57 T6K`). |
+| `/ai-captions-studio.html` | **Proyecto Independiente: AI Captions Studio** | Aplicación web PWA de subtitulado sincronizado palabra por palabra, DSP Web Audio, quemado de video en navegador (`MediaRecorder`) y exportación `.ZIP` para CapCut y PowerDirector. |
+| `/voktria.html` | **Proyecto Independiente: VOKTRIA OS·5.0** | Consola SaaS interactiva de 12 módulos en tiempo real (estética *Swiss Tactical × Hardware OS*, telemetría, CRM 360, Tickets SLA, Web Audio DSP y QA). |
+| `/voktria/` | **Subsitio Comercial B2B VOKTRIA** | Hub comercial y arquitectura SEO Hub & Spoke separada del portafolio principal. |
+| `/voktria/soluciones-*.html` | **5 Verticales Especializadas VOKTRIA** | Ventas y Retención, E-Commerce y Logística, B2B Bilingüe, CRM/Tickets SLA y Capacitación/QA. |
+| `/voktria/contacto.html` | **Diagnóstico & Matriz de Madurez** | Flujo de contacto B2B y matriz transparente de capacidades. |
+| `/404.html` | **Recuperación de Rutas (`noindex`)** | Navegación directa hacia el Portafolio Principal, AI Captions Studio o VOKTRIA. |
 
 ---
 
@@ -29,68 +36,38 @@ Sitio comercial B2B, arquitectura SEO Hub & Spoke y entorno demostrativo interac
 
 ```text
 MYWEB/
-├── index.html
-├── soluciones-ventas-retencion.html
-├── soluciones-ecommerce-logistica.html
-├── soluciones-b2b-bilingue.html
-├── soluciones-crm-tickets-sla.html
-├── soluciones-capacitacion-qa-agentes.html
-├── contacto.html
-├── voktria.html
-├── 404.html
-├── README.md
-├── .gitignore
-├── robots.txt
-├── sitemap.xml                       # 8 URLs canónicas comerciales verificadas
-├── manifest.webmanifest              # Manifiesto PWA W3C con iconos any y maskable
-│
-├── assets/
-│   ├── fonts/font-metrics.css        # Métricas ajustadas contra saltos CLS
-│   ├── icons/                        # favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.png
-│   ├── images/
-│   │   ├── logo/                     # voktria-logo.svg, voktria-mark.svg
-│   │   ├── hero/                     # voktria-voice-core.jpg + variante móvil -560w.jpg
-│   │   ├── services/                 # neural-routing.jpg, acoustic-qa-telemetry.jpg + variantes -560w.jpg
-│   │   └── general/                  # og-voktria-social.jpg (1200x630), specialist-profile.jpg + -280w.jpg
-│   └── media/scenarios.json          # Diálogos estructurados del simulador bilingüe
-│
-├── css/                              # 8 hojas modulares reutilizadas por todas las páginas comerciales (0 duplicación)
-│   ├── reset.css
-│   ├── variables.css
-│   ├── typography.css
-│   ├── layout.css
-│   ├── components.css
-│   ├── animations.css
-│   ├── responsive.css
-│   └── main.css
-│
-├── js/                               # 5 módulos diferidos con Consent Mode v2 y validación accesible
-│   ├── main.js
-│   ├── navigation.js
-│   ├── interactions.js
-│   ├── animations.js
-│   └── forms.js
-│
-└── docs/                             # Documentación técnica, SEO y comercial separada del código ejecutable
-    ├── architecture.md               # Arquitectura modular y evaluación de 3 direcciones creativas
-    ├── seo-strategy.md               # Estrategia Hub & Spoke, palabras clave y Schema.org
-    ├── search-console.md             # Guía exacta de verificación e inspección en Google Search Console
-    ├── deployment.md                 # Despliegue GitHub Pages, Core Web Vitals y Consent Mode / GA4 / GTM
-    ├── CHANGELOG.md                  # Registro cronológico verificable de Fases 1, 2 y 3
-    ├── roadmap-comercial.md          # Hoja de ruta técnica y comercial hacia Fase 4 (Backend SaaS real)
-    └── maintenance-checklist.md      # Protocolo de control de calidad pre y post-despliegue
+├── index.html                        # Portafolio principal de Iván Osiris (ES / EN)
+├── css/
+│   ├── portfolio.css                 # Hoja modular exclusiva del portafolio principal
+│   └── [reset, variables, layout...] # Hojas modulares compartidas por /voktria/ y 404.html
+├── js/
+│   ├── portfolio.js                  # Enrutador, i18n ES/EN, filtros, modales y Micro-Apps del portafolio
+│   └── [main, navigation, forms...]  # Módulos JS del subsitio /voktria/
+├── ai-captions-studio.html           # Web App independiente AI Captions Studio
+├── ai-captions-sw.js                 # Service Worker con alcance acotado exclusivamente a AI Captions Studio
+├── captions-pwa/                     # Manifiesto W3C e iconos PNG (192/512) + SVG para instalación Android PWA
+│   ├── manifest.webmanifest
+│   ├── icon.svg
+│   ├── icon-192.png
+│   ├── icon-512.png
+│   └── sw.js
+├── voktria.html                      # Consola interactiva independiente VOKTRIA OS·5.0 (12 módulos)
+├── voktria/                          # Subsitio comercial independiente de VOKTRIA (7 páginas HTML)
+├── assets/                           # Imágenes de portafolio, logotipos SVG, iconos y escenarios JSON
+├── docs/                             # Documentación de arquitectura, SEO, despliegue y CHANGELOG
+├── 404.html                          # Página de rescate 404 con acceso a los proyectos independientes
+├── robots.txt                        # Directivas de rastreo para motores de búsqueda
+└── sitemap.xml                       # 10 URLs canónicas activas en HTTPS
 ```
 
 ---
 
-## Instalación y Prueba Local
-
-El repositorio no requiere frameworks pesados ni compilación para ejecutar el sitio comercial y el sandbox:
+## Ejecución Local para Desarrollo
 
 ```bash
-git clone https://github.com/IvanOsiris/MYWEB.git
-cd MYWEB
 python3 -m http.server 8080
 ```
 
-Abre `http://localhost:8080/` en cualquier navegador moderno. Para consultar guías específicas revisa la carpeta [`docs/`](./docs/).
+- Portafolio Principal: `http://localhost:8080/`
+- AI Captions Studio: `http://localhost:8080/ai-captions-studio.html`
+- VOKTRIA OS·5.0: `http://localhost:8080/voktria.html`
