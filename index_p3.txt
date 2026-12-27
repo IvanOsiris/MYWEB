@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA | Call Center Automatizado y Agentes de Voz con IA 24/7</title>
+  <meta name="description" content="Sistema de call center automatizado con agentes de voz con inteligencia artificial bilingües (ES/EN), enrutamiento CTI, CRM 360, control SLA y auditoría QA." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#080a0f" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Google Search Console: pega aquí tu etiqueta <meta name="google-site-verification" content="..." /> al generar el token en Prefijo de URL -->
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="AURA" />
+  <meta property="og:title" content="AURA | Sistema de Call Center Automatizado y Agentes de Voz con IA" />
+  <meta property="og:description" content="Automatiza llamadas entrantes y salientes 24/7 con agentes de voz con IA bilingües, escalamiento híbrido a especialistas, CRM 360 y supervisión QA en tiempo real." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-aura-social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Núcleo acústico de automatización telefónica AURA con telemetría de voz en tiempo real" />
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AURA | Call Center Automatizado y Agentes de Voz con IA 24/7" />
+  <meta name="twitter:description" content="Plataforma empresarial de atención telefónica automatizada, enrutamiento CTI, CRM 360 y auditoría QA bilingüe." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-aura-social.jpg" />
+
+  <!-- Preload Critical LCP Visual -->
+  <link rel="preload" as="image" href="./assets/images/hero/aura-voice-core.jpg" imagesrcset="./assets/images/hero/aura-voice-core-560w.jpg 560w, ./assets/images/hero/aura-voice-core.jpg 1120w" imagesizes="(max-width: 767px) 92vw, 46vw" fetchpriority="high" />
+
+  <!-- Modular Stylesheets (HTTP/2 Parallel Load, Zero @import Waterfall) -->
+  <link rel="stylesheet" href="./assets/fonts/font-metrics.css" />
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/typography.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+
+  <!-- Schema.org Structured Data (Verified Product Entities Only) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://ivanosiris.github.io/MYWEB/#organization",
+        "name": "AURA",
+        "url": "https://ivanosiris.github.io/MYWEB/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ivanosiris.github.io/MYWEB/assets/images/logo/aura-logo.svg",
+          "width": 230,
+          "height": 52
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+525650208544",
+            "contactType": "sales",
+            "areaServed": ["MX", "US"],
+            "availableLanguage": ["es", "en"]
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ivanosiris.github.io/MYWEB/#website",
+        "url": "https://ivanosiris.github.io/MYWEB/",
+        "name": "AURA — Sistema de Call Center Automatizado",
+        "inLanguage": "es-MX",
+        "publisher": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://ivanosiris.github.io/MYWEB/#webpage",
+        "url": "https://ivanosiris.github.io/MYWEB/",
+        "name": "AURA | Call Center Automatizado y Agentes de Voz con IA 24/7",
+        "description": "Sistema de call center automatizado con agentes de voz con inteligencia artificial bilingües (ES/EN), enrutamiento CTI, CRM 360, control SLA y auditoría QA.",
+        "inLanguage": "es-MX",
+        "isPartOf": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#website"
+        },
+        "about": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#software"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://ivanosiris.github.io/MYWEB/#software",
+        "name": "AURA CX-OS",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Automated Call Center & Voice AI Platform",
+        "operatingSystem": "Web, PWA (Windows, macOS, Android, iOS)",
+        "url": "https://ivanosiris.github.io/MYWEB/aura.html",
+        "provider": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#organization"
+        },
+        "featureList": [
+          "Agentes de voz con inteligencia artificial bilingües (Español / Inglés)",
+          "Automatización de llamadas entrantes y salientes 24/7",
+          "Consola softphone CTI con señalización DTMF y transferencia con contexto",
+          "CRM 360 unificado y gestión de tickets con SLA en vivo",
+          "Supervisión operativa, Whisper Coaching y auditoría QA de 4 ejes",
+          "Control de acceso basado en roles (RBAC)"
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://ivanosiris.github.io/MYWEB/#service",
+        "name": "Automatización de Call Center y Atención Telefónica con IA",
+        "serviceType": "Sistemas de comunicación empresarial y call center automatizado",
+        "provider": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#organization"
+        },
+        "areaServed": ["MX", "US"],
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://ivanosiris.github.io/MYWEB/#solicitar-demo",
+          "servicePhone": "+525650208544"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ivanosiris.github.io/MYWEB/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es AURA y cómo funciona como call center automatizado?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AURA es un sistema de call center automatizado que combina agentes de voz con inteligencia artificial bilingües (español e inglés), consola CTI, CRM 360, tickets con SLA y supervisión QA para atender llamadas al primer timbre, resolver gestiones repetitivas y escalar casos complejos con contexto completo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Los agentes de voz con IA reemplazan a los especialistas humanos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AURA opera bajo una arquitectura híbrida: los agentes de voz automatizan el triaje, agendamiento, captura de datos y preguntas frecuentes 24/7, mientras que tu equipo humano recibe únicamente las llamadas que requieren negociación, criterio especializado o atención prioritaria, ya documentadas en el CRM."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se diferencia la demostración interactiva de un despliegue telefónico en producción?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La consola demostrativa pública ejecuta un entorno sandbox en el navegador con datos ficticios etiquetados y síntesis Web Speech/Web Audio sin exponer datos reales. En una implementación empresarial, AURA conecta su capa backend con troncales SIP/WebRTC (como Twilio o Genesys Cloud), síntesis neuronal y base de datos PostgreSQL dedicada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo puedo solicitar una demostración o cotización para mi operación?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes probar ahora mismo el simulador interactivo y la consola de 12 módulos en línea, o comunicarte directamente al teléfono y WhatsApp +52 56 5020 8544 para diseñar un flujo adaptado a tu volumen mensual de llamadas."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Modular Application Scripts (Deferred, Non-Blocking) -->
+  <script src="./js/main.js" defer></script>
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/interactions.js" defer></script>
+  <script src="./js/animations.js" defer></script>
+  <script src="./js/forms.js" defer></script>
+</head>
+<body class="bg-architectural-grid">
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Top Telemetry & Creative Prototype Selector -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status mono">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>AURA VOICE-OS v6.0</span>
+        <span aria-hidden="true">·</span>
+        <span id="auraLiveClock">ACTIVO 24/7</span>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+525650208544" data-cta-loc="utility_bar">Línea Directa: +52 56 5020 8544</a>
+      </div>
+
+      <div class="theme-switcher" role="group" aria-label="Selector de dirección visual AURA">
+        <button type="button" class="theme-pill" data-set-theme="obsidian" aria-pressed="true" title="Dirección B Seleccionada: Premium AI / SaaS">B · Premium AI</button>
+        <button type="button" class="theme-pill" data-set-theme="paper" aria-pressed="false" title="Dirección A: Paper Inspired Editorial">A · Paper</button>
+        <button type="button" class="theme-pill" data-set-theme="experimental" aria-pressed="false" title="Dirección C: Experimental Next-Gen">C · Next-Gen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link">
+        <img src="./assets/images/logo/aura-mark.svg" alt="Isotipo AURA" width="38" height="38" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-name">AURA</span>
+          <span class="brand-tag">CALL CENTER AUTOMATIZADO</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#capacidades">Capacidades</a></li>
+          <li><a href="#simulador">Simulador IA</a></li>
+          <li><a href="#arquitectura">Arquitectura</a></li>
+          <li><a href="#comparativa">Capacidad &amp; ROI</a></li>
+          <li><a href="#preguntas-frecuentes">FAQ</a></li>
+          <li><a href="./contacto.html">Contacto B2B</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./aura.html" class="btn btn-secondary btn-sm header-cta-desktop" data-cta-loc="header_console">Consola CX-OS</a>
+        <a href="#solicitar-demo" class="btn btn-primary btn-sm header-cta-desktop" data-cta-loc="header_demo">Agendar Demo</a>
+        <button
+          type="button"
+          id="mobileMenuBtn"
+          class="menu-toggle-btn"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+          aria-label="Abrir o cerrar menú de navegación"
+        >
+          <span id="mobileMenuLabel">MENÚ</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Accessible Navigation Drawer -->
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Menú móvil" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#capacidades"><span>Capacidades del Sistema</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#simulador"><span>Simulador de Llamada en Vivo</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#arquitectura"><span>Arquitectura &amp; Módulos</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#comparativa"><span>Calculadora &amp; Comparativa</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#preguntas-frecuentes"><span>Preguntas Frecuentes</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-crm-tickets-sla.html"><span>CRM 360 y Tickets con SLA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./soluciones-capacitacion-qa-agentes.html"><span>Capacitación IA y Auditoría QA</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="./contacto.html"><span>Contacto Corporativo y Estado Técnico</span><span aria-hidden="true">→</span></a></li>
+      </ul>
+      <div class="mobile-nav-actions">
+        <a href="./aura.html" class="btn btn-secondary" data-cta-loc="mobile_drawer_console">Abrir Consola Interactiva AURA (12 Módulos)</a>
+        <a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20una%20demostraci%C3%B3n%20de%20AURA%20Call%20Center%20Automatizado." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="mobile_drawer_wa">WhatsApp Directo · 56 5020 8544</a>
+        <a href="tel:+525650208544" class="btn btn-primary" data-cta-loc="mobile_drawer_tel">Llamar al +52 56 5020 8544</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- 1. HERO SECTION -->
+    <section id="inicio" class="section hero-section" aria-labelledby="heroHeading">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>SISTEMA DE AUTOMATIZACIÓN TELEFÓNICA BILINGÜE · ES / EN</span>
+          </p>
+          <h1 id="heroHeading" style="margin-top: 0.85rem;">
+            Call Center Automatizado y <span class="text-accent">Agentes de Voz con Inteligencia Artificial</span> para Operaciones sin Espera.
+          </h1>
+          <p class="lead-copy" style="margin-top: 1.15rem;">
+            AURA responde llamadas entrantes y ejecuta campañas salientes al primer timbre, califica intenciones en lenguaje natural, registra tickets con control SLA en su CRM 360 integrado y transfiere casos críticos a tu equipo con todo el contexto.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#solicitar-demo" class="btn btn-primary" data-cta-loc="hero_primary">Solicitar Demostración Guiada</a>
+            <a href="./aura.html" class="btn btn-secondary" data-cta-loc="hero_console">Explorar Consola SaaS (12 Módulos) →</a>
+            <a href="https://wa.me/525650208544?text=Hola%2C%20quiero%20conocer%20AURA%20para%20automatizar%20nuestra%20atenci%C3%B3n%20telef%C3%B3nica." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="hero_whatsapp">WhatsApp 56 5020 8544</a>
+          </div>
+
+          <ul class="hero-proof-list" aria-label="Capacidades verificadas de la plataforma">
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>Atención telefónica automatizada 24/7</span></li>
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>Voz neuronal Español (MX) e Inglés (US)</span></li>
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>CRM 360, Tickets SLA, Whisper &amp; QA 4-Ejes</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual-card">
+          <div class="hero-visual-bar">
+            <span class="text-emerald">● NODO ACÚSTICO AURA · TELEMETRÍA</span>
+            <span>ES-MX / EN-US</span>
+          </div>
+          <div class="hero-media-frame">
+            <picture>
+              <img
+                src="./assets/images/hero/aura-voice-core.jpg" srcset="./assets/images/hero/aura-voice-core-560w.jpg 560w, ./assets/images/hero/aura-voice-core.jpg 1120w" sizes="(max-width: 767px) 92vw, 46vw"
+                alt="Procesador central de automatización de llamadas AURA con anillos de frecuencia de voz neuronal en tiempo real"
+                width="1120"
+                height="630"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="hero-telemetry-footer">
+            <div class="telemetry-kpi">
+              <span class="telemetry-kpi-label">Contestación</span>
+              <span class="telemetry-kpi-val text-emerald">&lt; 2 seg</span>
+            </div>
+            <div class="telemetry-kpi">
+              <span class="telemetry-kpi-label">Módulos Activos</span>
+              <span class="telemetry-kpi-val">12 / 12</span>
+            </div>
+            <div class="telemetry-kpi">
+              <span class="telemetry-kpi-label">Cobertura</span>
+              <span class="telemetry-kpi-val">24/7 Bilingüe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CORE CAPABILITIES (Commercial SEO Cluster: Automatización de llamadas & Software de call center) -->
+    <section id="capacidades" class="section section-alt reveal-block" aria-labelledby="capHeading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">01 // PLATAFORMA UNIFICADA DE VOZ Y OPERACIONES</p>
+          <h2 id="capHeading">Automatización de Llamadas y Atención Telefónica 24/7 en Una Sola Arquitectura</h2>
+          <p class="lead-copy">
+            Sustituye los menús rígidos de tonos ("marque 1, marque 2") y las hojas de cálculo desconectadas por un software de call center diseñado para absorber picos de volumen y elevar el cumplimiento de SLA.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="card">
+            <span class="card-tag">VOZ IA CONVERSACIONAL</span>
+            <div class="card-media">
+              <picture>
+                <img
+                  src="./assets/images/services/neural-routing.jpg" srcset="./assets/images/services/neural-routing-560w.jpg 560w, ./assets/images/services/neural-routing.jpg 880w" sizes="(max-width: 767px) 92vw, 30vw"
+                  alt="Visualización isométrica de ondas de voz neuronal enrutándose automáticamente hacia canales de atención empresarial"
+                  width="880"
+                  height="660"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <h3>Agentes de Voz con Inteligencia Artificial Bilingües</h3>
+            <p>
+              Atiende conversaciones naturales en español e inglés para recepción de clientes, agendamiento de citas, validación de pedidos, recordatorios y calificación de prospectos sin música de espera.
+            </p>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Detección automática de intención e idioma (ES-MX / EN-US).</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Guiones controlados sin respuestas improvisadas fuera de política.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Confirmación inmediata de folios y citas vía WhatsApp o correo.</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">ENRUTAMIENTO CTI &amp; COPILOTO</span>
+            <div class="card-media">
+              <picture>
+                <img
+                  src="./assets/images/services/acoustic-qa-telemetry.jpg" srcset="./assets/images/services/acoustic-qa-telemetry-560w.jpg 560w, ./assets/images/services/acoustic-qa-telemetry.jpg 880w" sizes="(max-width: 767px) 92vw, 30vw"
+                  alt="Módulos de telecomunicaciones y analizador de espectro acústico para supervisión de calidad QA en centros de contacto"
+                  width="880"
+                  height="660"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <h3>Consola Softphone CTI y Escalamiento Híbrido</h3>
+            <p>
+              Cuando una llamada requiere criterio humano, negociación o contención ejecutiva, AURA transfiere la sesión al agente ideal junto con el resumen previo y sugerencias del copiloto táctico.
+            </p>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Consola CTI con retención, transferencia asistida y tonos DTMF Q.23.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Copiloto en vivo con protocolos de desescalada y respuesta bilingüe.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Supervisión de piso en tiempo real con modo Whisper Coaching.</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">CRM 360 · SLA · QA 4-EJES</span>
+            <h3>CRM Propio, Tickets con SLA y Auditoría de Calidad</h3>
+            <p>
+              Centraliza cada interacción telefónica dentro de un expediente único del cliente. Mide tiempos de resolución, evita incumplimientos de nivel de servicio y audita la calidad operativa.
+            </p>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Historial unificado CRM 360 con trazabilidad completa por llamada.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Matriz de tickets con semáforo SLA y alertas preventivas.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Rúbrica QA de 4 ejes (Protocolo, Cumplimiento, Resolución, Precisión).</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Control de permisos RBAC (Admin, Supervisor, Agente, Analista QA) y exportación CSV.</span></li>
+            </ul>
+            <div style="margin-top: 0.75rem;">
+              <a href="./aura.html" class="btn btn-secondary btn-sm" style="width: 100%;" data-cta-loc="card_crm_console">Probar los 12 Módulos en AURA CX-OS →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LIVE INTERACTIVE CALL SIMULATOR -->
+    <section id="simulador" class="section reveal-block" aria-labelledby="simHeading">
+      <div class="container">
+        <div class="section-header">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem;">
+            <p class="eyebrow">02 // DEMOSTRACIÓN INTERACTIVA EN NAVEGADOR</p>
+            <span class="badge-demo">SANDBOX · DATOS DE DEMOSTRACIÓN</span>
+          </div>
+          <h2 id="simHeading">Prueba en Vivo un Flujo de Atención Telefónica Automatizada</h2>
+          <p class="lead-copy">
+            Selecciona un escenario comercial real, escucha cómo responde el agente de voz utilizando síntesis del navegador y observa qué acciones registra automáticamente en el CRM y la matriz SLA.
+          </p>
+        </div>
+
+        <div class="simulator-shell">
+          <div class="simulator-toolbar">
+            <div class="scenario-tabs" id="simScenarioTabs" role="tablist" aria-label="Escenarios de llamada automatizada">
+              <button type="button" class="scenario-tab" role="tab" aria-selected="true">01 · Agendamiento 24/7 (ES)</button>
+              <button type="button" class="scenario-tab" role="tab" aria-selected="false">02 · Soporte Crítico SLA (ES)</button>
+              <button type="button" class="scenario-tab" role="tab" aria-selected="false">03 · Bilingual Logistics (EN)</button>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+              <button type="button" id="simPlayVoiceBtn" class="btn btn-primary btn-sm">▶ Escuchar Respuesta IA</button>
+              <button type="button" id="simStopVoiceBtn" class="btn btn-secondary btn-sm">■ Detener Audio</button>
+            </div>
+          </div>
+
+          <div class="simulator-body">
+            <div>
+              <div class="waveform-box" style="margin-bottom: 1rem;">
+                <div>
+                  <span class="mono" style="font-size: 0.76rem; font-weight: 700; color: var(--accent-emerald);" id="simLiveStatus">MODO DEMO · LÍNEA LISTA</span>
+                </div>
+                <div class="wave-bars" id="simWaveBars" aria-hidden="true">
+                  <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                  <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                  <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                </div>
+              </div>
+
+              <div id="simTranscriptFeed" class="transcript-feed" aria-live="polite"></div>
+            </div>
+
+            <aside class="sim-sidebar" aria-label="Telemetría resultante en CRM y teclado DTMF">
+              <div class="sim-ledger-box">
+                <span class="telemetry-kpi-label">Intención Detectada</span>
+                <strong class="mono text-accent" id="simIntentVal">BOOK_APPOINTMENT</strong>
+                <span class="telemetry-kpi-label" style="margin-top: 0.35rem;">Acción Automática en CRM 360</span>
+                <p style="font-size: 0.88rem; color: var(--text-primary);" id="simCrmVal">Cita registrada + Confirmación enviada por WhatsApp</p>
+                <span class="telemetry-kpi-label" style="margin-top: 0.35rem;">Evaluación QA Automática</span>
+                <strong class="mono text-emerald" id="simQaVal">98/100 (Respuesta &lt;= 2s)</strong>
+              </div>
+
+              <div class="sim-ledger-box">
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;">
+                  <span class="telemetry-kpi-label">Prueba Acústica DTMF (ITU-T Q.23)</span>
+                </div>
+                <p class="mono" style="font-size: 0.75rem; color: var(--text-muted);" id="dtmfReadout" data-seq="">Toca un dígito para generar frecuencia dual:</p>
+                <div class="dtmf-grid" role="group" aria-label="Teclado telefónico DTMF">
+                  <button type="button" class="dtmf-btn" data-dtmf="1">1</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="2">2</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="3">3</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="4">4</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="5">5</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="6">6</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="7">7</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="8">8</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="9">9</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="*">*</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="0">0</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="#">#</button>
+                </div>
+              </div>
+
+              <a href="./aura.html" class="btn btn-primary" style="width: 100%;" data-cta-loc="simulator_full_os">Abrir Consola Completa AURA CX-OS →</a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ENTERPRISE SOFTWARE ARCHITECTURE & TRANSPARENCY -->
+    <section id="arquitectura" class="section section-alt reveal-block" aria-labelledby="archHeading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">03 // ARQUITECTURA DE SISTEMAS DE COMUNICACIÓN EMPRESARIAL</p>
+          <h2 id="archHeading">Ingeniería Full-Stack Diseñada para Escalar sin Puntos Ciegos</h2>
+          <p class="lead-copy">
+            Inspecciona cómo se articula cada capa tecnológica de AURA, diferenciando con total transparencia el entorno demostrativo interactivo de los conectores de producción.
+          </p>
+        </div>
+
+        <div class="arch-tabs" role="tablist" aria-label="Capas de arquitectura de AURA">
+          <button type="button" class="arch-tab-btn" role="tab" aria-selected="true" data-arch-tab="capa-voz">01 · Telefonía &amp; Voz IA</button>
+          <button type="button" class="arch-tab-btn" role="tab" aria-selected="false" data-arch-tab="capa-crm">02 · CRM 360 &amp; Tickets SLA</button>
+          <button type="button" class="arch-tab-btn" role="tab" aria-selected="false" data-arch-tab="capa-qa">03 · Supervisión &amp; QA 4-Ejes</button>
+          <button type="button" class="arch-tab-btn" role="tab" aria-selected="false" data-arch-tab="capa-seguridad">04 · Seguridad RBAC &amp; PWA</button>
+        </div>
+
+        <div class="card" data-arch-panel="capa-voz">
+          <span class="card-tag">CAPA 01 · PROCESAMIENTO ACÚSTICO Y TRONCALES</span>
+          <h3>Motor Conversacional Bilingüe y Conectividad Telefónica</h3>
+          <p>
+            La arquitectura de producción de AURA contempla flujos bidireccionales de audio de baja latencia mediante WebRTC/SIP, webhooks verificados con firma criptográfica (Twilio / Genesys Cloud) y perfiles de síntesis neuronal configurables por campaña, mientras que la demo pública permite experimentar la lógica completa en navegador usando Web Speech API y síntesis DTMF local sin exponer claves ni costos de telefonía.
+          </p>
+        </div>
+
+        <div class="card arch-panel" data-arch-panel="capa-crm" hidden>
+          <span class="card-tag">CAPA 02 · PERSISTENCIA Y TRAZABILIDAD OPERATIVA</span>
+          <h3>Modelo Relacional CRM 360 y Orquestación de SLA</h3>
+          <p>
+            Cada llamada entrante o saliente se vincula automáticamente a una ficha de cliente, historial de interacciones, etiquetas de prioridad y relojes de cumplimiento SLA. El diseño contempla persistencia transaccional en PostgreSQL con Prisma ORM en despliegues dedicados y un motor relacional en memoria para pruebas instantáneas en el sandbox web.
+          </p>
+        </div>
+
+        <div class="card arch-panel" data-arch-panel="capa-qa" hidden>
+          <span class="card-tag">CAPA 03 · INTELIGENCIA OPERATIVA EN PISO</span>
+          <h3>Radar de Supervisión, Whisper Coaching y Auditoría Automatizada</h3>
+          <p>
+            Los líderes de operación monitorean llamadas activas, tiempos promedio de atención (AHT), tasa de abandono, distribución bilingüe y calificaciones de calidad sobre 4 ejes objetivos, con capacidad de exportar reportes limpios en formato CSV para inteligencia de negocios.
+          </p>
+        </div>
+
+        <div class="card arch-panel" data-arch-panel="capa-seguridad" hidden>
+          <span class="card-tag">CAPA 04 · GOBERNANZA Y CONTINUIDAD</span>
+          <h3>Matriz RBAC de 4 Niveles y Aplicación Web Progresiva (PWA)</h3>
+          <p>
+            Aísla vistas y permisos operativos entre Administradores, Supervisores, Agentes de línea y Analistas de Calidad (QA). Además, se instala como aplicación PWA ligera en estaciones Windows, macOS y dispositivos móviles Android/iOS.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. OPERATIONAL CAPACITY CALCULATOR & COMPARISON TABLE -->
+    <section id="comparativa" class="section reveal-block" aria-labelledby="compHeading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">04 // IMPACTO OPERATIVO Y COMPARATIVA TÉCNICA</p>
+          <h2 id="compHeading">Calcula la Capacidad que Libera un Call Center Automatizado</h2>
+          <p class="lead-copy">
+            Ajusta el volumen mensual de tu operación para estimar cuántas gestiones repetitivas de primer nivel pueden resolverse sin espera y cuántas horas recupera tu equipo especializado.
+          </p>
+        </div>
+
+        <div class="split-grid" style="margin-bottom: 2.25rem;">
+          <div class="calc-panel" aria-label="Calculadora interactiva de automatización telefónica">
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="calcMonthlyCalls">Volumen mensual de llamadas</label>
+                <span class="mono text-accent" id="calcMonthlyLabel">4,500 llamadas/mes</span>
+              </div>
+              <input type="range" id="calcMonthlyCalls" min="500" max="30000" step="500" value="4500" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="calcPeakLines">Llamadas simultáneas en hora pico</label>
+                <span class="mono text-accent" id="calcPeakLabel">15 líneas simultáneas</span>
+              </div>
+              <input type="range" id="calcPeakLines" min="2" max="100" step="1" value="15" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="calcAvgMinutes">Duración media por llamada (AHT)</label>
+                <span class="mono text-accent" id="calcAhtLabel">4 min promedio</span>
+              </div>
+              <input type="range" id="calcAvgMinutes" min="2" max="12" step="1" value="4" />
+            </div>
+
+            <div class="calc-results">
+              <div class="calc-stat">
+                <span class="telemetry-kpi-label">Triaje &amp; Nivel 1 Automatizable*</span>
+                <div class="calc-stat-value" id="outAutomatedCalls">3,060</div>
+              </div>
+              <div class="calc-stat">
+                <span class="telemetry-kpi-label">Horas Humanas Liberadas</span>
+                <div class="calc-stat-value" id="outAgentHours">204 h/mes</div>
+              </div>
+              <div class="calc-stat">
+                <span class="telemetry-kpi-label">Atención en Hora Pico</span>
+                <div class="calc-stat-value" id="outConcurrentCap">15 / 15 sin fila</div>
+              </div>
+            </div>
+            <p style="font-size: 0.78rem; color: var(--text-muted);">
+              *Estimación operativa modelada sobre un 68% de consultas repetitivas de primer contacto (estatus, citas, preguntas frecuentes y captura de datos). El porcentaje real depende de la complejidad de cada campaña.
+            </p>
+          </div>
+
+          <div class="card" style="justify-content: space-between;">
+            <div>
+              <span class="card-tag">CASOS DE USO COMERCIALES</span>
+              <h3 style="margin-top: 0.75rem;">Sectores donde AURA Elimina Llamadas Perdidas</h3>
+              <ul class="feature-checklist" style="margin-top: 1rem;">
+                <li><span class="check-icon" aria-hidden="true">01</span><span><a href="./soluciones-salud-citas.html" class="text-accent"><strong>Clínicas, salud y citas 24/7 →</strong></a> recepción telefónica, confirmación y reagendado automático.</span></li>
+                <li><span class="check-icon" aria-hidden="true">02</span><span><a href="./soluciones-ecommerce-logistica.html" class="text-accent"><strong>E-Commerce, retail y logística →</strong></a> estatus de pedidos, coordinación de última milla y reclamos SLA.</span></li>
+                <li><span class="check-icon" aria-hidden="true">03</span><span><a href="./soluciones-b2b-bilingue.html" class="text-accent"><strong>Call center bilingüe (ES/EN) y soporte B2B →</strong></a> triaje técnico corporativo, nearshoring y Whisper Coaching.</span></li>
+                <li><span class="check-icon" aria-hidden="true">04</span><span><a href="./soluciones-crm-tickets-sla.html" class="text-accent"><strong>CRM 360 y gestión de tickets con SLA →</strong></a> centralización de clientes, folios y alertas de vencimiento.</span></li>
+                <li><span class="check-icon" aria-hidden="true">05</span><span><a href="./soluciones-capacitacion-qa-agentes.html" class="text-accent"><strong>Simulador de llamadas y auditoría QA →</strong></a> entrenamiento bilingüe de agentes y evaluación sobre 4 ejes.</span></li>
+              </ul>
+            </div>
+            <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a href="#solicitar-demo" class="btn btn-primary" data-cta-loc="usecases_demo">Evaluar Mi Caso Operativo</a>
+              <a href="tel:+525650208544" class="btn btn-secondary" data-cta-loc="usecases_tel">Llamar: 56 5020 8544</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-scroll" role="region" aria-label="Tabla comparativa entre AURA, IVR tradicional y operación manual" tabindex="0">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Criterio Operativo</th>
+                <th scope="col">Call Center Manual</th>
+                <th scope="col">IVR Tradicional (Tonos)</th>
+                <th scope="col">AURA Call Center Automatizado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Disponibilidad horaria</strong></td>
+                <td>Limitada a turnos contratados</td>
+                <td>24/7 pero sin resolver casos</td>
+                <td class="aura-col">24/7 resolutiva con escalamiento híbrido</td>
+              </tr>
+              <tr>
+                <td><strong>Llamadas simultáneas</strong></td>
+                <td>1 llamada por agente activo</td>
+                <td>Menú rígido con alto abandono</td>
+                <td class="aura-col">Concurrencia elástica al primer timbre</td>
+              </tr>
+              <tr>
+                <td><strong>Comprensión del cliente</strong></td>
+                <td>Natural (sujeta a fatiga/rotación)</td>
+                <td>Solo dígitos numéricos fijos</td>
+                <td class="aura-col">Lenguaje natural bilingüe (ES-MX / EN-US)</td>
+              </tr>
+              <tr>
+                <td><strong>Registro en CRM y Tickets</strong></td>
+                <td>Captura manual post-llamada</td>
+                <td>Nulo o desconectado</td>
+                <td class="aura-col">Automático con control SLA en tiempo real</td>
+              </tr>
+              <tr>
+                <td><strong>Auditoría de calidad (QA)</strong></td>
+                <td>Muestreo manual menor al 5%</td>
+                <td>No aplica</td>
+                <td class="aura-col">Evaluación estructurada de 4 ejes + Whisper</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ENGINEERING AUTHORITY & FAQ (Semantic SEO) -->
+    <section id="preguntas-frecuentes" class="section section-alt reveal-block" aria-labelledby="faqHeading">
+      <div class="container">
+        <div class="specialist-card" style="margin-bottom: 3rem;">
+          <div class="specialist-photo-wrap">
+            <picture>
+              <img
+                src="./assets/images/general/specialist-profile.jpg" srcset="./assets/images/general/specialist-profile-280w.jpg 280w, ./assets/images/general/specialist-profile.jpg 640w" sizes="104px"
+                alt="Iván Osiris Olguín Becerra — Arquitecto de operaciones Customer Experience bilingües e IA en AURA"
+                width="640"
+                height="688"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div>
+            <p class="eyebrow">DISEÑADO DESDE LA OPERACIÓN REAL DE PISO</p>
+            <h3 style="margin-top: 0.35rem;">Ingeniería guiada por experiencia real en Contact Centers B2B/B2C y Evaluación de Modelos de IA</h3>
+            <p style="margin-top: 0.45rem;">
+              AURA nace de más de 4 años operando cuentas críticas de telecomunicaciones, logística y comercio electrónico entre México y Estados Unidos, combinados con evaluación profesional de sistemas de inteligencia artificial conversacional para garantizar protocolos claros, desescalada efectiva y cumplimiento estricto de SLA.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <p class="eyebrow">05 // RESOLUCIÓN DE DUDAS COMERCIALES Y TÉCNICAS</p>
+          <h2 id="faqHeading">Preguntas Frecuentes sobre Automatización de Atención al Cliente</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>¿Qué es AURA y cómo funciona como call center automatizado?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                AURA es un sistema de call center automatizado que integra agentes de voz con inteligencia artificial bilingües (español e inglés), consola softphone CTI, CRM 360, sistema de tickets con SLA y supervisión QA en una sola plataforma para contestar sin esperas, resolver solicitudes frecuentes y transferir casos de alto valor con contexto completo.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>¿Los agentes de voz con IA reemplazan a los especialistas humanos?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                No: AURA está diseñado bajo un modelo híbrido inteligente. Los agentes de voz automatizan el volumen repetitivo 24/7 (triaje, estatus, agendamiento y captura inicial), mientras que tus especialistas humanos atienden los casos que requieren negociación, empatía compleja o autorización ejecutiva, recibiendo el expediente ya estructurado.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>¿Cómo se diferencia la demostración pública de un despliegue telefónico en producción?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Por seguridad y transparencia técnica, tanto el simulador de esta página como la consola <a href="./aura.html" class="text-accent">AURA CX-OS de 12 módulos</a> operan en modo sandbox interactivo con datos ficticios claramente etiquetados y síntesis Web Speech/Web Audio en el navegador. En despliegues empresariales dedicados, AURA conecta su backend con troncales telefónicas SIP/WebRTC (Twilio o Genesys Cloud), voces neuronales dedicadas y PostgreSQL.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>¿Cómo puedo solicitar una demostración o diagnóstico para mi operación?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Completa el formulario inferior en menos de un minuto o comunícate directamente por llamada o WhatsApp al <strong><a href="tel:+525650208544" class="text-accent">+52 56 5020 8544</a></strong> para analizar tus flujos de llamadas entrantes y salientes.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. B2B DEMO REQUEST & DIRECT CONTACT (+525650208544) -->
+    <section id="solicitar-demo" class="section reveal-block" aria-labelledby="contactHeading">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">06 // IMPLEMENTACIÓN Y DEMOSTRACIÓN PERSONALIZADA</p>
+          <h2 id="contactHeading" style="margin-top: 0.65rem;">Activa un Piloto de Atención Telefónica Automatizada en tu Empresa</h2>
+          <p class="lead-copy" style="margin-top: 0.9rem;">
+            Cuéntanos qué tipo de llamadas recibes o realizas hoy. Configuramos una sesión demostrativa enfocada en tus guiones, horarios, reglas de escalamiento e indicadores SLA.
+          </p>
+
+          <div class="card" style="margin-top: 1.5rem;">
+            <span class="card-tag">CONTACTO DIRECTO VERIFICADO</span>
+            <h3>Línea Comercial y WhatsApp Empresarial</h3>
+            <p>Atención directa en México y soporte para operaciones bilingües (ES / EN):</p>
+            <ul class="feature-checklist" style="margin-top: 0.5rem;">
+              <li>
+                <span class="check-icon" aria-hidden="true">☎</span>
+                <span>Teléfono directo: <a href="tel:+525650208544" class="mono text-accent" data-cta-loc="contact_card_tel"><strong>56 5020 8544</strong> (+52 56 5020 8544)</a></span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">💬</span>
+                <span>WhatsApp inmediato: <a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20informaci%C3%B3n%20y%20demo%20de%20AURA%20Call%20Center%20Automatizado." target="_blank" rel="noopener noreferrer" class="mono text-emerald" data-cta-loc="contact_card_wa"><strong>wa.me/525650208544</strong></a></span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">⚡</span>
+                <span>Sandbox interactivo: <a href="./aura.html" class="text-accent" data-cta-loc="contact_card_console"><strong>Abrir Consola AURA CX-OS en línea</strong></a></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <form id="auraDemoForm" class="demo-form" novalidate aria-label="Formulario para solicitar demostración de AURA">
+          <h3>Solicitar Demostración de AURA</h3>
+          <p style="font-size: 0.88rem;">Todos los campos marcados con * son obligatorios para preparar tu diagnóstico operativo.</p>
+
+          <!-- Honeypot Anti-Spam -->
+          <div class="hp-trap" aria-hidden="true">
+            <label for="companyWebsiteTrap">No llenar este campo</label>
+            <input type="text" id="companyWebsiteTrap" name="companyWebsiteTrap" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="leadName">Nombre completo *</label>
+              <input type="text" id="leadName" name="leadName" class="form-control" autocomplete="name" placeholder="Ej. Alejandro Ramírez" required />
+              <span class="field-error" id="errLeadName" role="alert"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="leadCompany">Empresa u organización *</label>
+              <input type="text" id="leadCompany" name="leadCompany" class="form-control" autocomplete="organization" placeholder="Ej. Grupo Logístico Norte" required />
+              <span class="field-error" id="errLeadCompany" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="leadPhone">Teléfono o WhatsApp (10+ dígitos) *</label>
+              <input type="tel" id="leadPhone" name="leadPhone" class="form-control" autocomplete="tel" placeholder="Ej. 56 5020 8544" required />
+              <span class="field-error" id="errLeadPhone" role="alert"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="leadVolume">Volumen mensual de llamadas</label>
+              <select id="leadVolume" name="leadVolume" class="form-control">
+                <option value="Menos de 1,000 llamadas/mes">Menos de 1,000 llamadas/mes</option>
+                <option value="1,000 a 5,000 llamadas/mes" selected>1,000 a 5,000 llamadas/mes</option>
+                <option value="5,000 a 20,000 llamadas/mes">5,000 a 20,000 llamadas/mes</option>
+                <option value="Más de 20,000 llamadas/mes">Más de 20,000 llamadas/mes</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="leadUseCase">¿Qué proceso telefónico deseas automatizar?</label>
+            <textarea id="leadUseCase" name="leadUseCase" rows="3" class="form-control" placeholder="Ej. Atención entrante 24/7, confirmación de citas, soporte con tickets SLA o atención bilingüe..."></textarea>
+          </div>
+
+          <div id="demoFormStatus" class="form-status" role="status" aria-live="polite"></div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <button type="submit" class="btn btn-whatsapp" style="flex: 1 1 14rem;">Enviar Solicitud por WhatsApp →</button>
+            <button type="button" id="sendViaEmailBtn" class="btn btn-secondary" style="flex: 1 1 11rem;">Enviar por Correo</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Semantic Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="./assets/images/logo/aura-logo.svg" alt="AURA — Sistema de Call Center Automatizado" width="184" height="42" loading="lazy" />
+          <p style="margin-top: 0.85rem; font-size: 0.9rem; max-width: 36ch;">
+            Plataforma tecnológica de call center automatizado, agentes de voz con inteligencia artificial bilingües, CRM 360 y supervisión QA en tiempo real.
+          </p>
+        </div>
+
+        <div>
+          <h3 style="font-size: 0.95rem;">Plataforma</h3>
+          <ul class="footer-links">
+            <li><a href="#capacidades">Agentes de Voz con IA</a></li>
+            <li><a href="#simulador">Simulador Telefónico</a></li>
+            <li><a href="#arquitectura">Arquitectura Full-Stack</a></li>
+            <li><a href="./aura.html" data-cta-loc="footer_console">Consola AURA CX-OS (Demo)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="font-size: 0.95rem;">Soluciones Comerciales</h3>
+          <ul class="footer-links">
+            <li><a href="./soluciones-salud-citas.html">Clínicas y Citas 24/7</a></li>
+            <li><a href="./soluciones-ecommerce-logistica.html">E-Commerce y Logística</a></li>
+            <li><a href="./soluciones-b2b-bilingue.html">Soporte B2B Bilingüe</a></li>
+            <li><a href="./soluciones-crm-tickets-sla.html">CRM 360 y Tickets SLA</a></li>
+            <li><a href="./soluciones-capacitacion-qa-agentes.html">Simulador y Auditoría QA</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="font-size: 0.95rem;">Contacto Directo</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+525650208544" class="mono" data-cta-loc="footer_tel">Tel: +52 56 5020 8544</a></li>
+            <li><a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20AURA%20Call%20Center%20Automatizado." target="_blank" rel="noopener noreferrer" data-cta-loc="footer_wa">WhatsApp: 56 5020 8544</a></li>
+            <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
+            <li><a href="./contacto.html">Diagnóstico &amp; Estado Técnico</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> AURA · Sistema de Call Center Automatizado. Todos los derechos reservados.</span>
+        <span class="mono">Tel. Oficial: 5650208544 (+525650208544)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky B2B Conversion Dock (< 768px) -->
+  <div class="mobile-sticky-cta" role="region" aria-label="Acciones rápidas de contacto">
+    <a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20una%20demostraci%C3%B3n%20comercial%20de%20AURA%20Call%20Center%20Automatizado." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-cta-loc="mobile_sticky_wa">WhatsApp Directo</a>
+    <a href="#solicitar-demo" class="btn btn-primary btn-sm" data-cta-loc="mobile_sticky_demo">Solicitar Demo</a>
+  </div>
+
+  <!-- Privacy-First Analytics Consent Banner (Consent Mode v2 Ready) -->
+  <aside id="auraConsentBanner" class="consent-banner" aria-label="Preferencias de privacidad y analítica" hidden>
+    <p style="font-size: 0.82rem; color: var(--text-secondary);">
+      <strong>Privacidad y medición responsable:</strong> utilizamos almacenamiento local únicamente para recordar tu tema visual y, si lo autorizas, medir eventos comerciales anónimos (fuente de visita y clics de contacto) sin rastreadores publicitarios invasivos.
+    </p>
+    <div class="consent-actions">
+      <button type="button" id="consentAcceptBtn" class="btn btn-primary btn-sm">Aceptar medición</button>
+      <button type="button" id="consentEssentialBtn" class="btn btn-secondary btn-sm">Solo esenciales</button>
+    </div>
+  </aside>
+</body>
+</html>
