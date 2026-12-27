@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AURA — Design Tokens & 3 Creative Direction Systems (css/variables.css)
+   VOKTRIA — Design Tokens & 3 Creative Direction Systems (css/variables.css)
    Default Flagship: Direction B (Premium AI / SaaS — Acoustic Obsidian)
    Switchable Live Prototypes: Direction A (Paper) & Direction C (Next-Gen)
    ========================================================================== */
@@ -103,9 +103,9 @@
 
 :root {
   /* Typography Stacks */
-  --font-display: 'Plus Jakarta Sans', 'Aura Sans Fallback', system-ui, -apple-system, sans-serif;
-  --font-sans: 'Plus Jakarta Sans', 'Aura Sans Fallback', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Aura Mono Fallback', ui-monospace, SFMono-Regular, monospace;
+  --font-display: 'Plus Jakarta Sans', 'Voktria Sans Fallback', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'Voktria Sans Fallback', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Voktria Mono Fallback', ui-monospace, SFMono-Regular, monospace;
 
   /* Fluid Spacing & Geometry */
   --space-xs: 0.5rem;
