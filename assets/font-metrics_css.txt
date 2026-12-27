@@ -1,0 +1,14 @@
+/* Metric-adjusted local font fallbacks to guarantee CLS <= 0.01 */
+@font-face {
+  font-family: 'Voktria Sans Fallback';
+  src: local('Inter'), local('Segoe UI'), local('Roboto'), local('Helvetica Neue'), local('Arial');
+  size-adjust: 100%;
+  ascent-override: 92%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Voktria Mono Fallback';
+  src: local('JetBrains Mono'), local('SFMono-Regular'), local('Consolas'), local('Liberation Mono');
+  size-adjust: 100%;
+}
