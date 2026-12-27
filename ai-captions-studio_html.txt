@@ -1,0 +1,2557 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b10" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="AI Captions Studio — Web App PWA de subtitulado automático palabra por palabra, quemado de video en navegador y exportación directa para CapCut y PowerDirector." />
+  <title>AI Captions Studio OS — Web App &amp; Subtitulador Palabra por Palabra</title>
+  <style>
+    :root, [data-theme="obsidian"] {
+      --bg: #090b10;
+      --panel: #11151e;
+      --panel-alt: #171c28;
+      --input-bg: #0b0e15;
+      --border: #262e40;
+      --border-strong: #38445e;
+      --text: #f3f6fc;
+      --muted: #9ba6bc;
+      --accent: #facc15;
+      --accent-ink: #090b10;
+      --cyan: #22d3ee;
+      --emerald: #34d399;
+      --danger: #f87171;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    [data-theme="paper"] {
+      --bg: #f1f4f9;
+      --panel: #ffffff;
+      --panel-alt: #f8fafc;
+      --input-bg: #ffffff;
+      --border: #cbd5e1;
+      --border-strong: #94a3b8;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #d97706;
+      --accent-ink: #ffffff;
+      --cyan: #0284c7;
+      --emerald: #059669;
+      --danger: #dc2626;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 16px;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-family: var(--mono);
+      font-weight: 800;
+      font-size: 13px;
+      border-radius: 5px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      font-size: 15px;
+    }
+
+    .brand-sub {
+      display: block;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--border-strong);
+      background: var(--panel-alt);
+      color: var(--text);
+    }
+
+    .tag-amber {
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .toolbar-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 16px;
+      background: var(--panel-alt);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      padding: 16px;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 1024px) {
+      .workspace {
+        grid-template-columns: 400px 1fr;
+        align-items: start;
+      }
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px;
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 13px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .stage-wrap {
+      position: relative;
+      width: 100%;
+      background: #04060a;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stage-wrap.ratio-9-16 {
+      aspect-ratio: 9 / 16;
+      max-height: 510px;
+      margin: 0 auto;
+      max-width: 290px;
+    }
+
+    .stage-wrap.ratio-16-9 {
+      aspect-ratio: 16 / 9;
+    }
+
+    .stage-wrap.ratio-1-1 {
+      aspect-ratio: 1 / 1;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    #videoEl, #demoCanvas {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .caption-overlay {
+      position: absolute;
+      left: 5%;
+      right: 5%;
+      bottom: 16%;
+      text-align: center;
+      pointer-events: none;
+      z-index: 5;
+      transition: bottom 0.12s ease;
+    }
+
+    .caption-box {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 6px;
+      line-height: 1.25;
+      word-wrap: break-word;
+      max-width: 100%;
+    }
+
+    .cap-word {
+      display: inline-block;
+      margin: 0 3px;
+      transition: transform 0.08s ease, color 0.08s ease;
+    }
+
+    .cap-word.is-active {
+      transform: scale(1.09);
+    }
+
+    .cap-translation {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.68em;
+      opacity: 0.94;
+      font-weight: 600;
+    }
+
+    .player-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .scrubber-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .scrubber-row input[type="range"] {
+      flex: 1;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .time-readout {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      margin-left: auto;
+    }
+
+    .waveform-box {
+      margin-top: 10px;
+      background: #06080d;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 6px;
+    }
+
+    #waveformCanvas {
+      width: 100%;
+      height: 54px;
+      display: block;
+      cursor: pointer;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--panel-alt);
+      color: var(--text);
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 7px 11px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s, opacity 0.15s;
+    }
+
+    .btn:hover:not(:disabled) {
+      border-color: var(--accent);
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .btn-cyan {
+      background: rgba(34, 211, 238, 0.14);
+      color: var(--cyan);
+      border-color: var(--cyan);
+    }
+
+    .btn-emerald {
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--emerald);
+      border-color: var(--emerald);
+    }
+
+    .btn-sm {
+      padding: 5px 9px;
+      font-size: 12px;
+    }
+
+    .tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      flex: 1 1 auto;
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 8px 10px;
+      background: var(--panel-alt);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 800;
+    }
+
+    .tab-pane {
+      display: none;
+    }
+
+    .tab-pane.active {
+      display: block;
+    }
+
+    .field-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .field label {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    input[type="text"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 100%;
+      background: var(--input-bg);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 7px 9px;
+      font-family: var(--sans);
+      font-size: 13px;
+    }
+
+    input[type="color"] {
+      width: 100%;
+      height: 34px;
+      background: var(--input-bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 2px;
+      cursor: pointer;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 70px;
+    }
+
+    .segments-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 490px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+
+    .seg-item {
+      background: var(--panel-alt);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 10px;
+    }
+
+    .seg-item.playing {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+
+    .seg-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 8px;
+    }
+
+    .seg-idx {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      padding: 2px 6px;
+      background: var(--input-bg);
+      border-radius: 3px;
+    }
+
+    .seg-times {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .seg-times input {
+      width: 76px;
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 4px 6px;
+    }
+
+    .word-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+    }
+
+    .word-chip {
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 2px 6px;
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      color: var(--muted);
+    }
+
+    .export-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 12px;
+    }
+
+    .export-card {
+      background: var(--panel-alt);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .export-card h4 {
+      margin: 0 0 4px 0;
+      font-size: 14px;
+    }
+
+    .export-card p {
+      margin: 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .progress-wrap {
+      display: none;
+      margin-top: 8px;
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      height: 8px;
+      overflow: hidden;
+    }
+
+    .progress-wrap.active {
+      display: block;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.1s linear;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 6, 12, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--panel);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      max-width: 460px;
+      width: 100%;
+      padding: 18px;
+    }
+
+    .modal-box h3 {
+      margin: 0 0 8px 0;
+      font-size: 16px;
+    }
+
+    .modal-box ol {
+      padding-left: 20px;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .modal-box li {
+      margin-bottom: 6px;
+    }
+
+    .toast-banner {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      left: 16px;
+      max-width: 430px;
+      margin-left: auto;
+      background: var(--panel);
+      border: 1px solid var(--accent);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      z-index: 70;
+      display: none;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+    }
+
+    .toast-banner.visible {
+      display: block;
+    }
+  </style>
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/ai-captions-studio.html" />
+  <link rel="manifest" href="./captions-pwa/manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./captions-pwa/icon.svg" />
+  <link rel="apple-touch-icon" sizes="192x192" href="./captions-pwa/icon-192.png" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">CC</span>
+      <div>
+        <span class="brand-title">AI CAPTIONS STUDIO · WEB APP</span>
+        <span class="brand-sub" id="acBrandSub">SUBTÍTULOS PALABRA POR PALABRA · EXPORTACIÓN DE VIDEO · CAPCUT Y POWERDIRECTOR</span>
+      </div>
+    </div>
+    <div class="status-strip">
+      <a href="./index.html" id="acBackBtn" class="btn btn-sm" style="text-decoration:none" title="Volver al portafolio principal de Iván Osiris">← Portafolio</a>
+      <button type="button" id="acLangBtn" class="btn btn-sm" title="Cambiar idioma ES / EN">ES · English</button>
+      <span id="autosaveBadge" class="tag tag-amber">AUTO-GUARDADO ACTIVO</span>
+      <button type="button" id="themeToggleBtn" class="btn btn-sm">Tema: Oscuro</button>
+      <button type="button" id="installAppBtn" class="btn btn-primary btn-sm">Instalar App</button>
+    </div>
+  </header>
+
+  <div id="acQuickGuide" style="padding:8px 16px; background:var(--panel); border-bottom:1px solid var(--border); font-size:12.5px; color:var(--text);">
+    <strong style="color:var(--emerald);">Cómo probar rápido:</strong> 1) Toca un ejemplo en <em>Escenarios Demo</em> (o sube un video propio) · 2) Pulsa Reproducir para ver el resaltado palabra por palabra · 3) Edita estilos o descarga el paquete para CapCut.
+  </div>
+  <div class="toolbar-strip">
+    <div class="toolbar-group">
+      <span style="font-family:var(--mono);color:var(--muted)">ESCENARIOS DEMO:</span>
+      <button type="button" class="btn btn-sm" data-preset-demo="creador">Reel Creador IA</button>
+      <button type="button" class="btn btn-sm" data-preset-demo="b2b">Pitch B2B Bilingüe</button>
+      <button type="button" class="btn btn-sm" data-preset-demo="short">Tutorial Tech 9:16</button>
+    </div>
+    <div class="toolbar-group">
+      <button type="button" id="saveProjectJsonBtn" class="btn btn-sm">Guardar Proyecto .JSON</button>
+      <label for="loadProjectJsonInput" class="btn btn-sm" style="cursor:pointer;margin:0">Abrir .JSON</label>
+      <input type="file" id="loadProjectJsonInput" accept=".json,application/json" style="display:none" />
+      <button type="button" id="resetDemoBtn" class="btn btn-sm">Restaurar</button>
+    </div>
+  </div>
+
+  <main class="workspace">
+    <!-- Columna Izquierda: Monitor de Video, Scrubber y Forma de Onda -->
+    <section class="card">
+      <div class="card-header">
+        <h2 class="card-title" id="acCardTitle1">01 // Vista Previa de Video y Audio</h2>
+        <select id="ratioSelect" aria-label="Formato de pantalla" style="width:auto">
+          <option value="9:16">9:16 (TikTok / Reels / Shorts)</option>
+          <option value="16:9">16:9 (YouTube Horizontal)</option>
+          <option value="1:1">1:1 (Feed Cuadrado)</option>
+        </select>
+      </div>
+
+      <div id="stageWrap" class="stage-wrap ratio-9-16">
+        <video id="videoEl" playsinline style="display:none"></video>
+        <canvas id="demoCanvas" width="540" height="960"></canvas>
+        <div id="captionOverlay" class="caption-overlay">
+          <div id="captionBox" class="caption-box"></div>
+        </div>
+      </div>
+
+      <div class="scrubber-row">
+        <button type="button" id="stepBackBtn" class="btn btn-sm" title="Retroceder 0.15s">-0.15s</button>
+        <input type="range" id="timelineScrubber" min="0" max="8.6" step="0.02" value="0.35" aria-label="Línea de tiempo del video" />
+        <button type="button" id="stepFwdBtn" class="btn btn-sm" title="Avanzar 0.15s">+0.15s</button>
+      </div>
+
+      <div class="player-controls">
+        <button type="button" id="playPauseBtn" class="btn btn-primary">Reproducir</button>
+        <label for="mediaFileInput" class="btn btn-cyan" style="cursor:pointer;margin:0">Cargar Video/Audio</label>
+        <input type="file" id="mediaFileInput" accept="video/*,audio/*" style="display:none" />
+        <span id="timeReadout" class="time-readout">0.35s / 8.60s</span>
+      </div>
+
+      <div class="waveform-box">
+        <canvas id="waveformCanvas" width="600" height="54"></canvas>
+      </div>
+    </section>
+
+    <!-- Columna Derecha: Subtítulos, Estilos y Exportación Directa -->
+    <section class="card">
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" data-tab="tabTimeline">01 // Subtítulos y Guion</button>
+        <button type="button" class="tab-btn" data-tab="tabStyles">02 // Estilos Virales</button>
+        <button type="button" class="tab-btn" data-tab="tabExport">03 // Exportar (CapCut / PowerDirector)</button>
+      </div>
+
+      <!-- Pestaña 1: Editor de Bloques y Sincronización Acústica -->
+      <div id="tabTimeline" class="tab-pane active">
+        <div class="field-grid">
+          <div class="field">
+            <label for="langSelect">Idioma del Audio</label>
+            <select id="langSelect">
+              <option value="es">Español (es-MX / Latam)</option>
+              <option value="en">Inglés (en-US)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="wordsPerBlockSelect">Palabras por Bloque</label>
+            <select id="wordsPerBlockSelect">
+              <option value="1">1 palabra (Impacto rápido)</option>
+              <option value="2">2 palabras (Dinámico)</option>
+              <option value="3" selected>3 palabras (Estándar Hormozi)</option>
+              <option value="5">5 palabras (Editorial)</option>
+              <option value="7">7 palabras (Cine Horizontal)</option>
+            </select>
+          </div>
+          <div class="field" style="justify-content:flex-end">
+            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--text)">
+              <input type="checkbox" id="bilingualToggle" />
+              Doble línea bilingüe (ES + EN)
+            </label>
+          </div>
+        </div>
+
+        <div class="field" style="margin-bottom:12px">
+          <label for="scriptInput">Sincronizador Acústico Web Audio / Dictado en Vivo</label>
+          <textarea id="scriptInput" placeholder="Pega aquí tu guion o dicta con el micrófono para alinearlo automáticamente con las ondas reales de voz...">Convierte cualquier video en subtítulos dinámicos sincronizados palabra por palabra y exporta directo para CapCut y PowerDirector.</textarea>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;align-items:center">
+            <button type="button" id="syncScriptBtn" class="btn btn-cyan btn-sm">Sincronizar Guion con Audio</button>
+            <button type="button" id="micDictateBtn" class="btn btn-sm">Dictar con Micrófono</button>
+            <button type="button" id="addSegmentBtn" class="btn btn-sm">+ Agregar Bloque</button>
+            <span id="segCountBadge" class="tag" style="margin-left:auto">6 bloques</span>
+          </div>
+        </div>
+
+        <div id="segmentsList" class="segments-list"></div>
+      </div>
+
+      <!-- Pestaña 2: Diseñador de Estilos -->
+      <div id="tabStyles" class="tab-pane">
+        <div class="field-grid">
+          <div class="field">
+            <label for="presetSelect">Plantilla Visual Profesional</label>
+            <select id="presetSelect">
+              <option value="hormozi_impact">Hormozi Impact (Amarillo / Borde Grueso)</option>
+              <option value="tiktok_neon">TikTok Cian Neón</option>
+              <option value="cinema_minimal">Cine Clásico Minimal</option>
+              <option value="podcast_clean">Podcast B2B / LinkedIn</option>
+              <option value="bilingual_pro">Doble Línea Bilingüe Pro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fontSizeInput">Tamaño Base (pt ASS)</label>
+            <input type="number" id="fontSizeInput" min="28" max="120" value="68" />
+          </div>
+          <div class="field">
+            <label for="marginVInput">Altura Vertical (% desde abajo)</label>
+            <input type="number" id="marginVInput" min="5" max="75" value="16" />
+          </div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="primaryColorInput">Color Texto Base</label>
+            <input type="color" id="primaryColorInput" value="#FFFFFF" />
+          </div>
+          <div class="field">
+            <label for="highlightColorInput">Color Palabra Activa (Karaoke)</label>
+            <input type="color" id="highlightColorInput" value="#FACC15" />
+          </div>
+          <div class="field">
+            <label for="outlineColorInput">Color Contorno / Sombra</label>
+            <input type="color" id="outlineColorInput" value="#000000" />
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:10px">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer">
+            <input type="checkbox" id="uppercaseCheck" checked />
+            Convertir todo a MAYÚSCULAS
+          </label>
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer">
+            <input type="checkbox" id="wordHighlightCheck" checked />
+            Resaltar palabra activa en tiempo real
+          </label>
+        </div>
+      </div>
+
+      <!-- Pestaña 3: Exportación Profesional + Quemado de Video en Navegador -->
+      <div id="tabExport" class="tab-pane">
+        <div class="field" style="margin-bottom:14px">
+          <label for="projectNameInput">Nombre del Archivo de Proyecto</label>
+          <input type="text" id="projectNameInput" value="reel_ai_captions" />
+        </div>
+
+        <div class="export-grid">
+          <div class="export-card">
+            <div>
+              <h4>Quemar Video con Subtítulos (Sin Servidor)</h4>
+              <p>Renderiza y graba en tu propio navegador un archivo de video con los subtítulos animados incrustados fotograma a fotograma.</p>
+              <div id="burnProgressWrap" class="progress-wrap">
+                <div id="burnProgressBar" class="progress-bar"></div>
+              </div>
+            </div>
+            <button type="button" id="burnVideoWebmBtn" class="btn btn-primary btn-sm">Renderizar Video Subtitulado</button>
+          </div>
+
+          <div class="export-card">
+            <div>
+              <h4>CapCut (Móvil, Web y PC)</h4>
+              <p>Descarga el paquete <code>.ZIP</code> completo, el SRT rítmico para "Subtítulos locales" o <code>draft_content.json</code> en microsegundos.</p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              <button type="button" id="exportCapCutZipBtn" class="btn btn-primary btn-sm">Paquete CapCut .ZIP</button>
+              <button type="button" id="exportCapCutSrtBtn" class="btn btn-sm">CapCut .SRT</button>
+              <button type="button" id="exportCapCutJsonBtn" class="btn btn-sm">draft_content.json</button>
+            </div>
+          </div>
+
+          <div class="export-card">
+            <div>
+              <h4>CyberLink PowerDirector</h4>
+              <p>Paquete con <strong>UTF-8 BOM + CRLF</strong>, separación mínima de 40 ms para proteger tildes y <code>ñ</code>, más marcadores XML SMPTE.</p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              <button type="button" id="exportPowerDirectorZipBtn" class="btn btn-cyan btn-sm">Paquete PowerDirector .ZIP</button>
+              <button type="button" id="exportPowerDirectorBtn" class="btn btn-sm">PowerDirector .SRT (BOM)</button>
+            </div>
+          </div>
+
+          <div class="export-card">
+            <div>
+              <h4>ASS Karaoke, SRT y WebVTT</h4>
+              <p>SubStation Alpha v4+ con etiquetas <code>\kf</code> para FFmpeg/Aegisub, más SRT universal y VTT para YouTube y web.</p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              <button type="button" id="exportAssBtn" class="btn btn-emerald btn-sm">Descargar .ASS Karaoke</button>
+              <button type="button" id="exportSrtBtn" class="btn btn-sm">Descargar .SRT</button>
+              <button type="button" id="exportVttBtn" class="btn btn-sm">Descargar .VTT</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de Instalación como App (PWA Android / iOS / Escritorio) -->
+  <div id="installModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="modal-box">
+      <h3 id="installModalTitle">Instalar AI Captions Studio como Aplicación</h3>
+      <p style="font-size:13px;color:var(--muted);margin:0 0 10px 0">Una vez publicada en tu GitHub Pages, puedes tenerla como App nativa en tu pantalla de inicio sin pasar por tiendas:</p>
+      <ol>
+        <li><strong>En Android (Chrome / Edge):</strong> Abre el enlace de la app en tu navegador, toca el menú de tres puntos <strong>⋮</strong> arriba a la derecha y selecciona <strong>Instalar aplicación</strong> o <strong>Agregar a la pantalla principal</strong>.</li>
+        <li><strong>En iPhone (Safari):</strong> Toca el botón <strong>Compartir</strong> abajo al centro y elige <strong>Agregar a inicio</strong>.</li>
+        <li><strong>En PC (Windows / Mac):</strong> Haz clic en el icono de instalación en el extremo derecho de la barra de direcciones.</li>
+      </ol>
+      <div style="display:flex;justify-content:flex-end;margin-top:12px">
+        <button type="button" id="closeInstallModalBtn" class="btn btn-primary btn-sm">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =========================================================================
+       MÓDULO 1: Empaquetador PKZIP ligero en JavaScript puro (CRC32 + STORE)
+       Permite descargar paquetes .ZIP para CapCut y PowerDirector sin servidor
+       ========================================================================= */
+    (function (global) {
+      var crcTable = (function () {
+        var c, table = new Uint32Array(256);
+        for (var n = 0; n < 256; n++) {
+          c = n;
+          for (var k = 0; k < 8; k++) {
+            c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+          }
+          table[n] = c >>> 0;
+        }
+        return table;
+      })();
+
+      function crc32(bytes) {
+        var crc = 0xFFFFFFFF;
+        for (var i = 0; i < bytes.length; i++) {
+          crc = (crc >>> 8) ^ crcTable[(crc ^ bytes[i]) & 0xFF];
+        }
+        return (crc ^ 0xFFFFFFFF) >>> 0;
+      }
+
+      function strToUtf8Bytes(str) {
+        return new TextEncoder().encode(str);
+      }
+
+      function buildZipBlob(filesList) {
+        var localParts = [];
+        var centralParts = [];
+        var offset = 0;
+        var enc = new TextEncoder();
+
+        for (var i = 0; i < filesList.length; i++) {
+          var item = filesList[i];
+          var nameBytes = enc.encode(item.name);
+          var dataBytes = (item.bytes instanceof Uint8Array) ? item.bytes : strToUtf8Bytes(String(item.content || ''));
+          var crc = crc32(dataBytes);
+          var size = dataBytes.length;
+
+          var localHdr = new Uint8Array(30 + nameBytes.length);
+          var lv = new DataView(localHdr.buffer);
+          lv.setUint32(0, 0x04034b50, true);
+          lv.setUint16(4, 20, true);
+          lv.setUint16(6, 0x0800, true); // UTF-8 filename flag
+          lv.setUint16(8, 0, true);      // STORE (0)
+          lv.setUint16(10, 0, true);
+          lv.setUint16(12, 0x599B, true);
+          lv.setUint32(14, crc, true);
+          lv.setUint32(18, size, true);
+          lv.setUint32(22, size, true);
+          lv.setUint16(26, nameBytes.length, true);
+          lv.setUint16(28, 0, true);
+          localHdr.set(nameBytes, 30);
+
+          localParts.push(localHdr, dataBytes);
+
+          var centHdr = new Uint8Array(46 + nameBytes.length);
+          var cv = new DataView(centHdr.buffer);
+          cv.setUint32(0, 0x02014b50, true);
+          cv.setUint16(4, 20, true);
+          cv.setUint16(6, 20, true);
+          cv.setUint16(8, 0x0800, true);
+          cv.setUint16(10, 0, true);
+          cv.setUint16(12, 0, true);
+          cv.setUint16(14, 0x599B, true);
+          cv.setUint32(16, crc, true);
+          cv.setUint32(20, size, true);
+          cv.setUint32(24, size, true);
+          cv.setUint16(28, nameBytes.length, true);
+          cv.setUint16(30, 0, true);
+          cv.setUint16(32, 0, true);
+          cv.setUint16(34, 0, true);
+          cv.setUint16(36, 0, true);
+          cv.setUint32(38, 0, true);
+          cv.setUint32(42, offset, true);
+          centHdr.set(nameBytes, 46);
+
+          centralParts.push(centHdr);
+          offset += localHdr.length + dataBytes.length;
+        }
+
+        var centralSize = 0;
+        for (var c = 0; c < centralParts.length; c++) centralSize += centralParts[c].length;
+
+        var eocd = new Uint8Array(22);
+        var ev = new DataView(eocd.buffer);
+        ev.setUint32(0, 0x06054b50, true);
+        ev.setUint16(4, 0, true);
+        ev.setUint16(6, 0, true);
+        ev.setUint16(8, filesList.length, true);
+        ev.setUint16(10, filesList.length, true);
+        ev.setUint32(12, centralSize, true);
+        ev.setUint32(16, offset, true);
+        ev.setUint16(20, 0, true);
+
+        return new Blob(localParts.concat(centralParts, [eocd]), { type: 'application/zip' });
+      }
+
+      global.MiniZipBuilder = { buildZipBlob: buildZipBlob };
+    })(window);
+
+    /* =========================================================================
+       MÓDULO 2: Exportadores Profesionales (SRT, VTT, ASS, CapCut, PowerDirector)
+       ========================================================================= */
+    (function (global) {
+      function pad2(n) { return String(n).padStart(2, '0'); }
+      function pad3(n) { return String(n).padStart(3, '0'); }
+
+      function formatSrtTime(sec) {
+        var msTotal = Math.max(0, Math.round(sec * 1000));
+        var hrs = Math.floor(msTotal / 3600000);
+        var rem = msTotal % 3600000;
+        var mins = Math.floor(rem / 60000);
+        rem = rem % 60000;
+        var secs = Math.floor(rem / 1000);
+        var ms = rem % 1000;
+        return pad2(hrs) + ':' + pad2(mins) + ':' + pad2(secs) + ',' + pad3(ms);
+      }
+
+      function formatVttTime(sec) {
+        return formatSrtTime(sec).replace(',', '.');
+      }
+
+      function formatAssTime(sec) {
+        var csTotal = Math.max(0, Math.round(sec * 100));
+        var hrs = Math.floor(csTotal / 360000);
+        var rem = csTotal % 360000;
+        var mins = Math.floor(rem / 6000);
+        rem = rem % 6000;
+        var secs = Math.floor(rem / 100);
+        var cs = rem % 100;
+        return hrs + ':' + pad2(mins) + ':' + pad2(secs) + '.' + pad2(cs);
+      }
+
+      function formatSmpte30(sec) {
+        var totalFrames = Math.max(0, Math.round(sec * 30));
+        var ff = totalFrames % 30;
+        var sTot = Math.floor(totalFrames / 30);
+        var hrs = Math.floor(sTot / 3600);
+        var mins = Math.floor((sTot % 3600) / 60);
+        var secs = sTot % 60;
+        return pad2(hrs) + ':' + pad2(mins) + ':' + pad2(secs) + ':' + pad2(ff);
+      }
+
+      function hexToAssBgr(hex) {
+        var clean = String(hex || '#FFFFFF').replace('#', '');
+        if (clean.length !== 6) clean = 'FFFFFF';
+        var rr = clean.slice(0, 2).toUpperCase();
+        var gg = clean.slice(2, 4).toUpperCase();
+        var bb = clean.slice(4, 6).toUpperCase();
+        return '&H00' + bb + gg + rr;
+      }
+
+      function normalizeSegments(segments, minGapSec) {
+        var gap = minGapSec || 0;
+        var copy = segments.slice().sort(function (a, b) { return a.start - b.start; });
+        var out = [];
+        var prevEnd = 0;
+        for (var i = 0; i < copy.length; i++) {
+          var s = Math.max(Number(copy[i].start) || 0, i === 0 ? 0 : prevEnd + gap);
+          var e = Math.max(Number(copy[i].end) || (s + 0.4), s + 0.12);
+          out.push({
+            id: i + 1,
+            start: Number(s.toFixed(3)),
+            end: Number(e.toFixed(3)),
+            text: String(copy[i].text || '').trim(),
+            translation: String(copy[i].translation || '').trim(),
+            words: Array.isArray(copy[i].words) ? copy[i].words : []
+          });
+          prevEnd = e;
+        }
+        return out;
+      }
+
+      function applyCase(txt, style) {
+        return style && style.uppercase ? String(txt).toUpperCase() : String(txt);
+      }
+
+      function buildSrt(segments, style, useCrlf, minGapSec) {
+        var norm = normalizeSegments(segments, minGapSec || 0);
+        var nl = useCrlf ? '\r\n' : '\n';
+        var blocks = [];
+        for (var i = 0; i < norm.length; i++) {
+          var seg = norm[i];
+          var line = applyCase(seg.text, style);
+          if (seg.translation) line += nl + seg.translation;
+          blocks.push(seg.id + nl + formatSrtTime(seg.start) + ' --> ' + formatSrtTime(seg.end) + nl + line);
+        }
+        return blocks.join(nl + nl) + nl;
+      }
+
+      function buildVtt(segments, style) {
+        var norm = normalizeSegments(segments, 0);
+        var lines = [
+          'WEBVTT',
+          'Kind: captions',
+          '',
+          'STYLE',
+          '::cue { color: ' + style.primaryColor + '; background-color: rgba(9,11,16,0.72); }',
+          '::cue(c.active) { color: ' + style.highlightColor + '; font-weight: bold; }',
+          ''
+        ];
+        for (var i = 0; i < norm.length; i++) {
+          var seg = norm[i];
+          lines.push(String(seg.id));
+          lines.push(formatVttTime(seg.start) + ' --> ' + formatVttTime(seg.end) + ' line:82% position:50% align:center');
+          if (seg.words && seg.words.length > 0) {
+            var wParts = [];
+            for (var j = 0; j < seg.words.length; j++) {
+              var w = seg.words[j];
+              var wt = applyCase(w.word, style);
+              wParts.push(j === 0 ? '<c.active>' + wt + '</c>' : '<' + formatVttTime(w.start) + '><c.active>' + wt + '</c>');
+            }
+            lines.push(wParts.join(' '));
+          } else {
+            lines.push(applyCase(seg.text, style));
+          }
+          if (seg.translation) lines.push(seg.translation);
+          lines.push('');
+        }
+        return lines.join('\n');
+      }
+
+      function buildAss(segments, style, resX, resY) {
+        var norm = normalizeSegments(segments, 0);
+        var pCol = hexToAssBgr(style.primaryColor);
+        var hCol = hexToAssBgr(style.highlightColor);
+        var oCol = hexToAssBgr(style.outlineColor);
+        var header = [
+          '[Script Info]',
+          'Title: AI Captions Studio Export',
+          'ScriptType: v4.00+',
+          'WrapStyle: 0',
+          'ScaledBorderAndShadow: yes',
+          'PlayResX: ' + (resX || 1080),
+          'PlayResY: ' + (resY || 1920),
+          '',
+          '[V4+ Styles]',
+          'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding',
+          'Style: Default,DejaVu Sans,' + style.fontSize + ',' + pCol + ',' + hCol + ',' + oCol + ',&H80000000,-1,0,0,0,100,100,0,0,1,' + style.outlineWidth + ',2,2,60,60,' + style.marginV + ',1',
+          '',
+          '[Events]',
+          'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text'
+        ];
+
+        for (var i = 0; i < norm.length; i++) {
+          var seg = norm[i];
+          if (style.wordHighlight && seg.words && seg.words.length > 0) {
+            for (var a = 0; a < seg.words.length; a++) {
+              var evStart = a === 0 ? seg.start : seg.words[a].start;
+              var evEnd = (a + 1 < seg.words.length) ? seg.words[a + 1].start : seg.end;
+              if (evEnd <= evStart) evEnd = evStart + 0.06;
+              var cs = Math.max(1, Math.round((evEnd - evStart) * 100));
+              var parts = [];
+              for (var k = 0; k < seg.words.length; k++) {
+                var safeW = applyCase(seg.words[k].word, style).replace(/[\\{}]/g, '');
+                if (k === a) {
+                  parts.push('{\\kf' + cs + '\\c' + hCol + '\\fscx106\\fscy106}' + safeW + '{\\c' + pCol + '\\fscx100\\fscy100}');
+                } else {
+                  parts.push(safeW);
+                }
+              }
+              var txtLine = parts.join(' ');
+              if (seg.translation) txtLine += '\\N' + seg.translation.replace(/[\\{}]/g, '');
+              header.push('Dialogue: 0,' + formatAssTime(evStart) + ',' + formatAssTime(evEnd) + ',Default,,0,0,0,,' + txtLine);
+            }
+          } else {
+            var cleanTxt = applyCase(seg.text, style).replace(/[\\{}]/g, '');
+            if (seg.translation) cleanTxt += '\\N' + seg.translation.replace(/[\\{}]/g, '');
+            header.push('Dialogue: 0,' + formatAssTime(seg.start) + ',' + formatAssTime(seg.end) + ',Default,,0,0,0,,' + cleanTxt);
+          }
+        }
+        return header.join('\n') + '\n';
+      }
+
+      function buildCapCutDraftJson(segments, style, resX, resY) {
+        var norm = normalizeSegments(segments, 0.01);
+        var totalUs = Math.round((norm.length ? norm[norm.length - 1].end : 1) * 1000000);
+        var texts = [];
+        var trackSegs = [];
+        for (var i = 0; i < norm.length; i++) {
+          var seg = norm[i];
+          var matId = 'MAT-' + (1000 + i);
+          var segId = 'SEG-' + (2000 + i);
+          var startUs = Math.round(seg.start * 1000000);
+          var durUs = Math.max(80000, Math.round((seg.end - seg.start) * 1000000));
+          texts.push({
+            id: matId,
+            type: 'subtitle',
+            content: applyCase(seg.text, style),
+            font_size: Number((style.fontSize / 5).toFixed(1)),
+            text_color: style.highlightColor,
+            border_color: style.outlineColor,
+            words: (seg.words || []).map(function (w) {
+              return {
+                text: applyCase(w.word, style),
+                start_time: Math.round(w.start * 1000000),
+                duration: Math.max(50000, Math.round((w.end - w.start) * 1000000))
+              };
+            })
+          });
+          trackSegs.push({
+            id: segId,
+            material_id: matId,
+            target_timerange: { start: startUs, duration: durUs },
+            clip: { transform: { x: 0, y: -0.68 } },
+            visible: true
+          });
+        }
+        return JSON.stringify({
+          id: 'CAPCUT-DRAFT-AI-CAPTIONS',
+          version: 360000,
+          platform: 'all',
+          duration: totalUs,
+          canvas_config: {
+            width: resX || 1080,
+            height: resY || 1920,
+            ratio: (resY || 1920) > (resX || 1080) ? '9:16' : '16:9'
+          },
+          materials: { texts: texts },
+          tracks: [{ id: 'TRACK-TEXT-01', type: 'text', segments: trackSegs }]
+        }, null, 2);
+      }
+
+      function buildPowerDirectorXml(segments, style) {
+        var norm = normalizeSegments(segments, 0.04);
+        var rows = ['<?xml version="1.0" encoding="UTF-8"?>', '<PowerDirectorSubtitleTrack fps="30" encoding="UTF-8-BOM">'];
+        for (var i = 0; i < norm.length; i++) {
+          var s = norm[i];
+          var safe = applyCase(s.text, style).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          rows.push('  <SubtitleCue index="' + s.id + '" startTimecode="' + formatSmpte30(s.start) + '" endTimecode="' + formatSmpte30(s.end) + '">' + safe + '</SubtitleCue>');
+        }
+        rows.push('</PowerDirectorSubtitleTrack>');
+        return rows.join('\r\n');
+      }
+
+      function triggerBlobDownload(filename, blob) {
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () {
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+        }, 300);
+      }
+
+      function triggerDownload(filename, bytesOrText, mimeType, prependUtf8Bom) {
+        var parts = [];
+        if (prependUtf8Bom) parts.push(new Uint8Array([0xEF, 0xBB, 0xBF]));
+        parts.push(bytesOrText);
+        var blob = new Blob(parts, { type: mimeType || 'text/plain;charset=utf-8' });
+        triggerBlobDownload(filename, blob);
+      }
+
+      global.AICaptionsExporters = {
+        buildSrt: buildSrt,
+        buildVtt: buildVtt,
+        buildAss: buildAss,
+        buildCapCutDraftJson: buildCapCutDraftJson,
+        buildPowerDirectorXml: buildPowerDirectorXml,
+        triggerDownload: triggerDownload,
+        triggerBlobDownload: triggerBlobDownload
+      };
+    })(window);
+
+    /* =========================================================================
+       MÓDULO 3: Controlador Principal de la Web App (DSP, Quemado Canvas & PWA)
+       ========================================================================= */
+    (function () {
+      var STORAGE_KEY = 'ai_captions_studio_state_v2';
+      var THEME_KEY = 'ai_captions_studio_theme';
+      var deferredInstallPrompt = null;
+
+      var PRESETS = {
+        hormozi_impact: {
+          label: 'Hormozi Impact (9:16 Viral)',
+          fontSize: 68,
+          primaryColor: '#FFFFFF',
+          highlightColor: '#FACC15',
+          outlineColor: '#000000',
+          outlineWidth: 4,
+          marginV: 16,
+          uppercase: true,
+          wordHighlight: true,
+          bgAlpha: 0.18
+        },
+        tiktok_neon: {
+          label: 'TikTok Cian Neón',
+          fontSize: 64,
+          primaryColor: '#F8FAFC',
+          highlightColor: '#22D3EE',
+          outlineColor: '#060913',
+          outlineWidth: 4,
+          marginV: 18,
+          uppercase: true,
+          wordHighlight: true,
+          bgAlpha: 0.48
+        },
+        cinema_minimal: {
+          label: 'Cine Clásico Minimal',
+          fontSize: 48,
+          primaryColor: '#F8FAFC',
+          highlightColor: '#FBBF24',
+          outlineColor: '#111827',
+          outlineWidth: 2,
+          marginV: 10,
+          uppercase: false,
+          wordHighlight: false,
+          bgAlpha: 0.56
+        },
+        podcast_clean: {
+          label: 'Podcast B2B / LinkedIn',
+          fontSize: 56,
+          primaryColor: '#FFFFFF',
+          highlightColor: '#34D399',
+          outlineColor: '#0F172A',
+          outlineWidth: 3,
+          marginV: 15,
+          uppercase: false,
+          wordHighlight: true,
+          bgAlpha: 0.72
+        },
+        bilingual_pro: {
+          label: 'Doble Línea Bilingüe ES/EN',
+          fontSize: 54,
+          primaryColor: '#FFFFFF',
+          highlightColor: '#F59E0B',
+          outlineColor: '#000000',
+          outlineWidth: 3,
+          marginV: 14,
+          uppercase: false,
+          wordHighlight: true,
+          bgAlpha: 0.65
+        }
+      };
+
+      var DEMO_SCENARIOS = {
+        creador: {
+          name: 'reel_ai_captions',
+          bilingual: false,
+          script: 'Convierte cualquier video en subtítulos dinámicos sincronizados palabra por palabra y exporta directo para CapCut y PowerDirector.',
+          translations: ['Turn any video', 'into dynamic captions', 'synced word by word', 'and export straight', 'to CapCut and PowerDirector.']
+        },
+        b2b: {
+          name: 'pitch_b2b_bilingue',
+          bilingual: true,
+          script: 'Automatiza tu operación comercial con aplicaciones web rápidas, inteligencia artificial bilingüe y métricas reales.',
+          translations: ['Automate your business ops', 'with fast web applications,', 'bilingual artificial intelligence', 'and real performance metrics.']
+        },
+        short: {
+          name: 'tutorial_tech_shorts',
+          bilingual: false,
+          script: 'Tres pasos para publicar mejores videos hoy: audio limpio, gancho visual en dos segundos y subtítulos dinámicos.',
+          translations: ['Three steps to publish', 'better videos today:', 'clean audio, visual hook,', 'and dynamic captions.']
+        }
+      };
+
+      var INITIAL_WORDS = [
+        { word: 'Convierte', start: 0.20, end: 0.68 },
+        { word: 'cualquier', start: 0.69, end: 1.15 },
+        { word: 'video', start: 1.16, end: 1.58 },
+        { word: 'en', start: 1.65, end: 1.82 },
+        { word: 'subtítulos', start: 1.83, end: 2.42 },
+        { word: 'dinámicos', start: 2.43, end: 3.05 },
+        { word: 'sincronizados', start: 3.20, end: 3.92 },
+        { word: 'palabra', start: 3.93, end: 4.35 },
+        { word: 'por', start: 4.36, end: 4.56 },
+        { word: 'palabra', start: 4.57, end: 5.08 },
+        { word: 'y', start: 5.20, end: 5.35 },
+        { word: 'exporta', start: 5.36, end: 5.84 },
+        { word: 'directo', start: 5.85, end: 6.28 },
+        { word: 'para', start: 6.29, end: 6.54 },
+        { word: 'CapCut', start: 6.55, end: 7.05 },
+        { word: 'y', start: 7.06, end: 7.20 },
+        { word: 'PowerDirector.', start: 7.21, end: 8.15 }
+      ];
+
+      var activeTranslations = DEMO_SCENARIOS.creador.translations;
+
+      var state = {
+        projectName: 'reel_ai_captions',
+        aspectRatio: '9:16',
+        duration: 8.6,
+        currentTime: 0.35,
+        playing: false,
+        burningVideo: false,
+        hasUserVideo: false,
+        wordsPerBlock: 3,
+        showBilingual: false,
+        waveformEnvelope: [],
+        speechIntervals: [[0.18, 3.08], [3.18, 5.10], [5.18, 8.20]],
+        style: Object.assign({}, PRESETS.hormozi_impact),
+        allWords: INITIAL_WORDS.slice(),
+        segments: []
+      };
+
+      var rafId = null;
+      var lastTickMs = 0;
+
+      function showToast(msg) {
+        var el = document.getElementById('toastBanner');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add('visible');
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(function () {
+          el.classList.remove('visible');
+        }, 3400);
+      }
+
+      function persistState() {
+        try {
+          var payload = {
+            projectName: state.projectName,
+            aspectRatio: state.aspectRatio,
+            wordsPerBlock: state.wordsPerBlock,
+            showBilingual: state.showBilingual,
+            style: state.style,
+            segments: state.segments
+          };
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+          var badge = document.getElementById('autosaveBadge');
+          if (badge) badge.textContent = 'GUARDADO LOCAL';
+        } catch (err) {
+          // Modo privado o almacenamiento restringido
+        }
+      }
+
+      function loadPersistedState() {
+        try {
+          var savedTheme = localStorage.getItem(THEME_KEY);
+          if (savedTheme === 'paper' || savedTheme === 'obsidian') {
+            document.documentElement.setAttribute('data-theme', savedTheme);
+          }
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return false;
+          var parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.segments) && parsed.segments.length > 0) {
+            state.projectName = parsed.projectName || state.projectName;
+            state.aspectRatio = parsed.aspectRatio || '9:16';
+            state.wordsPerBlock = Number(parsed.wordsPerBlock) || 3;
+            state.showBilingual = Boolean(parsed.showBilingual);
+            if (parsed.style) state.style = Object.assign({}, PRESETS.hormozi_impact, parsed.style);
+            state.segments = parsed.segments;
+            var maxEnd = state.segments[state.segments.length - 1].end || 8.6;
+            state.duration = Math.max(4.0, maxEnd + 0.45);
+            return true;
+          }
+        } catch (err) {
+          return false;
+        }
+        return false;
+      }
+
+      function regroupFromWords(words, maxWords, includeTranslations) {
+        var segs = [];
+        var bucket = [];
+        for (var i = 0; i < words.length; i++) {
+          bucket.push(Object.assign({}, words[i]));
+          var isEnd = (bucket.length >= maxWords) || (i === words.length - 1);
+          if (isEnd) {
+            var s = bucket[0].start;
+            var e = Math.max(bucket[bucket.length - 1].end, s + 0.15);
+            var idx = segs.length + 1;
+            segs.push({
+              id: idx,
+              start: Number(s.toFixed(2)),
+              end: Number(e.toFixed(2)),
+              text: bucket.map(function (w) { return w.word; }).join(' '),
+              translation: includeTranslations ? (activeTranslations[(idx - 1) % activeTranslations.length] || '') : '',
+              words: bucket
+            });
+            bucket = [];
+          }
+        }
+        return segs;
+      }
+
+      function buildSyntheticWaveform() {
+        var bins = 96;
+        var arr = [];
+        for (var i = 0; i < bins; i++) {
+          var t = (i / bins) * state.duration;
+          var inSpeech = state.speechIntervals.some(function (iv) { return t >= iv[0] && t <= iv[1]; });
+          var val = inSpeech ? (0.38 + 0.52 * Math.abs(Math.sin(i * 0.65))) : 0.06;
+          arr.push(Number(val.toFixed(3)));
+        }
+        state.waveformEnvelope = arr;
+      }
+
+      function getActiveSegmentAt(t) {
+        for (var i = 0; i < state.segments.length; i++) {
+          if (t >= state.segments[i].start && t <= state.segments[i].end) {
+            return state.segments[i];
+          }
+        }
+        return null;
+      }
+
+      function paintCaptionsOnCanvas(ctx, w, h, t) {
+        var activeSeg = getActiveSegmentAt(t);
+        if (!activeSeg) return;
+
+        var fontPx = Math.max(20, Math.round((state.style.fontSize / 1080) * Math.max(w, 540)));
+        ctx.save();
+        ctx.font = '800 ' + fontPx + 'px system-ui, -apple-system, sans-serif';
+        ctx.textBaseline = 'middle';
+
+        var words = (activeSeg.words && activeSeg.words.length > 0)
+          ? activeSeg.words
+          : [{ word: activeSeg.text, start: activeSeg.start, end: activeSeg.end }];
+
+        var tokens = words.map(function (wObj, idx) {
+          var nextStart = (idx + 1 < words.length) ? words[idx + 1].start : (activeSeg.end + 0.05);
+          var isAct = state.style.wordHighlight && ((t >= wObj.start && t < nextStart) || (idx === 0 && t < wObj.end));
+          var txt = state.style.uppercase ? String(wObj.word).toUpperCase() : String(wObj.word);
+          return { text: txt, active: isAct, width: ctx.measureText(txt).width };
+        });
+
+        var spaceW = ctx.measureText(' ').width;
+        var maxLineW = w * 0.86;
+        var lines = [];
+        var curLine = [];
+        var curW = 0;
+
+        for (var i = 0; i < tokens.length; i++) {
+          var tk = tokens[i];
+          var addW = (curLine.length ? spaceW : 0) + tk.width;
+          if (curLine.length && (curW + addW > maxLineW)) {
+            lines.push({ items: curLine, width: curW });
+            curLine = [tk];
+            curW = tk.width;
+          } else {
+            curLine.push(tk);
+            curW += addW;
+          }
+        }
+        if (curLine.length) lines.push({ items: curLine, width: curW });
+
+        var lineH = fontPx * 1.28;
+        var baseBottomY = h - (h * (state.style.marginV / 100));
+        var blockTopY = baseBottomY - (lines.length * lineH);
+
+        if (state.style.bgAlpha > 0.05) {
+          var widest = lines.reduce(function (m, ln) { return Math.max(m, ln.width); }, 0);
+          ctx.fillStyle = 'rgba(9, 11, 16, ' + state.style.bgAlpha + ')';
+          var padX = 16, padY = 10;
+          ctx.fillRect((w - widest) / 2 - padX, blockTopY - padY, widest + padX * 2, lines.length * lineH + padY * 1.5);
+        }
+
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = Math.max(2, state.style.outlineWidth * 1.4);
+        ctx.strokeStyle = state.style.outlineColor;
+
+        for (var r = 0; r < lines.length; r++) {
+          var lnObj = lines[r];
+          var xCursor = (w - lnObj.width) / 2;
+          var yPos = blockTopY + r * lineH + lineH * 0.45;
+          for (var c = 0; c < lnObj.items.length; c++) {
+            var item = lnObj.items[c];
+            ctx.strokeText(item.text, xCursor, yPos);
+            ctx.fillStyle = item.active ? state.style.highlightColor : state.style.primaryColor;
+            ctx.fillText(item.text, xCursor, yPos);
+            xCursor += item.width + spaceW;
+          }
+        }
+
+        if (activeSeg.translation) {
+          var subPx = Math.max(15, Math.round(fontPx * 0.68));
+          ctx.font = '600 ' + subPx + 'px system-ui, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.lineWidth = 3;
+          ctx.strokeText(activeSeg.translation, w / 2, baseBottomY + subPx * 0.65);
+          ctx.fillStyle = '#e2e8f0';
+          ctx.fillText(activeSeg.translation, w / 2, baseBottomY + subPx * 0.65);
+        }
+        ctx.restore();
+      }
+
+      function drawDemoStage(includeBurnedCaptions) {
+        var canvas = document.getElementById('demoCanvas');
+        if (!canvas) return;
+        var ctx = canvas.getContext('2d');
+        var w = canvas.width;
+        var h = canvas.height;
+        var vid = document.getElementById('videoEl');
+
+        if (state.hasUserVideo && vid && vid.readyState >= 2) {
+          ctx.fillStyle = '#000000';
+          ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(vid, 0, 0, w, h);
+        } else {
+          var grad = ctx.createLinearGradient(0, 0, w, h);
+          grad.addColorStop(0, '#0c1220');
+          grad.addColorStop(0.55, '#131c31');
+          grad.addColorStop(1, '#090b10');
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, w, h);
+
+          ctx.strokeStyle = 'rgba(148, 163, 184, 0.08)';
+          ctx.lineWidth = 1;
+          for (var gx = 0; gx < w; gx += 48) {
+            ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, h); ctx.stroke();
+          }
+          for (var gy = 0; gy < h; gy += 48) {
+            ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(w, gy); ctx.stroke();
+          }
+
+          var cx = w / 2;
+          var cy = h * 0.36;
+          var binIdx = Math.min(state.waveformEnvelope.length - 1, Math.max(0, Math.floor((state.currentTime / Math.max(0.1, state.duration)) * state.waveformEnvelope.length)));
+          var amp = state.waveformEnvelope[binIdx] || 0.15;
+
+          ctx.beginPath();
+          ctx.arc(cx, cy, 48 + amp * 34, 0, Math.PI * 2);
+          ctx.strokeStyle = state.style.highlightColor;
+          ctx.lineWidth = 3;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(cx, cy, 28 + amp * 16, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(250, 204, 21, 0.18)';
+          ctx.fill();
+
+          ctx.fillStyle = '#9ba6bc';
+          ctx.font = '600 18px ui-monospace, monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText('AI CAPTIONS STUDIO · ' + state.aspectRatio, cx, 46);
+          ctx.font = '500 15px ui-monospace, monospace';
+          ctx.fillText('SYNC EN VIVO (' + state.currentTime.toFixed(2) + 's)', cx, cy + 110);
+        }
+
+        if (includeBurnedCaptions) {
+          paintCaptionsOnCanvas(ctx, w, h, state.currentTime);
+        }
+      }
+
+      function drawWaveform() {
+        var c = document.getElementById('waveformCanvas');
+        if (!c) return;
+        var ctx = c.getContext('2d');
+        var w = c.width;
+        var h = c.height;
+        ctx.clearRect(0, 0, w, h);
+
+        var env = state.waveformEnvelope;
+        if (!env.length) return;
+        var barW = w / env.length;
+        var progressRatio = state.currentTime / Math.max(0.1, state.duration);
+
+        for (var i = 0; i < env.length; i++) {
+          var ratio = i / env.length;
+          var bh = Math.max(4, env[i] * (h - 8));
+          var x = i * barW;
+          var y = (h - bh) / 2;
+          ctx.fillStyle = ratio <= progressRatio ? state.style.highlightColor : '#334155';
+          ctx.fillRect(x, y, Math.max(1.5, barW - 1.5), bh);
+        }
+      }
+
+      function escapeHtml(s) {
+        return String(s)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderLiveOverlay() {
+        var overlay = document.getElementById('captionOverlay');
+        var box = document.getElementById('captionBox');
+        var timeEl = document.getElementById('timeReadout');
+        var scrub = document.getElementById('timelineScrubber');
+        if (!overlay || !box) return;
+
+        var t = state.currentTime;
+        if (timeEl) timeEl.textContent = t.toFixed(2) + 's / ' + state.duration.toFixed(2) + 's';
+        if (scrub) {
+          scrub.max = String(Number(state.duration.toFixed(2)));
+          scrub.value = String(Number(t.toFixed(2)));
+        }
+
+        overlay.style.bottom = state.style.marginV + '%';
+        var activeSeg = getActiveSegmentAt(t);
+
+        var cards = document.querySelectorAll('.seg-item');
+        for (var c = 0; c < cards.length; c++) {
+          var sid = Number(cards[c].getAttribute('data-seg-id'));
+          cards[c].classList.toggle('playing', Boolean(activeSeg && activeSeg.id === sid));
+        }
+
+        if (!activeSeg || state.burningVideo) {
+          box.innerHTML = '';
+          box.style.background = 'transparent';
+          return;
+        }
+
+        var scalePx = Math.max(15, Math.round(state.style.fontSize * 0.34));
+        var strokePx = Math.max(1, Math.round(state.style.outlineWidth * 0.55));
+        box.style.fontSize = scalePx + 'px';
+        box.style.fontWeight = '800';
+        box.style.background = 'rgba(9, 11, 16, ' + state.style.bgAlpha + ')';
+        box.style.textShadow =
+          (-strokePx) + 'px ' + (-strokePx) + 'px 0 ' + state.style.outlineColor + ',' +
+          strokePx + 'px ' + (-strokePx) + 'px 0 ' + state.style.outlineColor + ',' +
+          (-strokePx) + 'px ' + strokePx + 'px 0 ' + state.style.outlineColor + ',' +
+          strokePx + 'px ' + strokePx + 'px 0 ' + state.style.outlineColor;
+
+        var htmlWords = [];
+        if (activeSeg.words && activeSeg.words.length > 0 && state.style.wordHighlight) {
+          for (var j = 0; j < activeSeg.words.length; j++) {
+            var wObj = activeSeg.words[j];
+            var nextStart = (j + 1 < activeSeg.words.length) ? activeSeg.words[j + 1].start : (activeSeg.end + 0.05);
+            var isCurrentWord = (t >= wObj.start && t < nextStart) || (j === 0 && t < wObj.end);
+            var label = state.style.uppercase ? wObj.word.toUpperCase() : wObj.word;
+            var col = isCurrentWord ? state.style.highlightColor : state.style.primaryColor;
+            var cls = isCurrentWord ? 'cap-word is-active' : 'cap-word';
+            htmlWords.push('<span class="' + cls + '" style="color:' + col + '">' + escapeHtml(label) + '</span>');
+          }
+        } else {
+          var line = state.style.uppercase ? activeSeg.text.toUpperCase() : activeSeg.text;
+          htmlWords.push('<span style="color:' + state.style.primaryColor + '">' + escapeHtml(line) + '</span>');
+        }
+
+        if (activeSeg.translation) {
+          htmlWords.push('<span class="cap-translation" style="color:#e2e8f0">' + escapeHtml(activeSeg.translation) + '</span>');
+        }
+        box.innerHTML = htmlWords.join(' ');
+      }
+
+      function redistributeSegmentWords(seg) {
+        var tokens = seg.text.trim().split(/\s+/).filter(Boolean);
+        var span = Math.max(0.15, seg.end - seg.start);
+        var step = span / Math.max(1, tokens.length);
+        seg.words = tokens.map(function (tok, idx) {
+          return {
+            word: tok,
+            start: Number((seg.start + idx * step).toFixed(2)),
+            end: Number((seg.start + (idx + 1) * step).toFixed(2))
+          };
+        });
+      }
+
+      function renderSegmentsEditor() {
+        var list = document.getElementById('segmentsList');
+        var countBadge = document.getElementById('segCountBadge');
+        if (!list) return;
+        if (countBadge) countBadge.textContent = state.segments.length + ' bloques';
+
+        var html = [];
+        for (var i = 0; i < state.segments.length; i++) {
+          var seg = state.segments[i];
+          var chips = (seg.words || []).map(function (w) {
+            return '<span class="word-chip">' + escapeHtml(w.word) + ' · ' + Number(w.start).toFixed(2) + 's</span>';
+          }).join('');
+
+          html.push(
+            '<div class="seg-item" data-seg-id="' + seg.id + '">' +
+              '<div class="seg-top">' +
+                '<span class="seg-idx">#' + seg.id + '</span>' +
+                '<div class="seg-times">' +
+                  '<input type="number" step="0.05" min="0" value="' + seg.start + '" data-action="edit-start" data-idx="' + i + '" aria-label="Inicio bloque ' + seg.id + '" />' +
+                  '<span>→</span>' +
+                  '<input type="number" step="0.05" min="0.1" value="' + seg.end + '" data-action="edit-end" data-idx="' + i + '" aria-label="Fin bloque ' + seg.id + '" />' +
+                '</div>' +
+                '<button type="button" class="btn btn-sm" data-action="seek-seg" data-idx="' + i + '">Ir</button>' +
+                '<button type="button" class="btn btn-sm" data-action="split-seg" data-idx="' + i + '">Dividir</button>' +
+                '<button type="button" class="btn btn-sm" data-action="delete-seg" data-idx="' + i + '">Borrar</button>' +
+              '</div>' +
+              '<input type="text" value="' + escapeHtml(seg.text) + '" data-action="edit-text" data-idx="' + i + '" aria-label="Texto bloque ' + seg.id + '" />' +
+              (state.showBilingual
+                ? '<input type="text" style="margin-top:6px" placeholder="Traducción secundaria (EN/ES)" value="' + escapeHtml(seg.translation || '') + '" data-action="edit-trans" data-idx="' + i + '" />'
+                : '') +
+              '<div class="word-chips">' + chips + '</div>' +
+            '</div>'
+          );
+        }
+        list.innerHTML = html.join('');
+        renderLiveOverlay();
+        persistState();
+      }
+
+      function tickLoop(nowMs) {
+        if (!state.playing) return;
+        if (!state.hasUserVideo) {
+          var dt = (nowMs - lastTickMs) / 1000;
+          lastTickMs = nowMs;
+          state.currentTime += dt;
+          if (state.currentTime >= state.duration) {
+            if (state.burningVideo) return;
+            state.currentTime = 0;
+          }
+          drawDemoStage(state.burningVideo);
+        } else {
+          var vid = document.getElementById('videoEl');
+          if (vid) state.currentTime = vid.currentTime || 0;
+          if (state.burningVideo) drawDemoStage(true);
+        }
+        drawWaveform();
+        renderLiveOverlay();
+        rafId = requestAnimationFrame(tickLoop);
+      }
+
+      function stopPlayback() {
+        state.playing = false;
+        var btn = document.getElementById('playPauseBtn');
+        var vid = document.getElementById('videoEl');
+        if (btn) btn.textContent = 'Reproducir';
+        if (rafId) cancelAnimationFrame(rafId);
+        if (state.hasUserVideo && vid) vid.pause();
+      }
+
+      function togglePlay() {
+        if (state.burningVideo) return;
+        if (state.playing) {
+          stopPlayback();
+          return;
+        }
+        var btn = document.getElementById('playPauseBtn');
+        var vid = document.getElementById('videoEl');
+        state.playing = true;
+        if (btn) btn.textContent = 'Pausar';
+        if (rafId) cancelAnimationFrame(rafId);
+        if (state.hasUserVideo && vid) {
+          vid.play().catch(function () { stopPlayback(); });
+        }
+        lastTickMs = performance.now();
+        rafId = requestAnimationFrame(tickLoop);
+      }
+
+      function seekTo(targetSec) {
+        state.currentTime = Math.max(0, Math.min(state.duration, targetSec));
+        var vid = document.getElementById('videoEl');
+        if (state.hasUserVideo && vid) vid.currentTime = state.currentTime;
+        if (!state.hasUserVideo) drawDemoStage(false);
+        drawWaveform();
+        renderLiveOverlay();
+      }
+
+      function analyzeAudioBufferIntervals(audioBuffer) {
+        var data = audioBuffer.getChannelData(0);
+        var sr = audioBuffer.sampleRate;
+        var bins = 96;
+        var step = Math.max(1, Math.floor(data.length / bins));
+        var env = [];
+        var maxRms = 0.001;
+
+        for (var i = 0; i < bins; i++) {
+          var sum = 0;
+          var start = i * step;
+          var end = Math.min(data.length, start + step);
+          for (var j = start; j < end; j += 4) {
+            sum += data[j] * data[j];
+          }
+          var rms = Math.sqrt(sum / Math.max(1, (end - start) / 4));
+          if (rms > maxRms) maxRms = rms;
+          env.push(rms);
+        }
+
+        state.waveformEnvelope = env.map(function (v) { return Number((v / maxRms).toFixed(3)); });
+        var thresh = 0.16;
+        var intervals = [];
+        var inVoice = false;
+        var ivStart = 0;
+        var binDur = (data.length / sr) / bins;
+
+        for (var b = 0; b < state.waveformEnvelope.length; b++) {
+          var active = state.waveformEnvelope[b] >= thresh;
+          var t = b * binDur;
+          if (active && !inVoice) {
+            inVoice = true;
+            ivStart = t;
+          } else if (!active && inVoice) {
+            inVoice = false;
+            if (t - ivStart >= 0.16) intervals.push([ivStart, t]);
+          }
+        }
+        if (inVoice) intervals.push([ivStart, data.length / sr]);
+        state.speechIntervals = intervals.length ? intervals : [[0.1, Math.max(1, data.length / sr - 0.1)]];
+      }
+
+      function alignScriptToIntervals(scriptText) {
+        var tokens = scriptText.trim().split(/\s+/).filter(Boolean);
+        if (!tokens.length) return;
+        var ivs = state.speechIntervals.length ? state.speechIntervals : [[0.1, Math.max(1.5, state.duration - 0.1)]];
+        var totalVoice = ivs.reduce(function (acc, iv) { return acc + Math.max(0.1, iv[1] - iv[0]); }, 0);
+
+        var timed = [];
+        var cursor = 0;
+        for (var i = 0; i < ivs.length && cursor < tokens.length; i++) {
+          var span = Math.max(0.12, ivs[i][1] - ivs[i][0]);
+          var count = (i === ivs.length - 1)
+            ? (tokens.length - cursor)
+            : Math.max(1, Math.round((span / totalVoice) * tokens.length));
+          count = Math.min(count, tokens.length - cursor);
+          var wStep = span / Math.max(1, count);
+          for (var k = 0; k < count; k++) {
+            var ws = ivs[i][0] + k * wStep;
+            var we = ws + wStep - 0.01;
+            timed.push({
+              word: tokens[cursor + k],
+              start: Number(ws.toFixed(2)),
+              end: Number(Math.max(ws + 0.08, we).toFixed(2))
+            });
+          }
+          cursor += count;
+        }
+        state.allWords = timed;
+        state.segments = regroupFromWords(state.allWords, state.wordsPerBlock, state.showBilingual);
+        renderSegmentsEditor();
+        drawWaveform();
+      }
+
+      function handleFileUpload(file) {
+        if (!file) return;
+        stopPlayback();
+        var vid = document.getElementById('videoEl');
+        var canvas = document.getElementById('demoCanvas');
+        state.projectName = file.name.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9_-]+/g, '_') || 'video_subtitulado';
+        var nameInput = document.getElementById('projectNameInput');
+        if (nameInput) nameInput.value = state.projectName;
+
+        var objUrl = URL.createObjectURL(file);
+        vid.src = objUrl;
+        vid.style.display = 'block';
+        canvas.style.display = 'none';
+        state.hasUserVideo = true;
+
+        vid.onloadedmetadata = function () {
+          state.duration = Math.max(0.5, Number(vid.duration) || 8.0);
+          if (vid.videoWidth && vid.videoHeight) {
+            canvas.width = vid.videoWidth;
+            canvas.height = vid.videoHeight;
+          }
+          state.currentTime = 0;
+          renderLiveOverlay();
+        };
+
+        var reader = new FileReader();
+        reader.onload = function (ev) {
+          var AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) {
+            showToast('Video cargado en el monitor.');
+            return;
+          }
+          var actx = new AudioCtx();
+          actx.decodeAudioData(ev.target.result.slice(0))
+            .then(function (audioBuf) {
+              analyzeAudioBufferIntervals(audioBuf);
+              var scriptBox = document.getElementById('scriptInput');
+              if (scriptBox && scriptBox.value.trim()) {
+                alignScriptToIntervals(scriptBox.value);
+              }
+              drawWaveform();
+              showToast('Audio analizado con DSP (' + state.speechIntervals.length + ' ráfagas de voz detectadas).');
+              actx.close();
+            })
+            .catch(function () {
+              showToast('Archivo multimedia listo en el reproductor.');
+              actx.close();
+            });
+        };
+        reader.readAsArrayBuffer(file);
+      }
+
+      /* Renderizado y quemado de video con subtítulos en el propio navegador (MediaRecorder + Canvas) */
+      function burnSubtitledVideoInBrowser() {
+        if (state.burningVideo) return;
+        var canvas = document.getElementById('demoCanvas');
+        var vid = document.getElementById('videoEl');
+        if (!canvas || typeof canvas.captureStream !== 'function' || typeof window.MediaRecorder === 'undefined') {
+          showToast('Tu navegador actual no soporta grabación Canvas MediaRecorder; exporta .ASS o paquete CapCut.');
+          return;
+        }
+
+        stopPlayback();
+        state.burningVideo = true;
+        var btn = document.getElementById('burnVideoWebmBtn');
+        var progWrap = document.getElementById('burnProgressWrap');
+        var progBar = document.getElementById('burnProgressBar');
+        btn.disabled = true;
+        btn.textContent = 'Renderizando...';
+        progWrap.classList.add('active');
+        progBar.style.width = '0%';
+
+        var wasShowingVideo = state.hasUserVideo;
+        if (wasShowingVideo) {
+          vid.style.display = 'none';
+          canvas.style.display = 'block';
+        }
+
+        var stream = canvas.captureStream(30);
+        if (wasShowingVideo && vid.captureStream) {
+          try {
+            var vStream = vid.captureStream();
+            var aTracks = vStream.getAudioTracks();
+            if (aTracks.length > 0) stream.addTrack(aTracks[0]);
+          } catch (e) {}
+        }
+
+        var mime = MediaRecorder.isTypeSupported('video/webm;codecs=vp9')
+          ? 'video/webm;codecs=vp9'
+          : 'video/webm';
+        var recorder = new MediaRecorder(stream, { mimeType: mime });
+        var chunks = [];
+
+        recorder.ondataavailable = function (ev) {
+          if (ev.data && ev.data.size > 0) chunks.push(ev.data);
+        };
+
+        recorder.onstop = function () {
+          state.burningVideo = false;
+          btn.disabled = false;
+          btn.textContent = 'Renderizar Video Subtitulado';
+          progWrap.classList.remove('active');
+          if (wasShowingVideo) {
+            canvas.style.display = 'none';
+            vid.style.display = 'block';
+          } else {
+            drawDemoStage(false);
+          }
+          renderLiveOverlay();
+          var blob = new Blob(chunks, { type: mime });
+          window.AICaptionsExporters.triggerBlobDownload(state.projectName + '_subtitulado.webm', blob);
+          showToast('Video con subtítulos quemados descargado (' + Math.round(blob.size / 1024) + ' KB).');
+        };
+
+        state.currentTime = 0;
+        var targetDur = Math.min(state.duration, 30);
+        if (wasShowingVideo) {
+          vid.currentTime = 0;
+          vid.play().catch(function () {});
+        }
+        recorder.start(150);
+        var startWall = performance.now();
+
+        function burnStep(now) {
+          if (!state.burningVideo) return;
+          var elapsed = (now - startWall) / 1000;
+          state.currentTime = wasShowingVideo ? (vid.currentTime || elapsed) : elapsed;
+          var pct = Math.min(100, Math.round((state.currentTime / Math.max(0.2, targetDur)) * 100));
+          progBar.style.width = pct + '%';
+          drawDemoStage(true);
+          drawWaveform();
+
+          if (state.currentTime >= targetDur || (wasShowingVideo && vid.ended)) {
+            if (wasShowingVideo) vid.pause();
+            recorder.stop();
+            return;
+          }
+          requestAnimationFrame(burnStep);
+        }
+        requestAnimationFrame(burnStep);
+      }
+
+      function getDimensionsForRatio() {
+        if (state.aspectRatio === '16:9') return { w: 1920, h: 1080, cw: 960, ch: 540 };
+        if (state.aspectRatio === '1:1') return { w: 1080, h: 1080, cw: 720, ch: 720 };
+        return { w: 1080, h: 1920, cw: 540, ch: 960 };
+      }
+
+      function syncStyleInputs() {
+        document.getElementById('fontSizeInput').value = state.style.fontSize;
+        document.getElementById('marginVInput').value = state.style.marginV;
+        document.getElementById('primaryColorInput').value = state.style.primaryColor;
+        document.getElementById('highlightColorInput').value = state.style.highlightColor;
+        document.getElementById('outlineColorInput').value = state.style.outlineColor;
+        document.getElementById('uppercaseCheck').checked = state.style.uppercase;
+        document.getElementById('wordHighlightCheck').checked = state.style.wordHighlight;
+        document.getElementById('projectNameInput').value = state.projectName;
+        document.getElementById('bilingualToggle').checked = state.showBilingual;
+        document.getElementById('wordsPerBlockSelect').value = String(state.wordsPerBlock);
+        document.getElementById('ratioSelect').value = state.aspectRatio;
+        var wrap = document.getElementById('stageWrap');
+        wrap.className = 'stage-wrap ratio-' + state.aspectRatio.replace(':', '-');
+      }
+
+      function loadDemoScenario(key) {
+        var sc = DEMO_SCENARIOS[key];
+        if (!sc) return;
+        stopPlayback();
+        state.projectName = sc.name;
+        state.showBilingual = sc.bilingual;
+        activeTranslations = sc.translations;
+        document.getElementById('scriptInput').value = sc.script;
+        document.getElementById('bilingualToggle').checked = sc.bilingual;
+        document.getElementById('projectNameInput').value = sc.name;
+        if (!state.hasUserVideo) {
+          state.duration = 8.6;
+          state.speechIntervals = [[0.18, 3.08], [3.18, 5.10], [5.18, 8.20]];
+          buildSyntheticWaveform();
+        }
+        alignScriptToIntervals(sc.script);
+        seekTo(0.25);
+        showToast('Escenario cargado: ' + sc.name);
+      }
+
+      function init() {
+        var restored = loadPersistedState();
+        if (!restored) {
+          state.segments = regroupFromWords(state.allWords, state.wordsPerBlock, state.showBilingual);
+        }
+        buildSyntheticWaveform();
+        syncStyleInputs();
+        var curTheme = document.documentElement.getAttribute('data-theme') || 'obsidian';
+        document.getElementById('themeToggleBtn').textContent = curTheme === 'paper' ? 'Tema: Claro' : 'Tema: Oscuro';
+        renderSegmentsEditor();
+        drawDemoStage(false);
+        drawWaveform();
+
+        // Capturar evento PWA nativo si está alojado en HTTPS (GitHub Pages)
+        window.addEventListener('beforeinstallprompt', function (e) {
+          e.preventDefault();
+          deferredInstallPrompt = e;
+        });
+
+        document.getElementById('installAppBtn').addEventListener('click', function () {
+          if (deferredInstallPrompt) {
+            deferredInstallPrompt.prompt();
+            deferredInstallPrompt = null;
+          } else {
+            document.getElementById('installModal').classList.add('open');
+          }
+        });
+
+        document.getElementById('closeInstallModalBtn').addEventListener('click', function () {
+          document.getElementById('installModal').classList.remove('open');
+        });
+
+        document.getElementById('themeToggleBtn').addEventListener('click', function () {
+          var current = document.documentElement.getAttribute('data-theme') || 'obsidian';
+          var next = current === 'obsidian' ? 'paper' : 'obsidian';
+          document.documentElement.setAttribute('data-theme', next);
+          document.getElementById('themeToggleBtn').textContent = next === 'paper' ? 'Tema: Claro' : 'Tema: Oscuro';
+          try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+        });
+
+        var demoBtns = document.querySelectorAll('[data-preset-demo]');
+        for (var d = 0; d < demoBtns.length; d++) {
+          demoBtns[d].addEventListener('click', function (e) {
+            loadDemoScenario(e.currentTarget.getAttribute('data-preset-demo'));
+          });
+        }
+
+        document.getElementById('saveProjectJsonBtn').addEventListener('click', function () {
+          var jsonStr = JSON.stringify({
+            app: 'AI Captions Studio',
+            version: '2.0',
+            projectName: state.projectName,
+            aspectRatio: state.aspectRatio,
+            wordsPerBlock: state.wordsPerBlock,
+            showBilingual: state.showBilingual,
+            style: state.style,
+            segments: state.segments
+          }, null, 2);
+          window.AICaptionsExporters.triggerDownload(state.projectName + '_project.json', jsonStr, 'application/json;charset=utf-8', false);
+          showToast('Proyecto .JSON guardado.');
+        });
+
+        document.getElementById('loadProjectJsonInput').addEventListener('change', function (e) {
+          var file = e.target.files && e.target.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function (ev) {
+            try {
+              var data = JSON.parse(ev.target.result);
+              if (data && Array.isArray(data.segments) && data.segments.length > 0) {
+                state.projectName = data.projectName || 'proyecto_importado';
+                state.aspectRatio = data.aspectRatio || '9:16';
+                state.wordsPerBlock = Number(data.wordsPerBlock) || 3;
+                state.showBilingual = Boolean(data.showBilingual);
+                if (data.style) state.style = Object.assign({}, PRESETS.hormozi_impact, data.style);
+                state.segments = data.segments;
+                syncStyleInputs();
+                renderSegmentsEditor();
+                showToast('Proyecto .JSON restaurado correctamente.');
+              }
+            } catch (err) {
+              showToast('El archivo JSON no tiene un formato de proyecto válido.');
+            }
+          };
+          reader.readAsText(file);
+        });
+
+        document.getElementById('resetDemoBtn').addEventListener('click', function () {
+          try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+          state.style = Object.assign({}, PRESETS.hormozi_impact);
+          state.wordsPerBlock = 3;
+          syncStyleInputs();
+          loadDemoScenario('creador');
+        });
+
+        document.getElementById('playPauseBtn').addEventListener('click', togglePlay);
+        document.getElementById('stepBackBtn').addEventListener('click', function () { seekTo(state.currentTime - 0.15); });
+        document.getElementById('stepFwdBtn').addEventListener('click', function () { seekTo(state.currentTime + 0.15); });
+        document.getElementById('timelineScrubber').addEventListener('input', function (e) {
+          seekTo(Number(e.target.value) || 0);
+        });
+
+        document.getElementById('mediaFileInput').addEventListener('change', function (e) {
+          if (e.target.files && e.target.files[0]) {
+            handleFileUpload(e.target.files[0]);
+          }
+        });
+
+        document.getElementById('ratioSelect').addEventListener('change', function (e) {
+          state.aspectRatio = e.target.value;
+          var dims = getDimensionsForRatio();
+          var canvas = document.getElementById('demoCanvas');
+          if (!state.hasUserVideo && canvas) {
+            canvas.width = dims.cw;
+            canvas.height = dims.ch;
+          }
+          var wrap = document.getElementById('stageWrap');
+          wrap.className = 'stage-wrap ratio-' + state.aspectRatio.replace(':', '-');
+          drawDemoStage(false);
+          persistState();
+        });
+
+        document.getElementById('waveformCanvas').addEventListener('click', function (e) {
+          var rect = e.currentTarget.getBoundingClientRect();
+          var ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / Math.max(1, rect.width)));
+          seekTo(ratio * state.duration);
+        });
+
+        var tabBtns = document.querySelectorAll('.tab-btn');
+        for (var t = 0; t < tabBtns.length; t++) {
+          tabBtns[t].addEventListener('click', function (e) {
+            var targetId = e.currentTarget.getAttribute('data-tab');
+            for (var b = 0; b < tabBtns.length; b++) tabBtns[b].classList.remove('active');
+            e.currentTarget.classList.add('active');
+            var panes = document.querySelectorAll('.tab-pane');
+            for (var p = 0; p < panes.length; p++) {
+              panes[p].classList.toggle('active', panes[p].id === targetId);
+            }
+          });
+        }
+
+        document.getElementById('wordsPerBlockSelect').addEventListener('change', function (e) {
+          state.wordsPerBlock = Number(e.target.value) || 3;
+          var flatWords = [];
+          state.segments.forEach(function (s) {
+            if (s.words && s.words.length) flatWords = flatWords.concat(s.words);
+          });
+          if (flatWords.length) state.allWords = flatWords;
+          state.segments = regroupFromWords(state.allWords, state.wordsPerBlock, state.showBilingual);
+          renderSegmentsEditor();
+          showToast('Reagrupado a ' + state.wordsPerBlock + ' palabras por bloque.');
+        });
+
+        document.getElementById('bilingualToggle').addEventListener('change', function (e) {
+          state.showBilingual = e.target.checked;
+          state.segments.forEach(function (seg, idx) {
+            if (state.showBilingual && !seg.translation) {
+              seg.translation = activeTranslations[idx % activeTranslations.length] || '';
+            } else if (!state.showBilingual) {
+              seg.translation = '';
+            }
+          });
+          renderSegmentsEditor();
+        });
+
+        document.getElementById('syncScriptBtn').addEventListener('click', function () {
+          var val = document.getElementById('scriptInput').value;
+          if (!val.trim()) {
+            showToast('Escribe o pega primero el texto del guion para sincronizar.');
+            return;
+          }
+          alignScriptToIntervals(val);
+          showToast('Guion sincronizado palabra por palabra con las ondas de voz.');
+        });
+
+        document.getElementById('micDictateBtn').addEventListener('click', function () {
+          var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+          if (!SR) {
+            showToast('Tu navegador actual no expone dictado por voz; escribe tu guion arriba.');
+            return;
+          }
+          var rec = new SR();
+          rec.lang = document.getElementById('langSelect').value === 'en' ? 'en-US' : 'es-MX';
+          rec.interimResults = false;
+          showToast('Escuchando micrófono (' + rec.lang + ')... habla ahora.');
+          rec.onresult = function (ev) {
+            var transcript = ev.results[0][0].transcript;
+            document.getElementById('scriptInput').value = transcript;
+            alignScriptToIntervals(transcript);
+            showToast('Dictado transcrito y sincronizado.');
+          };
+          rec.onerror = function () {
+            showToast('Permiso de micrófono no concedido en esta vista.');
+          };
+          rec.start();
+        });
+
+        document.getElementById('addSegmentBtn').addEventListener('click', function () {
+          var lastEnd = state.segments.length ? state.segments[state.segments.length - 1].end : 0;
+          var ns = Number((lastEnd + 0.05).toFixed(2));
+          var ne = Number((ns + 1.4).toFixed(2));
+          if (ne > state.duration) state.duration = ne + 0.5;
+          var newSeg = {
+            id: state.segments.length + 1,
+            start: ns,
+            end: ne,
+            text: 'Nuevo subtítulo editable',
+            translation: state.showBilingual ? 'New editable caption' : '',
+            words: []
+          };
+          redistributeSegmentWords(newSeg);
+          state.segments.push(newSeg);
+          renderSegmentsEditor();
+          showToast('Bloque #' + newSeg.id + ' agregado.');
+        });
+
+        var segList = document.getElementById('segmentsList');
+        segList.addEventListener('input', function (e) {
+          var act = e.target.getAttribute('data-action');
+          var idx = Number(e.target.getAttribute('data-idx'));
+          var seg = state.segments[idx];
+          if (!seg) return;
+          if (act === 'edit-text') {
+            seg.text = e.target.value;
+            redistributeSegmentWords(seg);
+            renderLiveOverlay();
+            persistState();
+          } else if (act === 'edit-trans') {
+            seg.translation = e.target.value;
+            renderLiveOverlay();
+            persistState();
+          } else if (act === 'edit-start') {
+            seg.start = Math.max(0, Number(e.target.value) || 0);
+            redistributeSegmentWords(seg);
+            renderLiveOverlay();
+            persistState();
+          } else if (act === 'edit-end') {
+            seg.end = Math.max(seg.start + 0.12, Number(e.target.value) || (seg.start + 0.5));
+            redistributeSegmentWords(seg);
+            renderLiveOverlay();
+            persistState();
+          }
+        });
+
+        segList.addEventListener('click', function (e) {
+          var act = e.target.getAttribute('data-action');
+          if (!act) return;
+          var idx = Number(e.target.getAttribute('data-idx'));
+          var seg = state.segments[idx];
+          if (!seg) return;
+
+          if (act === 'seek-seg') {
+            seekTo(seg.start + 0.02);
+          } else if (act === 'split-seg') {
+            var words = seg.text.trim().split(/\s+/).filter(Boolean);
+            if (words.length < 2) {
+              showToast('El bloque necesita al menos 2 palabras para dividirse.');
+              return;
+            }
+            var mid = Math.ceil(words.length / 2);
+            var midTime = Number(((seg.start + seg.end) / 2).toFixed(2));
+            var firstHalf = {
+              id: seg.id,
+              start: seg.start,
+              end: midTime,
+              text: words.slice(0, mid).join(' '),
+              translation: seg.translation,
+              words: []
+            };
+            var secondHalf = {
+              id: seg.id + 1,
+              start: Number((midTime + 0.02).toFixed(2)),
+              end: seg.end,
+              text: words.slice(mid).join(' '),
+              translation: '',
+              words: []
+            };
+            redistributeSegmentWords(firstHalf);
+            redistributeSegmentWords(secondHalf);
+            state.segments.splice(idx, 1, firstHalf, secondHalf);
+            state.segments.forEach(function (s, i) { s.id = i + 1; });
+            renderSegmentsEditor();
+            showToast('Bloque dividido en dos segmentos.');
+          } else if (act === 'delete-seg') {
+            if (state.segments.length <= 1) {
+              showToast('Debe quedar al menos un bloque activo.');
+              return;
+            }
+            state.segments.splice(idx, 1);
+            state.segments.forEach(function (s, i) { s.id = i + 1; });
+            renderSegmentsEditor();
+          }
+        });
+
+        document.getElementById('presetSelect').addEventListener('change', function (e) {
+          var p = PRESETS[e.target.value];
+          if (p) {
+            state.style = Object.assign({}, p);
+            syncStyleInputs();
+            drawDemoStage(false);
+            drawWaveform();
+            renderLiveOverlay();
+            persistState();
+            showToast('Plantilla aplicada: ' + p.label);
+          }
+        });
+
+        ['fontSizeInput', 'marginVInput', 'primaryColorInput', 'highlightColorInput', 'outlineColorInput'].forEach(function (id) {
+          document.getElementById(id).addEventListener('input', function () {
+            state.style.fontSize = Number(document.getElementById('fontSizeInput').value) || 64;
+            state.style.marginV = Number(document.getElementById('marginVInput').value) || 16;
+            state.style.primaryColor = document.getElementById('primaryColorInput').value;
+            state.style.highlightColor = document.getElementById('highlightColorInput').value;
+            state.style.outlineColor = document.getElementById('outlineColorInput').value;
+            drawDemoStage(false);
+            drawWaveform();
+            renderLiveOverlay();
+            persistState();
+          });
+        });
+
+        document.getElementById('uppercaseCheck').addEventListener('change', function (e) {
+          state.style.uppercase = e.target.checked;
+          renderLiveOverlay();
+          persistState();
+        });
+
+        document.getElementById('wordHighlightCheck').addEventListener('change', function (e) {
+          state.style.wordHighlight = e.target.checked;
+          renderLiveOverlay();
+          persistState();
+        });
+
+        document.getElementById('projectNameInput').addEventListener('input', function (e) {
+          state.projectName = e.target.value.replace(/[^a-zA-Z0-9_-]+/g, '_') || 'reel_ai_captions';
+          persistState();
+        });
+
+        // Exportaciones individuales y paquetes ZIP completos
+        document.getElementById('burnVideoWebmBtn').addEventListener('click', burnSubtitledVideoInBrowser);
+
+        document.getElementById('exportSrtBtn').addEventListener('click', function () {
+          var content = window.AICaptionsExporters.buildSrt(state.segments, state.style, false, 0);
+          window.AICaptionsExporters.triggerDownload(state.projectName + '.srt', content, 'application/x-subrip;charset=utf-8', false);
+          showToast('Archivo .SRT universal descargado.');
+        });
+
+        document.getElementById('exportVttBtn').addEventListener('click', function () {
+          var content = window.AICaptionsExporters.buildVtt(state.segments, state.style);
+          window.AICaptionsExporters.triggerDownload(state.projectName + '.vtt', content, 'text/vtt;charset=utf-8', false);
+          showToast('Archivo .VTT descargado.');
+        });
+
+        document.getElementById('exportAssBtn').addEventListener('click', function () {
+          var dims = getDimensionsForRatio();
+          var assStyle = {
+            fontSize: state.style.fontSize,
+            primaryColor: state.style.primaryColor,
+            highlightColor: state.style.highlightColor,
+            outlineColor: state.style.outlineColor,
+            outlineWidth: state.style.outlineWidth,
+            marginV: Math.round((state.style.marginV / 100) * dims.h),
+            uppercase: state.style.uppercase,
+            wordHighlight: state.style.wordHighlight
+          };
+          var content = window.AICaptionsExporters.buildAss(state.segments, assStyle, dims.w, dims.h);
+          window.AICaptionsExporters.triggerDownload(state.projectName + '_karaoke.ass', content, 'text/plain;charset=utf-8', false);
+          showToast('Archivo .ASS Karaoke descargado.');
+        });
+
+        document.getElementById('exportCapCutSrtBtn').addEventListener('click', function () {
+          var content = window.AICaptionsExporters.buildSrt(state.segments, state.style, false, 0.01);
+          window.AICaptionsExporters.triggerDownload(state.projectName + '_capcut.srt', content, 'application/x-subrip;charset=utf-8', false);
+          showToast('SRT para CapCut descargado.');
+        });
+
+        document.getElementById('exportCapCutJsonBtn').addEventListener('click', function () {
+          var dims = getDimensionsForRatio();
+          var content = window.AICaptionsExporters.buildCapCutDraftJson(state.segments, state.style, dims.w, dims.h);
+          window.AICaptionsExporters.triggerDownload('draft_content.json', content, 'application/json;charset=utf-8', false);
+          showToast('draft_content.json para CapCut Desktop descargado.');
+        });
+
+        document.getElementById('exportCapCutZipBtn').addEventListener('click', function () {
+          var dims = getDimensionsForRatio();
+          var srt = window.AICaptionsExporters.buildSrt(state.segments, state.style, false, 0.01);
+          var draft = window.AICaptionsExporters.buildCapCutDraftJson(state.segments, state.style, dims.w, dims.h);
+          var guia = 'IMPORTACION RAPIDA EN CAPCUT\n1. En CapCut ve a Texto -> Subtitulos -> Importar subtitulos locales y elige ' + state.projectName + '_capcut.srt\n2. En CapCut Desktop avanzado puedes usar draft_content.json (tiempos en microsegundos).\n';
+          var zipBlob = window.MiniZipBuilder.buildZipBlob([
+            { name: state.projectName + '_capcut.srt', content: srt },
+            { name: 'draft_content.json', content: draft },
+            { name: 'INSTRUCCIONES_CAPCUT.txt', content: guia }
+          ]);
+          window.AICaptionsExporters.triggerBlobDownload(state.projectName + '_capcut_pack.zip', zipBlob);
+          showToast('Paquete completo CapCut .ZIP descargado.');
+        });
+
+        document.getElementById('exportPowerDirectorBtn').addEventListener('click', function () {
+          var content = window.AICaptionsExporters.buildSrt(state.segments, state.style, true, 0.04);
+          window.AICaptionsExporters.triggerDownload(
+            state.projectName + '_powerdirector_utf8_bom.srt',
+            content,
+            'application/x-subrip;charset=utf-8',
+            true
+          );
+          showToast('SRT UTF-8 con BOM descargado para PowerDirector.');
+        });
+
+        document.getElementById('exportPowerDirectorZipBtn').addEventListener('click', function () {
+          var srtCrlf = window.AICaptionsExporters.buildSrt(state.segments, state.style, true, 0.04);
+          var srtBytes = new TextEncoder().encode(srtCrlf);
+          var bomSrt = new Uint8Array(3 + srtBytes.length);
+          bomSrt.set([0xEF, 0xBB, 0xBF], 0);
+          bomSrt.set(srtBytes, 3);
+          var xml = window.AICaptionsExporters.buildPowerDirectorXml(state.segments, state.style);
+          var guia = 'IMPORTACION EN CYBERLINK POWERDIRECTOR\r\n1. Abre la Sala de Subtitulos (F11) -> Importar SRT.\r\n2. Selecciona ' + state.projectName + '_powerdirector_utf8_bom.srt (incluye BOM UTF-8, CRLF y margen 40ms para conservar tildes y eñes).\r\n';
+          var zipBlob = window.MiniZipBuilder.buildZipBlob([
+            { name: state.projectName + '_powerdirector_utf8_bom.srt', bytes: bomSrt },
+            { name: state.projectName + '_timeline_markers.xml', content: xml },
+            { name: 'INSTRUCCIONES_POWERDIRECTOR.txt', content: guia }
+          ]);
+          window.AICaptionsExporters.triggerBlobDownload(state.projectName + '_powerdirector_pack.zip', zipBlob);
+          showToast('Paquete completo PowerDirector .ZIP descargado.');
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./ai-captions-sw.js', { scope: './' }).catch(function () {});
+      });
+    }
+  </script>
+
+  <script>
+    (function () {
+      var acLang = "es";
+      function applyAcLang(l, save) {
+        acLang = (l === "en") ? "en" : "es";
+        var btn = document.getElementById("acLangBtn");
+        var back = document.getElementById("acBackBtn");
+        var sub = document.getElementById("acBrandSub");
+        var badge = document.getElementById("autosaveBadge");
+        var guide = document.getElementById("acQuickGuide");
+        var c1 = document.getElementById("acCardTitle1");
+        if (btn) btn.textContent = acLang === "es" ? "ES · English" : "EN · Español";
+        if (back) back.textContent = acLang === "es" ? "← Portafolio" : "← Portfolio";
+        if (sub) sub.textContent = acLang === "es"
+          ? "SUBTÍTULOS PALABRA POR PALABRA · EXPORTACIÓN DE VIDEO · CAPCUT Y POWERDIRECTOR"
+          : "WORD-BY-WORD CAPTIONS · IN-BROWSER VIDEO EXPORT · CAPCUT & POWERDIRECTOR";
+        if (badge) badge.textContent = acLang === "es" ? "AUTO-GUARDADO ACTIVO" : "AUTOSAVE ACTIVE";
+        if (c1) c1.textContent = acLang === "es" ? "01 // Vista Previa de Video y Audio" : "01 // Live Video & Audio Preview";
+        if (guide) guide.innerHTML = acLang === "es"
+          ? '<strong style="color:var(--emerald);">Cómo probar rápido:</strong> 1) Toca un ejemplo en <em>Escenarios Demo</em> (o sube un video propio) · 2) Pulsa Reproducir para ver el resaltado palabra por palabra · 3) Edita estilos o descarga el paquete para CapCut.'
+          : '<strong style="color:var(--emerald);">Quick test guide:</strong> 1) Tap a preset under <em>Demo Scenarios</em> (or upload a video) · 2) Press Play to preview word-by-word highlighting · 3) Customize styles or export a CapCut package.';
+        if (save) {
+          try { localStorage.setItem("ivan_lang_pref", acLang); } catch (e) {}
+        }
+      }
+      var b = document.getElementById("acLangBtn");
+      if (b) b.addEventListener("click", function () { applyAcLang(acLang === "es" ? "en" : "es", true); });
+      var initL = "es";
+      try {
+        var s = localStorage.getItem("ivan_lang_pref");
+        if (s === "en" || s === "es") initL = s;
+      } catch (e) {}
+      applyAcLang(initL, false);
+    })();
+  </script>
+</body>

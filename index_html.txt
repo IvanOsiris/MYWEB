@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0B0E" />
+  <title>Iván Osiris | Aplicaciones Web, Sistemas con IA &amp; Contenido Digital</title>
+  <meta name="description" content="Iván Osiris — Construcción de aplicaciones y herramientas web (Full-Stack &amp; Micro-Apps), contenido digital y marketing orientado a conversión (@osiris7998) y evaluación técnica de modelos de Inteligencia Artificial (Productive Playhouse · Upwork)." />
+  <meta name="author" content="Iván Osiris Olguín Becerra" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Iván Osiris | Aplicaciones Web, Sistemas con IA &amp; Contenido Digital" />
+  <meta name="twitter:description" content="Desarrollo de aplicaciones web interactivas, auditoría técnica de modelos de IA (Productive Playhouse · Upwork) y producción digital (@osiris7998)." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/assets/images/portfolio/profile.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://ivanosiris.github.io/MYWEB/",
+    "name": "Iván Osiris | Aplicaciones Web, Sistemas con IA & Contenido Digital",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Iván Osiris Olguín Becerra",
+      "alternateName": "Iván Osiris",
+      "jobTitle": "Desarrollador de Aplicaciones Web, Evaluador Técnico de IA y Creador Digital",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "image": "https://ivanosiris.github.io/MYWEB/assets/images/portfolio/profile.jpg",
+      "email": "ivanolguin333@gmail.com",
+      "telephone": "+525650208544",
+      "sameAs": [
+        "https://www.youtube.com/@osiris7998",
+        "https://github.com/IvanOsiris"
+      ]
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/jpeg" href="./assets/images/portfolio/avatar.jpg" />
+  <link rel="apple-touch-icon" href="./assets/images/portfolio/avatar.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Iván Osiris | Aplicaciones Web, Sistemas con IA &amp; Contenido Digital" />
+  <meta property="og:description" content="Construcción de aplicaciones web Full-Stack y Micro-Apps, producción digital orientada a conversión (@osiris7998) y evaluación técnica de IA (Productive Playhouse · Upwork)." />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/portfolio/profile.jpg" />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/portfolio.css" />
+</head>
+<body>
+
+  <!-- Toast Feedback -->
+  <div id="toastBar" class="toast-bar" role="status" aria-live="polite">Listo</div>
+
+  <!-- STICKY TOP HEADER WITH PROJECT DISPLAY MENU & BALANCED 4-PROJECT STRIP -->
+  <header class="topbar">
+    <div class="topbar-row">
+      <a href="#inicio" id="brandHomeBtn" class="brand">
+        <img src="./assets/images/portfolio/avatar.jpg" alt="Iván Osiris" class="brand-photo" />
+        <div>
+          <span class="brand-title">IVÁN OLGUÍN</span>
+          <span class="brand-sub" data-es="APPS WEB · IA · CONTENIDO DIGITAL" data-en="WEB APPS · AI · DIGITAL MEDIA">APPS WEB · IA · CONTENIDO DIGITAL</span>
+        </div>
+      </a>
+
+      <nav class="desktop-links" id="personalDesktopNav" aria-label="Navegación principal">
+        <a href="#inicio" data-sec="inicio" data-es="Inicio" data-en="Home">Inicio</a>
+        <a href="#perfil" data-sec="perfil" data-es="Qué Hago" data-en="What I Do">Qué Hago</a>
+        <a href="#portafolio" data-sec="portafolio" data-es="Proyectos (4)" data-en="Projects (4)">Proyectos (4)</a>
+        <a href="#trayectoria" data-sec="trayectoria" data-es="Trayectoria" data-en="Experience">Trayectoria</a>
+        <a href="#contacto" data-sec="contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      </nav>
+
+      <div class="top-controls">
+        <button type="button" id="btnProjectsMenuToggle" class="ctrl-btn" style="border-color:var(--accent); color:var(--accent);" aria-expanded="false" aria-controls="projectsQuickDrawer">
+          <span data-es="Proyectos ▾" data-en="Projects ▾">Proyectos ▾</span>
+        </button>
+        <button type="button" id="btnLangToggle" class="ctrl-btn" aria-label="Cambiar idioma Español o Inglés">
+          <span id="langLabel" data-es="ES / EN" data-en="EN / ES">ES / EN</span>
+        </button>
+        <button type="button" id="btnThemeToggle" class="ctrl-btn" aria-label="Cambiar tema oscuro o claro">
+          <span id="themeLabel">OSCURO</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- EXPANDABLE PROJECT DISPLAY MENU (4 PROJECTS AT A GLANCE) -->
+    <div id="projectsQuickDrawer" class="projects-drawer" role="region" aria-label="Menú rápido de proyectos">
+      <div class="projects-drawer-inner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+          <span class="mono" style="font-size:11px; font-weight:700; color:var(--accent);" data-es="MENÚ DE PROYECTOS INTERACTIVOS (SELECCIONA UNO PARA ABRIR)" data-en="INTERACTIVE PROJECTS MENU (SELECT ONE TO LAUNCH)">MENÚ DE PROYECTOS INTERACTIVOS (SELECCIONA UNO PARA ABRIR)</span>
+          <button type="button" id="btnCloseProjectsDrawer" class="ctrl-btn" data-es="✕ Cerrar" data-en="✕ Close">✕ Cerrar</button>
+        </div>
+        <div class="drawer-grid">
+          <button type="button" class="drawer-card" data-open-view="voktria">
+            <div>
+              <span class="mono" style="font-size:10px; color:var(--accent); font-weight:700;">01 · PLATAFORMA EN TIEMPO REAL</span>
+              <strong style="display:block; font-size:0.95rem; margin:3px 0;">VOKTRIA OS·5.0</strong>
+              <span style="font-size:0.78rem; color:var(--ink-sec);" data-es="Panel de 12 módulos: CRM de clientes, tickets, monitoreo y asistente con IA." data-en="12-module suite: customer CRM, ticketing, live monitoring, and AI assistant.">Panel de 12 módulos: CRM de clientes, tickets, monitoreo y asistente con IA.</span>
+            </div>
+            <span class="mono" style="font-size:10.5px; color:var(--accent); font-weight:700;" data-es="Probar Demo →" data-en="Launch Demo →">Probar Demo →</span>
+          </button>
+
+          <a href="./ai-captions-studio.html" class="drawer-card">
+            <div>
+              <span class="mono" style="font-size:10px; color:#FACC15; font-weight:700;">02 · APP DE VIDEO (PWA)</span>
+              <strong style="display:block; font-size:0.95rem; margin:3px 0;">AI Captions Studio</strong>
+              <span style="font-size:0.78rem; color:var(--ink-sec);" data-es="Subtítulos automáticos palabra por palabra y exportación para CapCut." data-en="Word-by-word synced video captions and direct CapCut export.">Subtítulos automáticos palabra por palabra y exportación para CapCut.</span>
+            </div>
+            <span class="mono" style="font-size:10.5px; color:var(--emerald); font-weight:700;" data-es="Abrir Aplicación ↗" data-en="Open App ↗">Abrir Aplicación ↗</span>
+          </a>
+
+          <a href="./hot-topic-knowledge-base.html" class="drawer-card">
+            <div>
+              <span class="mono" style="font-size:10px; color:#FF4D5E; font-weight:700;">03 · SISTEMA OPERATIVO &amp; CASO DE ÉXITO</span>
+              <strong style="display:block; font-size:0.95rem; margin:3px 0;">Hot Topic CS — KB &amp; Solver</strong>
+              <span style="font-size:0.78rem; color:var(--ink-sec);" data-es="Buscador de políticas y calculadoras offline. Iniciativa reconocida con ascenso." data-en="Offline policy solver &amp; calculators. Initiative recognized with a promotion.">Buscador de políticas y calculadoras offline. Iniciativa reconocida con ascenso.</span>
+            </div>
+            <span class="mono" style="font-size:10.5px; color:#FF4D5E; font-weight:700;" data-es="Ver Historia y Demo ↗" data-en="Case Study &amp; Demo ↗">Ver Historia y Demo ↗</span>
+          </a>
+
+          <button type="button" class="drawer-card" data-open-view="callcenter">
+            <div>
+              <span class="mono" style="font-size:10px; color:var(--amber); font-weight:700;">04 · HERRAMIENTAS COMERCIALES</span>
+              <strong style="display:block; font-size:0.95rem; margin:3px 0;" data-es="Micro-Apps &amp; Simulador ROI" data-en="Micro-Apps &amp; ROI Simulator">Micro-Apps &amp; Simulador ROI</strong>
+              <span style="font-size:0.78rem; color:var(--ink-sec);" data-es="Generador de respuestas con voz en 1 clic y calculadora de ingresos." data-en="1-click voice response generator and interactive revenue calculator.">Generador de respuestas con voz en 1 clic y calculadora de ingresos.</span>
+            </div>
+            <span class="mono" style="font-size:10.5px; color:var(--amber); font-weight:700;" data-es="Probar Micro-Apps →" data-en="Try Micro-Apps →">Probar Micro-Apps →</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- BALANCED QUICK PROJECT DISPLAY BAR (SHOWS PROFILE + ALL 4 PROJECTS) -->
+    <div class="projects-strip-bar">
+      <div class="projects-strip-inner" role="navigation" aria-label="Acceso rápido a proyectos">
+        <span class="strip-label" data-es="DISPLAY:" data-en="DISPLAY:">DISPLAY:</span>
+        <button type="button" id="tabViewPersonal" class="proj-pill active">
+          <span data-es="Portafolio Principal" data-en="Main Portfolio">Portafolio Principal</span>
+        </button>
+        <button type="button" id="tabViewVoktria" class="proj-pill">
+          <span class="proj-pill-num">01</span>
+          <span>VOKTRIA OS</span>
+        </button>
+        <a href="./ai-captions-studio.html" class="proj-pill">
+          <span class="proj-pill-num">02</span>
+          <span>AI Captions Studio ↗</span>
+        </a>
+        <a href="./hot-topic-knowledge-base.html" class="proj-pill">
+          <span class="proj-pill-num">03</span>
+          <span>Hot Topic CS ↗</span>
+        </a>
+        <button type="button" id="tabViewMicroApps" class="proj-pill">
+          <span class="proj-pill-num">04</span>
+          <span data-es="Micro-Apps &amp; ROI" data-en="Micro-Apps &amp; ROI">Micro-Apps &amp; ROI</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+
+    <!-- ======================================================================
+         VIEW 1 (DEFAULT) // PERFIL PERSONAL & ESCAPARATE DE 4 PROYECTOS
+         ====================================================================== -->
+    <div id="viewPersonal" class="page-view active">
+
+      <!-- HERO (#inicio) -->
+      <section id="inicio" class="block reg-tl reg-br">
+        <div class="hero-layout">
+          <div>
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              <span data-es="Disponible para Proyectos y Trabajo Remoto · Apps Web · IA · Contenido" data-en="Available for Projects &amp; Remote Work · Web Apps · AI · Content">Disponible para Proyectos y Trabajo Remoto · Apps Web · IA · Contenido</span>
+            </div>
+
+            <h1 class="hero-h1">
+              Iván Osiris —
+              <span class="accent-span" data-es="Construyo aplicaciones web prácticas, sistemas con IA y contenido digital que convierte." data-en="I build practical web applications, AI-powered systems, and digital content that converts.">Construyo aplicaciones web prácticas, sistemas con IA y contenido digital que convierte.</span>
+            </h1>
+
+            <p class="sec-lead" style="margin-top:12px; max-width:78ch;"
+               data-es="Desarrollo herramientas web enfocadas en resolver problemas reales, evalúo modelos de Inteligencia Artificial en tiempo real (Productive Playhouse · Upwork) y produzco contenido digital (@osiris7998)."
+               data-en="I develop web tools focused on solving real-world problems, evaluate Artificial Intelligence models in real time (Productive Playhouse · Upwork), and produce digital content (@osiris7998).">
+              Desarrollo herramientas web enfocadas en resolver problemas reales, evalúo modelos de Inteligencia Artificial en tiempo real (Productive Playhouse · Upwork) y produzco contenido digital (@osiris7998).
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-cell">
+                <small data-es="DESARROLLO WEB" data-en="WEB DEVELOPMENT">DESARROLLO WEB</small>
+                <strong data-es="Apps &amp; Herramientas" data-en="Web Apps &amp; Tools">Apps &amp; Herramientas</strong>
+                <span data-es="Aplicaciones completas, PWAs y sistemas offline" data-en="Full-stack apps, installable PWAs &amp; offline tools">Aplicaciones completas, PWAs y sistemas offline</span>
+              </div>
+              <div class="metric-cell">
+                <small data-es="CONTENIDO &amp; MARKETING" data-en="CONTENT &amp; MARKETING">CONTENIDO &amp; MARKETING</small>
+                <strong data-es="Video &amp; Conversión" data-en="Video &amp; Conversion">Video &amp; Conversión</strong>
+                <span data-es="Canal @osiris7998, subtítulos y páginas de venta" data-en="Channel @osiris7998, captioning &amp; landing pages">Canal @osiris7998, subtítulos y páginas de venta</span>
+              </div>
+              <div class="metric-cell">
+                <small data-es="INTELIGENCIA ARTIFICIAL" data-en="ARTIFICIAL INTELLIGENCE">INTELIGENCIA ARTIFICIAL</small>
+                <strong data-es="Evaluación de IA" data-en="AI Model Evaluation">Evaluación de IA</strong>
+                <span data-es="Auditoría de modelos de voz y texto · Upwork" data-en="Voice &amp; text AI model auditing · Upwork">Auditoría de modelos de voz y texto · Upwork</span>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a href="#portafolio" class="btn btn-accent">
+                <span data-es="Explorar los 4 Proyectos ↓" data-en="Explore All 4 Projects ↓">Explorar los 4 Proyectos ↓</span>
+              </a>
+              <a href="https://wa.me/525650208544?text=Hola%20Iv%C3%A1n%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
+                <span data-es="Escribir por WhatsApp ↗" data-en="Chat on WhatsApp ↗">Escribir por WhatsApp ↗</span>
+              </a>
+              <button type="button" id="btnCopyEmailHero" class="btn">
+                <span data-es="Copiar Correo" data-en="Copy Email">Copiar Correo</span>
+              </button>
+              <button type="button" id="btnHeroOpenVoktria" class="btn" style="border-color:var(--accent); color:var(--accent);">
+                <span data-es="Abrir Menú de Demos ▾" data-en="Open Demos Menu ▾">Abrir Menú de Demos ▾</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="portrait-card">
+            <img src="./assets/images/portfolio/profile.jpg" alt="Iván Osiris" class="portrait-img" />
+            <div style="margin-top:10px; display:flex; justify-content:space-between; align-items:center; gap:8px;" class="mono">
+              <span style="font-size:11px; font-weight:700;">IVÁN OSIRIS</span>
+              <span style="font-size:10.5px; color:var(--emerald);" data-es="MÉXICO · REMOTO" data-en="MEXICO · REMOTE">MÉXICO · REMOTO</span>
+            </div>
+            <p class="mono" style="font-size:10.5px; color:var(--ink-sec); margin-top:4px;">ivanolguin333@gmail.com</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 01 // QUÉ HAGO (#perfil) -->
+      <section id="perfil" class="block reg-tl">
+        <div class="split-2">
+          <div>
+            <span class="sec-tag" data-es="01 // QUÉ HAGO" data-en="01 // WHAT I DO">01 // QUÉ HAGO</span>
+            <h2 class="sec-title" data-es="Software claro, herramientas útiles y ejecución enfocada en resultados." data-en="Clear software, practical tools, and results-driven execution.">Software claro, herramientas útiles y ejecución enfocada en resultados.</h2>
+            <p class="sec-lead" style="margin-top:12px;"
+               data-es="Combino experiencia real en operaciones comerciales con desarrollo web e Inteligencia Artificial para crear herramientas rápidas, fáciles de usar y listas para funcionar desde cualquier dispositivo."
+               data-en="I combine real business operations experience with web development and Artificial Intelligence to build fast, intuitive tools ready to run on any device.">
+              Combino experiencia real en operaciones comerciales con desarrollo web e Inteligencia Artificial para crear herramientas rápidas, fáciles de usar y listas para funcionar desde cualquier dispositivo.
+            </p>
+          </div>
+
+          <div>
+            <span class="sec-tag" data-es="ÁREAS DE TRABAJO" data-en="CORE FOCUS AREAS">ÁREAS DE TRABAJO</span>
+            <div class="comp-stack">
+              <div class="comp-bar-card">
+                <div class="comp-bar-head">
+                  <span data-es="Aplicaciones y Herramientas Web" data-en="Web Applications &amp; Custom Tools">Aplicaciones y Herramientas Web</span>
+                  <span class="comp-tag" data-es="WEB" data-en="WEB">WEB</span>
+                </div>
+                <p class="comp-desc"
+                   data-es="Paneles interactivos, buscadores inteligentes, calculadoras operativas y aplicaciones instalables (PWA) que funcionan incluso sin internet."
+                   data-en="Interactive dashboards, smart search tools, operational calculators, and installable PWAs that work even offline.">
+                  Paneles interactivos, buscadores inteligentes, calculadoras operativas y aplicaciones instalables (PWA) que funcionan incluso sin internet.
+                </p>
+                <div class="comp-rail"></div>
+              </div>
+
+              <div class="comp-bar-card">
+                <div class="comp-bar-head">
+                  <span data-es="Contenido Digital y Automatización de Video" data-en="Digital Content &amp; Video Automation">Contenido Digital y Automatización de Video</span>
+                  <span class="comp-tag" data-es="VIDEO" data-en="MEDIA">VIDEO</span>
+                </div>
+                <p class="comp-desc"
+                   data-es="Producción audiovisual (@osiris7998) apoyada con herramientas propias para crear subtítulos dinámicos y páginas enfocadas en conversión."
+                   data-en="Audiovisual production (@osiris7998) backed by custom software for dynamic captioning and conversion-focused pages.">
+                  Producción audiovisual (@osiris7998) apoyada con herramientas propias para crear subtítulos dinámicos y páginas enfocadas en conversión.
+                </p>
+                <div class="comp-rail"></div>
+              </div>
+
+              <div class="comp-bar-card">
+                <div class="comp-bar-head">
+                  <span data-es="Evaluación Técnica de Inteligencia Artificial" data-en="Technical AI Model Evaluation">Evaluación Técnica de Inteligencia Artificial</span>
+                  <span class="comp-tag" data-es="IA" data-en="AI QA">IA</span>
+                </div>
+                <p class="comp-desc"
+                   data-es="Revisión de precisión, seguimiento de instrucciones, naturalidad del idioma y privacidad de datos en modelos conversacionales de voz y texto."
+                   data-en="Auditing accuracy, instruction adherence, language naturalness, and data privacy across voice and text AI models.">
+                  Revisión de precisión, seguimiento de instrucciones, naturalidad del idioma y privacidad de datos en modelos conversacionales de voz y texto.
+                </p>
+                <div class="comp-rail"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 02 // ESCAPARATE DE 4 PROYECTOS PRINCIPALES (#portafolio) -->
+      <section id="portafolio" class="block reg-tl">
+        <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:12px;">
+          <div>
+            <span class="sec-tag" data-es="02 // PROYECTOS INTERACTIVOS (4 EN PRODUCCIÓN)" data-en="02 // INTERACTIVE PROJECTS (4 LIVE IN PRODUCTION)">02 // PROYECTOS INTERACTIVOS (4 EN PRODUCCIÓN)</span>
+            <h2 class="sec-title" data-es="Aplicaciones y Sistemas Desarrollados" data-en="Featured Web Applications &amp; Systems">Aplicaciones y Sistemas Desarrollados</h2>
+            <p class="sec-lead"
+               data-es="Explora mis 4 proyectos principales: puedes probar cada herramienta en vivo directamente desde tu navegador o celular."
+               data-en="Explore my 4 core software projects: test each interactive application live right from your browser or phone.">
+              Explora mis 4 proyectos principales: puedes probar cada herramienta en vivo directamente desde tu navegador o celular.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-row" role="tablist">
+          <button type="button" class="filter-chip active" data-pfilter="all" data-es="Todos (4)" data-en="All (4)">Todos (4)</button>
+          <button type="button" class="filter-chip" data-pfilter="apps" data-es="Apps y Plataformas" data-en="Web Apps &amp; Platforms">Apps y Plataformas</button>
+          <button type="button" class="filter-chip" data-pfilter="ai" data-es="IA y Operaciones" data-en="AI &amp; Operations">IA y Operaciones</button>
+          <button type="button" class="filter-chip" data-pfilter="media" data-es="Video y Marketing" data-en="Video &amp; Marketing">Video y Marketing</button>
+        </div>
+
+        <!-- BALANCED 2x2 DISPLAY OF ALL 4 FLAGSHIP SOFTWARE PROJECTS -->
+        <div class="projects-display-grid">
+
+          <!-- PROYECTO 01: VOKTRIA OS·5.0 -->
+          <article class="showcase-card reg-tl p-card" data-pcat="apps ai" aria-labelledby="voktriaHeading">
+            <button type="button" id="btnPreviewOpenVoktria" class="showcase-preview" aria-label="Abrir demo interactiva de VOKTRIA OS">
+              <div class="showcase-preview-bar">
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span style="width:8px; height:8px; background:#FF5500; display:inline-block;"></span>
+                  <span class="mono" style="font-size:10px; color:#F2EEE5; font-weight:700;">01 // VOKTRIA OS·5.0</span>
+                </div>
+                <span class="mono" style="font-size:9.5px; color:#10B981; font-weight:700;" data-es="● 12 MÓDULOS ACTIVOS" data-en="● 12 MODULES LIVE">● 12 MÓDULOS ACTIVOS</span>
+              </div>
+              <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista previa limpia de VOKTRIA OS">
+                <rect width="640" height="250" fill="#090A0E"/>
+                <rect x="0" y="0" width="150" height="250" fill="#0F1117"/>
+                <line x1="150" y1="0" x2="150" y2="250" stroke="#252834"/>
+                <rect x="12" y="14" width="126" height="24" rx="3" fill="#FF5500"/>
+                <text x="75" y="30" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="800" fill="#090A0E">PANEL PRINCIPAL</text>
+                <text x="16" y="60" font-family="monospace" font-size="9" fill="#CBD5E1">01 · Resumen en Vivo</text>
+                <text x="16" y="82" font-family="monospace" font-size="9" fill="#CBD5E1">02 · Clientes (CRM)</text>
+                <text x="16" y="104" font-family="monospace" font-size="9" fill="#CBD5E1">03 · Tickets y Tiempos</text>
+                <text x="16" y="126" font-family="monospace" font-size="9" fill="#CBD5E1">04 · Copiloto de IA</text>
+                <text x="16" y="148" font-family="monospace" font-size="9" fill="#CBD5E1">05 · Audio y Llamadas</text>
+                <text x="16" y="170" font-family="monospace" font-size="9" fill="#CBD5E1">06 · Reportes CSV</text>
+
+                <rect x="168" y="16" width="144" height="62" rx="4" fill="#12151E" stroke="#262B3A"/>
+                <text x="180" y="34" font-family="monospace" font-size="8.5" fill="#94A3B8">TICKETS RESUELTOS</text>
+                <text x="180" y="62" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">94.4%</text>
+
+                <rect x="322" y="16" width="144" height="62" rx="4" fill="#12151E" stroke="#262B3A"/>
+                <text x="334" y="34" font-family="monospace" font-size="8.5" fill="#94A3B8">CALIDAD IA / QA</text>
+                <text x="334" y="62" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#10B981">95.8%</text>
+
+                <rect x="476" y="16" width="146" height="62" rx="4" fill="#12151E" stroke="#262B3A"/>
+                <text x="488" y="34" font-family="monospace" font-size="8.5" fill="#94A3B8">TIEMPO RESPUESTA</text>
+                <text x="488" y="62" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#FF5500">42 ms</text>
+
+                <rect x="168" y="92" width="454" height="142" rx="4" fill="#12151E" stroke="#262B3A"/>
+                <text x="182" y="114" font-family="monospace" font-size="9" font-weight="700" fill="#FF5500">ACTIVIDAD EN TIEMPO REAL Y ASISTENTE OPERATIVO</text>
+                <rect x="190" y="168" width="34" height="46" rx="2" fill="#FF5500"/>
+                <rect x="242" y="150" width="34" height="64" rx="2" fill="#FF5500"/>
+                <rect x="294" y="134" width="34" height="80" rx="2" fill="#FF732E"/>
+                <rect x="346" y="144" width="34" height="70" rx="2" fill="#FF5500"/>
+                <polyline fill="none" stroke="#10B981" stroke-width="2.5" points="207,156 259,142 311,128 363,136"/>
+                <rect x="412" y="132" width="192" height="82" rx="4" fill="#0B0D13" stroke="#FF5500"/>
+                <text x="508" y="168" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#F8FAFC">CLIC PARA PROBAR</text>
+                <text x="508" y="186" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#FF5500">DEMO INTERACTIVA →</text>
+              </svg>
+            </button>
+
+            <div class="showcase-body">
+              <div>
+                <span class="mono" style="font-size:10.5px; color:var(--accent); font-weight:700;"
+                      data-es="PROYECTO 01 · PLATAFORMA OPERATIVA &amp; CRM"
+                      data-en="PROJECT 01 · OPERATIONS &amp; CRM PLATFORM">PROYECTO 01 · PLATAFORMA OPERATIVA &amp; CRM</span>
+                <h3 id="voktriaHeading" style="font-size:1.28rem; font-weight:800; margin-top:4px;">VOKTRIA OS·5.0</h3>
+                <p class="showcase-summary"
+                   data-es="Sistema web interactivo de 12 módulos para centralizar atención al cliente: incluye directorio CRM, control de tickets, monitoreo en vivo, herramientas de audio y asistente con IA."
+                   data-en="12-module interactive web platform built to centralize customer operations: includes a customer CRM directory, ticket tracking, live monitoring, audio tools, and an AI assistant.">
+                  Sistema web interactivo de 12 módulos para centralizar atención al cliente: incluye directorio CRM, control de tickets, monitoreo en vivo, herramientas de audio y asistente con IA.
+                </p>
+                <div class="clean-tags">
+                  <span class="clean-tag">React &amp; TypeScript</span>
+                  <span class="clean-tag">Node.js</span>
+                  <span class="clean-tag" data-es="CRM y Tickets" data-en="CRM &amp; Ticketing">CRM y Tickets</span>
+                  <span class="clean-tag" data-es="Asistente IA" data-en="AI Copilot">Asistente IA</span>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding-top:6px;">
+                <button type="button" id="btnCardOpenVoktriaInline" class="btn btn-accent">
+                  <span data-es="Probar Demo aquí →" data-en="Try Live Demo →">Probar Demo aquí →</span>
+                </button>
+                <a href="./voktria.html" target="_blank" rel="noopener noreferrer" class="btn">
+                  <span data-es="Pantalla Completa ↗" data-en="Fullscreen ↗">Pantalla Completa ↗</span>
+                </a>
+                <button type="button" id="btnOpenVoktriaArch" class="ctrl-btn">
+                  <span data-es="Ficha Técnica" data-en="Tech Spec">Ficha Técnica</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 02: AI CAPTIONS STUDIO -->
+          <article class="showcase-card reg-tl p-card" data-pcat="apps media ai" aria-labelledby="captionsStudioHeading" style="border-top-color:#FACC15;">
+            <a href="./ai-captions-studio.html" class="showcase-preview" aria-label="Abrir aplicación AI Captions Studio">
+              <div class="showcase-preview-bar">
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span style="width:8px; height:8px; background:#FACC15; display:inline-block;"></span>
+                  <span class="mono" style="font-size:10px; color:#F2EEE5; font-weight:700;">02 // AI CAPTIONS STUDIO</span>
+                </div>
+                <span class="mono" style="font-size:9.5px; color:#10B981; font-weight:700;" data-es="● APP INSTALABLE (PWA)" data-en="● INSTALLABLE PWA">● APP INSTALABLE (PWA)</span>
+              </div>
+              <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista previa limpia de AI Captions Studio">
+                <rect width="640" height="250" fill="#090B10"/>
+                <rect x="20" y="16" width="142" height="218" rx="6" fill="#111622" stroke="#2D3748"/>
+                <rect x="32" y="30" width="118" height="156" rx="4" fill="#0B0F19" stroke="#38445E"/>
+                <circle cx="91" cy="86" r="22" fill="rgba(250,204,21,0.16)" stroke="#FACC15" stroke-width="2"/>
+                <text x="91" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="900" fill="#FACC15">SUBTÍTULOS</text>
+                <text x="91" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="900" fill="#FFFFFF">EN VIVO 9:16</text>
+                <rect x="32" y="196" width="118" height="24" rx="3" fill="#06080D"/>
+                <rect x="40" y="202" width="5" height="12" fill="#FACC15"/>
+                <rect x="50" y="199" width="5" height="18" fill="#FACC15"/>
+                <rect x="60" y="203" width="5" height="10" fill="#FACC15"/>
+                <rect x="70" y="198" width="5" height="19" fill="#FACC15"/>
+                <rect x="80" y="202" width="5" height="12" fill="#475569"/>
+                <rect x="90" y="200" width="5" height="16" fill="#475569"/>
+
+                <rect x="180" y="16" width="440" height="218" rx="6" fill="#111622" stroke="#2D3748"/>
+                <text x="198" y="42" font-family="monospace" font-size="9.5" font-weight="700" fill="#FACC15">EDITOR PALABRA POR PALABRA Y ESTILOS VISUALES</text>
+                <rect x="198" y="56" width="404" height="68" rx="5" fill="#171E2E" stroke="#FACC15" stroke-width="1.3"/>
+                <text x="212" y="78" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">"Convierte cualquier video en subtítulos dinámicos"</text>
+                <text x="212" y="104" font-family="monospace" font-size="9.5" fill="#94A3B8">[Convierte · 0.2s]   [cualquier · 0.7s]   [video · 1.2s]</text>
+
+                <rect x="198" y="140" width="194" height="74" rx="5" fill="#171E2E" stroke="#2D3748"/>
+                <text x="212" y="164" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#F8FAFC">Exportar Video Listo</text>
+                <text x="212" y="184" font-family="monospace" font-size="9" fill="#94A3B8">Subtítulos grabados directo</text>
+
+                <rect x="408" y="140" width="194" height="74" rx="5" fill="#171E2E" stroke="#22D3EE"/>
+                <text x="422" y="164" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#22D3EE">Paquete para CapCut</text>
+                <text x="422" y="184" font-family="monospace" font-size="9" fill="#94A3B8">Descarga .ZIP editable + SRT</text>
+              </svg>
+            </a>
+
+            <div class="showcase-body">
+              <div>
+                <span class="mono" style="font-size:10.5px; color:#FACC15; font-weight:700;"
+                      data-es="PROYECTO 02 · EDICIÓN DE VIDEO &amp; SUBTÍTULOS"
+                      data-en="PROJECT 02 · VIDEO CAPTIONING WEB APP">PROYECTO 02 · EDICIÓN DE VIDEO &amp; SUBTÍTULOS</span>
+                <h3 id="captionsStudioHeading" style="font-size:1.28rem; font-weight:800; margin-top:4px;">AI Captions Studio</h3>
+                <p class="showcase-summary"
+                   data-es="Aplicación web instalable para creadores: sincroniza subtítulos palabra por palabra, permite personalizar colores y animaciones en formato vertical u horizontal y exporta directo a CapCut o PowerDirector."
+                   data-en="Installable web app for video creators: syncs word-by-word captions, customizes visual styles in vertical or horizontal format, and exports directly to CapCut or PowerDirector.">
+                  Aplicación web instalable para creadores: sincroniza subtítulos palabra por palabra, permite personalizar colores y animaciones en formato vertical u horizontal y exporta directo a CapCut o PowerDirector.
+                </p>
+                <div class="clean-tags">
+                  <span class="clean-tag">HTML5 Canvas</span>
+                  <span class="clean-tag" data-es="Audio y Video Web" data-en="Web Audio &amp; Video">Audio y Video Web</span>
+                  <span class="clean-tag" data-es="Exportación CapCut" data-en="CapCut Export">Exportación CapCut</span>
+                  <span class="clean-tag" data-es="PWA Instalable" data-en="Installable PWA">PWA Instalable</span>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding-top:6px;">
+                <a href="./ai-captions-studio.html" id="btnOpenAiCaptionsApp" class="btn btn-accent">
+                  <span data-es="Abrir Aplicación ↗" data-en="Open Application ↗">Abrir Aplicación ↗</span>
+                </a>
+                <a href="./ai-captions-studio.html" target="_blank" rel="noopener noreferrer" class="btn">
+                  <span data-es="Nueva Pestaña ↗" data-en="New Tab ↗">Nueva Pestaña ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 03: HOT TOPIC CS — KNOWLEDGE BASE & MINI-AGENT -->
+          <article id="hot-topic-kb" class="showcase-card reg-tl p-card" data-pcat="apps ai" aria-labelledby="hotTopicKbHeading" style="border-top-color:#E50914;">
+            <a href="./hot-topic-knowledge-base.html" class="showcase-preview" aria-label="Abrir caso de estudio y sistema Hot Topic CS">
+              <div class="showcase-preview-bar">
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span style="width:8px; height:8px; background:#E50914; display:inline-block;"></span>
+                  <span class="mono" style="font-size:10px; color:#F2EEE5; font-weight:700;">03 // HOT TOPIC CS · KB &amp; SOLVER</span>
+                </div>
+                <span class="mono" style="font-size:9.5px; color:#10B981; font-weight:700;" data-es="● 100% OFFLINE · ES / EN" data-en="● 100% OFFLINE · ES / EN">● 100% OFFLINE · ES / EN</span>
+              </div>
+              <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista previa limpia de Hot Topic CS Knowledge Base">
+                <rect width="640" height="250" fill="#0A0C10"/>
+                <rect x="18" y="16" width="604" height="54" rx="5" fill="#141822" stroke="#E50914"/>
+                <text x="32" y="36" font-family="monospace" font-size="9" font-weight="700" fill="#FF6B7A">BUSCADOR INTELIGENTE DE POLÍTICAS Y GUIONES DE ATENCIÓN</text>
+                <text x="32" y="56" font-family="Arial, sans-serif" font-size="11.5" fill="#F8FAFC">Consulta rápida: "devolución mochila Loungefly" / "retraso de paquete"</text>
+
+                <rect x="18" y="82" width="294" height="150" rx="5" fill="#141822" stroke="#262D3F"/>
+                <text x="32" y="106" font-family="monospace" font-size="9.5" font-weight="700" fill="#34D399">REGLA OFICIAL Y CALCULADORAS</text>
+                <text x="32" y="130" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#F8FAFC">• 29 casos operativos resueltos</text>
+                <text x="32" y="152" font-family="Arial, sans-serif" font-size="11" fill="#CBD5E1">• Verificador de 14 devoluciones</text>
+                <text x="32" y="174" font-family="Arial, sans-serif" font-size="11" fill="#CBD5E1">• Calculadora exacta de envíos</text>
+                <text x="32" y="196" font-family="Arial, sans-serif" font-size="11" fill="#CBD5E1">• Alertas críticas de seguridad</text>
+
+                <rect x="328" y="82" width="294" height="150" rx="5" fill="#141822" stroke="#10B981"/>
+                <text x="342" y="106" font-family="monospace" font-size="9.5" font-weight="700" fill="#60A5FA">RESPUESTA LISTA EN 1 CLIC</text>
+                <text x="342" y="130" font-family="Arial, sans-serif" font-size="10.5" fill="#E2E8F0">Entrega al instante los pasos para el</text>
+                <text x="342" y="148" font-family="Arial, sans-serif" font-size="10.5" fill="#E2E8F0">agente, el guion para leer en llamada</text>
+                <text x="342" y="166" font-family="Arial, sans-serif" font-size="10.5" fill="#E2E8F0">y el mensaje listo para copiar al chat.</text>
+                <rect x="342" y="188" width="168" height="28" rx="4" fill="#E50914"/>
+                <text x="426" y="206" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="800" fill="#FFFFFF">VER CASO Y DEMO →</text>
+              </svg>
+            </a>
+
+            <div class="showcase-body">
+              <div>
+                <span class="mono" style="font-size:10.5px; color:#FF4D5E; font-weight:700;"
+                      data-es="PROYECTO 03 · HERRAMIENTA OPERATIVA REAL"
+                      data-en="PROJECT 03 · REAL-WORLD OPERATIONAL TOOL">PROYECTO 03 · HERRAMIENTA OPERATIVA REAL</span>
+                <h3 id="hotTopicKbHeading" style="font-size:1.28rem; font-weight:800; margin-top:4px;">Hot Topic CS — Knowledge Base &amp; Solver</h3>
+                <p class="showcase-summary"
+                   data-es="Sistema creado por iniciativa propia trabajando como agente en Hot Topic al detectar que faltaban herramientas centralizadas de consulta y capacitación. Resuelve dudas de políticas, costos de envío y devoluciones en segundos."
+                   data-en="System built by independent initiative while working as a Customer Care Agent at Hot Topic after identifying missing centralized lookup and training tools. Resolves policy, shipping, and return questions in seconds.">
+                  Sistema creado por iniciativa propia trabajando como agente en Hot Topic al detectar que faltaban herramientas centralizadas de consulta y capacitación. Resuelve dudas de políticas, costos de envío y devoluciones en segundos.
+                </p>
+
+                <!-- SPANISH-FIRST IMPACT BLOCK (SWITCHES TO ENGLISH TITLE & VERBATIM QUOTE ON 'EN') -->
+                <div class="impact-compact-box">
+                  <div class="impact-compact-title">
+                    <span data-es="IMPACTO Y RECONOCIMIENTO PROFESIONAL" data-en="PROFESSIONAL IMPACT &amp; RECOGNITION">IMPACTO Y RECONOCIMIENTO PROFESIONAL</span>
+                  </div>
+                  <p class="impact-compact-quote"
+                     data-es="«Más allá de mis responsabilidades como agente de Customer Care, identifiqué brechas operativas y desarrollé de forma independiente una solución bilingüe de gestión de conocimiento y asistencia para agentes. Esta iniciativa contribuyó a mi reconocimiento profesional, resultando en un ascenso y nuevas oportunidades dentro de la empresa.»"
+                     data-en="“Beyond my responsibilities as a Customer Care Agent, I identified operational gaps and independently developed a bilingual knowledge management and agent assistance solution. This initiative contributed to my professional recognition, resulting in a promotion and additional opportunities within the company.”">
+                    «Más allá de mis responsabilidades como agente de Customer Care, identifiqué brechas operativas y desarrollé de forma independiente una solución bilingüe de gestión de conocimiento y asistencia para agentes. Esta iniciativa contribuyó a mi reconocimiento profesional, resultando en un ascenso y nuevas oportunidades dentro de la empresa.»
+                  </p>
+                  <div class="impact-badges">
+                    <span class="impact-badge" data-es="Iniciativa y Liderazgo" data-en="Initiative &amp; Leadership">Iniciativa y Liderazgo</span>
+                    <span class="impact-badge" data-es="Solución Operativa Real" data-en="Real Operational Tooling">Solución Operativa Real</span>
+                    <span class="impact-badge" data-es="Ascenso y Nuevas Oportunidades" data-en="Promotion &amp; New Opportunities">Ascenso y Nuevas Oportunidades</span>
+                  </div>
+                </div>
+
+                <div class="clean-tags">
+                  <span class="clean-tag" data-es="100% Sin Internet" data-en="100% Offline">100% Sin Internet</span>
+                  <span class="clean-tag" data-es="Buscador Bilingüe" data-en="Bilingual Search">Buscador Bilingüe</span>
+                  <span class="clean-tag" data-es="Calculadoras en Vivo" data-en="Live Calculators">Calculadoras en Vivo</span>
+                  <span class="clean-tag" data-es="Guiones en 1 Clic" data-en="1-Click Scripts">Guiones en 1 Clic</span>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding-top:6px;">
+                <a href="./hot-topic-knowledge-base.html" id="btnOpenHotTopicCase" class="btn btn-accent" style="background:#E50914; border-color:#E50914; color:#FFFFFF;">
+                  <span data-es="Ver Historia y Demo ↗" data-en="Case Study &amp; Demo ↗">Ver Historia y Demo ↗</span>
+                </a>
+                <a href="./hot-topic-knowledge-base.html#live" class="btn">
+                  <span data-es="Ir Directo al Buscador ↗" data-en="Open Live Solver ↗">Ir Directo al Buscador ↗</span>
+                </a>
+                <a href="./Hot-Topic-KB-Technical-Case-Study.pdf" target="_blank" rel="noopener noreferrer" class="ctrl-btn">
+                  <span data-es="PDF Técnico ↗" data-en="Technical PDF ↗">PDF Técnico ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 04: SUITE MICRO-APPS & SIMULADOR ROI -->
+          <article class="showcase-card reg-tl p-card" data-pcat="apps media ai" aria-labelledby="microAppsHeading" style="border-top-color:var(--amber);">
+            <button type="button" id="btnPreviewOpenMicroApps" class="showcase-preview" aria-label="Abrir Suite de Micro-Apps y Simulador ROI">
+              <div class="showcase-preview-bar">
+                <div style="display:flex; align-items:center; gap:6px;">
+                  <span style="width:8px; height:8px; background:#F59E0B; display:inline-block;"></span>
+                  <span class="mono" style="font-size:10px; color:#F2EEE5; font-weight:700;">04 // MICRO-APPS &amp; SIMULADOR ROI</span>
+                </div>
+                <span class="mono" style="font-size:9.5px; color:#10B981; font-weight:700;" data-es="● USO INMEDIATO" data-en="● INSTANT INTERACTIVE">● USO INMEDIATO</span>
+              </div>
+              <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista previa limpia de Micro-Apps y Calculadora ROI">
+                <rect width="640" height="250" fill="#090B0F"/>
+                <rect x="18" y="18" width="292" height="214" rx="5" fill="#121620" stroke="#283144"/>
+                <text x="32" y="42" font-family="monospace" font-size="9.5" font-weight="700" fill="#F59E0B">GENERADOR DE RESPUESTAS Y VOZ</text>
+                <rect x="32" y="56" width="264" height="30" rx="4" fill="#0B0E14" stroke="#334155"/>
+                <text x="42" y="75" font-family="Arial, sans-serif" font-size="10.5" fill="#E2E8F0">Caso: Rastreo de pedido #HT-88412</text>
+                <rect x="32" y="98" width="264" height="74" rx="4" fill="#0B0E14" stroke="#283144"/>
+                <text x="42" y="120" font-family="Arial, sans-serif" font-size="10" fill="#CBD5E1">"Orden validada: tu envío está en</text>
+                <text x="42" y="138" font-family="Arial, sans-serif" font-size="10" fill="#CBD5E1">camino con entrega en 24 a 48 h..."</text>
+                <rect x="32" y="186" width="126" height="28" rx="4" fill="#F59E0B"/>
+                <text x="95" y="204" text-anchor="middle" font-family="monospace" font-size="9" font-weight="800" fill="#090B0F">COPIAR TEXTO</text>
+                <rect x="168" y="186" width="128" height="28" rx="4" fill="#1A202E" stroke="#475569"/>
+                <text x="232" y="204" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#F8FAFC">ESCUCHAR VOZ</text>
+
+                <rect x="328" y="18" width="294" height="214" rx="5" fill="#121620" stroke="#283144"/>
+                <text x="342" y="42" font-family="monospace" font-size="9.5" font-weight="700" fill="#10B981">CALCULADORA DE INGRESOS (ROI)</text>
+                <text x="342" y="70" font-family="Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Contactos por semana: 60</text>
+                <rect x="342" y="78" width="264" height="6" rx="3" fill="#283144"/>
+                <rect x="342" y="78" width="140" height="6" rx="3" fill="#F59E0B"/>
+                <text x="342" y="108" font-family="Arial, sans-serif" font-size="10.5" fill="#CBD5E1">Ticket promedio: $140 USD</text>
+                <rect x="342" y="116" width="264" height="6" rx="3" fill="#283144"/>
+                <rect x="342" y="116" width="175" height="6" rx="3" fill="#10B981"/>
+
+                <rect x="342" y="142" width="264" height="72" rx="4" fill="#0B0E14" stroke="#10B981"/>
+                <text x="356" y="164" font-family="monospace" font-size="9" fill="#94A3B8">INGRESO RECUPERABLE ESTIMADO</text>
+                <text x="356" y="196" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#10B981">$3,250 USD / mes</text>
+              </svg>
+            </button>
+
+            <div class="showcase-body">
+              <div>
+                <span class="mono" style="font-size:10.5px; color:var(--amber); font-weight:700;"
+                      data-es="PROYECTO 04 · AUTOMATIZACIÓN &amp; CONVERSIÓN"
+                      data-en="PROJECT 04 · AUTOMATION &amp; ROI MICRO-APPS">PROYECTO 04 · AUTOMATIZACIÓN &amp; CONVERSIÓN</span>
+                <h3 id="microAppsHeading" style="font-size:1.28rem; font-weight:800; margin-top:4px;"
+                    data-es="Suite de Micro-Apps &amp; Simulador ROI"
+                    data-en="Micro-Apps Suite &amp; ROI Simulator">Suite de Micro-Apps &amp; Simulador ROI</h3>
+                <p class="showcase-summary"
+                   data-es="Conjunto de utilidades ligeras para negocios: genera respuestas de atención personalizadas con lectura por voz, crea avisos rápidos por SMS y calcula cuánto dinero se pierde por responder tarde a prospectos."
+                   data-en="Lightweight business utilities: generates personalized support responses with voice playback, builds quick SMS updates, and calculates monthly revenue lost to slow lead response.">
+                  Conjunto de utilidades ligeras para negocios: genera respuestas de atención personalizadas con lectura por voz, crea avisos rápidos por SMS y calcula cuánto dinero se pierde por responder tarde a prospectos.
+                </p>
+                <div class="clean-tags">
+                  <span class="clean-tag" data-es="JavaScript Puro" data-en="Vanilla JavaScript">JavaScript Puro</span>
+                  <span class="clean-tag" data-es="Lectura con Voz" data-en="Voice Playback (TTS)">Lectura con Voz</span>
+                  <span class="clean-tag" data-es="Mensajes Rápidos" data-en="Quick SMS Builder">Mensajes Rápidos</span>
+                  <span class="clean-tag" data-es="Calculadora ROI" data-en="ROI Calculator">Calculadora ROI</span>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding-top:6px;">
+                <button type="button" id="btnOpenCallCenterBanner" class="btn btn-accent">
+                  <span data-es="Probar Micro-Apps aquí →" data-en="Try Micro-Apps Here →">Probar Micro-Apps aquí →</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- COMPLEMENTARY SPECIALTIES: CONTENT CHANNEL & AI EVALUATION -->
+        <div class="complementary-grid">
+          <article class="p-card" data-pcat="media">
+            <div>
+              <span class="mono" style="font-size:11px; color:var(--accent); font-weight:700;" data-es="CONTENIDO DIGITAL · YOUTUBE" data-en="DIGITAL MEDIA · YOUTUBE">CONTENIDO DIGITAL · YOUTUBE</span>
+              <h3 style="font-size:1.05rem; font-weight:800; margin:6px 0;" data-es="Canal @osiris7998 y Herramientas de Video" data-en="@osiris7998 Channel &amp; Video Tooling">Canal @osiris7998 y Herramientas de Video</h3>
+              <p style="font-size:0.85rem; color:var(--ink-sec);"
+                 data-es="Producción constante de contenido audiovisual enfocada en retención, apoyada en código propio para automatizar subtítulos limpios."
+                 data-en="High-retention audiovisual content production backed by custom code utilities to automate clean vector subtitles.">
+                Producción constante de contenido audiovisual enfocada en retención, apoyada en código propio para automatizar subtítulos limpios.
+              </p>
+            </div>
+            <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:12px; color:var(--accent); text-decoration:none; font-weight:700;">youtube.com/@osiris7998 ↗</a>
+          </article>
+
+          <article class="p-card" data-pcat="ai">
+            <div>
+              <span class="mono" style="font-size:11px; color:var(--emerald); font-weight:700;" data-es="EVALUACIÓN DE IA · UPWORK" data-en="AI EVALUATION · UPWORK">EVALUACIÓN DE IA · UPWORK</span>
+              <h3 style="font-size:1.05rem; font-weight:800; margin:6px 0;" data-es="Auditoría de Modelos de Inteligencia Artificial" data-en="Artificial Intelligence Model Auditing">Auditoría de Modelos de Inteligencia Artificial</h3>
+              <p style="font-size:0.85rem; color:var(--ink-sec);"
+                 data-es="Evaluación profesional en Productive Playhouse: pruebas de calidad, precisión de datos, instrucciones complejas y seguridad en modelos de voz y texto."
+                 data-en="Professional evaluation at Productive Playhouse: testing factual accuracy, complex prompts, and data safety across voice and text AI models.">
+                Evaluación profesional en Productive Playhouse: pruebas de calidad, precisión de datos, instrucciones complejas y seguridad en modelos de voz y texto.
+              </p>
+            </div>
+            <a href="https://www.productiveplayhouse.com/" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:12px; color:var(--emerald); text-decoration:none; font-weight:700;">Productive Playhouse · Upwork ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 03 // TRAYECTORIA & CREDENCIALES (#trayectoria) -->
+      <section id="trayectoria" class="block reg-tl">
+        <span class="sec-tag" data-es="03 // TRAYECTORIA &amp; CREDENCIALES" data-en="03 // EXPERIENCE &amp; CREDENTIALS">03 // TRAYECTORIA &amp; CREDENCIALES</span>
+        <h2 class="sec-title" data-es="Trayectoria y Certificaciones" data-en="Experience &amp; Certifications">Trayectoria y Certificaciones</h2>
+
+        <div class="timeline-stack">
+          <article class="tl-card" style="border-left-color:var(--emerald);">
+            <div class="tl-top">
+              <div>
+                <h3 style="font-size:1.02rem; font-weight:800;" data-es="Evaluador de Modelos de Inteligencia Artificial" data-en="AI Model Evaluator">Evaluador de Modelos de Inteligencia Artificial</h3>
+                <p class="mono" style="font-size:12px; color:var(--emerald); font-weight:700;" data-es="Productive Playhouse · Remoto (Upwork)" data-en="Productive Playhouse · Remote (Upwork)">Productive Playhouse · Remoto (Upwork)</p>
+              </div>
+              <span class="tl-period" data-es="2026 – Presente" data-en="2026 – Present">2026 – Presente</span>
+            </div>
+            <p style="font-size:0.87rem; color:var(--ink-sec);"
+               data-es="Evaluación técnica de modelos conversacionales de voz y texto en tiempo real: verificación de datos, cumplimiento de instrucciones, naturalidad del idioma y cuidado de información sensible."
+               data-en="Technical auditing of real-time conversational voice and text AI models: factual verification, instruction adherence, natural localization, and sensitive data protection.">
+              Evaluación técnica de modelos conversacionales de voz y texto en tiempo real: verificación de datos, cumplimiento de instrucciones, naturalidad del idioma y cuidado de información sensible.
+            </p>
+          </article>
+
+          <article class="tl-card">
+            <div class="tl-top">
+              <div>
+                <h3 style="font-size:1.02rem; font-weight:800;" data-es="Desarrollador Web y Creador Digital Independiente" data-en="Independent Web Developer &amp; Digital Creator">Desarrollador Web y Creador Digital Independiente</h3>
+                <p class="mono" style="font-size:12px; color:var(--accent); font-weight:700;" data-es="Proyectos Propios · @osiris7998" data-en="Independent Projects · @osiris7998">Proyectos Propios · @osiris7998</p>
+              </div>
+              <span class="tl-period" data-es="Activo" data-en="Active">Activo</span>
+            </div>
+            <p style="font-size:0.87rem; color:var(--ink-sec);"
+               data-es="Creación de aplicaciones web interactivas, herramientas propias para automatización de subtítulos y video, páginas enfocadas en ventas y contenido digital."
+               data-en="Building interactive web applications, custom video and caption automation utilities, conversion-focused pages, and digital media.">
+              Creación de aplicaciones web interactivas, herramientas propias para automatización de subtítulos y video, páginas enfocadas en ventas y contenido digital.
+            </p>
+          </article>
+
+          <article class="tl-card" style="border-left-color:var(--line-strong);">
+            <div class="tl-top">
+              <div>
+                <h3 style="font-size:1.02rem; font-weight:800;" data-es="Experiencia Comercial: Operaciones B2B y E-Commerce (Mercado EE. UU.)" data-en="Commercial Background: B2B &amp; E-Commerce Operations (U.S. Market)">Experiencia Comercial: Operaciones B2B y E-Commerce (Mercado EE. UU.)</h3>
+                <p class="mono" style="font-size:12px; color:var(--ink-sec); font-weight:700;">AT&amp;T Business, Hot Topic CS, CCSI, Concentrix, Cox</p>
+              </div>
+              <span class="tl-period">2021 – 2026</span>
+            </div>
+            <p style="font-size:0.87rem; color:var(--ink-sec);"
+               data-es="Más de 4 años en atención especializada, ventas B2B y comercio electrónico bilingüe (ES/EN) para cuentas de Estados Unidos; experiencia real de negocio donde nació mi iniciativa de construir herramientas propias para mejorar la operación."
+               data-en="4+ years in specialized support, B2B sales, and bilingual e-commerce operations (ES/EN) for U.S. accounts—the real operational foundation behind my initiative to build software tools that improve daily workflows.">
+              Más de 4 años en atención especializada, ventas B2B y comercio electrónico bilingüe (ES/EN) para cuentas de Estados Unidos; experiencia real de negocio donde nació mi iniciativa de construir herramientas propias para mejorar la operación.
+            </p>
+          </article>
+        </div>
+
+        <!-- COMPACT VERIFIED CREDENTIAL BAR (EXACT ORIGINAL GOOGLE ACTÍVATE SVG PRESERVED FOR THUMB + MODAL) -->
+        <div id="certificados" class="cred-compact-bar">
+          <div class="cred-compact-left">
+            <div class="cred-thumb" data-zoom-svg="origCertSvg1" title="Ampliar certificado oficial">
+              <svg id="origCertSvg1" viewBox="0 0 1000 536" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Certificado Oficial Google Actívate Iván Osiris Olguín Becerra">
+                <rect width="1000" height="536" fill="#ffffff"/>
+                <rect x="0" y="0" width="250" height="12" fill="#4285F4"/>
+                <rect x="250" y="0" width="250" height="12" fill="#EA4335"/>
+                <rect x="500" y="0" width="250" height="12" fill="#FBBC05"/>
+                <rect x="750" y="0" width="250" height="12" fill="#34A853"/>
+
+                <text x="52" y="78" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">
+                  <tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan><tspan fill="#202124"> Actívate</tspan>
+                </text>
+                <text x="948" y="62" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#3c4043">IAB Europe · The Open University</text>
+                <text x="948" y="82" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#5f6368">Grow with Google</text>
+
+                <text x="52" y="138" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#5f6368">CERTIFICADO OFICIAL DE FINALIZACIÓN</text>
+                <text x="52" y="192" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#202124">Iván Osiris Olguín Becerra</text>
+                <line x1="52" y1="214" x2="948" y2="214" stroke="#dadce0" stroke-width="1.5"/>
+
+                <text x="52" y="252" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#3c4043">Se otorga el presente reconocimiento por haber completado y aprobado el examen final del curso:</text>
+                <text x="52" y="298" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#1a73e8">Fundamentos de Marketing Digital</text>
+                <text x="52" y="334" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#3c4043">Duración acreditada: 40 horas (26 módulos completados)</text>
+
+                <line x1="52" y1="376" x2="948" y2="376" stroke="#dadce0" stroke-width="1.5"/>
+
+                <text x="52" y="416" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3c4043">Fecha de finalización: <tspan font-weight="700">6 de diciembre de 2021</tspan></text>
+                <text x="52" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3c4043">Cuenta acreditada: <tspan font-weight="700">ivanolguin333@gmail.com</tspan></text>
+                <text x="52" y="472" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1a73e8">https://learndigital.withgoogle.com/link/1nur091p2ww</text>
+
+                <rect x="716" y="400" width="232" height="84" rx="8" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.5"/>
+                <text x="832" y="428" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#5f6368">ID DEL CERTIFICADO</text>
+                <text x="832" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#202124">FHL W57 T6K</text>
+              </svg>
+            </div>
+
+            <div>
+              <span class="mono" style="font-size:10.5px; color:var(--accent); font-weight:700; display:block;"
+                    data-es="CREDENCIAL VERIFICADA // GOOGLE ACTÍVATE · IAB EUROPE · THE OPEN UNIVERSITY"
+                    data-en="VERIFIED CREDENTIAL // GOOGLE ACTÍVATE · IAB EUROPE · THE OPEN UNIVERSITY">CREDENCIAL VERIFICADA // GOOGLE ACTÍVATE · IAB EUROPE · THE OPEN UNIVERSITY</span>
+              <strong style="font-size:0.98rem; font-weight:800; display:block; margin-top:2px;"
+                      data-es="Fundamentos de Marketing Digital"
+                      data-en="Fundamentals of Digital Marketing">Fundamentos de Marketing Digital</strong>
+              <span class="mono" style="font-size:11.5px; color:var(--ink-sec); display:block; margin-top:2px;"
+                    data-es="40 horas · 26 módulos · ID: FHL W57 T6K"
+                    data-en="40 hours · 26 modules · ID: FHL W57 T6K">40 horas · 26 módulos · ID: FHL W57 T6K</span>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+            <button type="button" id="btnCopyCert" class="ctrl-btn" title="Copiar ID de credencial">
+              ID: FHL W57 T6K
+            </button>
+            <button type="button" class="ctrl-btn" data-zoom-svg="origCertSvg1" data-es="Ampliar Certificado ⤢" data-en="Expand Certificate ⤢">Ampliar Certificado ⤢</button>
+            <a href="https://learndigital.withgoogle.com/link/1nur091p2ww" target="_blank" rel="noopener noreferrer" class="btn btn-accent" style="padding:7px 12px; font-size:0.78rem;">
+              <span data-es="Verificar Credencial ↗" data-en="Verify Credential ↗">Verificar Credencial ↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 04 // CONTACTO DIRECTO (#contacto) -->
+      <section id="contacto" class="block reg-tl reg-br" style="border-bottom:none;">
+        <span class="sec-tag" data-es="04 // CONTACTO DIRECTO" data-en="04 // DIRECT CONTACT">04 // CONTACTO DIRECTO</span>
+        <h2 class="sec-title" data-es="Hablemos de tu Proyecto" data-en="Let's Talk About Your Project">Hablemos de tu Proyecto</h2>
+
+        <div class="hub-links">
+          <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--emerald);" data-es="UPWORK · IA" data-en="UPWORK · AI QA">UPWORK · IA</span>
+            <strong style="font-size:0.86rem;">Productive Playhouse ↗</strong>
+          </a>
+          <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--accent);">YOUTUBE</span>
+            <strong style="font-size:0.86rem;">@osiris7998 ↗</strong>
+          </a>
+          <a href="https://github.com/IvanOsiris" target="_blank" rel="noopener noreferrer" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--ink-sec);">GITHUB</span>
+            <strong style="font-size:0.86rem;">@IvanOsiris ↗</strong>
+          </a>
+          <a href="https://wa.me/525650208544" target="_blank" rel="noopener noreferrer" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--emerald);">WHATSAPP</span>
+            <strong style="font-size:0.86rem;">+52 56 5020 8544 ↗</strong>
+          </a>
+          <button type="button" id="btnCopyEmailHub" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--ink-sec);" data-es="COPIAR CORREO" data-en="COPY EMAIL">COPIAR CORREO</span>
+            <strong style="font-size:0.82rem; overflow-wrap:anywhere;">ivanolguin333@gmail.com</strong>
+          </button>
+        </div>
+
+        <form id="personalContactForm" style="border:1px solid var(--line); background:var(--bg-panel); padding:18px;">
+          <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;">
+            <button type="button" class="ctrl-btn preset-btn" data-preset="web" data-es="Desarrollo de App o Herramienta Web" data-en="Web App / Custom Tool Development">Desarrollo de App o Herramienta Web</button>
+            <button type="button" class="ctrl-btn preset-btn" data-preset="media" data-es="Contenido y Marketing Digital" data-en="Digital Content &amp; Marketing">Contenido y Marketing Digital</button>
+            <button type="button" class="ctrl-btn preset-btn" data-preset="ai" data-es="Proyecto de IA o Automatización" data-en="AI / Automation Project">Proyecto de IA o Automatización</button>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin-bottom:12px;">
+            <div>
+              <label for="cName" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="NOMBRE O EMPRESA" data-en="NAME / COMPANY">NOMBRE O EMPRESA</label>
+              <input id="cName" type="text" required placeholder="Ej. Nombre / Proyecto o Empresa" data-ph-es="Ej. Nombre / Proyecto o Empresa" data-ph-en="E.g. Name / Project or Company" style="width:100%; padding:10px 12px;" />
+            </div>
+            <div>
+              <label for="cTopic" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="ASUNTO" data-en="SUBJECT">ASUNTO</label>
+              <select id="cTopic" style="width:100%; padding:10px 12px;">
+                <option value="Desarrollo de App o Herramienta Web" data-es="Desarrollo de App o Herramienta Web" data-en="Web App / Custom Tool Development">Desarrollo de App o Herramienta Web</option>
+                <option value="Contenido y Marketing Digital" data-es="Contenido y Marketing Digital" data-en="Digital Content &amp; Marketing">Contenido y Marketing Digital</option>
+                <option value="Proyecto de IA o Automatización" data-es="Proyecto de IA o Automatización" data-en="AI / Automation Project">Proyecto de IA o Automatización</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-bottom:14px;">
+            <label for="cMessage" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="MENSAJE" data-en="MESSAGE">MENSAJE</label>
+            <textarea id="cMessage" rows="3" required placeholder="Hola Iván, me interesa platicar sobre un proyecto..." data-ph-es="Hola Iván, me interesa platicar sobre un proyecto..." data-ph-en="Hi Iván, I'd like to discuss a project..." style="width:100%; padding:10px 12px;"></textarea>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button type="submit" class="btn btn-emerald">
+              <span data-es="Enviar por WhatsApp ↗" data-en="Send via WhatsApp ↗">Enviar por WhatsApp ↗</span>
+            </button>
+            <button type="button" id="btnSendMailForm" class="btn">
+              <span data-es="Enviar por Correo" data-en="Open in Email App">Enviar por Correo</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+    </div>
+
+    <!-- ======================================================================
+         SUB-VIEW 04 // SUITE DE MICRO-APPS & SIMULADOR ROI (100% EN ESPAÑOL POR DEFECTO)
+         ====================================================================== -->
+    <div id="viewCallCenter" class="page-view">
+
+      <div class="subpage-banner">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+          <button type="button" id="btnBackToPersonalTop" class="btn">
+            <span data-es="← Volver al Portafolio" data-en="← Back to Portfolio">← Volver al Portafolio</span>
+          </button>
+          <span class="mono" style="font-size:11px; color:var(--amber); font-weight:700;" data-es="PROYECTO 04 // SUITE DE MICRO-APPS INTERACTIVAS" data-en="PROJECT 04 // INTERACTIVE MICRO-APPS SUITE">PROYECTO 04 // SUITE DE MICRO-APPS INTERACTIVAS</span>
+        </div>
+        <h2 class="sec-title" style="margin-top:14px;" data-es="Generador Rápido de Respuestas y Calculadora de Ingresos (ROI)" data-en="Quick Response Generator &amp; Revenue ROI Calculator">Generador Rápido de Respuestas y Calculadora de Ingresos (ROI)</h2>
+        <div class="demo-quick-guide"
+             data-es="Cómo probar esta demo: 1) Elige un tipo de consulta abajo para crear una respuesta automática o escucharla con voz. 2) Mueve las barras de la calculadora para estimar cuánto ingreso recupera un negocio al responder rápido."
+             data-en="How to test this demo: 1) Pick an inquiry scenario below to generate an instant response or play it aloud. 2) Drag the calculator sliders to see how much monthly revenue a business recovers with fast replies.">
+          Cómo probar esta demo: 1) Elige un tipo de consulta abajo para crear una respuesta automática o escucharla con voz. 2) Mueve las barras de la calculadora para estimar cuánto ingreso recupera un negocio al responder rápido.
+        </div>
+      </div>
+
+      <!-- MODULE A: SIMPLE WORKFLOW GENERATOR -->
+      <section class="block reg-tl">
+        <span class="sec-tag" data-es="HERRAMIENTA 01 // ATENCIÓN ÁGIL EN 1 CLIC" data-en="TOOL 01 // 1-CLICK CUSTOMER RESPONSE">HERRAMIENTA 01 // ATENCIÓN ÁGIL EN 1 CLIC</span>
+        <h3 class="sec-title" style="font-size:1.25rem;" data-es="Generador de Respuestas con Lectura por Voz" data-en="Automated Response Builder with Voice Playback">Generador de Respuestas con Lectura por Voz</h3>
+
+        <div class="console-box" style="margin-top:14px;">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:10px;">
+            <div>
+              <label for="ccOrder" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="NÚMERO DE PEDIDO" data-en="ORDER NUMBER">NÚMERO DE PEDIDO</label>
+              <input id="ccOrder" type="text" value="#HT-88412" style="width:100%; padding:9px 11px;" />
+            </div>
+            <div>
+              <label for="ccAmount" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="MONTO DEL PEDIDO" data-en="ORDER AMOUNT">MONTO DEL PEDIDO</label>
+              <input id="ccAmount" type="text" value="$74.90" style="width:100%; padding:9px 11px;" />
+            </div>
+            <div>
+              <label for="ccScenario" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="MOTIVO DE CONSULTA" data-en="INQUIRY SCENARIO">MOTIVO DE CONSULTA</label>
+              <select id="ccScenario" style="width:100%; padding:9px 11px;">
+                <option value="wismo" data-es="Rastreo de paquete en camino" data-en="Package tracking in transit">Rastreo de paquete en camino</option>
+                <option value="hold" data-es="Aclaración de cargo pendiente en banco" data-en="Pending bank authorization hold">Aclaración de cargo pendiente en banco</option>
+                <option value="pickup" data-es="Pedido listo para recoger en tienda" data-en="Order ready for store pickup">Pedido listo para recoger en tienda</option>
+                <option value="returns" data-es="Guía de devolución aprobada" data-en="Approved return shipping label">Guía de devolución aprobada</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-top:12px;">
+            <span id="ccPolicyNote" class="mono" style="font-size:11px; color:var(--emerald);">REGLA: Validar 2 datos del pedido antes de enviar el enlace de rastreo.</span>
+            <button type="button" id="btnCcToggleLang" class="ctrl-btn" style="border-color:var(--accent);" data-es="IDIOMA DEL GUION: ES ⇄ EN" data-en="SCRIPT LANGUAGE: ES ⇄ EN">IDIOMA DEL GUION: ES ⇄ EN</button>
+          </div>
+
+          <div id="ccScriptBox" class="script-readout"></div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button type="button" id="btnCcCopy" class="btn btn-accent">
+              <span data-es="Copiar Respuesta" data-en="Copy Response">Copiar Respuesta</span>
+            </button>
+            <button type="button" id="btnCcSpeak" class="btn">
+              <span data-es="Escuchar con Voz" data-en="Listen with Voice">Escuchar con Voz</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODULE B: SMS BUILDER + ROI SIMULATOR -->
+      <section class="block reg-tl" style="border-bottom:none;">
+        <span class="sec-tag" data-es="HERRAMIENTA 02 // SEGUIMIENTO Y CÁLCULO COMERCIAL" data-en="TOOL 02 // FOLLOW-UP &amp; BUSINESS IMPACT">HERRAMIENTA 02 // SEGUIMIENTO Y CÁLCULO COMERCIAL</span>
+        <h3 class="sec-title" style="font-size:1.25rem;" data-es="Avisos Rápidos por SMS y Simulador de Ingresos" data-en="Quick SMS Notifications &amp; Revenue Simulator">Avisos Rápidos por SMS y Simulador de Ingresos</h3>
+
+        <div class="split-2" style="margin-top:16px;">
+          <!-- Left: SMS Builder -->
+          <div class="console-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <strong class="mono" style="font-size:12px;" data-es="GENERADOR DE MENSAJES DE SEGUIMIENTO" data-en="FOLLOW-UP SMS GENERATOR">GENERADOR DE MENSAJES DE SEGUIMIENTO</strong>
+              <span class="mono" style="font-size:10.5px; color:var(--accent);" data-es="EN VIVO" data-en="LIVE">EN VIVO</span>
+            </div>
+
+            <div id="ccTicketList">
+              <div class="ticket-card active" data-tk="0">
+                <div style="display:flex; justify-content:space-between; font-size:11px;" class="mono">
+                  <strong>CASO-401 · Marcus Vance</strong>
+                  <span style="color:var(--accent);" data-es="PRIORIDAD" data-en="PRIORITY">PRIORIDAD</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--ink-sec); margin-top:4px;"
+                   data-es="Pedido #LS-4829 ($168 USD): artículo con defecto de fábrica; requiere envío inmediato de reemplazo."
+                   data-en="Order #LS-4829 ($168 USD): item reported with factory defect; requires express replacement.">
+                  Pedido #LS-4829 ($168 USD): artículo con defecto de fábrica; requiere envío inmediato de reemplazo.
+                </p>
+              </div>
+
+              <div class="ticket-card" data-tk="1">
+                <div style="display:flex; justify-content:space-between; font-size:11px;" class="mono">
+                  <strong>CASO-402 · Elena Rodríguez</strong>
+                  <span style="color:var(--emerald);" data-es="CAMBIO DE DATOS" data-en="ADDRESS UPDATE">CAMBIO DE DATOS</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--ink-sec); margin-top:4px;"
+                   data-es="Pedido #LS-4791: corrección de número interior (#14B) antes de entregar a paquetería."
+                   data-en="Order #LS-4791: apartment number correction (#14B) before carrier pickup.">
+                  Pedido #LS-4791: corrección de número interior (#14B) antes de entregar a paquetería.
+                </p>
+              </div>
+            </div>
+
+            <p class="mono" style="font-size:11px; color:var(--ink-sec); margin:10px 0 6px;" data-es="ELIGE LA SOLUCIÓN PARA CREAR EL MENSAJE:" data-en="CHOOSE RESOLUTION TO GENERATE SMS:">ELIGE LA SOLUCIÓN PARA CREAR EL MENSAJE:</p>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" class="ctrl-btn tk-action" data-act="replace" data-es="Enviar Reemplazo" data-en="Express Replacement">Enviar Reemplazo</button>
+              <button type="button" class="ctrl-btn tk-action" data-act="refund" data-es="Reembolso Completo" data-en="Full Refund">Reembolso Completo</button>
+              <button type="button" class="ctrl-btn tk-action" data-act="address" data-es="Confirmar Dirección" data-en="Confirm Address">Confirmar Dirección</button>
+            </div>
+
+            <div id="ccSmsOutput" class="script-readout" style="min-height:88px;"></div>
+            <button type="button" id="btnCopySmsOut" class="btn btn-emerald" style="width:100%;">
+              <span data-es="Copiar Mensaje SMS" data-en="Copy SMS Message">Copiar Mensaje SMS</span>
+            </button>
+          </div>
+
+          <!-- Right: ROI Simulator -->
+          <div class="console-box">
+            <strong class="mono" style="font-size:12px; display:block; margin-bottom:12px;" data-es="SIMULADOR DE INGRESOS RECUPERADOS (ROI)" data-en="REVENUE RECOVERY SIMULATOR (ROI)">SIMULADOR DE INGRESOS RECUPERADOS (ROI)</strong>
+
+            <div style="margin-bottom:14px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
+                <span data-es="Mensajes o prospectos por semana" data-en="Inbound inquiries / leads per week">Mensajes o prospectos por semana</span>
+                <span id="lblRoiCalls" class="mono">60</span>
+              </div>
+              <input id="rngRoiCalls" type="range" min="15" max="250" step="5" value="60" />
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
+                <span data-es="% que se pierde por responder tarde" data-en="% lost due to slow response">% que se pierde por responder tarde</span>
+                <span id="lblRoiMissed" class="mono">30%</span>
+              </div>
+              <input id="rngRoiMissed" type="range" min="10" max="70" step="5" value="30" />
+            </div>
+
+            <div style="margin-bottom:16px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
+                <span data-es="Valor promedio por venta (USD)" data-en="Average sale value (USD)">Valor promedio por venta (USD)</span>
+                <span id="lblRoiTicket" class="mono">$140 USD</span>
+              </div>
+              <input id="rngRoiTicket" type="range" min="40" max="600" step="10" value="140" />
+            </div>
+
+            <div class="metrics-grid" style="margin:0 0 14px 0;">
+              <div class="metric-cell">
+                <small data-es="INGRESO EN RIESGO AL MES" data-en="MONTHLY REVENUE AT RISK">INGRESO EN RIESGO AL MES</small>
+                <strong id="outRoiRisk" style="color:var(--amber);">$3,250</strong>
+              </div>
+              <div class="metric-cell">
+                <small data-es="COSTO OPERACIÓN MANUAL" data-en="MANUAL OPERATION COST">COSTO OPERACIÓN MANUAL</small>
+                <strong data-es="~$3,200/mes" data-en="~$3,200/mo">~$3,200/mes</strong>
+              </div>
+              <div class="metric-cell">
+                <small data-es="CON FLUJO AUTOMATIZADO" data-en="AUTOMATED WORKFLOW">CON FLUJO AUTOMATIZADO</small>
+                <strong style="color:var(--emerald);" data-es="$697/mes" data-en="$697/mo">$697/mes</strong>
+              </div>
+            </div>
+
+            <button type="button" id="btnBackToPersonalBottom" class="btn" style="width:100%;">
+              <span data-es="← Regresar al Portafolio Principal" data-en="← Return to Main Portfolio">← Regresar al Portafolio Principal</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ======================================================================
+         VIEW 2 // DEMO INTERACTIVA EN VIVO: VOKTRIA OS·5.0 (SIMPLIFIED INTRO)
+         ====================================================================== -->
+    <div id="viewVoktria" class="page-view">
+      <div class="subpage-banner">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+            <button type="button" id="btnBackFromVoktriaTop" class="btn">
+              <span data-es="← Volver al Portafolio" data-en="← Back to Portfolio">← Volver al Portafolio</span>
+            </button>
+            <span class="voktria-stencil-pill">
+              <span class="status-dot"></span>
+              <span data-es="PROYECTO 01 // DEMO INTERACTIVA VOKTRIA OS" data-en="PROJECT 01 // LIVE VOKTRIA OS DEMO">PROYECTO 01 // DEMO INTERACTIVA VOKTRIA OS</span>
+            </span>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+            <button type="button" id="btnReloadVoktriaFrame" class="ctrl-btn">
+              <span data-es="↻ Reiniciar Demo" data-en="↻ Reset Demo">↻ Reiniciar Demo</span>
+            </button>
+            <a href="./voktria.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+              <span data-es="Abrir en Pantalla Completa ↗" data-en="Open Fullscreen ↗">Abrir en Pantalla Completa ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="sec-title" style="margin-top:12px;" data-es="VOKTRIA OS·5.0 — Panel de Operaciones, Clientes y Asistente IA" data-en="VOKTRIA OS·5.0 — Operations, CRM &amp; AI Assistant Suite">VOKTRIA OS·5.0 — Panel de Operaciones, Clientes y Asistente IA</h2>
+        <div class="demo-quick-guide"
+             data-es="Guía rápida: 1) Usa el menú lateral del sistema para navegar entre Clientes (CRM), Tickets, Audio y Copiloto IA. 2) Si estás desde tu celular, toca «Abrir en Pantalla Completa» arriba para explorar con mayor comodidad."
+             data-en="Quick guide: 1) Use the left menu inside the app to switch between Customer CRM, Tickets, Audio, and AI Copilot. 2) On mobile, tap 'Open Fullscreen' above for the most comfortable view.">
+          Guía rápida: 1) Usa el menú lateral del sistema para navegar entre Clientes (CRM), Tickets, Audio y Copiloto IA. 2) Si estás desde tu celular, toca «Abrir en Pantalla Completa» arriba para explorar con mayor comodidad.
+        </div>
+      </div>
+
+      <section class="block" style="padding:12px; border-bottom:none;">
+        <div class="voktria-iframe-wrap">
+          <iframe
+            id="voktriaEmbeddedIframe"
+            src="./voktria.html"
+            title="VOKTRIA OS 5.0 Plataforma Interactiva"
+            loading="lazy"
+            allow="microphone; clipboard-read; clipboard-write"
+          ></iframe>
+        </div>
+      </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="block mono" style="padding:18px 16px; background:var(--bg-panel); border-bottom:none; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; font-size:11px; color:var(--ink-sec);">
+      <span>© <span id="yrSpan">2026</span> IVÁN OSIRIS</span>
+      <nav class="footer-nav" id="footerPersonalNav" aria-label="Enlaces del pie de página">
+        <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+        <a href="#perfil" data-es="Qué Hago" data-en="What I Do">Qué Hago</a>
+        <a href="#portafolio" data-es="Proyectos (4)" data-en="Projects (4)">Proyectos (4)</a>
+        <a href="#trayectoria" data-es="Trayectoria" data-en="Experience">Trayectoria</a>
+        <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      </nav>
+      <span data-es="APPS WEB · IA · CONTENIDO DIGITAL" data-en="WEB APPS · AI · DIGITAL MEDIA">APPS WEB · IA · CONTENIDO DIGITAL</span>
+    </footer>
+
+  </main>
+
+  <!-- ERGONOMIC MOBILE BOTTOM DOCK -->
+  <nav class="mobile-dock" id="mobilePersonalDock" aria-label="Navegación móvil">
+    <a href="#inicio" class="dock-link active" data-dock="inicio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span data-es="Inicio" data-en="Home">Inicio</span>
+    </a>
+    <a href="#perfil" class="dock-link" data-dock="perfil">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <span data-es="Qué Hago" data-en="What I Do">Qué Hago</span>
+    </a>
+    <a href="#portafolio" class="dock-link" data-dock="portafolio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      <span data-es="Proyectos" data-en="Projects">Proyectos</span>
+    </a>
+    <a href="#trayectoria" class="dock-link" data-dock="trayectoria">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+      <span data-es="Trayectoria" data-en="Experience">Trayectoria</span>
+    </a>
+    <a href="#contacto" class="dock-link" data-dock="contacto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span data-es="Contacto" data-en="Contact">Contacto</span>
+    </a>
+  </nav>
+
+  <!-- FULLSCREEN CERTIFICATE ZOOM LIGHTBOX -->
+  <div id="certLightbox" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Certificado Google Actívate">
+    <div class="modal-window">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;" class="mono">
+        <span style="font-size:12px; font-weight:700;">GOOGLE ACTÍVATE · ID: FHL W57 T6K</span>
+        <button type="button" id="btnCloseLightbox" class="ctrl-btn" data-es="✕ CERRAR" data-en="✕ CLOSE">✕ CERRAR</button>
+      </div>
+      <div id="lightboxMount" style="background:#ffffff; border-radius:4px; overflow:hidden;"></div>
+    </div>
+  </div>
+
+  <!-- VOKTRIA OS·5.0 TECHNICAL SPECIFICATION MODAL -->
+  <div id="voktriaArchModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="voktriaArchTitle">
+    <div class="modal-window" style="max-width:760px; padding:22px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid var(--line); padding-bottom:12px; margin-bottom:14px;">
+        <div>
+          <span class="mono" style="font-size:10.5px; color:var(--accent); font-weight:700;" data-es="VOKTRIA OS·5.0 // RESUMEN TÉCNICO" data-en="VOKTRIA OS·5.0 // TECHNICAL OVERVIEW">VOKTRIA OS·5.0 // RESUMEN TÉCNICO</span>
+          <h3 id="voktriaArchTitle" style="font-size:1.18rem; font-weight:800; margin-top:2px;" data-es="Arquitectura y Tecnologías del Sistema" data-en="System Architecture &amp; Tech Stack">Arquitectura y Tecnologías del Sistema</h3>
+        </div>
+        <button type="button" id="btnCloseVoktriaArch" class="ctrl-btn" data-es="✕ CERRAR" data-en="✕ CLOSE">✕ CERRAR</button>
+      </div>
+
+      <div class="voktria-arch-grid">
+        <div class="voktria-arch-box">
+          <strong class="mono" style="font-size:11px; color:var(--emerald); display:block; margin-bottom:6px;" data-es="TECNOLOGÍAS UTILIZADAS" data-en="CORE TECH STACK">TECNOLOGÍAS UTILIZADAS</strong>
+          <ul style="padding-left:16px; font-size:0.82rem; color:var(--ink-sec); display:flex; flex-direction:column; gap:5px;">
+            <li data-es="Interfaz: React 18, TypeScript, Tailwind CSS y soporte instalable PWA." data-en="Frontend: React 18, TypeScript, Tailwind CSS, and installable PWA support.">Interfaz: React 18, TypeScript, Tailwind CSS y soporte instalable PWA.</li>
+            <li data-es="Servidor: Node.js, Express, comunicación en vivo con Socket.IO y control de accesos por rol." data-en="Backend: Node.js, Express, live Socket.IO communication, and role-based access control.">Servidor: Node.js, Express, comunicación en vivo con Socket.IO y control de accesos por rol.</li>
+            <li data-es="Datos: Esquema relacional en PostgreSQL + Prisma ORM y exportación de reportes CSV." data-en="Data: Relational schema with PostgreSQL + Prisma ORM and CSV analytics export.">Datos: Esquema relacional en PostgreSQL + Prisma ORM y exportación de reportes CSV.</li>
+          </ul>
+        </div>
+
+        <div class="voktria-arch-box">
+          <strong class="mono" style="font-size:11px; color:var(--amber); display:block; margin-bottom:6px;" data-es="CÓMO FUNCIONA LA DEMO PÚBLICA" data-en="HOW THE PUBLIC DEMO WORKS">CÓMO FUNCIONA LA DEMO PÚBLICA</strong>
+          <ul style="padding-left:16px; font-size:0.82rem; color:var(--ink-sec); display:flex; flex-direction:column; gap:5px;">
+            <li data-es="Ejecuta los 12 módulos directamente en tu navegador para que puedas probarlos al instante." data-en="Runs all 12 modules right inside your browser so you can test them immediately.">Ejecuta los 12 módulos directamente en tu navegador para que puedas probarlos al instante.</li>
+            <li data-es="Incluye datos de prueba seguros para crear tickets, consultar clientes y usar el asistente." data-en="Pre-loaded with safe sample records to create tickets, inspect customers, and test the assistant.">Incluye datos de prueba seguros para crear tickets, consultar clientes y usar el asistente.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:16px; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:10px;">
+        <button type="button" id="btnModalOpenVoktriaTab" class="btn btn-accent">
+          <span data-es="Probar Demo aquí →" data-en="Try Demo Here →">Probar Demo aquí →</span>
+        </button>
+        <a href="./voktria.html" target="_blank" rel="noopener noreferrer" class="btn" style="border-color:var(--emerald); color:var(--emerald);">
+          <span data-es="Abrir en Pantalla Completa ↗" data-en="Open Fullscreen ↗">Abrir en Pantalla Completa ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/portfolio.js"></script>
+</body>
+</html>
