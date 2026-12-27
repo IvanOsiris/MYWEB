@@ -43,5 +43,5 @@ Tener un SEO técnico impecable, Core Web Vitals rápidos y contenido alineado a
    - Registrar la propiedad URL `https://ivanosiris.github.io/MYWEB/` (o el dominio propio).
    - Verificar mediante etiqueta HTML `<meta name="google-site-verification" content="..." />` o DNS TXT.
    - Enviar `https://ivanosiris.github.io/MYWEB/sitemap.xml` e inspeccionar indexación de `/` y `/aura.html`.
-3. **Páginas verticales por industria (Expansión semántica):** Crear páginas específicas bajo `/soluciones/` para sectores de alta conversión (*clínicas y salud*, *logística y e-commerce*, *despachos y cobranza preventiva*, *soporte bilingüe nearshoring*).
+3. **Páginas verticales por industria (Expansión semántica):** Crear páginas específicas bajo `/soluciones/` para sectores de alta conversión (*ventas, prospección y retención*, *logística y e-commerce*, *despachos y cobranza preventiva*, *soporte bilingüe nearshoring*).
 4. **Perfil de Negocio en Google y autoridad externa:** Vincular el número oficial `+52 56 5020 8544` en Google Business Profile, directorios de software B2B en México (Capterra MX, ComparaSoftware) y demostraciones en video en YouTube enlazando hacia la URL canónica.

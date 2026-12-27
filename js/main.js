@@ -1,30 +1,128 @@
 /* ==========================================================================
-   AURA — Core Runtime, Theme Prototypes & Marketing DataLayer (js/main.js)
-   Prepared for Google Tag Manager, GA4 & Google Ads (Zero Fake IDs injected)
+   AURA — Core Runtime, Consent-Aware Analytics & Prototypes (js/main.js)
+   Google Consent Mode v2 structure + UTM attribution (Zero Fake Tracking IDs)
    ========================================================================== */
 (function () {
   'use strict';
 
   window.dataLayer = window.dataLayer || [];
+  function gtagProxy() {
+    window.dataLayer.push(arguments);
+  }
+
+  var CONSENT_KEY = 'aura_analytics_consent_v1';
+  var ATTRIBUTION_KEY = 'aura_session_attribution_v1';
+
+  function readSavedConsent() {
+    try {
+      return window.localStorage.getItem(CONSENT_KEY);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  /* Default privacy-safe Consent Mode v2 state (denied until explicit opt-in) */
+  var initialConsent = readSavedConsent();
+  var granted = initialConsent === 'granted';
+  gtagProxy('consent', 'default', {
+    analytics_storage: granted ? 'granted' : 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    wait_for_update: 500
+  });
+
+  function captureAttribution() {
+    if (!granted) return {};
+    try {
+      var cached = window.sessionStorage.getItem(ATTRIBUTION_KEY);
+      if (cached) return JSON.parse(cached);
+    } catch (e) {}
+
+    var params = new URLSearchParams(window.location.search || '');
+    var refHost = 'direct';
+    if (document.referrer) {
+      try {
+        refHost = new URL(document.referrer).hostname || 'referral';
+      } catch (e) {
+        refHost = 'referral';
+      }
+    }
+
+    var attr = {
+      utm_source: params.get('utm_source') || refHost,
+      utm_medium: params.get('utm_medium') || (document.referrer ? 'referral' : 'organic_or_direct'),
+      utm_campaign: params.get('utm_campaign') || '(not_set)',
+      utm_term: params.get('utm_term') || '',
+      first_landing_page: window.location.pathname
+    };
+
+    try {
+      window.sessionStorage.setItem(ATTRIBUTION_KEY, JSON.stringify(attr));
+    } catch (e) {}
+    return attr;
+  }
 
   /**
-   * Vendor-neutral conversion & interaction event dispatcher.
-   * Ready to connect to GTM / GA4 / Google Ads once official container IDs exist.
+   * Consent-respecting commercial event dispatcher for GA4 / GTM / Google Ads.
+   * Does not persist personal identifiers; attaches source/landing context only if consented.
    */
   window.auraTrack = function auraTrack(eventName, payload) {
-    var record = Object.assign(
-      {
-        event: eventName,
-        product: 'AURA_CALL_CENTER_AUTOMATION',
-        timestamp: new Date().toISOString()
-      },
-      payload || {}
-    );
+    var consentNow = readSavedConsent() === 'granted';
+    var base = {
+      event: eventName,
+      product: 'AURA_CALL_CENTER_AUTOMATION',
+      page_path: window.location.pathname,
+      consent_analytics: consentNow ? 'granted' : 'essential_only',
+      timestamp: new Date().toISOString()
+    };
+    var attr = consentNow ? captureAttribution() : {};
+    var record = Object.assign(base, attr, payload || {});
     window.dataLayer.push(record);
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', eventName, payload || {});
+
+    if (consentNow && typeof window.gtag === 'function') {
+      window.gtag('event', eventName, Object.assign({}, attr, payload || {}));
     }
   };
+
+  function initConsentBanner() {
+    var banner = document.getElementById('auraConsentBanner');
+    if (!banner) return;
+
+    var current = readSavedConsent();
+    if (!current) {
+      banner.hidden = false;
+    } else if (current === 'granted') {
+      granted = true;
+      window.auraTrack('page_view_attributed', { page_title: document.title });
+    }
+
+    var acceptBtn = document.getElementById('consentAcceptBtn');
+    var essentialBtn = document.getElementById('consentEssentialBtn');
+
+    if (acceptBtn) {
+      acceptBtn.addEventListener('click', function () {
+        granted = true;
+        try {
+          window.localStorage.setItem(CONSENT_KEY, 'granted');
+        } catch (e) {}
+        gtagProxy('consent', 'update', { analytics_storage: 'granted' });
+        banner.hidden = true;
+        window.auraTrack('page_view_attributed', { page_title: document.title });
+      });
+    }
+
+    if (essentialBtn) {
+      essentialBtn.addEventListener('click', function () {
+        granted = false;
+        try {
+          window.localStorage.setItem(CONSENT_KEY, 'denied');
+        } catch (e) {}
+        gtagProxy('consent', 'update', { analytics_storage: 'denied' });
+        banner.hidden = true;
+      });
+    }
+  }
 
   /* 3 Creative Direction Prototype Switcher (Default: B · Obsidian) */
   var STORAGE_KEY = 'aura_creative_theme_v6';
@@ -34,8 +132,7 @@
     var selected = validThemes.indexOf(theme) !== -1 ? theme : 'obsidian';
     document.documentElement.setAttribute('data-theme', selected);
 
-    var buttons = document.querySelectorAll('[data-set-theme]');
-    buttons.forEach(function (btn) {
+    document.querySelectorAll('[data-set-theme]').forEach(function (btn) {
       var isMatch = btn.getAttribute('data-set-theme') === selected;
       btn.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
     });
@@ -43,9 +140,7 @@
     if (persist) {
       try {
         window.localStorage.setItem(STORAGE_KEY, selected);
-      } catch (e) {
-        /* Storage blocked in private contexts — fail gracefully */
-      }
+      } catch (e) {}
       window.auraTrack('creative_prototype_switch', { direction: selected });
     }
   }
@@ -57,9 +152,7 @@
       if (fromStore && validThemes.indexOf(fromStore) !== -1) {
         saved = fromStore;
       }
-    } catch (e) {
-      saved = 'obsidian';
-    }
+    } catch (e) {}
     applyTheme(saved, false);
 
     document.querySelectorAll('[data-set-theme]').forEach(function (btn) {
@@ -69,7 +162,6 @@
     });
   }
 
-  /* Bind Conversion Click Tracking on WhatsApp, Phone & Console Demo CTAs */
   function bindConversionLinks() {
     document.querySelectorAll('a[href*="wa.me/525650208544"]').forEach(function (el) {
       el.addEventListener('click', function () {
@@ -101,6 +193,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     initThemes();
     bindConversionLinks();
+    initConsentBanner();
     var yearNode = document.getElementById('currentYear');
     if (yearNode) {
       yearNode.textContent = String(new Date().getFullYear());

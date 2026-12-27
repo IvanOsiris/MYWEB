@@ -8,7 +8,7 @@
     {
       id: 'inbound-citas',
       title: 'Atención Entrante & Agendamiento 24/7',
-      industry: 'Clínicas, Servicios y Despachos',
+      industry: 'Ventas B2B, Telecom y Servicios Corporativos',
       lang: 'es-MX',
       slaTargetSec: 2,
       intent: 'BOOK_APPOINTMENT',
@@ -16,7 +16,7 @@
       qaScore: '98/100',
       turns: [
         { speaker: 'AURA IA', lang: 'es-MX', time: '00:01', text: 'Gracias por comunicarte. Hablas con AURA, asistente telefónico automatizado. ¿Deseas agendar una cita, consultar estatus o hablar con un especialista?' },
-        { speaker: 'Cliente', lang: 'es-MX', time: '00:07', text: 'Hola, necesito agendar una valoración para mañana después de las cuatro de la tarde.' },
+        { speaker: 'Cliente', lang: 'es-MX', time: '00:07', text: 'Hola, necesito agendar una sesión comercial para mañana después de las cuatro de la tarde.' },
         { speaker: 'AURA IA', lang: 'es-MX', time: '00:11', text: 'Con gusto. Tengo disponibilidad mañana a las 16:30 y a las 17:15 horas. ¿Cuál horario prefieres que reserve a tu nombre?' },
         { speaker: 'Cliente', lang: 'es-MX', time: '00:17', text: 'A las 16:30 está perfecto, a nombre de Mariana López.' },
         { speaker: 'AURA IA', lang: 'es-MX', time: '00:21', text: 'Listo, Mariana. Tu cita quedó confirmada mañana a las 16:30. Acabo de enviarte el folio al CRM y la confirmación directa a tu WhatsApp.' }
@@ -157,7 +157,7 @@
 
     /* Fetch scenarios.json progressively while rendering immediate fallback */
     renderScenario(0);
-    fetch('./assets/media/scenarios.json')
+    fetch(window.location.pathname.indexOf('/aura/') !== -1 ? '../assets/media/scenarios.json' : './assets/media/scenarios.json')
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
         if (data && Array.isArray(data.scenarios) && data.scenarios.length > 0) {

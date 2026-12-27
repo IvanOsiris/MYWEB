@@ -1,85 +1,96 @@
-# AURA — Sistema de Call Center Automatizado y Agentes de Voz con IA
+# AURA — Plataforma de Call Center Automatizado, Agentes de Voz con IA y CRM 360
 
-Sitio web oficial y plataforma interactiva de demostración SaaS de **AURA**, sistema tecnológico enfocado en la **automatización de call centers, atención telefónica 24/7 con agentes de voz con inteligencia artificial bilingües (ES/EN), consola CTI, CRM 360, control de tickets SLA y supervisión QA**.
+Sitio comercial B2B, arquitectura SEO Hub & Spoke y entorno demostrativo interactivo de **AURA**, plataforma enfocada en **automatización de call centers, atención telefónica 24/7 con agentes de voz con inteligencia artificial bilingües (ES/EN), consola CTI, CRM 360, tickets con SLA, capacitación de agentes y supervisión QA**.
 
-- **URL en Producción (GitHub Pages):** `https://ivanosiris.github.io/MYWEB/`
+- **Sitio en Producción (GitHub Pages):** `https://ivanosiris.github.io/MYWEB/`
 - **Consola SaaS Interactiva (12 Módulos):** `https://ivanosiris.github.io/MYWEB/aura.html`
-- **Teléfono y WhatsApp Oficial:** `56 5020 8544` (`+525650208544`)
+- **Diagnóstico B2B y Estado Técnico:** `https://ivanosiris.github.io/MYWEB/aura/contacto.html`
+- **Teléfono y WhatsApp Comercial Oficial:** `56 5020 8544` (`+525650208544`)
 
 ---
 
-## Arquitectura del Repositorio
+## Inventario Completo de Páginas Publicadas
 
-El proyecto sigue una arquitectura modular estática sin archivos HTML monolíticos, separando responsabilidades en HTML semántico, hojas de estilo modulares, scripts diferidos, activos multimedia de nueva generación (AVIF/WebP/SVG) y documentación técnica:
+| Archivo | URL Canónica / Rol | Intención Comercial / Función |
+| :--- | :--- | :--- |
+| `index.html` | `https://ivanosiris.github.io/MYWEB/` | Hub principal: Call center automatizado, simulador de voz IA en vivo, tonos DTMF Q.23 y calculadora de concurrencia. |
+| `soluciones-ventas-retencion.html` | `.../aura/soluciones-ventas-retencion.html` | Recepción telefónica automatizada, confirmación y reagendado de citas 24/7 para ventas B2B, retención y servicios. |
+| `soluciones-ecommerce-logistica.html` | `.../aura/soluciones-ecommerce-logistica.html` | Atención postventa, estatus de pedidos (WISMO), coordinación de última milla y tickets SLA. |
+| `soluciones-b2b-bilingue.html` | `.../aura/soluciones-b2b-bilingue.html` | Operaciones B2B, nearshoring bilingüe (ES-MX / EN-US), copiloto táctico, Whisper y RBAC. |
+| `soluciones-crm-tickets-sla.html` | `.../aura/soluciones-crm-tickets-sla.html` | CRM 360 integrado a la operación telefónica y matriz de tickets con semáforo SLA. |
+| `soluciones-capacitacion-qa-agentes.html` | `.../aura/soluciones-capacitacion-qa-agentes.html` | Simulador de llamadas con IA para inducción de agentes y auditoría QA sobre 4 ejes. |
+| `contacto.html` | `.../aura/contacto.html` | Página de contacto corporativo B2B, formulario de diagnóstico y matriz transparente de madurez tecnológica. |
+| `aura.html` | `.../aura.html` | Consola SaaS interactiva navegable con 12 módulos en entorno sandbox etiquetado. |
+| `404.html` | *(noindex, follow)* | Recuperación de rutas inexistentes en GitHub Pages hacia el hub y soluciones comerciales. |
+
+---
+
+## Estructura Modular del Repositorio
 
 ```text
 MYWEB/
-├── index.html                        # Homepage comercial y SEO de AURA (HTML5 semántico limpio)
-├── aura.html                         # Punto de entrada limpio de la Consola SaaS AURA CX-OS (12 módulos)
-├── README.md                         # Documentación general, operación y mantenimiento
-├── .gitignore                        # Protección contra secretos y artefactos temporales
-├── robots.txt                        # Directivas de rastreo orgánico y referencia a Sitemap
-├── sitemap.xml                       # Mapa XML canónico para Google Search Console
-├── manifest.webmanifest              # Manifiesto PWA instalable (Android, iOS, Windows, macOS)
+├── index.html
+├── soluciones-ventas-retencion.html
+├── soluciones-ecommerce-logistica.html
+├── soluciones-b2b-bilingue.html
+├── soluciones-crm-tickets-sla.html
+├── soluciones-capacitacion-qa-agentes.html
+├── contacto.html
+├── aura.html
+├── 404.html
+├── README.md
+├── .gitignore
+├── robots.txt
+├── sitemap.xml                       # 8 URLs canónicas comerciales verificadas
+├── manifest.webmanifest              # Manifiesto PWA W3C con iconos any y maskable
 │
 ├── assets/
+│   ├── fonts/font-metrics.css        # Métricas ajustadas contra saltos CLS
+│   ├── icons/                        # favicon.svg, apple-touch-icon.png, icon-192.png, icon-512.png
 │   ├── images/
-│   │   ├── logo/                     # Logotipo e isotipo vectoriales (aura-logo.svg, aura-mark.svg)
-│   │   ├── hero/                     # Visual LCP principal en AVIF y WebP (aura-voice-core.*)
-│   │   ├── services/                 # Visuales de módulos de voz IA y telemetría QA en AVIF y WebP
-│   │   └── general/                  # Tarjeta Open Graph 1200x630 (og-aura-social.jpg) y perfil técnico
-│   ├── icons/                        # Favicon SVG e iconos PWA (180x180, 192x192, 512x512)
-│   ├── fonts/                        # Métricas tipográficas ajustadas para CLS <= 0.01
-│   └── media/                        # Escenarios conversacionales bilingües (scenarios.json)
+│   │   ├── logo/                     # aura-logo.svg, aura-mark.svg
+│   │   ├── hero/                     # aura-voice-core.jpg + variante móvil -560w.jpg
+│   │   ├── services/                 # neural-routing.jpg, acoustic-qa-telemetry.jpg + variantes -560w.jpg
+│   │   └── general/                  # og-aura-social.jpg (1200x630), specialist-profile.jpg + -280w.jpg
+│   └── media/scenarios.json          # Diálogos estructurados del simulador bilingüe
 │
-├── css/
-│   ├── reset.css                     # Reset moderno y foco de teclado WCAG 2.2 AA
-│   ├── variables.css                 # Tokens de diseño y soporte para las 3 direcciones creativas
-│   ├── typography.css                # Escala tipográfica fluida con clamp()
-│   ├── layout.css                    # Contenedores mobile-first, header sticky, grids y footer
-│   ├── components.css                # Simulador de voz IA, calculadora operativa, tabla, FAQ y formulario
-│   ├── animations.css                # Animaciones GPU-safe con soporte prefers-reduced-motion
-│   ├── responsive.css                # Breakpoints probados de 320px a 1920px sin overflow horizontal
-│   ├── main.css                      # Utilidades arquitectónicas y reglas de impresión
-│   └── console-app.css               # Hoja de estilos compilada de la consola interactiva de 12 módulos
+├── css/                              # 8 hojas modulares reutilizadas por todas las páginas comerciales (0 duplicación)
+│   ├── reset.css
+│   ├── variables.css
+│   ├── typography.css
+│   ├── layout.css
+│   ├── components.css
+│   ├── animations.css
+│   ├── responsive.css
+│   └── main.css
 │
-├── js/
-│   ├── main.js                       # Inicialización, selector de prototipos y puente dataLayer (GTM/GA4/Ads)
-│   ├── navigation.js                 # Menú móvil accesible (ARIA, Escape) y observador de secciones
-│   ├── interactions.js               # Simulador de llamadas IA (Web Speech + DTMF Q.23) y calculadora
-│   ├── animations.js                 # Revelado progresivo IntersectionObserver y reloj de telemetría
-│   ├── forms.js                      # Validación accesible de formulario B2B y envío a +525650208544
-│   └── console-app.js                # Motor interactivo en navegador de la consola AURA CX-OS
+├── js/                               # 5 módulos diferidos con Consent Mode v2 y validación accesible
+│   ├── main.js
+│   ├── navigation.js
+│   ├── interactions.js
+│   ├── animations.js
+│   └── forms.js
 │
-└── docs/
-    ├── architecture.md               # Decisiones de arquitectura y comparativa de 3 direcciones creativas
-    ├── seo-strategy.md               # Investigación de palabras clave, SEO técnico y Schema.org
-    └── deployment.md                 # Despliegue en GitHub Pages, Core Web Vitals y activación GA4/GTM
+└── docs/                             # Documentación técnica, SEO y comercial separada del código ejecutable
+    ├── architecture.md               # Arquitectura modular y evaluación de 3 direcciones creativas
+    ├── seo-strategy.md               # Estrategia Hub & Spoke, palabras clave y Schema.org
+    ├── search-console.md             # Guía exacta de verificación e inspección en Google Search Console
+    ├── deployment.md                 # Despliegue GitHub Pages, Core Web Vitals y Consent Mode / GA4 / GTM
+    ├── CHANGELOG.md                  # Registro cronológico verificable de Fases 1, 2 y 3
+    ├── roadmap-comercial.md          # Hoja de ruta técnica y comercial hacia Fase 4 (Backend SaaS real)
+    └── maintenance-checklist.md      # Protocolo de control de calidad pre y post-despliegue
 ```
 
 ---
 
-## Ejecución y Pruebas en Local
+## Instalación y Prueba Local
 
-Al ser una arquitectura web estática limpia y compatible con GitHub Pages, no requiere servidores Node.js ni bases de datos para ejecutar la homepage ni la demostración sandbox:
+El repositorio no requiere frameworks pesados ni compilación para ejecutar el sitio comercial y el sandbox:
 
 ```bash
+git clone https://github.com/IvanOsiris/MYWEB.git
+cd MYWEB
 python3 -m http.server 8080
 ```
 
-Luego abre `http://localhost:8080/` para la página principal y `http://localhost:8080/aura.html` para la consola interactiva de 12 módulos.
-
----
-
-## Transparencia Técnica (Demo Pública vs. Producción)
-
-- **Entorno público (GitHub Pages):** Opera 100% en el navegador con datos de demostración etiquetados (`SANDBOX`), síntesis local mediante `Web Speech API`, generación acústica `Web Audio API` (tonos DTMF `ITU-T Q.23`) y cero credenciales expuestas.
-- **Despliegue empresarial dedicado:** Conecta la capa de aplicación con troncales SIP/WebRTC (Twilio / Genesys Cloud), motores neuronales de voz y persistencia PostgreSQL + Prisma ORM en infraestructura privada del cliente.
-
----
-
-## Mantenimiento Rápido
-
-- **Actualizar teléfono o WhatsApp:** Editar la constante `OFFICIAL_WA_NUMBER` en `js/forms.js` y los enlaces `tel:+525650208544` / `wa.me/525650208544` en `index.html`.
-- **Agregar nuevos escenarios al simulador:** Editar `assets/media/scenarios.json`.
-- **Conectar Google Tag Manager / GA4:** Seguir la guía paso a paso en [`docs/deployment.md`](./docs/deployment.md).
+Abre `http://localhost:8080/` en cualquier navegador moderno. Para consultar guías específicas revisa la carpeta [`docs/`](./docs/).

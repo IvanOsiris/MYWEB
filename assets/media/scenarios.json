@@ -5,7 +5,7 @@
     {
       "id": "inbound-citas",
       "title": "Atención Entrante & Agendamiento 24/7",
-      "industry": "Clínicas, Servicios y Despachos",
+      "industry": "Ventas B2B, Telecom y Servicios Corporativos",
       "lang": "es-MX",
       "slaTargetSec": 2,
       "intent": "BOOK_APPOINTMENT",
@@ -22,7 +22,7 @@
           "speaker": "Cliente",
           "lang": "es-MX",
           "time": "00:07",
-          "text": "Hola, necesito agendar una valoración para mañana después de las cuatro de la tarde."
+          "text": "Hola, necesito agendar una sesión comercial para mañana después de las cuatro de la tarde."
         },
         {
           "speaker": "AURA IA",

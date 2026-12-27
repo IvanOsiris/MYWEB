@@ -633,3 +633,128 @@ input[type="range"] {
   height: 100%;
   object-fit: cover;
 }
+
+
+/* Phase 3 CRO: Implementation Steps, Breadcrumbs, Consent Banner & Mobile Quick-Action Dock */
+.breadcrumb-nav {
+  margin-bottom: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.breadcrumb-nav ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.breadcrumb-nav a {
+  color: var(--text-secondary);
+}
+
+.breadcrumb-nav a:hover {
+  color: var(--accent-primary);
+}
+
+.process-grid-4 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.step-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.step-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--accent-primary);
+  letter-spacing: 0.06em;
+}
+
+.cta-banner-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.35rem, 3vw, 2.25rem);
+  display: grid;
+  gap: 1.15rem;
+  box-shadow: var(--shadow-md);
+}
+
+.consent-banner {
+  position: fixed;
+  bottom: 4.5rem;
+  left: 1rem;
+  right: 1rem;
+  max-width: 34rem;
+  z-index: 95;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.1rem;
+  box-shadow: var(--shadow-lg);
+  display: grid;
+  gap: 0.7rem;
+}
+
+.consent-banner[hidden] {
+  display: none !important;
+}
+
+.consent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.mobile-sticky-cta {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--bg-header);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border-strong);
+}
+
+@media (max-width: 767px) {
+  .site-footer {
+    padding-bottom: 5.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .process-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobile-sticky-cta {
+    display: none;
+  }
+
+  .consent-banner {
+    bottom: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .process-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
