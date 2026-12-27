@@ -1,0 +1,126 @@
+/* ==========================================================================
+   AURA — Design Tokens & 3 Creative Direction Systems (css/variables.css)
+   Default Flagship: Direction B (Premium AI / SaaS — Acoustic Obsidian)
+   Switchable Live Prototypes: Direction A (Paper) & Direction C (Next-Gen)
+   ========================================================================== */
+
+:root,
+[data-theme="obsidian"] {
+  /* Direction B (SELECTED WINNER): Premium AI / SaaS — Acoustic Obsidian */
+  --bg-base: #080a0f;
+  --bg-surface: #0e121b;
+  --bg-elevated: #151b28;
+  --bg-subtle: #111622;
+  --bg-header: rgba(8, 10, 15, 0.88);
+
+  --text-primary: #f4f1ea;
+  --text-secondary: #c2c9d6;
+  --text-muted: #949eb2;
+
+  --accent-primary: #ff5500;
+  --accent-primary-hover: #ff6d24;
+  --accent-primary-soft: rgba(255, 85, 0, 0.14);
+  --btn-primary-ink: #080a0f;
+
+  --accent-emerald: #10b981;
+  --accent-emerald-soft: rgba(16, 185, 129, 0.14);
+  --accent-cyan: #38bdf8;
+  --accent-amber: #f59e0b;
+
+  --border-subtle: rgba(244, 241, 234, 0.1);
+  --border-strong: rgba(244, 241, 234, 0.22);
+  --border-accent: rgba(255, 85, 0, 0.45);
+  --grid-line: rgba(244, 241, 234, 0.035);
+
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.46);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.62);
+}
+
+/* Direction A Prototype: Paper Inspired — Editorial Swiss Tech Briefing */
+[data-theme="paper"] {
+  --bg-base: #f5f2eb;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ebe6db;
+  --bg-subtle: #efeae0;
+  --bg-header: rgba(245, 242, 235, 0.92);
+
+  --text-primary: #10131a;
+  --text-secondary: #2d3646;
+  --text-muted: #4b5565;
+
+  --accent-primary: #c23800;
+  --accent-primary-hover: #a32f00;
+  --accent-primary-soft: rgba(194, 56, 0, 0.1);
+  --btn-primary-ink: #ffffff;
+
+  --accent-emerald: #047857;
+  --accent-emerald-soft: rgba(4, 120, 87, 0.11);
+  --accent-cyan: #0369a1;
+  --accent-amber: #b45309;
+
+  --border-subtle: rgba(16, 19, 26, 0.12);
+  --border-strong: rgba(16, 19, 26, 0.26);
+  --border-accent: rgba(194, 56, 0, 0.45);
+  --grid-line: rgba(16, 19, 26, 0.045);
+
+  --shadow-sm: 0 4px 12px rgba(16, 19, 26, 0.06);
+  --shadow-md: 0 12px 30px rgba(16, 19, 26, 0.09);
+  --shadow-lg: 0 20px 48px rgba(16, 19, 26, 0.13);
+}
+
+/* Direction C Prototype: Experimental Next-Generation Cyber Telemetry */
+[data-theme="experimental"] {
+  --bg-base: #04060b;
+  --bg-surface: #080d16;
+  --bg-elevated: #0e1625;
+  --bg-subtle: #0a111d;
+  --bg-header: rgba(4, 6, 11, 0.9);
+
+  --text-primary: #f2fdf8;
+  --text-secondary: #b8e4d8;
+  --text-muted: #82b5c9;
+
+  --accent-primary: #c6ff00;
+  --accent-primary-hover: #d8ff4d;
+  --accent-primary-soft: rgba(198, 255, 0, 0.13);
+  --btn-primary-ink: #04060b;
+
+  --accent-emerald: #00f5a0;
+  --accent-emerald-soft: rgba(0, 245, 160, 0.13);
+  --accent-cyan: #00e5ff;
+  --accent-amber: #ffb800;
+
+  --border-subtle: rgba(0, 229, 255, 0.16);
+  --border-strong: rgba(198, 255, 0, 0.34);
+  --border-accent: rgba(198, 255, 0, 0.55);
+  --grid-line: rgba(0, 229, 255, 0.05);
+
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 16px 42px rgba(0, 0, 0, 0.68);
+  --shadow-lg: 0 26px 68px rgba(0, 0, 0, 0.8);
+}
+
+:root {
+  /* Typography Stacks */
+  --font-display: 'Plus Jakarta Sans', 'Aura Sans Fallback', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'Aura Sans Fallback', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Aura Mono Fallback', ui-monospace, SFMono-Regular, monospace;
+
+  /* Fluid Spacing & Geometry */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.25rem;
+  --space-2xl: clamp(3rem, 6vw, 5.5rem);
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --container-max: 78rem;
+  --transition-fast: 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}

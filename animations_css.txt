@@ -1,0 +1,72 @@
+/* ==========================================================================
+   AURA — GPU-Composited Animations & Reduced-Motion Safety (css/animations.css)
+   ========================================================================== */
+
+@keyframes beaconPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.88);
+  }
+}
+
+@keyframes waveOscillate {
+  0% {
+    transform: scaleY(0.35);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+.eyebrow-dot {
+  animation: beaconPulse 2.4s ease-in-out infinite;
+}
+
+.wave-bars.is-speaking .wave-bar {
+  height: 24px;
+  transform-origin: center;
+  animation: waveOscillate 0.48s ease-in-out infinite alternate;
+}
+
+.wave-bars.is-speaking .wave-bar:nth-child(2n) {
+  animation-duration: 0.36s;
+  background: var(--accent-primary);
+}
+
+.wave-bars.is-speaking .wave-bar:nth-child(3n) {
+  animation-duration: 0.62s;
+}
+
+.reveal-block {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.js-anim-ready .reveal-block.is-pending {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .js-anim-ready .reveal-block.is-pending {
+    opacity: 1;
+    transform: none;
+  }
+}
