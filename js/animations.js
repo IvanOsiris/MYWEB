@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AURA — Progressive Section Reveals & Telemetry Ticker (js/animations.js)
+   VOKTRIA — Progressive Section Reveals & Telemetry Ticker (js/animations.js)
    ========================================================================== */
 (function () {
   'use strict';
@@ -33,7 +33,7 @@
     }
 
     /* Live System Telemetry Clock in Header Utility Bar */
-    var clockEl = document.getElementById('auraLiveClock');
+    var clockEl = document.getElementById('voktriaLiveClock');
     if (clockEl) {
       var updateClock = function () {
         var now = new Date();

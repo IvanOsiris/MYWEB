@@ -1,4 +1,4 @@
-# Checklist de Mantenimiento Técnico, SEO y Calidad — AURA
+# Checklist de Mantenimiento Técnico, SEO y Calidad — VOKTRIA
 
 Utiliza esta lista operativa cada vez que edites contenido, agregues una nueva solución vertical o actualices módulos en `IvanOsiris/MYWEB`.
 

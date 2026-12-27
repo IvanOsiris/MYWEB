@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AURA — Interactive & Commercial UI Components (css/components.css)
+   VOKTRIA — Interactive & Commercial UI Components (css/components.css)
    ========================================================================== */
 
 /* Buttons (WCAG 2.5.8 >= 44px touch target) */
@@ -485,7 +485,7 @@ input[type="range"] {
   color: var(--text-primary);
 }
 
-.compare-table td.aura-col {
+.compare-table td.voktria-col {
   background: var(--accent-emerald-soft);
   color: var(--text-primary);
   font-weight: 600;

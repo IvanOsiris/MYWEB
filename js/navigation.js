@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AURA — Accessible Navigation, Mobile Drawer & Active Section Spy (js/navigation.js)
+   VOKTRIA — Accessible Navigation, Mobile Drawer & Active Section Spy (js/navigation.js)
    ========================================================================== */
 (function () {
   'use strict';

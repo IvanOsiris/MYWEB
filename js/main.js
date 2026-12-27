@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AURA — Core Runtime, Consent-Aware Analytics & Prototypes (js/main.js)
+   VOKTRIA — Core Runtime, Consent-Aware Analytics & Prototypes (js/main.js)
    Google Consent Mode v2 structure + UTM attribution (Zero Fake Tracking IDs)
    ========================================================================== */
 (function () {
@@ -10,8 +10,8 @@
     window.dataLayer.push(arguments);
   }
 
-  var CONSENT_KEY = 'aura_analytics_consent_v1';
-  var ATTRIBUTION_KEY = 'aura_session_attribution_v1';
+  var CONSENT_KEY = 'voktria_analytics_consent_v1';
+  var ATTRIBUTION_KEY = 'voktria_session_attribution_v1';
 
   function readSavedConsent() {
     try {
@@ -67,11 +67,11 @@
    * Consent-respecting commercial event dispatcher for GA4 / GTM / Google Ads.
    * Does not persist personal identifiers; attaches source/landing context only if consented.
    */
-  window.auraTrack = function auraTrack(eventName, payload) {
+  window.voktriaTrack = function voktriaTrack(eventName, payload) {
     var consentNow = readSavedConsent() === 'granted';
     var base = {
       event: eventName,
-      product: 'AURA_CALL_CENTER_AUTOMATION',
+      product: 'VOKTRIA_CALL_CENTER_AUTOMATION',
       page_path: window.location.pathname,
       consent_analytics: consentNow ? 'granted' : 'essential_only',
       timestamp: new Date().toISOString()
@@ -86,7 +86,7 @@
   };
 
   function initConsentBanner() {
-    var banner = document.getElementById('auraConsentBanner');
+    var banner = document.getElementById('voktriaConsentBanner');
     if (!banner) return;
 
     var current = readSavedConsent();
@@ -94,7 +94,7 @@
       banner.hidden = false;
     } else if (current === 'granted') {
       granted = true;
-      window.auraTrack('page_view_attributed', { page_title: document.title });
+      window.voktriaTrack('page_view_attributed', { page_title: document.title });
     }
 
     var acceptBtn = document.getElementById('consentAcceptBtn');
@@ -108,7 +108,7 @@
         } catch (e) {}
         gtagProxy('consent', 'update', { analytics_storage: 'granted' });
         banner.hidden = true;
-        window.auraTrack('page_view_attributed', { page_title: document.title });
+        window.voktriaTrack('page_view_attributed', { page_title: document.title });
       });
     }
 
@@ -125,7 +125,7 @@
   }
 
   /* 3 Creative Direction Prototype Switcher (Default: B · Obsidian) */
-  var STORAGE_KEY = 'aura_creative_theme_v6';
+  var STORAGE_KEY = 'voktria_creative_theme_v6';
   var validThemes = ['obsidian', 'paper', 'experimental'];
 
   function applyTheme(theme, persist) {
@@ -141,7 +141,7 @@
       try {
         window.localStorage.setItem(STORAGE_KEY, selected);
       } catch (e) {}
-      window.auraTrack('creative_prototype_switch', { direction: selected });
+      window.voktriaTrack('creative_prototype_switch', { direction: selected });
     }
   }
 
@@ -165,7 +165,7 @@
   function bindConversionLinks() {
     document.querySelectorAll('a[href*="wa.me/525650208544"]').forEach(function (el) {
       el.addEventListener('click', function () {
-        window.auraTrack('contact_whatsapp_click', {
+        window.voktriaTrack('contact_whatsapp_click', {
           location: el.getAttribute('data-cta-loc') || 'page',
           destination: '+525650208544'
         });
@@ -174,16 +174,16 @@
 
     document.querySelectorAll('a[href="tel:+525650208544"]').forEach(function (el) {
       el.addEventListener('click', function () {
-        window.auraTrack('contact_phone_click', {
+        window.voktriaTrack('contact_phone_click', {
           location: el.getAttribute('data-cta-loc') || 'page',
           destination: '+525650208544'
         });
       });
     });
 
-    document.querySelectorAll('a[href*="aura.html"]').forEach(function (el) {
+    document.querySelectorAll('a[href*="voktria.html"]').forEach(function (el) {
       el.addEventListener('click', function () {
-        window.auraTrack('open_console_demo', {
+        window.voktriaTrack('open_console_demo', {
           location: el.getAttribute('data-cta-loc') || 'page'
         });
       });

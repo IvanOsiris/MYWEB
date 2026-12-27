@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AURA — B2B Demo Request Form Validation & Direct Lead Dispatch (js/forms.js)
+   VOKTRIA — B2B Demo Request Form Validation & Direct Lead Dispatch (js/forms.js)
    ========================================================================== */
 (function () {
   'use strict';
@@ -7,7 +7,7 @@
   var OFFICIAL_WA_NUMBER = '525650208544';
 
   document.addEventListener('DOMContentLoaded', function () {
-    var form = document.getElementById('auraDemoForm');
+    var form = document.getElementById('voktriaDemoForm');
     if (!form) return;
 
     var statusBox = document.getElementById('demoFormStatus');
@@ -79,7 +79,7 @@
 
     function buildLeadMessage(d) {
       return [
-        'Hola equipo AURA, solicito una demostración de Call Center Automatizado:',
+        'Hola equipo VOKTRIA, solicito una demostración de Call Center Automatizado:',
         '• Nombre: ' + d.name,
         '• Empresa: ' + d.company,
         '• Teléfono/WhatsApp: ' + d.phone,
@@ -96,8 +96,8 @@
       var msg = buildLeadMessage(res.data);
       var waUrl = 'https://wa.me/' + OFFICIAL_WA_NUMBER + '?text=' + encodeURIComponent(msg);
 
-      if (window.auraTrack) {
-        window.auraTrack('generate_lead', {
+      if (window.voktriaTrack) {
+        window.voktriaTrack('generate_lead', {
           channel: 'whatsapp_form',
           volume_tier: res.data.volume
         });
@@ -116,11 +116,11 @@
         var res = collectAndValidate();
         if (res.blocked || !res.valid) return;
 
-        var subject = 'Solicitud de Demo AURA — ' + res.data.company;
+        var subject = 'Solicitud de Demo VOKTRIA — ' + res.data.company;
         var body = buildLeadMessage(res.data);
 
-        if (window.auraTrack) {
-          window.auraTrack('generate_lead', {
+        if (window.voktriaTrack) {
+          window.voktriaTrack('generate_lead', {
             channel: 'email_form',
             volume_tier: res.data.volume
           });

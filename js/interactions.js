@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AURA — Interactive Voice AI Simulator, DTMF Synth & Capacity Calculator (js/interactions.js)
+   VOKTRIA — Interactive Voice AI Simulator, DTMF Synth & Capacity Calculator (js/interactions.js)
    ========================================================================== */
 (function () {
   'use strict';
@@ -15,11 +15,11 @@
       crmAction: 'Cita registrada + Confirmación enviada por WhatsApp',
       qaScore: '98/100',
       turns: [
-        { speaker: 'AURA IA', lang: 'es-MX', time: '00:01', text: 'Gracias por comunicarte. Hablas con AURA, asistente telefónico automatizado. ¿Deseas agendar una cita, consultar estatus o hablar con un especialista?' },
+        { speaker: 'VOKTRIA IA', lang: 'es-MX', time: '00:01', text: 'Gracias por comunicarte. Hablas con VOKTRIA, asistente telefónico automatizado. ¿Deseas agendar una cita, consultar estatus o hablar con un especialista?' },
         { speaker: 'Cliente', lang: 'es-MX', time: '00:07', text: 'Hola, necesito agendar una sesión comercial para mañana después de las cuatro de la tarde.' },
-        { speaker: 'AURA IA', lang: 'es-MX', time: '00:11', text: 'Con gusto. Tengo disponibilidad mañana a las 16:30 y a las 17:15 horas. ¿Cuál horario prefieres que reserve a tu nombre?' },
+        { speaker: 'VOKTRIA IA', lang: 'es-MX', time: '00:11', text: 'Con gusto. Tengo disponibilidad mañana a las 16:30 y a las 17:15 horas. ¿Cuál horario prefieres que reserve a tu nombre?' },
         { speaker: 'Cliente', lang: 'es-MX', time: '00:17', text: 'A las 16:30 está perfecto, a nombre de Mariana López.' },
-        { speaker: 'AURA IA', lang: 'es-MX', time: '00:21', text: 'Listo, Mariana. Tu cita quedó confirmada mañana a las 16:30. Acabo de enviarte el folio al CRM y la confirmación directa a tu WhatsApp.' }
+        { speaker: 'VOKTRIA IA', lang: 'es-MX', time: '00:21', text: 'Listo, Mariana. Tu cita quedó confirmada mañana a las 16:30. Acabo de enviarte el folio al CRM y la confirmación directa a tu WhatsApp.' }
       ]
     },
     {
@@ -29,12 +29,12 @@
       lang: 'es-MX',
       slaTargetSec: 2,
       intent: 'PRIORITY_ESCALATION',
-      crmAction: 'Ticket prioritario TCK-AURA-409 + Contexto transferido a agente',
+      crmAction: 'Ticket prioritario TCK-VOK-409 + Contexto transferido a agente',
       qaScore: '96/100',
       turns: [
         { speaker: 'Cliente', lang: 'es-MX', time: '00:01', text: 'Mi enlace empresarial lleva veinte minutos sin respuesta y tengo la operación detenida, necesito soporte urgente.' },
-        { speaker: 'AURA IA', lang: 'es-MX', time: '00:05', text: 'Entiendo la urgencia. Ya identifiqué tu cuenta corporativa por tu número telefónico y ejecuté diagnóstico sobre tu nodo principal.' },
-        { speaker: 'AURA IA', lang: 'es-MX', time: '00:10', text: 'Generé el ticket crítico TCK-AURA-409 con prioridad SLA nivel 1 y te transfiero en este instante con un ingeniero senior sin que tengas que repetir ningún dato.' }
+        { speaker: 'VOKTRIA IA', lang: 'es-MX', time: '00:05', text: 'Entiendo la urgencia. Ya identifiqué tu cuenta corporativa por tu número telefónico y ejecuté diagnóstico sobre tu nodo principal.' },
+        { speaker: 'VOKTRIA IA', lang: 'es-MX', time: '00:10', text: 'Generé el ticket crítico TCK-VOK-409 con prioridad SLA nivel 1 y te transfiero en este instante con un ingeniero senior sin que tengas que repetir ningún dato.' }
       ]
     },
     {
@@ -47,9 +47,9 @@
       crmAction: 'Bilingual transcript synced + Instant CRM update',
       qaScore: '97/100',
       turns: [
-        { speaker: 'AURA AI', lang: 'en-US', time: '00:01', text: "Hello! You've reached AURA Automated Contact Desk. How can I help you with your account or order today?" },
+        { speaker: 'VOKTRIA AI', lang: 'en-US', time: '00:01', text: "Hello! You've reached VOKTRIA Automated Contact Desk. How can I help you with your account or order today?" },
         { speaker: 'Caller', lang: 'en-US', time: '00:06', text: 'Hi, I need to verify the delivery window for commercial shipment 8490 and update our receiving contact.' },
-        { speaker: 'AURA AI', lang: 'en-US', time: '00:11', text: "Shipment 8490 is scheduled for delivery today between 2:00 PM and 4:00 PM. I've unlocked the receiving contact field in your CRM record and sent a live tracking link." }
+        { speaker: 'VOKTRIA AI', lang: 'en-US', time: '00:11', text: "Shipment 8490 is scheduled for delivery today between 2:00 PM and 4:00 PM. I've unlocked the receiving contact field in your CRM record and sent a live tracking link." }
       ]
     }
   ];
@@ -129,7 +129,7 @@
 
       feed.innerHTML = '';
       sc.turns.forEach(function (turn) {
-        var isAi = turn.speaker.indexOf('AURA') !== -1;
+        var isAi = turn.speaker.indexOf('VOKTRIA') !== -1;
         var item = document.createElement('div');
         item.className = 'transcript-turn' + (isAi ? ' is-ai' : '');
 
@@ -157,7 +157,7 @@
 
     /* Fetch scenarios.json progressively while rendering immediate fallback */
     renderScenario(0);
-    fetch(window.location.pathname.indexOf('/aura/') !== -1 ? '../assets/media/scenarios.json' : './assets/media/scenarios.json')
+    fetch(window.location.pathname.indexOf('/voktria/') !== -1 ? '../assets/media/scenarios.json' : './assets/media/scenarios.json')
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
         if (data && Array.isArray(data.scenarios) && data.scenarios.length > 0) {
@@ -172,8 +172,8 @@
     tabsWrap.querySelectorAll('.scenario-tab').forEach(function (btn, idx) {
       btn.addEventListener('click', function () {
         renderScenario(idx);
-        if (window.auraTrack) {
-          window.auraTrack('simulator_scenario_select', { scenario: (scenarios[idx] || {}).id });
+        if (window.voktriaTrack) {
+          window.voktriaTrack('simulator_scenario_select', { scenario: (scenarios[idx] || {}).id });
         }
       });
     });
@@ -186,13 +186,13 @@
         if (waveBox) waveBox.classList.add('is-speaking');
         if (statusText) statusText.textContent = 'SIMULACIÓN DE VOZ ACTIVA (' + sc.lang + ')';
 
-        if (window.auraTrack) {
-          window.auraTrack('voice_demo_start', { scenario: sc.id, lang: sc.lang });
+        if (window.voktriaTrack) {
+          window.voktriaTrack('voice_demo_start', { scenario: sc.id, lang: sc.lang });
         }
 
         if ('speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function') {
           try {
-            var aiTurn = sc.turns.find(function (t) { return t.speaker.indexOf('AURA') !== -1; }) || sc.turns[0];
+            var aiTurn = sc.turns.find(function (t) { return t.speaker.indexOf('VOKTRIA') !== -1; }) || sc.turns[0];
             var utter = new window.SpeechSynthesisUtterance(aiTurn.text);
             utter.lang = aiTurn.lang || 'es-MX';
             utter.rate = 1.02;
@@ -269,8 +269,8 @@
     [volInput, peakInput, ahtInput].forEach(function (input) {
       input.addEventListener('input', recalculate);
       input.addEventListener('change', function () {
-        if (window.auraTrack) {
-          window.auraTrack('roi_calculator_interact', {
+        if (window.voktriaTrack) {
+          window.voktriaTrack('roi_calculator_interact', {
             monthly_calls: parseInt(volInput.value, 10),
             peak_lines: parseInt(peakInput.value, 10)
           });

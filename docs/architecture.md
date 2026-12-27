@@ -1,4 +1,4 @@
-# Arquitectura de Software y Evaluación de Direcciones Creativas — AURA
+# Arquitectura de Software y Evaluación de Direcciones Creativas — VOKTRIA
 
 ## 1. Diagnóstico del Estado Anterior vs. Nueva Arquitectura Modular
 
@@ -11,17 +11,17 @@
 ### Solución arquitectónica implementada
 - **Separación estricta de responsabilidades:**
   - `index.html` (~32 KB) contiene exclusivamente HTML5 semántico, metadatos SEO On-Page, JSON-LD `Schema.org` y referencias limpias a hojas de estilo y scripts con `defer`.
-  - `aura.html` (~2.4 KB) actúa como punto de entrada limpio de la consola SaaS de 12 módulos, delegando sus estilos a `css/console-app.css` y su motor interactivo a `js/console-app.js`.
+  - `voktria.html` (~2.4 KB) actúa como punto de entrada limpio de la consola SaaS de 12 módulos, delegando sus estilos a `css/console-app.css` y su motor interactivo a `js/console-app.js`.
   - `css/` divide el sistema visual en 8 hojas modulares (`reset.css`, `variables.css`, `typography.css`, `layout.css`, `components.css`, `animations.css`, `responsive.css`, `main.css`) más la hoja dedicada de la consola (`console-app.css`), cargadas en paralelo sobre HTTP/2 sin cascadas `@import`.
   - `js/` separa el comportamiento de la homepage en 5 módulos independientes (`main.js`, `navigation.js`, `interactions.js`, `animations.js`, `forms.js`) sin dependencias externas pesadas.
   - `assets/` organiza logotipos SVG, ilustraciones de producto en doble formato `<picture>` (`AVIF` + `WebP`), tarjeta Open Graph `1200x630`, iconos PWA, métricas de fuentes y datos conversacionales JSON.
-- **Preservación segura del historial:** Antes de publicar la nueva arquitectura en `main`, el estado completo anterior del portafolio personal quedó respaldado de forma íntegra y recuperable en la rama Git `backup/pre-aura-rebuild`.
+- **Preservación segura del historial:** Antes de publicar la nueva arquitectura en `main`, el estado completo anterior del portafolio personal quedó respaldado de forma íntegra y recuperable en la rama Git `backup/pre-voktria-rebuild`.
 
 ---
 
 ## 2. Evaluación Comparativa de las Tres Direcciones Creativas
 
-Para definir la identidad visual propia de **AURA**, se diseñaron e implementaron como sistemas de tokens funcionales tres direcciones creativas (conmutables en vivo desde la barra superior para validación comparativa):
+Para definir la identidad visual propia de **VOKTRIA**, se diseñaron e implementaron como sistemas de tokens funcionales tres direcciones creativas (conmutables en vivo desde la barra superior para validación comparativa):
 
 | Criterio | Dirección A: *Paper Inspired* (`data-theme="paper"`) | Dirección B: *Premium AI / SaaS* (`data-theme="obsidian"`) — **SELECCIONADA** | Dirección C: *Experimental Next-Gen* (`data-theme="experimental"`) |
 | :--- | :--- | :--- | :--- |
@@ -31,4 +31,4 @@ Para definir la identidad visual propia de **AURA**, se diseñaron e implementar
 | **Impacto en Core Web Vitals** | Cero costo adicional (CSS puro). | **Cero costo adicional:** profundidad visual lograda con tokens CSS e imágenes AVIF ligeras (< 70 KB). | Mantenida sin WebGL pesado para no degradar `INP` en móviles Android de gama media. |
 
 ### Justificación de la selección ganadora (Dirección B + Modo Papel integrado)
-Se seleccionó la **Dirección B (*Premium AI / SaaS — Acoustic Obsidian*)** como identidad predeterminada de producción porque alinea de inmediato a AURA con el posicionamiento de software empresarial de automatización telefónica e inteligencia artificial de voz, evitando tanto la frialdad genérica de plantillas azules como la sobrecarga experimental que frena la conversión B2B. Adicionalmente, las direcciones **A (*Paper*)** y **C (*Next-Gen*)** permanecen operativas mediante variables CSS nativas sin añadir peso extra de red.
+Se seleccionó la **Dirección B (*Premium AI / SaaS — Acoustic Obsidian*)** como identidad predeterminada de producción porque alinea de inmediato a VOKTRIA con el posicionamiento de software empresarial de automatización telefónica e inteligencia artificial de voz, evitando tanto la frialdad genérica de plantillas azules como la sobrecarga experimental que frena la conversión B2B. Adicionalmente, las direcciones **A (*Paper*)** y **C (*Next-Gen*)** permanecen operativas mediante variables CSS nativas sin añadir peso extra de red.

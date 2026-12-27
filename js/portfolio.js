@@ -35,36 +35,36 @@
       }, { passive: false });
 
       /* ========================================================================
-         2. THREE-VIEW ROUTER (01 PERSONAL | 02 CALL CENTER | 03 AURA CX-OS)
+         2. THREE-VIEW ROUTER (01 PERSONAL | 02 CALL CENTER | 03 VOKTRIA CX-OS)
          ======================================================================== */
       const viewPersonal = document.getElementById("viewPersonal");
       const viewCallCenter = document.getElementById("viewCallCenter");
-      const viewAura = document.getElementById("viewAura");
+      const viewVoktria = document.getElementById("viewVoktria");
       const tabPersonal = document.getElementById("tabViewPersonal");
       const tabCallCenter = document.getElementById("tabViewCallCenter");
-      const tabAura = document.getElementById("tabViewAura");
+      const tabVoktria = document.getElementById("tabViewVoktria");
       const desktopNav = document.getElementById("personalDesktopNav");
 
       function showView(targetView, targetHash) {
         currentView = targetView;
         const isPersonal = targetView === "personal";
         const isCallCenter = targetView === "callcenter";
-        const isAura = targetView === "aura";
+        const isVoktria = targetView === "voktria";
 
         viewPersonal.classList.toggle("active", isPersonal);
         viewCallCenter.classList.toggle("active", isCallCenter);
-        viewAura.classList.toggle("active", isAura);
+        viewVoktria.classList.toggle("active", isVoktria);
 
         tabPersonal.classList.toggle("active", isPersonal);
         tabCallCenter.classList.toggle("active", isCallCenter);
-        tabAura.classList.toggle("active", isAura);
+        tabVoktria.classList.toggle("active", isVoktria);
         desktopNav.style.visibility = isPersonal ? "visible" : "hidden";
 
         if (isCallCenter) {
           if (history.replaceState) history.replaceState(null, "", "#proyecto-callcenter");
           window.scrollTo({ top: 0, behavior: "smooth" });
-        } else if (isAura) {
-          if (history.replaceState) history.replaceState(null, "", "#aura");
+        } else if (isVoktria) {
+          if (history.replaceState) history.replaceState(null, "", "#voktria");
           window.scrollTo({ top: 0, behavior: "smooth" });
         } else {
           if (targetHash && document.querySelector(targetHash)) {
@@ -81,17 +81,17 @@
 
       tabPersonal.onclick = function () { showView("personal", "#inicio"); };
       tabCallCenter.onclick = function () { showView("callcenter"); };
-      tabAura.onclick = function () { showView("aura"); };
+      tabVoktria.onclick = function () { showView("voktria"); };
       document.getElementById("btnOpenCallCenterBanner").onclick = function () { showView("callcenter"); };
       document.getElementById("btnBackToPersonalTop").onclick = function () { showView("personal", "#portafolio"); };
       document.getElementById("btnBackToPersonalBottom").onclick = function () { showView("personal", "#portafolio"); };
-      document.getElementById("btnBackFromAuraTop").onclick = function () { showView("personal", "#portafolio"); };
-      document.getElementById("btnHeroOpenAura").onclick = function () { showView("aura"); };
-      document.getElementById("btnCardOpenAuraInline").onclick = function () { showView("aura"); };
-      document.getElementById("btnPreviewOpenAura").onclick = function () { showView("aura"); };
-      document.getElementById("btnReloadAuraFrame").onclick = function () {
-        const fr = document.getElementById("auraEmbeddedIframe");
-        if (fr) fr.src = "./aura.html?t=" + Date.now();
+      document.getElementById("btnBackFromVoktriaTop").onclick = function () { showView("personal", "#portafolio"); };
+      document.getElementById("btnHeroOpenVoktria").onclick = function () { showView("voktria"); };
+      document.getElementById("btnCardOpenVoktriaInline").onclick = function () { showView("voktria"); };
+      document.getElementById("btnPreviewOpenVoktria").onclick = function () { showView("voktria"); };
+      document.getElementById("btnReloadVoktriaFrame").onclick = function () {
+        const fr = document.getElementById("voktriaEmbeddedIframe");
+        if (fr) fr.src = "./voktria.html?t=" + Date.now();
       };
       document.getElementById("brandHomeBtn").onclick = function (e) {
         if (currentView !== "personal") {
@@ -215,14 +215,14 @@
         };
       });
       document.getElementById("btnCloseLightbox").onclick = function () { lightbox.classList.remove("open"); };
-      const auraArchModal = document.getElementById("auraArchModal");
-      document.getElementById("btnOpenAuraArch").onclick = function () { auraArchModal.classList.add("open"); };
-      document.getElementById("btnCloseAuraArch").onclick = function () { auraArchModal.classList.remove("open"); };
-      document.getElementById("btnModalOpenAuraTab").onclick = function () {
-        auraArchModal.classList.remove("open");
-        showView("aura");
+      const voktriaArchModal = document.getElementById("voktriaArchModal");
+      document.getElementById("btnOpenVoktriaArch").onclick = function () { voktriaArchModal.classList.add("open"); };
+      document.getElementById("btnCloseVoktriaArch").onclick = function () { voktriaArchModal.classList.remove("open"); };
+      document.getElementById("btnModalOpenVoktriaTab").onclick = function () {
+        voktriaArchModal.classList.remove("open");
+        showView("voktria");
       };
-      auraArchModal.onclick = function (e) { if (e.target === auraArchModal) auraArchModal.classList.remove("open"); };
+      voktriaArchModal.onclick = function (e) { if (e.target === voktriaArchModal) voktriaArchModal.classList.remove("open"); };
       lightbox.onclick = function (e) { if (e.target === lightbox) lightbox.classList.remove("open"); };
 
       /* ========================================================================
@@ -435,8 +435,8 @@
       const initHash = window.location.hash;
       if (initHash === "#proyecto-callcenter") {
         showView("callcenter");
-      } else if (initHash === "#aura") {
-        showView("aura");
+      } else if (initHash === "#voktria") {
+        showView("voktria");
       } else if (initHash && document.querySelector(initHash)) {
         setTimeout(function () {
           document.querySelector(initHash).scrollIntoView({ behavior: "smooth" });

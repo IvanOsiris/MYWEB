@@ -1,4 +1,4 @@
-# Guía Exacta de Incorporación en Google Search Console — AURA (`Bloque 1`)
+# Guía Exacta de Incorporación en Google Search Console — VOKTRIA (`Bloque 1`)
 
 ## 1. Propiedad Correcta para `ivanosiris.github.io/MYWEB/`
 
@@ -6,7 +6,7 @@ Debido a que el sitio se aloja actualmente bajo el dominio compartido de GitHub 
 
 - **Tipo de propiedad obligatorio:** **Prefijo de la URL** (*URL Prefix*)
 - **Valor exacto a registrar:** `https://ivanosiris.github.io/MYWEB/` *(incluyendo `https://` y la barra diagonal final `/`)*
-- **Por qué NO usar "Propiedad de dominio" todavía:** La opción *Dominio* (`github.io` o `ivanosiris.github.io`) exige crear un registro DNS `TXT` sobre la zona DNS raíz de GitHub, la cual pertenece a GitHub Inc. Cuando conectes un dominio propio comercial (ej. `auracx.mx`) en la Fase 4, entonces sí podrás verificar una *Propiedad de dominio* por DNS.
+- **Por qué NO usar "Propiedad de dominio" todavía:** La opción *Dominio* (`github.io` o `ivanosiris.github.io`) exige crear un registro DNS `TXT` sobre la zona DNS raíz de GitHub, la cual pertenece a GitHub Inc. Cuando conectes un dominio propio comercial (ej. `voktria.mx`) en la Fase 4, entonces sí podrás verificar una *Propiedad de dominio* por DNS.
 
 ---
 
@@ -15,13 +15,13 @@ Debido a que el sitio se aloja actualmente bajo el dominio compartido de GitHub 
 1. **`robots.txt` accesible (`HTTP 200`):** `https://ivanosiris.github.io/MYWEB/robots.txt` permite `Allow: /` a `Googlebot`, protege `/docs/` de indexar archivos Markdown internos y declara `Sitemap: https://ivanosiris.github.io/MYWEB/sitemap.xml`.
 2. **`sitemap.xml` actualizado con 8 URLs canónicas (`HTTP 200`):**
    - `https://ivanosiris.github.io/MYWEB/`
-   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-ventas-retencion.html`
-   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-ecommerce-logistica.html`
-   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-b2b-bilingue.html`
-   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-crm-tickets-sla.html`
-   - `https://ivanosiris.github.io/MYWEB/aura/soluciones-capacitacion-qa-agentes.html`
-   - `https://ivanosiris.github.io/MYWEB/aura/contacto.html`
-   - `https://ivanosiris.github.io/MYWEB/aura.html`
+   - `https://ivanosiris.github.io/MYWEB/voktria/soluciones-ventas-retencion.html`
+   - `https://ivanosiris.github.io/MYWEB/voktria/soluciones-ecommerce-logistica.html`
+   - `https://ivanosiris.github.io/MYWEB/voktria/soluciones-b2b-bilingue.html`
+   - `https://ivanosiris.github.io/MYWEB/voktria/soluciones-crm-tickets-sla.html`
+   - `https://ivanosiris.github.io/MYWEB/voktria/soluciones-capacitacion-qa-agentes.html`
+   - `https://ivanosiris.github.io/MYWEB/voktria/contacto.html`
+   - `https://ivanosiris.github.io/MYWEB/voktria.html`
 3. **Eliminación de URLs duplicadas internas:** Todos los enlaces internos hacia la portada apuntan a `./` (`https://ivanosiris.github.io/MYWEB/`) en lugar de `./index.html`, coincidiendo al 100% con `<link rel="canonical" href="https://ivanosiris.github.io/MYWEB/" />`.
 4. **Página `404.html` protegida:** Incluye `<meta name="robots" content="noindex, follow" />` para no contaminar el índice con rutas inexistentes.
 
@@ -42,12 +42,12 @@ Debido a que el sitio se aloja actualmente bajo el dominio compartido de GitHub 
    - En el menú izquierdo abre **Sitemaps**, escribe `sitemap.xml` tras el prefijo `https://ivanosiris.github.io/MYWEB/` y pulsa **Enviar**.
    - En la barra superior (**Inspeccionar cualquier URL**), pega una por una las **URLs prioritarias** en este orden y pulsa **Solicitar indexación**:
      1. `https://ivanosiris.github.io/MYWEB/`
-     2. `https://ivanosiris.github.io/MYWEB/aura/contacto.html`
-     3. `https://ivanosiris.github.io/MYWEB/aura/soluciones-ventas-retencion.html`
-     4. `https://ivanosiris.github.io/MYWEB/aura/soluciones-ecommerce-logistica.html`
-     5. `https://ivanosiris.github.io/MYWEB/aura/soluciones-b2b-bilingue.html`
-     6. `https://ivanosiris.github.io/MYWEB/aura/soluciones-crm-tickets-sla.html`
-     7. `https://ivanosiris.github.io/MYWEB/aura/soluciones-capacitacion-qa-agentes.html`
-     8. `https://ivanosiris.github.io/MYWEB/aura.html`
+     2. `https://ivanosiris.github.io/MYWEB/voktria/contacto.html`
+     3. `https://ivanosiris.github.io/MYWEB/voktria/soluciones-ventas-retencion.html`
+     4. `https://ivanosiris.github.io/MYWEB/voktria/soluciones-ecommerce-logistica.html`
+     5. `https://ivanosiris.github.io/MYWEB/voktria/soluciones-b2b-bilingue.html`
+     6. `https://ivanosiris.github.io/MYWEB/voktria/soluciones-crm-tickets-sla.html`
+     7. `https://ivanosiris.github.io/MYWEB/voktria/soluciones-capacitacion-qa-agentes.html`
+     8. `https://ivanosiris.github.io/MYWEB/voktria.html`
 
 > **Nota técnica importante:** Que una URL devuelva `HTTP 200` y tenga un `sitemap.xml` válido garantiza que es **rastreable e indexable**, pero Google decide de forma autónoma cuándo rastrear e incorporar cada página a su índice tras tu solicitud en Search Console.
