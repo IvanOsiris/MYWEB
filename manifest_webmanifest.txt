@@ -1,0 +1,33 @@
+{
+  "id": "/MYWEB/ai-captions-studio.html",
+  "name": "AI Captions Studio — Video Captioning & Editing Tool",
+  "short_name": "Captions IA",
+  "description": "Aplicación web para generar subtítulos sincronizados palabra por palabra, editar transcripciones y exportar para CapCut y PowerDirector.",
+  "lang": "es-MX",
+  "start_url": "../ai-captions-studio.html",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
