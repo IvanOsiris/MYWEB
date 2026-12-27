@@ -630,17 +630,21 @@
       <span class="brand-mark">CC</span>
       <div>
         <span class="brand-title">AI CAPTIONS STUDIO · WEB APP</span>
-        <span class="brand-sub">WORD-BY-WORD DSP · VIDEO BURN-IN · CAPCUT &amp; POWERDIRECTOR</span>
+        <span class="brand-sub" id="acBrandSub">SUBTÍTULOS PALABRA POR PALABRA · EXPORTACIÓN DE VIDEO · CAPCUT Y POWERDIRECTOR</span>
       </div>
     </div>
     <div class="status-strip">
-      <a href="./index.html" class="btn btn-sm" style="text-decoration:none" title="Volver al portafolio principal de Iván Osiris">← Portafolio</a>
+      <a href="./index.html" id="acBackBtn" class="btn btn-sm" style="text-decoration:none" title="Volver al portafolio principal de Iván Osiris">← Portafolio</a>
+      <button type="button" id="acLangBtn" class="btn btn-sm" title="Cambiar idioma ES / EN">ES · English</button>
       <span id="autosaveBadge" class="tag tag-amber">AUTO-GUARDADO ACTIVO</span>
       <button type="button" id="themeToggleBtn" class="btn btn-sm">Tema: Oscuro</button>
       <button type="button" id="installAppBtn" class="btn btn-primary btn-sm">Instalar App</button>
     </div>
   </header>
 
+  <div id="acQuickGuide" style="padding:8px 16px; background:var(--panel); border-bottom:1px solid var(--border); font-size:12.5px; color:var(--text);">
+    <strong style="color:var(--emerald);">Cómo probar rápido:</strong> 1) Toca un ejemplo en <em>Escenarios Demo</em> (o sube un video propio) · 2) Pulsa Reproducir para ver el resaltado palabra por palabra · 3) Edita estilos o descarga el paquete para CapCut.
+  </div>
   <div class="toolbar-strip">
     <div class="toolbar-group">
       <span style="font-family:var(--mono);color:var(--muted)">ESCENARIOS DEMO:</span>
@@ -660,7 +664,7 @@
     <!-- Columna Izquierda: Monitor de Video, Scrubber y Forma de Onda -->
     <section class="card">
       <div class="card-header">
-        <h2 class="card-title">01 // Monitor en Vivo y Audio DSP</h2>
+        <h2 class="card-title" id="acCardTitle1">01 // Vista Previa de Video y Audio</h2>
         <select id="ratioSelect" aria-label="Formato de pantalla" style="width:auto">
           <option value="9:16">9:16 (TikTok / Reels / Shorts)</option>
           <option value="16:9">16:9 (YouTube Horizontal)</option>
@@ -2514,5 +2518,40 @@
       });
     }
   </script>
+
+  <script>
+    (function () {
+      var acLang = "es";
+      function applyAcLang(l, save) {
+        acLang = (l === "en") ? "en" : "es";
+        var btn = document.getElementById("acLangBtn");
+        var back = document.getElementById("acBackBtn");
+        var sub = document.getElementById("acBrandSub");
+        var badge = document.getElementById("autosaveBadge");
+        var guide = document.getElementById("acQuickGuide");
+        var c1 = document.getElementById("acCardTitle1");
+        if (btn) btn.textContent = acLang === "es" ? "ES · English" : "EN · Español";
+        if (back) back.textContent = acLang === "es" ? "← Portafolio" : "← Portfolio";
+        if (sub) sub.textContent = acLang === "es"
+          ? "SUBTÍTULOS PALABRA POR PALABRA · EXPORTACIÓN DE VIDEO · CAPCUT Y POWERDIRECTOR"
+          : "WORD-BY-WORD CAPTIONS · IN-BROWSER VIDEO EXPORT · CAPCUT & POWERDIRECTOR";
+        if (badge) badge.textContent = acLang === "es" ? "AUTO-GUARDADO ACTIVO" : "AUTOSAVE ACTIVE";
+        if (c1) c1.textContent = acLang === "es" ? "01 // Vista Previa de Video y Audio" : "01 // Live Video & Audio Preview";
+        if (guide) guide.innerHTML = acLang === "es"
+          ? '<strong style="color:var(--emerald);">Cómo probar rápido:</strong> 1) Toca un ejemplo en <em>Escenarios Demo</em> (o sube un video propio) · 2) Pulsa Reproducir para ver el resaltado palabra por palabra · 3) Edita estilos o descarga el paquete para CapCut.'
+          : '<strong style="color:var(--emerald);">Quick test guide:</strong> 1) Tap a preset under <em>Demo Scenarios</em> (or upload a video) · 2) Press Play to preview word-by-word highlighting · 3) Customize styles or export a CapCut package.';
+        if (save) {
+          try { localStorage.setItem("ivan_lang_pref", acLang); } catch (e) {}
+        }
+      }
+      var b = document.getElementById("acLangBtn");
+      if (b) b.addEventListener("click", function () { applyAcLang(acLang === "es" ? "en" : "es", true); });
+      var initL = "es";
+      try {
+        var s = localStorage.getItem("ivan_lang_pref");
+        if (s === "en" || s === "es") initL = s;
+      } catch (e) {}
+      applyAcLang(initL, false);
+    })();
+  </script>
 </body>
-</html>
