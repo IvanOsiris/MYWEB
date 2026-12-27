@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página no encontrada (404) | Iván Osiris — Web Apps, IA &amp; Contenido Digital</title>
+  <meta name="description" content="La ruta solicitada no existe. Accede al Portafolio Principal de Iván Osiris, a AI Captions Studio o a VOKTRIA OS." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#080a0f" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="./assets/fonts/font-metrics.css" />
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/typography.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+  <script src="./js/main.js" defer></script>
+</head>
+<body class="bg-architectural-grid">
+  <main class="section">
+    <div class="container" style="max-width: 64rem;">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>ERROR HTTP 404 · NAVEGACIÓN DEL ECOSISTEMA</span></p>
+      <h1 style="margin-top: 0.85rem;">Esta dirección cambió o no existe.</h1>
+      <p class="lead-copy" style="margin-top: 1rem;">Selecciona si deseas ir al portafolio principal de Iván Osiris o abrir cualquiera de sus aplicaciones web independientes:</p>
+      <div class="cards-grid-2" style="margin-top: 2rem;">
+        <a href="./" class="card">
+          <span class="card-tag">01 · PORTAFOLIO PRINCIPAL (MARCA PERSONAL)</span>
+          <h2>Iván Osiris — Web Apps, IA &amp; Contenido Digital</h2>
+          <p>Desarrollo de aplicaciones y herramientas web Full-Stack, evaluación técnica de modelos de IA, producción digital y contacto directo.</p>
+        </a>
+        <a href="./ai-captions-studio.html" class="card">
+          <span class="card-tag">02 · WEB APP INDEPENDIENTE (PWA)</span>
+          <h2>AI Captions Studio</h2>
+          <p>Subtitulador sincronizado palabra por palabra, procesamiento acústico Web Audio, quemado de video en navegador y paquetes ZIP para CapCut y PowerDirector.</p>
+        </a>
+        <a href="./voktria.html" class="card">
+          <span class="card-tag">03 · PLATAFORMA INTERACTIVA (12 MÓDULOS)</span>
+          <h2>VOKTRIA OS·5.0</h2>
+          <p>Arquitectura web en tiempo real con telemetría, motor CRM 360, matriz de Tickets SLA, síntesis DSP y copiloto operativo con IA.</p>
+        </a>
+        <a href="./voktria/" class="card">
+          <span class="card-tag">04 · SUBSITIO COMERCIAL (/voktria/)</span>
+          <h2>VOKTRIA — Soluciones Verticales B2B</h2>
+          <p>Arquitectura comercial y documentación de soluciones empresariales de automatización y soporte.</p>
+        </a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
