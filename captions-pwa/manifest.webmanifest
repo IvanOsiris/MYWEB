@@ -1,15 +1,15 @@
 {
   "id": "/MYWEB/ai-captions-studio.html",
-  "name": "AI Captions Studio — Video Captioning & Editing Tool",
-  "short_name": "Captions IA",
-  "description": "Aplicación web para generar subtítulos sincronizados palabra por palabra, editar transcripciones y exportar para CapCut y PowerDirector.",
+  "name": "Captions Live & Video Captions Studio v3.0",
+  "short_name": "Captions Live",
+  "description": "Subtitulado automático en vivo con Whisper ONNX en navegador, traducción simultánea independiente y estudio de subtítulos para video con exportación a CapCut y PowerDirector.",
   "lang": "es-MX",
   "start_url": "../ai-captions-studio.html",
   "scope": "../",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#090b10",
-  "theme_color": "#090b10",
+  "background_color": "#080a0f",
+  "theme_color": "#080a0f",
   "icons": [
     {
       "src": "./icon-192.png",
