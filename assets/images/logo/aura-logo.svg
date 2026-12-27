@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 52" width="230" height="52" role="img" aria-label="AURA Call Center Automatizado">
+  <rect x="1" y="2" width="48" height="48" rx="10" fill="#090B10" stroke="#FF4D00" stroke-width="2"/>
+  <circle cx="25" cy="26" r="14" fill="none" stroke="#10B981" stroke-width="1.4" stroke-dasharray="4 2.5"/>
+  <path d="M12 27h4l2.5-7 4 14 4-17 4 15 2.5-5h5" fill="none" stroke="#FF4D00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="62" y="28" fill="#F4F1EA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="23" font-weight="800" letter-spacing="2.5">AURA</text>
+  <text x="63" y="42" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8">VOICE AI · CALL OS</text>
+</svg>

@@ -1,2650 +1,882 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es-MX" data-theme="obsidian">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <meta name="theme-color" content="#0A0B0E" />
-  <title>Iván Osiris Olguín Becerra | Customer Experience Bilingüe, AI Evaluator & Web</title>
-  <meta name="description" content="Página oficial de Iván Osiris Olguín Becerra: Especialista en Customer Experience Bilingüe (ES/EN), Evaluador de Modelos de IA en Productive Playhouse (Upwork), Creador Digital (@osiris7998) y Desarrollador de Herramientas Web." />
-  <meta name="author" content="Iván Osiris Olguín Becerra" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA | Call Center Automatizado y Agentes de Voz con IA 24/7</title>
+  <meta name="description" content="Sistema de call center automatizado con agentes de voz con inteligencia artificial bilingües (ES/EN), enrutamiento CTI, CRM 360, control SLA y auditoría QA." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#080a0f" />
+  <meta name="format-detection" content="telephone=no" />
 
-  <link rel="icon" type="image/jpeg" href="./avatar.jpg" />
-  <link rel="apple-touch-icon" href="./avatar.jpg" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Iván Osiris Olguín Becerra | Bilingual CX, AI Evaluator & Web" />
-  <meta property="og:description" content="Resumen ejecutivo, trayectoria B2B/B2C EE. UU., evaluación de modelos de IA (Productive Playhouse · Upwork), certificados Google Actívate y proyecto Call Center independiente." />
-  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/profile.jpg" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="AURA" />
+  <meta property="og:title" content="AURA | Sistema de Call Center Automatizado y Agentes de Voz con IA" />
+  <meta property="og:description" content="Automatiza llamadas entrantes y salientes 24/7 con agentes de voz con IA bilingües, escalamiento híbrido a especialistas, CRM 360 y supervisión QA en tiempo real." />
   <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-aura-social.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Núcleo acústico de automatización telefónica AURA con telemetría de voz en tiempo real" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AURA | Call Center Automatizado y Agentes de Voz con IA 24/7" />
+  <meta name="twitter:description" content="Plataforma empresarial de atención telefónica automatizada, enrutamiento CTI, CRM 360 y auditoría QA bilingüe." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/assets/images/general/og-aura-social.jpg" />
 
-  <style>
-    /* ==========================================================================
-       01 // SWISS EDITORIAL × INDUSTRIAL PRECISION TOKENS
-       ========================================================================== */
-    :root,
-    [data-theme="dark"] {
-      --bg: #0A0B0E;
-      --bg-panel: #111318;
-      --bg-elev: #161920;
-      --bg-input: #0D0F13;
-      --ink: #F3EFE6;
-      --ink-sec: #9BA3B0;
-      --ink-dim: #68707E;
-      --line: rgba(243, 239, 230, 0.11);
-      --line-strong: rgba(243, 239, 230, 0.24);
-      --accent: #FF5500;
-      --accent-ink: #0A0B0E;
-      --accent-soft: rgba(255, 85, 0, 0.12);
-      --emerald: #10B981;
-      --emerald-soft: rgba(16, 185, 129, 0.12);
-      --amber: #F59E0B;
-      --bar-glass: rgba(10, 11, 14, 0.92);
-    }
+  <!-- Preload Critical LCP Visual -->
+  <link rel="preload" as="image" href="./assets/images/hero/aura-voice-core.jpg" type="image/jpeg" fetchpriority="high" />
 
-    [data-theme="light"] {
-      --bg: #F4F1EA;
-      --bg-panel: #FFFFFF;
-      --bg-elev: #EBE6DC;
-      --bg-input: #FFFFFF;
-      --ink: #111318;
-      --ink-sec: #4B5563;
-      --ink-dim: #6B7280;
-      --line: rgba(17, 19, 24, 0.12);
-      --line-strong: rgba(17, 19, 24, 0.28);
-      --accent: #E04800;
-      --accent-ink: #FFFFFF;
-      --accent-soft: rgba(224, 72, 0, 0.09);
-      --emerald: #059669;
-      --emerald-soft: rgba(5, 150, 105, 0.10);
-      --amber: #D97706;
-      --bar-glass: rgba(244, 241, 234, 0.93);
-    }
+  <!-- Modular Stylesheets (HTTP/2 Parallel Load, Zero @import Waterfall) -->
+  <link rel="stylesheet" href="./assets/fonts/font-metrics.css" />
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/typography.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/main.css" />
 
-    /* ==========================================================================
-       02 // STRICT MOBILE ANTI-ZOOM & ZERO HORIZONTAL OVERFLOW LOCK
-       ========================================================================== */
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      min-width: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    html, body {
-      width: 100%;
-      max-width: 100vw;
-      overflow-x: clip;
-      overscroll-behavior-x: none;
-      touch-action: pan-y;
-      -webkit-text-size-adjust: 100%;
-      text-size-adjust: 100%;
-      scroll-behavior: smooth;
-      background-color: var(--bg);
-      color: var(--ink);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    body {
-      padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
-      background-image:
-        linear-gradient(to right, var(--line) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--line) 1px, transparent 1px);
-      background-size: 72px 72px;
-      background-position: center top;
-    }
-
-    @media (min-width: 980px) {
-      body {
-        padding-bottom: 0;
+  <!-- Schema.org Structured Data (Verified Product Entities Only) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://ivanosiris.github.io/MYWEB/#organization",
+        "name": "AURA",
+        "url": "https://ivanosiris.github.io/MYWEB/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ivanosiris.github.io/MYWEB/assets/images/logo/aura-logo.svg",
+          "width": 230,
+          "height": 52
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+525650208544",
+            "contactType": "sales",
+            "areaServed": ["MX", "US"],
+            "availableLanguage": ["es", "en"]
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ivanosiris.github.io/MYWEB/#website",
+        "url": "https://ivanosiris.github.io/MYWEB/",
+        "name": "AURA — Sistema de Call Center Automatizado",
+        "inLanguage": "es-MX",
+        "publisher": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://ivanosiris.github.io/MYWEB/#webpage",
+        "url": "https://ivanosiris.github.io/MYWEB/",
+        "name": "AURA | Call Center Automatizado y Agentes de Voz con IA 24/7",
+        "description": "Sistema de call center automatizado con agentes de voz con inteligencia artificial bilingües (ES/EN), enrutamiento CTI, CRM 360, control SLA y auditoría QA.",
+        "inLanguage": "es-MX",
+        "isPartOf": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#website"
+        },
+        "about": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#software"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://ivanosiris.github.io/MYWEB/#software",
+        "name": "AURA CX-OS",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Automated Call Center & Voice AI Platform",
+        "operatingSystem": "Web, PWA (Windows, macOS, Android, iOS)",
+        "url": "https://ivanosiris.github.io/MYWEB/aura.html",
+        "provider": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#organization"
+        },
+        "featureList": [
+          "Agentes de voz con inteligencia artificial bilingües (Español / Inglés)",
+          "Automatización de llamadas entrantes y salientes 24/7",
+          "Consola softphone CTI con señalización DTMF y transferencia con contexto",
+          "CRM 360 unificado y gestión de tickets con SLA en vivo",
+          "Supervisión operativa, Whisper Coaching y auditoría QA de 4 ejes",
+          "Control de acceso basado en roles (RBAC)"
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://ivanosiris.github.io/MYWEB/#service",
+        "name": "Automatización de Call Center y Atención Telefónica con IA",
+        "serviceType": "Sistemas de comunicación empresarial y call center automatizado",
+        "provider": {
+          "@id": "https://ivanosiris.github.io/MYWEB/#organization"
+        },
+        "areaServed": ["MX", "US"],
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://ivanosiris.github.io/MYWEB/#solicitar-demo",
+          "servicePhone": "+525650208544"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ivanosiris.github.io/MYWEB/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es AURA y cómo funciona como call center automatizado?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AURA es un sistema de call center automatizado que combina agentes de voz con inteligencia artificial bilingües (español e inglés), consola CTI, CRM 360, tickets con SLA y supervisión QA para atender llamadas al primer timbre, resolver gestiones repetitivas y escalar casos complejos con contexto completo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Los agentes de voz con IA reemplazan a los especialistas humanos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AURA opera bajo una arquitectura híbrida: los agentes de voz automatizan el triaje, agendamiento, captura de datos y preguntas frecuentes 24/7, mientras que tu equipo humano recibe únicamente las llamadas que requieren negociación, criterio especializado o atención prioritaria, ya documentadas en el CRM."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se diferencia la demostración interactiva de un despliegue telefónico en producción?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La consola demostrativa pública ejecuta un entorno sandbox en el navegador con datos ficticios etiquetados y síntesis Web Speech/Web Audio sin exponer datos reales. En una implementación empresarial, AURA conecta su capa backend con troncales SIP/WebRTC (como Twilio o Genesys Cloud), síntesis neuronal y base de datos PostgreSQL dedicada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo puedo solicitar una demostración o cotización para mi operación?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes probar ahora mismo el simulador interactivo y la consola de 12 módulos en línea, o comunicarte directamente al teléfono y WhatsApp +52 56 5020 8544 para diseñar un flujo adaptado a tu volumen mensual de llamadas."
+            }
+          }
+        ]
       }
-    }
-
-    /* Mandatory 16px inputs to stop iOS/Android auto-zoom on focus */
-    input, select, textarea {
-      font-size: 16px !important;
-      font-family: inherit;
-      color: var(--ink);
-      background: var(--bg-input);
-      border: 1px solid var(--line-strong);
-      border-radius: 4px;
-      outline: none;
-    }
-
-    input:focus, select:focus, textarea:focus {
-      border-color: var(--accent);
-    }
-
-    a, button {
-      touch-action: manipulation;
-      font-family: inherit;
-    }
-
-    img, svg {
-      display: block;
-      max-width: 100%;
-    }
-
-    section[id] {
-      scroll-margin-top: 104px;
-    }
-
-    .mono {
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    /* ==========================================================================
-       03 // STRUCTURAL GRID SHELL & REGISTRATION CROSSHAIRS (+)
-       ========================================================================== */
-    .shell {
-      width: 100%;
-      max-width: 1160px;
-      margin: 0 auto;
-      background: var(--bg);
-      border-left: 1px solid var(--line);
-      border-right: 1px solid var(--line);
-    }
-
-    .block {
-      position: relative;
-      border-bottom: 1px solid var(--line);
-      padding: 26px 16px;
-    }
-
-    @media (min-width: 640px) {
-      .block {
-        padding: 38px 32px;
-      }
-    }
-
-    .reg-tl::before,
-    .reg-br::after {
-      content: "+";
-      position: absolute;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 13px;
-      line-height: 1;
-      color: var(--ink-dim);
-      pointer-events: none;
-      z-index: 2;
-    }
-
-    .reg-tl::before {
-      top: -7px;
-      left: -5px;
-    }
-
-    .reg-br::after {
-      bottom: -7px;
-      right: -5px;
-    }
-
-    .sec-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-
-    .sec-title {
-      font-size: clamp(1.42rem, 3.5vw, 2.05rem);
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      line-height: 1.18;
-      color: var(--ink);
-    }
-
-    .sec-lead {
-      color: var(--ink-sec);
-      font-size: 0.94rem;
-      max-width: 68ch;
-      margin-top: 6px;
-    }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 16px;
-      border-radius: 4px;
-      border: 1px solid var(--line-strong);
-      background: var(--bg-panel);
-      color: var(--ink);
-      font-size: 0.84rem;
-      font-weight: 700;
-      text-decoration: none;
-      cursor: pointer;
-      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease, transform 0.08s ease;
-    }
-
-    .btn:hover {
-      border-color: var(--accent);
-    }
-
-    .btn:active {
-      transform: translateY(1px);
-    }
-
-    .btn-accent {
-      background: var(--accent);
-      color: var(--accent-ink);
-      border-color: var(--accent);
-    }
-
-    .btn-accent:hover {
-      opacity: 0.92;
-    }
-
-    .btn-emerald {
-      background: var(--emerald);
-      color: #041E15;
-      border-color: var(--emerald);
-    }
-
-    [data-theme="light"] .btn-emerald {
-      color: #FFFFFF;
-    }
-
-    /* ==========================================================================
-       04 // STICKY TOP HEADER & PAGE VIEW SWITCHER (PERSONAL vs CALL CENTER)
-       ========================================================================== */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 80;
-      background: var(--bar-glass);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line-strong);
-    }
-
-    .topbar-row {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 10px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--ink);
-      cursor: pointer;
-    }
-
-    .brand-photo {
-      width: 34px;
-      height: 34px;
-      border-radius: 4px;
-      object-fit: cover;
-      border: 1px solid var(--line-strong);
-      flex-shrink: 0;
-    }
-
-    .brand-title {
-      font-size: 0.88rem;
-      font-weight: 800;
-      letter-spacing: -0.01em;
-      display: block;
-      line-height: 1.15;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .brand-sub {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.65rem;
-      color: var(--ink-sec);
-      letter-spacing: 0.05em;
-      display: block;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .desktop-links {
-      display: none;
-      align-items: center;
-      gap: 4px;
-    }
-
-    @media (min-width: 980px) {
-      .desktop-links {
-        display: flex;
-      }
-    }
-
-    .desktop-links a {
-      text-decoration: none;
-      color: var(--ink-sec);
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 6px 10px;
-      border-radius: 4px;
-      border: 1px solid transparent;
-    }
-
-    .desktop-links a:hover,
-    .desktop-links a.active {
-      color: var(--ink);
-      background: var(--bg-panel);
-      border-color: var(--line);
-    }
-
-    .top-controls {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-    }
-
-    .ctrl-btn {
-      height: 32px;
-      padding: 0 9px;
-      border-radius: 4px;
-      border: 1px solid var(--line-strong);
-      background: var(--bg-panel);
-      color: var(--ink);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .ctrl-btn:hover {
-      border-color: var(--accent);
-    }
-
-    /* Two-Page Architectural Switcher Strip */
-    .view-switcher-bar {
-      border-top: 1px solid var(--line);
-      background: var(--bg-panel);
-    }
-
-    .view-switcher-inner {
-      max-width: 1160px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .view-tab {
-      border: none;
-      border-right: 1px solid var(--line);
-      background: transparent;
-      color: var(--ink-sec);
-      padding: 9px 10px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      text-align: center;
-      border-bottom: 2px solid transparent;
-      transition: all 0.15s ease;
-    }
-
-    .view-tab:last-child {
-      border-right: none;
-    }
-
-    .view-tab span {
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .view-tab.active {
-      color: var(--ink);
-      background: var(--bg);
-      border-bottom-color: var(--accent);
-    }
-
-    .page-view {
-      display: none;
-    }
-
-    .page-view.active {
-      display: block;
-    }
-
-    /* ==========================================================================
-       05 // VIEW 1: PERSONAL EXECUTIVE SUMMARY STYLES
-       ========================================================================== */
-    .hero-layout {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 22px;
-      align-items: center;
-    }
-
-    @media (min-width: 860px) {
-      .hero-layout {
-        grid-template-columns: 1.45fr 0.55fr;
-        gap: 28px;
-      }
-    }
-
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 5px 11px;
-      border: 1px solid rgba(16, 185, 129, 0.35);
-      background: var(--emerald-soft);
-      color: var(--emerald);
-      border-radius: 4px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 700;
-      margin-bottom: 14px;
-      max-width: 100%;
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--emerald);
-      flex-shrink: 0;
-      box-shadow: 0 0 8px var(--emerald);
-    }
-
-    .hero-h1 {
-      font-size: clamp(1.65rem, 4.4vw, 2.65rem);
-      font-weight: 800;
-      line-height: 1.13;
-      letter-spacing: -0.03em;
-      overflow-wrap: break-word;
-    }
-
-    .hero-h1 .accent-span {
-      color: var(--accent);
-    }
-
-    .metrics-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1px;
-      background: var(--line);
-      border: 1px solid var(--line);
-      margin: 20px 0;
-    }
-
-    @media (min-width: 480px) {
-      .metrics-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    .metric-cell {
-      background: var(--bg-panel);
-      padding: 13px 14px;
-    }
-
-    .metric-cell small {
-      display: block;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10px;
-      color: var(--ink-sec);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
-    .metric-cell strong {
-      display: block;
-      font-size: 1.08rem;
-      font-weight: 800;
-      margin-top: 3px;
-      color: var(--ink);
-    }
-
-    .metric-cell span {
-      display: block;
-      font-size: 0.75rem;
-      color: var(--ink-sec);
-      margin-top: 2px;
-    }
-
-    .portrait-card {
-      border: 1px solid var(--line-strong);
-      background: var(--bg-panel);
-      padding: 12px;
-    }
-
-    .portrait-img {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      max-height: 260px;
-      object-fit: cover;
-      object-position: center 22%;
-      border: 1px solid var(--line);
-    }
-
-    /* Sobre Mí & Competency Bars (Zero Percentages) */
-    .split-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 22px;
-    }
-
-    @media (min-width: 860px) {
-      .split-2 {
-        grid-template-columns: 1.05fr 0.95fr;
-        gap: 28px;
-      }
-    }
-
-    .comp-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .comp-bar-card {
-      border: 1px solid var(--line);
-      background: var(--bg-panel);
-      padding: 13px 15px;
-    }
-
-    .comp-bar-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .comp-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border: 1px solid var(--line-strong);
-      color: var(--accent);
-      background: var(--accent-soft);
-      flex-shrink: 0;
-    }
-
-    .comp-rail {
-      width: 100%;
-      height: 4px;
-      background: var(--bg-elev);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .comp-rail::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(90deg, var(--accent), var(--emerald));
-    }
-
-    /* Scannable Timeline */
-    .timeline-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-top: 18px;
-    }
-
-    .tl-card {
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--accent);
-      background: var(--bg-panel);
-      padding: 16px 18px;
-    }
-
-    .tl-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .tl-period {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border: 1px solid var(--line-strong);
-      background: var(--bg);
-      color: var(--ink-sec);
-    }
-
-    /* Exact Original Certificates Grid */
-    .certs-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      margin-top: 18px;
-    }
-
-    @media (min-width: 820px) {
-      .certs-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    .cert-frame {
-      border: 1px solid var(--line-strong);
-      background: var(--bg-panel);
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .cert-canvas {
-      background: #ffffff;
-      border: 1px solid #dadce0;
-      border-radius: 4px;
-      overflow: hidden;
-      cursor: pointer;
-    }
-
-    /* Clean Portfolio Summary Cards & Dedicated Call Center Banner */
-    .filter-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin: 16px 0;
-    }
-
-    .filter-chip {
-      padding: 7px 12px;
-      border: 1px solid var(--line-strong);
-      background: var(--bg-panel);
-      color: var(--ink-sec);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 700;
-      cursor: pointer;
-      border-radius: 4px;
-    }
-
-    .filter-chip.active {
-      background: var(--accent);
-      color: var(--accent-ink);
-      border-color: var(--accent);
-    }
-
-    .port-cards {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    @media (min-width: 760px) {
-      .port-cards {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    .p-card {
-      border: 1px solid var(--line);
-      background: var(--bg-panel);
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .p-card.hidden-item {
-      display: none !important;
-    }
-
-    /* ==========================================================================
-       AURA CX-OS // SWISS TACTICAL EDITORIAL × HARDWARE OS SHOWCASE (ZERO NAVY)
-       ========================================================================== */
-    .aura-showcase {
-      border: 1px solid var(--line-strong);
-      border-top: 3px solid var(--accent);
-      background:
-        radial-gradient(circle at 95% 5%, var(--accent-soft), transparent 48%),
-        var(--bg-panel);
-      padding: 20px;
-      margin-bottom: 18px;
-      position: relative;
-    }
-
-    @media (min-width: 760px) {
-      .aura-showcase {
-        padding: 26px 28px;
-      }
-    }
-
-    .aura-showcase.hidden-item {
-      display: none !important;
-    }
-
-    .aura-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 22px;
-      align-items: start;
-    }
-
-    @media (min-width: 920px) {
-      .aura-grid {
-        grid-template-columns: 1.06fr 0.94fr;
-        gap: 26px;
-      }
-    }
-
-    .aura-brand-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .aura-mark-box {
-      width: 42px;
-      height: 42px;
-      border: 1px solid var(--accent);
-      background: var(--accent-soft);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--accent);
-      flex-shrink: 0;
-    }
-
-    .aura-stencil-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 4px 10px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10.5px;
-      font-weight: 700;
-      border: 1px solid var(--accent);
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    .aura-tech-matrix {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin: 14px 0;
-    }
-
-    .aura-tech-cell {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10.5px;
-      font-weight: 700;
-      padding: 4px 8px;
-      border: 1px solid var(--line-strong);
-      background: var(--bg);
-      color: var(--ink);
-    }
-
-    .aura-feat-matrix {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1px;
-      background: var(--line-strong);
-      border: 1px solid var(--line-strong);
-      margin: 14px 0 18px;
-    }
-
-    @media (min-width: 560px) {
-      .aura-feat-matrix {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    .aura-feat-cell {
-      background: var(--bg);
-      padding: 10px 12px;
-      font-size: 0.8rem;
-      color: var(--ink-sec);
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-
-    .aura-feat-idx {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--accent);
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-
-    .aura-screen-frame {
-      display: block;
-      width: 100%;
-      text-align: left;
-      cursor: pointer;
-      border: 1px solid var(--line-strong);
-      background: #080809;
-      padding: 0;
-      overflow: hidden;
-      transition: border-color 0.16s ease, transform 0.16s ease;
-    }
-
-    .aura-screen-frame:hover {
-      border-color: var(--accent);
-      transform: translateY(-2px);
-    }
-
-    .aura-iframe-wrap {
-      width: 100%;
-      height: 82dvh;
-      min-height: 640px;
-      border: 1px solid var(--line-strong);
-      background: #080809;
-      position: relative;
-    }
-
-    .aura-iframe-wrap iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      display: block;
-      background: #080809;
-    }
-
-    .aura-arch-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 12px;
-    }
-
-    @media (min-width: 680px) {
-      .aura-arch-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    .aura-arch-box {
-      border: 1px solid var(--line-strong);
-      background: var(--bg);
-      padding: 14px;
-    }
-
-    .standalone-banner {
-      margin-top: 18px;
-      border: 1px solid var(--accent);
-      background: linear-gradient(135deg, var(--accent-soft), transparent 75%);
-      padding: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    /* Official Links & Contact */
-    .hub-links {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-      margin: 16px 0 22px;
-    }
-
-    @media (min-width: 640px) {
-      .hub-links {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (min-width: 980px) {
-      .hub-links {
-        grid-template-columns: repeat(5, 1fr);
-      }
-    }
-
-    .hub-node {
-      border: 1px solid var(--line);
-      background: var(--bg-panel);
-      padding: 13px 14px;
-      text-decoration: none;
-      color: var(--ink);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 6px;
-      text-align: left;
-      cursor: pointer;
-    }
-
-    .hub-node:hover {
-      border-color: var(--accent);
-    }
-
-    /* ==========================================================================
-       06 // VIEW 2: DEDICATED CALL CENTER SUB-PAGE STYLES
-       ========================================================================== */
-    .subpage-banner {
-      background: var(--bg-panel);
-      border-bottom: 1px solid var(--line-strong);
-      padding: 16px;
-    }
-
-    @media (min-width: 640px) {
-      .subpage-banner {
-        padding: 20px 32px;
-      }
-    }
-
-    .console-box {
-      border: 1px solid var(--line-strong);
-      background: var(--bg-panel);
-      padding: 18px;
-    }
-
-    .script-readout {
-      border: 1px solid var(--line-strong);
-      background: var(--bg);
-      padding: 14px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.82rem;
-      line-height: 1.6;
-      color: var(--ink);
-      min-height: 108px;
-      margin: 12px 0;
-      overflow-wrap: anywhere;
-    }
-
-    .ticket-card {
-      border: 1px solid var(--line);
-      background: var(--bg);
-      padding: 13px;
-      cursor: pointer;
-      margin-bottom: 10px;
-    }
-
-    .ticket-card.active {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-    }
-
-    input[type="range"] {
-      width: 100%;
-      accent-color: var(--accent);
-      cursor: pointer;
-      padding: 0;
-      border: none;
-      background: transparent;
-    }
-
-    /* ==========================================================================
-       07 // MOBILE ERGONOMIC BOTTOM DOCK, LIGHTBOX & TOAST
-       ========================================================================== */
-    .mobile-dock {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 85;
-      background: var(--bar-glass);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-top: 1px solid var(--line-strong);
-      padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 3px;
-    }
-
-    @media (min-width: 980px) {
-      .mobile-dock {
-        display: none;
-      }
-    }
-
-    .dock-link {
-      text-decoration: none;
-      color: var(--ink-sec);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 3px;
-      padding: 5px 2px;
-      border-radius: 4px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 9px;
-      font-weight: 700;
-      text-align: center;
-    }
-
-    .dock-link span {
-      max-width: 100%;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .dock-link svg {
-      width: 16px;
-      height: 16px;
-      flex-shrink: 0;
-    }
-
-    .dock-link.active {
-      color: var(--accent);
-      background: var(--accent-soft);
-    }
-
-    .modal-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 110;
-      background: rgba(5, 6, 8, 0.88);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
-    .modal-overlay.open {
-      display: flex;
-    }
-
-    .modal-window {
-      width: 100%;
-      max-width: 920px;
-      max-height: 90dvh;
-      overflow-y: auto;
-      background: var(--bg-panel);
-      border: 1px solid var(--line-strong);
-      padding: 16px;
-    }
-
-    .toast-bar {
-      position: fixed;
-      top: 106px;
-      left: 16px;
-      right: 16px;
-      max-width: 360px;
-      margin: 0 auto;
-      z-index: 120;
-      background: var(--ink);
-      color: var(--bg);
-      border-left: 4px solid var(--accent);
-      padding: 10px 14px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11.5px;
-      font-weight: 700;
-      display: none;
-      box-shadow: 0 12px 30px rgba(0,0,0,0.45);
-    }
-
-    .toast-bar.show {
-      display: block;
-    }
-  </style>
+    ]
+  }
+  </script>
+
+  <!-- Modular Application Scripts (Deferred, Non-Blocking) -->
+  <script src="./js/main.js" defer></script>
+  <script src="./js/navigation.js" defer></script>
+  <script src="./js/interactions.js" defer></script>
+  <script src="./js/animations.js" defer></script>
+  <script src="./js/forms.js" defer></script>
 </head>
-<body>
+<body class="bg-architectural-grid">
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
 
-  <!-- Toast Feedback -->
-  <div id="toastBar" class="toast-bar" role="status" aria-live="polite">Listo</div>
+  <!-- Top Telemetry & Creative Prototype Selector -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status mono">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>AURA VOICE-OS v6.0</span>
+        <span aria-hidden="true">·</span>
+        <span id="auraLiveClock">ACTIVO 24/7</span>
+        <span aria-hidden="true">·</span>
+        <a href="tel:+525650208544" data-cta-loc="utility_bar">Línea Directa: +52 56 5020 8544</a>
+      </div>
 
-  <!-- STICKY TOP HEADER WITH SEPARATE PAGE SWITCHER -->
-  <header class="topbar">
-    <div class="topbar-row">
-      <a href="#inicio" id="brandHomeBtn" class="brand">
-        <img src="./avatar.jpg" alt="Iván Osiris Olguín Becerra" class="brand-photo" />
-        <div>
-          <span class="brand-title">IVÁN OLGUÍN</span>
-          <span class="brand-sub">CX BILINGÜE · AI QA · WEB</span>
-        </div>
+      <div class="theme-switcher" role="group" aria-label="Selector de dirección visual AURA">
+        <button type="button" class="theme-pill" data-set-theme="obsidian" aria-pressed="true" title="Dirección B Seleccionada: Premium AI / SaaS">B · Premium AI</button>
+        <button type="button" class="theme-pill" data-set-theme="paper" aria-pressed="false" title="Dirección A: Paper Inspired Editorial">A · Paper</button>
+        <button type="button" class="theme-pill" data-set-theme="experimental" aria-pressed="false" title="Dirección C: Experimental Next-Gen">C · Next-Gen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link" aria-label="AURA — Ir al inicio">
+        <img src="./assets/images/logo/aura-mark.svg" alt="Isotipo AURA" width="38" height="38" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-name">AURA</span>
+          <span class="brand-tag">CALL CENTER AUTOMATIZADO</span>
+        </span>
       </a>
 
-      <nav class="desktop-links" id="personalDesktopNav" aria-label="Secciones personales">
-        <a href="#inicio" data-sec="inicio" data-es="Inicio" data-en="Summary">Inicio</a>
-        <a href="#perfil" data-sec="perfil" data-es="Sobre Mí" data-en="About">Sobre Mí</a>
-        <a href="#trayectoria" data-sec="trayectoria" data-es="Trayectoria" data-en="Experience">Trayectoria</a>
-        <a href="#certificados" data-sec="certificados" data-es="Certificados" data-en="Certificates">Certificados</a>
-        <a href="#portafolio" data-sec="portafolio" data-es="Portafolio" data-en="Portfolio">Portafolio</a>
-        <a href="#contacto" data-sec="contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#capacidades">Capacidades</a></li>
+          <li><a href="#simulador">Simulador IA</a></li>
+          <li><a href="#arquitectura">Arquitectura</a></li>
+          <li><a href="#comparativa">Capacidad &amp; ROI</a></li>
+          <li><a href="#preguntas-frecuentes">FAQ</a></li>
+          <li><a href="#solicitar-demo">Contacto</a></li>
+        </ul>
       </nav>
 
-      <div class="top-controls">
-        <button type="button" id="btnLangToggle" class="ctrl-btn" aria-label="Cambiar idioma ES / EN">ES / EN</button>
-        <button type="button" id="btnThemeToggle" class="ctrl-btn" aria-label="Cambiar tema oscuro o papel">
-          <span id="themeLabel">DARK</span>
+      <div class="header-actions">
+        <a href="./aura.html" class="btn btn-secondary btn-sm header-cta-desktop" data-cta-loc="header_console">Consola CX-OS</a>
+        <a href="#solicitar-demo" class="btn btn-primary btn-sm header-cta-desktop" data-cta-loc="header_demo">Agendar Demo</a>
+        <button
+          type="button"
+          id="mobileMenuBtn"
+          class="menu-toggle-btn"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+          aria-label="Abrir o cerrar menú de navegación"
+        >
+          <span id="mobileMenuLabel">MENÚ</span>
         </button>
       </div>
     </div>
 
-    <!-- Strictly Separated 2-View Switcher -->
-    <div class="view-switcher-bar">
-      <div class="view-switcher-inner">
-        <button type="button" id="tabViewPersonal" class="view-tab active">
-          <span data-es="01 // PERFIL (IVÁN)" data-en="01 // PROFILE (IVÁN)">01 // PERFIL (IVÁN)</span>
-        </button>
-        <button type="button" id="tabViewCallCenter" class="view-tab">
-          <span data-es="02 // SUITE CALL CENTER" data-en="02 // CALL CENTER SUITE">02 // SUITE CALL CENTER</span>
-        </button>
-        <button type="button" id="tabViewAura" class="view-tab" style="color:var(--accent);">
-          <span data-es="03 // AURA CX-OS ✦" data-en="03 // AURA CX-OS ✦">03 // AURA CX-OS ✦</span>
-        </button>
+    <!-- Mobile Accessible Navigation Drawer -->
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Menú móvil" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#capacidades"><span>Capacidades del Sistema</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#simulador"><span>Simulador de Llamada en Vivo</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#arquitectura"><span>Arquitectura &amp; Módulos</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#comparativa"><span>Calculadora &amp; Comparativa</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#preguntas-frecuentes"><span>Preguntas Frecuentes</span><span aria-hidden="true">→</span></a></li>
+        <li><a href="#solicitar-demo"><span>Solicitar Demostración</span><span aria-hidden="true">→</span></a></li>
+      </ul>
+      <div class="mobile-nav-actions">
+        <a href="./aura.html" class="btn btn-secondary" data-cta-loc="mobile_drawer_console">Abrir Consola Interactiva AURA (12 Módulos)</a>
+        <a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20una%20demostraci%C3%B3n%20de%20AURA%20Call%20Center%20Automatizado." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="mobile_drawer_wa">WhatsApp Directo · 56 5020 8544</a>
+        <a href="tel:+525650208544" class="btn btn-primary" data-cta-loc="mobile_drawer_tel">Llamar al +52 56 5020 8544</a>
       </div>
-    </div>
+    </nav>
   </header>
 
-  <main class="shell">
+  <main id="contenido-principal">
+    <!-- 1. HERO SECTION -->
+    <section id="inicio" class="section hero-section" aria-labelledby="heroHeading">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>SISTEMA DE AUTOMATIZACIÓN TELEFÓNICA BILINGÜE · ES / EN</span>
+          </p>
+          <h1 id="heroHeading" style="margin-top: 0.85rem;">
+            Call Center Automatizado y <span class="text-accent">Agentes de Voz con Inteligencia Artificial</span> para Operaciones sin Espera.
+          </h1>
+          <p class="lead-copy" style="margin-top: 1.15rem;">
+            AURA responde llamadas entrantes y ejecuta campañas salientes al primer timbre, califica intenciones en lenguaje natural, registra tickets con control SLA en su CRM 360 integrado y transfiere casos críticos a tu equipo con todo el contexto.
+          </p>
 
-    <!-- ======================================================================
-         VIEW 1 (DEFAULT) // CLEAN PERSONAL EXECUTIVE SUMMARY ABOUT IVÁN
-         ====================================================================== -->
-    <div id="viewPersonal" class="page-view active">
+          <div class="hero-actions">
+            <a href="#solicitar-demo" class="btn btn-primary" data-cta-loc="hero_primary">Solicitar Demostración Guiada</a>
+            <a href="./aura.html" class="btn btn-secondary" data-cta-loc="hero_console">Explorar Consola SaaS (12 Módulos) →</a>
+            <a href="https://wa.me/525650208544?text=Hola%2C%20quiero%20conocer%20AURA%20para%20automatizar%20nuestra%20atenci%C3%B3n%20telef%C3%B3nica." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-cta-loc="hero_whatsapp">WhatsApp 56 5020 8544</a>
+          </div>
 
-      <!-- 1. HERO EXECUTIVE SUMMARY (#inicio) -->
-      <section id="inicio" class="block reg-tl reg-br">
-        <div class="hero-layout">
+          <ul class="hero-proof-list" aria-label="Capacidades verificadas de la plataforma">
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>Atención telefónica automatizada 24/7</span></li>
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>Voz neuronal Español (MX) e Inglés (US)</span></li>
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>CRM 360, Tickets SLA, Whisper &amp; QA 4-Ejes</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual-card">
+          <div class="hero-visual-bar">
+            <span class="text-emerald">● NODO ACÚSTICO AURA · TELEMETRÍA</span>
+            <span>ES-MX / EN-US</span>
+          </div>
+          <div class="hero-media-frame">
+            <picture>
+              <img
+                src="./assets/images/hero/aura-voice-core.jpg"
+                alt="Procesador central de automatización de llamadas AURA con anillos de frecuencia de voz neuronal en tiempo real"
+                width="1120"
+                height="630"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <div class="hero-telemetry-footer">
+            <div class="telemetry-kpi">
+              <span class="telemetry-kpi-label">Contestación</span>
+              <span class="telemetry-kpi-val text-emerald">&lt; 2 seg</span>
+            </div>
+            <div class="telemetry-kpi">
+              <span class="telemetry-kpi-label">Módulos Activos</span>
+              <span class="telemetry-kpi-val">12 / 12</span>
+            </div>
+            <div class="telemetry-kpi">
+              <span class="telemetry-kpi-label">Cobertura</span>
+              <span class="telemetry-kpi-val">24/7 Bilingüe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CORE CAPABILITIES (Commercial SEO Cluster: Automatización de llamadas & Software de call center) -->
+    <section id="capacidades" class="section section-alt reveal-block" aria-labelledby="capHeading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">01 // PLATAFORMA UNIFICADA DE VOZ Y OPERACIONES</p>
+          <h2 id="capHeading">Automatización de Llamadas y Atención Telefónica 24/7 en Una Sola Arquitectura</h2>
+          <p class="lead-copy">
+            Sustituye los menús rígidos de tonos ("marque 1, marque 2") y las hojas de cálculo desconectadas por un software de call center diseñado para absorber picos de volumen y elevar el cumplimiento de SLA.
+          </p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="card">
+            <span class="card-tag">VOZ IA CONVERSACIONAL</span>
+            <div class="card-media">
+              <picture>
+                <img
+                  src="./assets/images/services/neural-routing.jpg"
+                  alt="Visualización isométrica de ondas de voz neuronal enrutándose automáticamente hacia canales de atención empresarial"
+                  width="880"
+                  height="660"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <h3>Agentes de Voz con Inteligencia Artificial Bilingües</h3>
+            <p>
+              Atiende conversaciones naturales en español e inglés para recepción de clientes, agendamiento de citas, validación de pedidos, recordatorios y calificación de prospectos sin música de espera.
+            </p>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Detección automática de intención e idioma (ES-MX / EN-US).</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Guiones controlados sin respuestas improvisadas fuera de política.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Confirmación inmediata de folios y citas vía WhatsApp o correo.</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">ENRUTAMIENTO CTI &amp; COPILOTO</span>
+            <div class="card-media">
+              <picture>
+                <img
+                  src="./assets/images/services/acoustic-qa-telemetry.jpg"
+                  alt="Módulos de telecomunicaciones y analizador de espectro acústico para supervisión de calidad QA en centros de contacto"
+                  width="880"
+                  height="660"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <h3>Consola Softphone CTI y Escalamiento Híbrido</h3>
+            <p>
+              Cuando una llamada requiere criterio humano, negociación o contención ejecutiva, AURA transfiere la sesión al agente ideal junto con el resumen previo y sugerencias del copiloto táctico.
+            </p>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Consola CTI con retención, transferencia asistida y tonos DTMF Q.23.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Copiloto en vivo con protocolos de desescalada y respuesta bilingüe.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Supervisión de piso en tiempo real con modo Whisper Coaching.</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">CRM 360 · SLA · QA 4-EJES</span>
+            <h3>CRM Propio, Tickets con SLA y Auditoría de Calidad</h3>
+            <p>
+              Centraliza cada interacción telefónica dentro de un expediente único del cliente. Mide tiempos de resolución, evita incumplimientos de nivel de servicio y audita la calidad operativa.
+            </p>
+            <ul class="feature-checklist">
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Historial unificado CRM 360 con trazabilidad completa por llamada.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Matriz de tickets con semáforo SLA y alertas preventivas.</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Rúbrica QA de 4 ejes (Protocolo, Cumplimiento, Resolución, Precisión).</span></li>
+              <li><span class="check-icon" aria-hidden="true">✓</span><span>Control de permisos RBAC (Admin, Supervisor, Agente, Analista QA) y exportación CSV.</span></li>
+            </ul>
+            <div style="margin-top: 0.75rem;">
+              <a href="./aura.html" class="btn btn-secondary btn-sm" style="width: 100%;" data-cta-loc="card_crm_console">Probar los 12 Módulos en AURA CX-OS →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LIVE INTERACTIVE CALL SIMULATOR -->
+    <section id="simulador" class="section reveal-block" aria-labelledby="simHeading">
+      <div class="container">
+        <div class="section-header">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem;">
+            <p class="eyebrow">02 // DEMOSTRACIÓN INTERACTIVA EN NAVEGADOR</p>
+            <span class="badge-demo">SANDBOX · DATOS DE DEMOSTRACIÓN</span>
+          </div>
+          <h2 id="simHeading">Prueba en Vivo un Flujo de Atención Telefónica Automatizada</h2>
+          <p class="lead-copy">
+            Selecciona un escenario comercial real, escucha cómo responde el agente de voz utilizando síntesis del navegador y observa qué acciones registra automáticamente en el CRM y la matriz SLA.
+          </p>
+        </div>
+
+        <div class="simulator-shell">
+          <div class="simulator-toolbar">
+            <div class="scenario-tabs" id="simScenarioTabs" role="tablist" aria-label="Escenarios de llamada automatizada">
+              <button type="button" class="scenario-tab" role="tab" aria-selected="true">01 · Agendamiento 24/7 (ES)</button>
+              <button type="button" class="scenario-tab" role="tab" aria-selected="false">02 · Soporte Crítico SLA (ES)</button>
+              <button type="button" class="scenario-tab" role="tab" aria-selected="false">03 · Bilingual Logistics (EN)</button>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+              <button type="button" id="simPlayVoiceBtn" class="btn btn-primary btn-sm">▶ Escuchar Respuesta IA</button>
+              <button type="button" id="simStopVoiceBtn" class="btn btn-secondary btn-sm">■ Detener Audio</button>
+            </div>
+          </div>
+
+          <div class="simulator-body">
+            <div>
+              <div class="waveform-box" style="margin-bottom: 1rem;">
+                <div>
+                  <span class="mono" style="font-size: 0.76rem; font-weight: 700; color: var(--accent-emerald);" id="simLiveStatus">MODO DEMO · LÍNEA LISTA</span>
+                </div>
+                <div class="wave-bars" id="simWaveBars" aria-hidden="true">
+                  <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                  <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                  <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                </div>
+              </div>
+
+              <div id="simTranscriptFeed" class="transcript-feed" aria-live="polite"></div>
+            </div>
+
+            <aside class="sim-sidebar" aria-label="Telemetría resultante en CRM y teclado DTMF">
+              <div class="sim-ledger-box">
+                <span class="telemetry-kpi-label">Intención Detectada</span>
+                <strong class="mono text-accent" id="simIntentVal">BOOK_APPOINTMENT</strong>
+                <span class="telemetry-kpi-label" style="margin-top: 0.35rem;">Acción Automática en CRM 360</span>
+                <p style="font-size: 0.88rem; color: var(--text-primary);" id="simCrmVal">Cita registrada + Confirmación enviada por WhatsApp</p>
+                <span class="telemetry-kpi-label" style="margin-top: 0.35rem;">Evaluación QA Automática</span>
+                <strong class="mono text-emerald" id="simQaVal">98/100 (Respuesta &lt;= 2s)</strong>
+              </div>
+
+              <div class="sim-ledger-box">
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;">
+                  <span class="telemetry-kpi-label">Prueba Acústica DTMF (ITU-T Q.23)</span>
+                </div>
+                <p class="mono" style="font-size: 0.75rem; color: var(--text-muted);" id="dtmfReadout" data-seq="">Toca un dígito para generar frecuencia dual:</p>
+                <div class="dtmf-grid" role="group" aria-label="Teclado telefónico DTMF">
+                  <button type="button" class="dtmf-btn" data-dtmf="1">1</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="2">2</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="3">3</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="4">4</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="5">5</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="6">6</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="7">7</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="8">8</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="9">9</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="*">*</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="0">0</button>
+                  <button type="button" class="dtmf-btn" data-dtmf="#">#</button>
+                </div>
+              </div>
+
+              <a href="./aura.html" class="btn btn-primary" style="width: 100%;" data-cta-loc="simulator_full_os">Abrir Consola Completa AURA CX-OS →</a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ENTERPRISE SOFTWARE ARCHITECTURE & TRANSPARENCY -->
+    <section id="arquitectura" class="section section-alt reveal-block" aria-labelledby="archHeading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">03 // ARQUITECTURA DE SISTEMAS DE COMUNICACIÓN EMPRESARIAL</p>
+          <h2 id="archHeading">Ingeniería Full-Stack Diseñada para Escalar sin Puntos Ciegos</h2>
+          <p class="lead-copy">
+            Inspecciona cómo se articula cada capa tecnológica de AURA, diferenciando con total transparencia el entorno demostrativo interactivo de los conectores de producción.
+          </p>
+        </div>
+
+        <div class="arch-tabs" role="tablist" aria-label="Capas de arquitectura de AURA">
+          <button type="button" class="arch-tab-btn" role="tab" aria-selected="true" data-arch-tab="capa-voz">01 · Telefonía &amp; Voz IA</button>
+          <button type="button" class="arch-tab-btn" role="tab" aria-selected="false" data-arch-tab="capa-crm">02 · CRM 360 &amp; Tickets SLA</button>
+          <button type="button" class="arch-tab-btn" role="tab" aria-selected="false" data-arch-tab="capa-qa">03 · Supervisión &amp; QA 4-Ejes</button>
+          <button type="button" class="arch-tab-btn" role="tab" aria-selected="false" data-arch-tab="capa-seguridad">04 · Seguridad RBAC &amp; PWA</button>
+        </div>
+
+        <div class="card" data-arch-panel="capa-voz">
+          <span class="card-tag">CAPA 01 · PROCESAMIENTO ACÚSTICO Y TRONCALES</span>
+          <h3>Motor Conversacional Bilingüe y Conectividad Telefónica</h3>
+          <p>
+            La arquitectura de producción de AURA contempla flujos bidireccionales de audio de baja latencia mediante WebRTC/SIP, webhooks verificados con firma criptográfica (Twilio / Genesys Cloud) y perfiles de síntesis neuronal configurables por campaña, mientras que la demo pública permite experimentar la lógica completa en navegador usando Web Speech API y síntesis DTMF local sin exponer claves ni costos de telefonía.
+          </p>
+        </div>
+
+        <div class="card arch-panel" data-arch-panel="capa-crm" hidden>
+          <span class="card-tag">CAPA 02 · PERSISTENCIA Y TRAZABILIDAD OPERATIVA</span>
+          <h3>Modelo Relacional CRM 360 y Orquestación de SLA</h3>
+          <p>
+            Cada llamada entrante o saliente se vincula automáticamente a una ficha de cliente, historial de interacciones, etiquetas de prioridad y relojes de cumplimiento SLA. El diseño contempla persistencia transaccional en PostgreSQL con Prisma ORM en despliegues dedicados y un motor relacional en memoria para pruebas instantáneas en el sandbox web.
+          </p>
+        </div>
+
+        <div class="card arch-panel" data-arch-panel="capa-qa" hidden>
+          <span class="card-tag">CAPA 03 · INTELIGENCIA OPERATIVA EN PISO</span>
+          <h3>Radar de Supervisión, Whisper Coaching y Auditoría Automatizada</h3>
+          <p>
+            Los líderes de operación monitorean llamadas activas, tiempos promedio de atención (AHT), tasa de abandono, distribución bilingüe y calificaciones de calidad sobre 4 ejes objetivos, con capacidad de exportar reportes limpios en formato CSV para inteligencia de negocios.
+          </p>
+        </div>
+
+        <div class="card arch-panel" data-arch-panel="capa-seguridad" hidden>
+          <span class="card-tag">CAPA 04 · GOBERNANZA Y CONTINUIDAD</span>
+          <h3>Matriz RBAC de 4 Niveles y Aplicación Web Progresiva (PWA)</h3>
+          <p>
+            Aísla vistas y permisos operativos entre Administradores, Supervisores, Agentes de línea y Analistas de Calidad (QA). Además, se instala como aplicación PWA ligera en estaciones Windows, macOS y dispositivos móviles Android/iOS.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. OPERATIONAL CAPACITY CALCULATOR & COMPARISON TABLE -->
+    <section id="comparativa" class="section reveal-block" aria-labelledby="compHeading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">04 // IMPACTO OPERATIVO Y COMPARATIVA TÉCNICA</p>
+          <h2 id="compHeading">Calcula la Capacidad que Libera un Call Center Automatizado</h2>
+          <p class="lead-copy">
+            Ajusta el volumen mensual de tu operación para estimar cuántas gestiones repetitivas de primer nivel pueden resolverse sin espera y cuántas horas recupera tu equipo especializado.
+          </p>
+        </div>
+
+        <div class="split-grid" style="margin-bottom: 2.25rem;">
+          <div class="calc-panel" aria-label="Calculadora interactiva de automatización telefónica">
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="calcMonthlyCalls">Volumen mensual de llamadas</label>
+                <span class="mono text-accent" id="calcMonthlyLabel">4,500 llamadas/mes</span>
+              </div>
+              <input type="range" id="calcMonthlyCalls" min="500" max="30000" step="500" value="4500" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="calcPeakLines">Llamadas simultáneas en hora pico</label>
+                <span class="mono text-accent" id="calcPeakLabel">15 líneas simultáneas</span>
+              </div>
+              <input type="range" id="calcPeakLines" min="2" max="100" step="1" value="15" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="calcAvgMinutes">Duración media por llamada (AHT)</label>
+                <span class="mono text-accent" id="calcAhtLabel">4 min promedio</span>
+              </div>
+              <input type="range" id="calcAvgMinutes" min="2" max="12" step="1" value="4" />
+            </div>
+
+            <div class="calc-results">
+              <div class="calc-stat">
+                <span class="telemetry-kpi-label">Triaje &amp; Nivel 1 Automatizable*</span>
+                <div class="calc-stat-value" id="outAutomatedCalls">3,060</div>
+              </div>
+              <div class="calc-stat">
+                <span class="telemetry-kpi-label">Horas Humanas Liberadas</span>
+                <div class="calc-stat-value" id="outAgentHours">204 h/mes</div>
+              </div>
+              <div class="calc-stat">
+                <span class="telemetry-kpi-label">Atención en Hora Pico</span>
+                <div class="calc-stat-value" id="outConcurrentCap">15 / 15 sin fila</div>
+              </div>
+            </div>
+            <p style="font-size: 0.78rem; color: var(--text-muted);">
+              *Estimación operativa modelada sobre un 68% de consultas repetitivas de primer contacto (estatus, citas, preguntas frecuentes y captura de datos). El porcentaje real depende de la complejidad de cada campaña.
+            </p>
+          </div>
+
+          <div class="card" style="justify-content: space-between;">
+            <div>
+              <span class="card-tag">CASOS DE USO COMERCIALES</span>
+              <h3 style="margin-top: 0.75rem;">Sectores donde AURA Elimina Llamadas Perdidas</h3>
+              <ul class="feature-checklist" style="margin-top: 1rem;">
+                <li><span class="check-icon" aria-hidden="true">01</span><span><strong>Clínicas, salud y servicios profesionales:</strong> confirmación, reagendado de citas y recordatorios automáticos 24/7.</span></li>
+                <li><span class="check-icon" aria-hidden="true">02</span><span><strong>E-Commerce, logística y retail:</strong> rastreo de envíos, incidencias de entrega y apertura de tickets con prioridad SLA.</span></li>
+                <li><span class="check-icon" aria-hidden="true">03</span><span><strong>Telecomunicaciones, SaaS y soporte B2B:</strong> diagnóstico de primer nivel, identificación de cuenta y transferencia con contexto.</span></li>
+                <li><span class="check-icon" aria-hidden="true">04</span><span><strong>Operaciones bilingües México / EE. UU.:</strong> atención fluida en inglés y español con traducción contextual para supervisores.</span></li>
+              </ul>
+            </div>
+            <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a href="#solicitar-demo" class="btn btn-primary" data-cta-loc="usecases_demo">Evaluar Mi Caso Operativo</a>
+              <a href="tel:+525650208544" class="btn btn-secondary" data-cta-loc="usecases_tel">Llamar: 56 5020 8544</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-scroll" role="region" aria-label="Tabla comparativa entre AURA, IVR tradicional y operación manual" tabindex="0">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Criterio Operativo</th>
+                <th scope="col">Call Center Manual</th>
+                <th scope="col">IVR Tradicional (Tonos)</th>
+                <th scope="col">AURA Call Center Automatizado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Disponibilidad horaria</strong></td>
+                <td>Limitada a turnos contratados</td>
+                <td>24/7 pero sin resolver casos</td>
+                <td class="aura-col">24/7 resolutiva con escalamiento híbrido</td>
+              </tr>
+              <tr>
+                <td><strong>Llamadas simultáneas</strong></td>
+                <td>1 llamada por agente activo</td>
+                <td>Menú rígido con alto abandono</td>
+                <td class="aura-col">Concurrencia elástica al primer timbre</td>
+              </tr>
+              <tr>
+                <td><strong>Comprensión del cliente</strong></td>
+                <td>Natural (sujeta a fatiga/rotación)</td>
+                <td>Solo dígitos numéricos fijos</td>
+                <td class="aura-col">Lenguaje natural bilingüe (ES-MX / EN-US)</td>
+              </tr>
+              <tr>
+                <td><strong>Registro en CRM y Tickets</strong></td>
+                <td>Captura manual post-llamada</td>
+                <td>Nulo o desconectado</td>
+                <td class="aura-col">Automático con control SLA en tiempo real</td>
+              </tr>
+              <tr>
+                <td><strong>Auditoría de calidad (QA)</strong></td>
+                <td>Muestreo manual menor al 5%</td>
+                <td>No aplica</td>
+                <td class="aura-col">Evaluación estructurada de 4 ejes + Whisper</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ENGINEERING AUTHORITY & FAQ (Semantic SEO) -->
+    <section id="preguntas-frecuentes" class="section section-alt reveal-block" aria-labelledby="faqHeading">
+      <div class="container">
+        <div class="specialist-card" style="margin-bottom: 3rem;">
+          <div class="specialist-photo-wrap">
+            <picture>
+              <img
+                src="./assets/images/general/specialist-profile.jpg"
+                alt="Iván Osiris Olguín Becerra — Arquitecto de operaciones Customer Experience bilingües e IA en AURA"
+                width="640"
+                height="688"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
           <div>
-            <div class="status-badge">
-              <span class="status-dot"></span>
-              <span data-es="Disponible Remoto Global · AI Model Evaluator (Upwork)" data-en="Available Remote Global · AI Model Evaluator (Upwork)">Disponible Remoto Global · AI Model Evaluator (Upwork)</span>
-            </div>
-
-            <h1 class="hero-h1">
-              Iván Osiris Olguín Becerra —
-              <span class="accent-span" data-es="Customer Experience Bilingüe, Evaluación de IA & Desarrollo Web." data-en="Bilingual Customer Experience, AI Evaluation & Web Development.">Customer Experience Bilingüe, Evaluación de IA &amp; Desarrollo Web.</span>
-            </h1>
-
-            <p class="sec-lead" style="margin-top:12px;"
-               data-es="Especialista bilingüe (Español nativo / Inglés B2+) con más de 4 años resolviendo operaciones B2B y B2C para cuentas de Estados Unidos (AT&T Small Business, CCSI Hot Topic, Concentrix Uber Eats, Cox Communications). Actualmente Evaluador de Modelos de IA en Productive Playhouse vía Upwork, creador digital en @osiris7998 y constructor de herramientas web operativas."
-               data-en="Bilingual specialist (Native Spanish / B2+ English) with 4+ years handling U.S. B2B and B2C operations (AT&T Small Business, CCSI Hot Topic, Concentrix Uber Eats, Cox Communications). Currently evaluating conversational AI models at Productive Playhouse via Upwork, creating digital media at @osiris7998, and building operational web tools.">
-              Especialista bilingüe (Español nativo / Inglés B2+) con más de 4 años resolviendo operaciones B2B y B2C para cuentas de Estados Unidos (AT&amp;T Small Business, CCSI Hot Topic, Concentrix Uber Eats, Cox Communications). Actualmente Evaluador de Modelos de IA en Productive Playhouse vía Upwork, creador digital en @osiris7998 y constructor de herramientas web operativas.
+            <p class="eyebrow">DISEÑADO DESDE LA OPERACIÓN REAL DE PISO</p>
+            <h3 style="margin-top: 0.35rem;">Ingeniería guiada por experiencia real en Contact Centers B2B/B2C y Evaluación de Modelos de IA</h3>
+            <p style="margin-top: 0.45rem;">
+              AURA nace de más de 4 años operando cuentas críticas de telecomunicaciones, logística y comercio electrónico entre México y Estados Unidos, combinados con evaluación profesional de sistemas de inteligencia artificial conversacional para garantizar protocolos claros, desescalada efectiva y cumplimiento estricto de SLA.
             </p>
-
-            <div class="metrics-grid">
-              <div class="metric-cell">
-                <small data-es="ESTÁNDAR OPERATIVO" data-en="QUALITY STANDARD">ESTÁNDAR OPERATIVO</small>
-                <strong>CSAT · SLA</strong>
-                <span data-es="Calidad QA, Retención & Desescalada" data-en="QA Precision, Retention & De-escalation">Calidad QA, Retención &amp; Desescalada</span>
-              </div>
-              <div class="metric-cell">
-                <small data-es="TRAYECTORIA EE. UU." data-en="U.S. TRACK RECORD">TRAYECTORIA EE. UU.</small>
-                <strong data-es="+4 Años B2B/B2C" data-en="4+ Yrs B2B/B2C">+4 Años B2B/B2C</strong>
-                <span data-es="Telecom, Retail E-Commerce & Logística" data-en="Telecom, Retail E-Commerce & Logistics">Telecom, Retail E-Commerce &amp; Logística</span>
-              </div>
-              <div class="metric-cell">
-                <small data-es="IDIOMAS & IA" data-en="LANGUAGES & AI">IDIOMAS &amp; IA</small>
-                <strong>ES / EN B2+</strong>
-                <span data-es="Productive Playhouse · Upwork" data-en="Productive Playhouse · Upwork">Productive Playhouse · Upwork</span>
-              </div>
-            </div>
-
-            <div style="display:flex; flex-wrap:wrap; gap:10px;">
-              <a href="https://wa.me/525663656095?text=Hola%20Iv%C3%A1n%2C%20revis%C3%A9%20tu%20p%C3%A1gina%20personal%20y%20me%20gustar%C3%ADa%20platicar%20contigo." target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
-                <span data-es="WhatsApp Directo" data-en="Direct WhatsApp">WhatsApp Directo</span> ↗
-              </a>
-              <button type="button" id="btnCopyEmailHero" class="btn">
-                <span data-es="Copiar Email: ivanolguin333@gmail.com" data-en="Copy Email: ivanolguin333@gmail.com">Copiar Email: ivanolguin333@gmail.com</span>
-              </button>
-              <a href="#portafolio" class="btn btn-accent">
-                <span data-es="Ver Resumen de Proyectos" data-en="View Portfolio Summary">Ver Resumen de Proyectos</span> ↓
-              </a>
-              <button type="button" id="btnHeroOpenAura" class="btn" style="border-color:var(--accent); color:var(--accent);">
-                <span data-es="03 // Lanzar AURA CX-OS" data-en="03 // Launch AURA CX-OS">03 // Lanzar AURA CX-OS</span> →
-              </button>
-            </div>
-          </div>
-
-          <div class="portrait-card">
-            <img src="./profile.jpg" alt="Iván Osiris Olguín Becerra" class="portrait-img" />
-            <div style="margin-top:10px; display:flex; justify-content:space-between; align-items:center; gap:8px;" class="mono">
-              <span style="font-size:11px; font-weight:700;">IVÁN OLGUÍN</span>
-              <span style="font-size:10.5px; color:var(--emerald);">CDMX / REMOTO</span>
-            </div>
-            <p class="mono" style="font-size:10.5px; color:var(--ink-sec); margin-top:4px;">+52 56 6365 6095</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- 2. SOBRE MÍ & COMPETENCIAS (#perfil — ZERO PERCENTAGES) -->
-      <section id="perfil" class="block reg-tl">
-        <div class="split-2">
-          <div>
-            <span class="sec-tag" data-es="01 // RESUMEN PERSONAL" data-en="01 // PERSONAL SUMMARY">01 // RESUMEN PERSONAL</span>
-            <h2 class="sec-title" data-es="Dominio en Piso Operativo + Mentalidad de Constructor" data-en="Frontline CX Mastery + Builder Mindset">Dominio en Piso Operativo + Mentalidad de Constructor</h2>
-            <p class="sec-lead" style="margin-top:12px;"
-               data-es="Mi enfoque combina atención humana empática bajo presión con resolución práctica. En lugar de limitarme a leer un guion, detecto qué frena la operación diaria y diseño recursos ligeros para responder con mayor precisión, proteger las métricas de calidad y retener clientes difíciles."
-               data-en="My approach combines calm, empathetic communication under high-volume pressure with practical problem-solving. Rather than just reading scripts, I identify workflow bottlenecks and build lightweight tools that improve response accuracy, QA compliance, and customer retention.">
-              Mi enfoque combina atención humana empática bajo presión con resolución práctica. En lugar de limitarme a leer un guion, detecto qué frena la operación diaria y diseño recursos ligeros para responder con mayor precisión, proteger las métricas de calidad y retener clientes difíciles.
-            </p>
-            <p class="sec-lead" style="margin-top:10px;"
-               data-es="Cuento con experiencia comprobable atendiendo dueños de negocios y consumidores en EE. UU., auditando respuestas de Inteligencia Artificial conversacional en tiempo real y produciendo contenido audiovisual dinámico."
-               data-en="Backed by verifiable experience supporting U.S. business owners and retail buyers, auditing real-time conversational AI systems, and producing high-retention digital media.">
-              Cuento con experiencia comprobable atendiendo dueños de negocios y consumidores en EE. UU., auditando respuestas de Inteligencia Artificial conversacional en tiempo real y produciendo contenido audiovisual dinámico.
-            </p>
-          </div>
-
-          <div>
-            <span class="sec-tag" data-es="COMPETENCIAS CLAVE" data-en="CORE COMPETENCIES">COMPETENCIAS CLAVE</span>
-            <div class="comp-stack">
-              <div class="comp-bar-card">
-                <div class="comp-bar-head">
-                  <span data-es="Customer Care B2B/B2C & Retención" data-en="B2B/B2C Customer Care & Retention">Customer Care B2B/B2C &amp; Retención</span>
-                  <span class="comp-tag">US CX</span>
-                </div>
-                <div class="comp-rail"></div>
-              </div>
-
-              <div class="comp-bar-card">
-                <div class="comp-bar-head">
-                  <span data-es="Comunicación Bilingüe ES / EN B2+" data-en="Bilingual Communication ES / EN B2+">Comunicación Bilingüe ES / EN B2+</span>
-                  <span class="comp-tag">VOICE &amp; CHAT</span>
-                </div>
-                <div class="comp-rail"></div>
-              </div>
-
-              <div class="comp-bar-card">
-                <div class="comp-bar-head">
-                  <span data-es="Evaluación de Modelos de IA (Productive Playhouse · Upwork)" data-en="AI Model Evaluation (Productive Playhouse · Upwork)">Evaluación de Modelos de IA (Productive Playhouse · Upwork)</span>
-                  <span class="comp-tag">AI QA</span>
-                </div>
-                <div class="comp-rail"></div>
-              </div>
-
-              <div class="comp-bar-card">
-                <div class="comp-bar-head">
-                  <span data-es="Creación Digital @osiris7998 & Herramientas Web" data-en="Digital Creation @osiris7998 & Web Tooling">Creación Digital @osiris7998 &amp; Herramientas Web</span>
-                  <span class="comp-tag">WEB &amp; MEDIA</span>
-                </div>
-                <div class="comp-rail"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3. TRAYECTORIA PROFESIONAL (#trayectoria) -->
-      <section id="trayectoria" class="block reg-tl">
-        <span class="sec-tag" data-es="02 // EXPERIENCIA VERIFICABLE" data-en="02 // VERIFIED EXPERIENCE">02 // EXPERIENCIA VERIFICABLE</span>
-        <h2 class="sec-title" data-es="Trayectoria Profesional" data-en="Professional Timeline">Trayectoria Profesional</h2>
-
-        <div class="timeline-stack">
-          <article class="tl-card" style="border-left-color:var(--emerald);">
-            <div class="tl-top">
-              <div>
-                <h3 style="font-size:1.02rem; font-weight:800;">AI Model Evaluator — Bilingual Contributor (Upwork)</h3>
-                <p class="mono" style="font-size:12px; color:var(--emerald); font-weight:700;">Productive Playhouse · Remoto</p>
-              </div>
-              <span class="tl-period" data-es="2026 – Presente" data-en="2026 – Present">2026 – Presente</span>
-            </div>
-            <p style="font-size:0.87rem; color:var(--ink-sec);"
-               data-es="Evaluación bilingüe de modelos conversacionales de voz y texto en tiempo real; auditoría de coherencia factual, naturalidad en español mexicano e inglés, seguimiento de instrucciones y resguardo de privacidad (PII)."
-               data-en="Bilingual evaluation of real-time voice and text conversational AI models; auditing factual accuracy, natural phrasing in Mexican Spanish and English, rubric compliance, and PII safety.">
-              Evaluación bilingüe de modelos conversacionales de voz y texto en tiempo real; auditoría de coherencia factual, naturalidad en español mexicano e inglés, seguimiento de instrucciones y resguardo de privacidad (PII).
-            </p>
-          </article>
-
-          <article class="tl-card">
-            <div class="tl-top">
-              <div>
-                <h3 style="font-size:1.02rem; font-weight:800;">Bilingual Customer Care Specialist (Phone &amp; Chat — U.S. Retail)</h3>
-                <p class="mono" style="font-size:12px; color:var(--accent); font-weight:700;">Call Center Services International (CCSI — Hot Topic)</p>
-              </div>
-              <span class="tl-period">2026</span>
-            </div>
-            <p style="font-size:0.87rem; color:var(--ink-sec);"
-               data-es="Atención bilingüe por voz y chat para e-commerce en EE. UU. (rastreo de envíos, retenciones bancarias, pickup en tienda y devoluciones), destacando por crear una consola HTML offline propia para agilizar respuestas en piso."
-               data-en="U.S. retail e-commerce phone and live chat support (order tracking, bank authorization holds, in-store pickup, returns); recognized internally for building an offline HTML macro console.">
-              Atención bilingüe por voz y chat para e-commerce en EE. UU. (rastreo de envíos, retenciones bancarias, pickup en tienda y devoluciones), destacando por crear una consola HTML offline propia para agilizar respuestas en piso.
-            </p>
-          </article>
-
-          <article class="tl-card">
-            <div class="tl-top">
-              <div>
-                <h3 style="font-size:1.02rem; font-weight:800;">B2B Sales &amp; Customer Care Representative</h3>
-                <p class="mono" style="font-size:12px; color:var(--accent); font-weight:700;">AT&amp;T Small Business</p>
-              </div>
-              <span class="tl-period" data-es="Feb 2025 – Ago 2025" data-en="Feb 2025 – Aug 2025">Feb 2025 – Ago 2025</span>
-            </div>
-            <p style="font-size:0.87rem; color:var(--ink-sec);"
-               data-es="Gestión integral de cuentas empresariales en EE. UU., conciliación de facturación multi-línea, ventas consultivas de soluciones móviles/conectividad y retención B2B."
-               data-en="End-to-end support for U.S. business accounts, multi-line billing clarifications, consultative wireless solutions sales, and proactive B2B retention.">
-              Gestión integral de cuentas empresariales en EE. UU., conciliación de facturación multi-línea, ventas consultivas de soluciones móviles/conectividad y retención B2B.
-            </p>
-          </article>
-
-          <article class="tl-card">
-            <div class="tl-top">
-              <div>
-                <h3 style="font-size:1.02rem; font-weight:800;">Customer Service Specialist — Live Logistics Operations</h3>
-                <p class="mono" style="font-size:12px; color:var(--accent); font-weight:700;">Concentrix — Uber Eats U.S.</p>
-              </div>
-              <span class="tl-period">2022 – 2023</span>
-            </div>
-            <p style="font-size:0.87rem; color:var(--ink-sec);"
-               data-es="Resolución en vivo de incidencias operativas para usuarios, comercios y repartidores en EE. UU. bajo métricas estrictas de velocidad y satisfacción."
-               data-en="Real-time issue resolution and de-escalation across U.S. riders, merchants, and couriers under strict response and CSAT targets.">
-              Resolución en vivo de incidencias operativas para usuarios, comercios y repartidores en EE. UU. bajo métricas estrictas de velocidad y satisfacción.
-            </p>
-          </article>
-
-          <article class="tl-card">
-            <div class="tl-top">
-              <div>
-                <h3 style="font-size:1.02rem; font-weight:800;">Account Executive &amp; Customer Support Representative</h3>
-                <p class="mono" style="font-size:12px; color:var(--accent); font-weight:700;">Cox Communications &amp; Coppel</p>
-              </div>
-              <span class="tl-period">2021 – 2022</span>
-            </div>
-            <p style="font-size:0.87rem; color:var(--ink-sec);"
-               data-es="Soporte residencial de conectividad y retención para Cox Communications en EE. UU., además de atención ejecutiva y negociación de cuentas en servicios financieros."
-               data-en="U.S. residential ISP connectivity support and retention at Cox Communications, alongside financial customer care and account negotiation.">
-              Soporte residencial de conectividad y retención para Cox Communications en EE. UU., además de atención ejecutiva y negociación de cuentas en servicios financieros.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <!-- 4. CERTIFICACIONES OFICIALES (#certificados — EXACT ORIGINAL GOOGLE ACTÍVATE DESIGN) -->
-      <section id="certificados" class="block reg-tl">
-        <div style="display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:14px;">
-          <div>
-            <span class="sec-tag">03 // GOOGLE ACTÍVATE · GROW WITH GOOGLE · IAB EUROPE · THE OPEN UNIVERSITY</span>
-            <h2 class="sec-title" data-es="Fundamentos de Marketing Digital" data-en="Fundamentals of Digital Marketing">Fundamentos de Marketing Digital</h2>
-            <p class="sec-lead"
-               data-es="40 horas acreditadas (26 módulos completados) · Fecha de finalización: 6 de diciembre de 2021 · Titular: Iván Osiris Olguín Becerra"
-               data-en="40 accredited hours (26 modules completed) · Completion date: December 6, 2021 · Holder: Iván Osiris Olguín Becerra">
-              40 horas acreditadas (26 módulos completados) · Fecha de finalización: 6 de diciembre de 2021 · Titular: Iván Osiris Olguín Becerra
-            </p>
-          </div>
-          <div style="display:flex; flex-wrap:wrap; gap:8px;">
-            <button type="button" id="btnCopyCert" class="btn mono" style="font-size:12px;">
-              ID: FHL W57 T6K
-            </button>
-            <a href="https://learndigital.withgoogle.com/link/1nur091p2ww" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
-              <span data-es="Verificar Credencial" data-en="Verify Credential">Verificar Credencial</span> ↗
-            </a>
           </div>
         </div>
 
-        <div class="certs-grid">
-          <!-- EXACT ORIGINAL GOOGLE ACTÍVATE SVG 1 (viewBox 0 0 1000 536) -->
-          <div class="cert-frame">
-            <div style="display:flex; justify-content:space-between; align-items:center;" class="mono">
-              <span style="font-size:11px; font-weight:700;" data-es="CERTIFICADO OFICIAL" data-en="OFFICIAL CERTIFICATE">CERTIFICADO OFICIAL</span>
-              <button type="button" class="ctrl-btn" data-zoom-svg="origCertSvg1" style="height:26px; font-size:10px;" data-es="Ampliar ⤢" data-en="Fullscreen ⤢">Ampliar ⤢</button>
-            </div>
-            <div class="cert-canvas" data-zoom-svg="origCertSvg1">
-              <svg id="origCertSvg1" viewBox="0 0 1000 536" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Certificado Oficial Google Actívate Iván Osiris Olguín Becerra">
-                <rect width="1000" height="536" fill="#ffffff"/>
-                <rect x="0" y="0" width="250" height="12" fill="#4285F4"/>
-                <rect x="250" y="0" width="250" height="12" fill="#EA4335"/>
-                <rect x="500" y="0" width="250" height="12" fill="#FBBC05"/>
-                <rect x="750" y="0" width="250" height="12" fill="#34A853"/>
-
-                <text x="52" y="78" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">
-                  <tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan><tspan fill="#202124"> Actívate</tspan>
-                </text>
-                <text x="948" y="62" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#3c4043">IAB Europe · The Open University</text>
-                <text x="948" y="82" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#5f6368">Grow with Google</text>
-
-                <text x="52" y="138" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#5f6368">CERTIFICADO OFICIAL DE FINALIZACIÓN</text>
-                <text x="52" y="192" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#202124">Iván Osiris Olguín Becerra</text>
-                <line x1="52" y1="214" x2="948" y2="214" stroke="#dadce0" stroke-width="1.5"/>
-
-                <text x="52" y="252" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#3c4043">Se otorga el presente reconocimiento por haber completado y aprobado el examen final del curso:</text>
-                <text x="52" y="298" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#1a73e8">Fundamentos de Marketing Digital</text>
-                <text x="52" y="334" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#3c4043">Duración acreditada: 40 horas (26 módulos completados)</text>
-
-                <line x1="52" y1="376" x2="948" y2="376" stroke="#dadce0" stroke-width="1.5"/>
-
-                <text x="52" y="416" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3c4043">Fecha de finalización: <tspan font-weight="700">6 de diciembre de 2021</tspan></text>
-                <text x="52" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3c4043">Cuenta acreditada: <tspan font-weight="700">ivanolguin333@gmail.com</tspan></text>
-                <text x="52" y="472" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1a73e8">https://learndigital.withgoogle.com/link/1nur091p2ww</text>
-
-                <rect x="716" y="400" width="232" height="84" rx="8" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.5"/>
-                <text x="832" y="428" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#5f6368">ID DEL CERTIFICADO</text>
-                <text x="832" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#202124">FHL W57 T6K</text>
-              </svg>
-            </div>
-          </div>
-
-          <!-- EXACT ORIGINAL GOOGLE ACTÍVATE SVG 2 (viewBox 0 0 1000 612) -->
-          <div class="cert-frame">
-            <div style="display:flex; justify-content:space-between; align-items:center;" class="mono">
-              <span style="font-size:11px; font-weight:700;" data-es="REGISTRO DE AUDITORÍA DIGITAL" data-en="DIGITAL AUDIT RECORD">REGISTRO DE AUDITORÍA DIGITAL</span>
-              <button type="button" class="ctrl-btn" data-zoom-svg="origCertSvg2" style="height:26px; font-size:10px;" data-es="Ampliar ⤢" data-en="Fullscreen ⤢">Ampliar ⤢</button>
-            </div>
-            <div class="cert-canvas" data-zoom-svg="origCertSvg2">
-              <svg id="origCertSvg2" viewBox="0 0 1000 612" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Certificado de Finalización y Tabla de Auditoría FHL W57 T6K">
-                <rect width="1000" height="612" fill="#ffffff"/>
-                <rect x="24" y="24" width="952" height="564" fill="#ffffff" stroke="#dadce0" stroke-width="2"/>
-                <rect x="24" y="24" width="952" height="12" fill="#1a73e8"/>
-
-                <text x="500" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">
-                  <tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan><tspan fill="#202124"> Actívate</tspan>
-                </text>
-                <text x="500" y="124" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#5f6368">GROW WITH GOOGLE · IAB EUROPE · THE OPEN UNIVERSITY</text>
-                <text x="500" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#202124">CERTIFICADO DE FINALIZACIÓN</text>
-
-                <text x="500" y="232" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#202124">Iván Osiris Olguín Becerra</text>
-                <line x1="160" y1="254" x2="840" y2="254" stroke="#dadce0" stroke-width="1.5"/>
-
-                <text x="500" y="302" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800" fill="#1a73e8">Fundamentos de Marketing Digital</text>
-                <text x="500" y="336" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="600" fill="#3c4043">Duración acreditada: 40 horas</text>
-
-                <!-- 4-Column Audit Table -->
-                <rect x="52" y="384" width="896" height="164" rx="6" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.5"/>
-                <line x1="256" y1="384" x2="256" y2="548" stroke="#dadce0" stroke-width="1.5"/>
-                <line x1="476" y1="384" x2="476" y2="548" stroke="#dadce0" stroke-width="1.5"/>
-                <line x1="706" y1="384" x2="706" y2="548" stroke="#dadce0" stroke-width="1.5"/>
-                <line x1="52" y1="432" x2="948" y2="432" stroke="#dadce0" stroke-width="1.5"/>
-
-                <text x="154" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#5f6368">ID DEL CERTIFICADO</text>
-                <text x="366" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#5f6368">FECHA DE FINALIZACIÓN</text>
-                <text x="591" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#5f6368">CUENTA ACREDITADA</text>
-                <text x="827" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#5f6368">HUELLA DIGITAL REGISTRADA</text>
-
-                <text x="154" y="488" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#202124">FHL W57 T6K</text>
-                <text x="366" y="486" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#202124">6 de diciembre de 2021</text>
-                <text x="591" y="486" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#202124">ivanolguin333@gmail.com</text>
-                <text x="827" y="476" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1a73e8">https://learndigital.withgoogle.com/</text>
-                <text x="827" y="496" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1a73e8">link/1nur091p2ww</text>
-              </svg>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 5. PORTAFOLIO & PROYECTOS (#portafolio — CLEAN SUMMARY + SEPARATE CALL CENTER LAUNCHER) -->
-      <section id="portafolio" class="block reg-tl">
-        <span class="sec-tag" data-es="04 // PORTAFOLIO PERSONAL" data-en="04 // PERSONAL PORTFOLIO">04 // PORTAFOLIO PERSONAL</span>
-        <h2 class="sec-title" data-es="Áreas de Trabajo y Proyectos" data-en="Selected Work & Projects">Áreas de Trabajo y Proyectos</h2>
-        <p class="sec-lead"
-           data-es="Resumen limpio de mi actividad principal. Los sistemas interactivos de Call Center se encuentran separados en su propia página dedicada abajo."
-           data-en="Clean overview of my core work. My interactive Call Center engineering suite is housed in its own dedicated page view below.">
-          Resumen limpio de mi actividad principal. Los sistemas interactivos de Call Center se encuentran separados en su propia página dedicada abajo.
-        </p>
-
-        <div class="filter-row" role="tablist">
-          <button type="button" class="filter-chip active" data-pfilter="all" data-es="Todos" data-en="All">Todos</button>
-          <button type="button" class="filter-chip" data-pfilter="aura" data-es="Tecnología & Desarrollo OS" data-en="Tech & OS Development">Tecnología &amp; Desarrollo OS</button>
-          <button type="button" class="filter-chip" data-pfilter="ai" data-es="Evaluación IA" data-en="AI Evaluation">Evaluación IA</button>
-          <button type="button" class="filter-chip" data-pfilter="media" data-es="Contenido & SVG" data-en="Media & SVG">Contenido &amp; SVG</button>
-          <button type="button" class="filter-chip" data-pfilter="cx" data-es="B2B Customer Care" data-en="B2B Customer Care">B2B Customer Care</button>
+        <div class="section-header">
+          <p class="eyebrow">05 // RESOLUCIÓN DE DUDAS COMERCIALES Y TÉCNICAS</p>
+          <h2 id="faqHeading">Preguntas Frecuentes sobre Automatización de Atención al Cliente</h2>
         </div>
 
-        <!-- FEATURED PROJECT SHOWCASE: AURA // TACTICAL CX & CONTACT CENTER OS -->
-        <article class="aura-showcase reg-tl reg-br p-card" data-pcat="aura" aria-labelledby="auraHeading">
-          <div style="margin-bottom:14px; border-bottom:1px solid var(--line); padding-bottom:10px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
-            <span class="sec-tag" style="margin-bottom:0;" data-es="PROYECTO DESTACADO // TECNOLOGÍA Y DESARROLLO" data-en="FEATURED PROJECT // TECHNOLOGY & DEVELOPMENT">PROYECTO DESTACADO // TECNOLOGÍA Y DESARROLLO</span>
-            <span class="aura-stencil-pill">
-              <span class="status-dot"></span>
-              <span data-es="AURA OS·5.0 // 12 CANALES INTERACTIVOS" data-en="AURA OS·5.0 // 12 INTERACTIVE CHANNELS">AURA OS·5.0 // 12 CANALES INTERACTIVOS</span>
-            </span>
-          </div>
-
-          <div class="aura-grid">
-            <!-- Left Column: Tactical Identity, Description, Stack, Matrix & Actions -->
-            <div>
-              <div class="aura-brand-row">
-                <div style="display:inline-flex; align-items:center; gap:12px;">
-                  <div class="aura-mark-box" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                      <circle cx="12" cy="12" r="8"/>
-                      <circle cx="12" cy="12" r="3" fill="currentColor"/>
-                      <line x1="12" y1="1" x2="12" y2="5"/>
-                      <line x1="12" y1="19" x2="12" y2="23"/>
-                      <line x1="1" y1="12" x2="5" y2="12"/>
-                      <line x1="19" y1="12" x2="23" y2="12"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 id="auraHeading" style="font-size:1.45rem; font-weight:800; letter-spacing:-0.03em; line-height:1.1;">AURA</h3>
-                    <span class="mono" style="font-size:11px; color:var(--accent); font-weight:700;">Tactical Customer Experience &amp; Contact Center OS</span>
-                  </div>
-                </div>
-              </div>
-
-              <p style="font-size:0.92rem; color:var(--ink); font-weight:700; line-height:1.55;"
-                 data-es="Plataforma inteligente de gestión de Customer Experience y operaciones de Contact Center, diseñada para centralizar clientes, agentes, tickets y analítica operativa en una sola solución."
-                 data-en="Intelligent Customer Experience and Contact Center operations management platform, engineered to centralize customers, agents, tickets, and operational analytics in a single unified solution.">
-                Plataforma inteligente de gestión de Customer Experience y operaciones de Contact Center, diseñada para centralizar clientes, agentes, tickets y analítica operativa en una sola solución.
-              </p>
-
-              <p style="font-size:0.83rem; color:var(--ink-sec); margin-top:8px; line-height:1.55;"
-                 data-es="Diseñada bajo estética Swiss Tactical × Hardware OS: integra 12 módulos navegables en tiempo real (Command Deck, Softphone CTI con matriz DTMF, Supervisión con Whisper, Bot Neural Bilingüe, Laboratorio Acústico de Voz, Copiloto IA, Ledger CRM 360, Tickets con SLA, BI con exportación CSV, QA 4-Ejes, Simulador de Clientes EE. UU. y Matriz RBAC)."
-                 data-en="Engineered with a Swiss Tactical × Hardware OS aesthetic: unifies 12 real-time interactive modules (Command Deck, CTI Softphone with DTMF matrix, Live Whisper Supervision, Bilingual Neural Bot, Voice Acoustic Lab, AI Copilot, CRM 360 Ledger, SLA Tickets, BI CSV Export, 4-Axis QA, U.S. Caller Simulator, and RBAC Matrix).">
-                Diseñada bajo estética Swiss Tactical × Hardware OS: integra 12 módulos navegables en tiempo real (Command Deck, Softphone CTI con matriz DTMF, Supervisión con Whisper, Bot Neural Bilingüe, Laboratorio Acústico de Voz, Copiloto IA, Ledger CRM 360, Tickets con SLA, BI con exportación CSV, QA 4-Ejes, Simulador de Clientes EE. UU. y Matriz RBAC).
-              </p>
-
-              <div class="aura-tech-matrix" aria-label="Stack tecnológico de AURA">
-                <span class="aura-tech-cell">React 18</span>
-                <span class="aura-tech-cell">TypeScript</span>
-                <span class="aura-tech-cell">Tailwind Tactical CSS</span>
-                <span class="aura-tech-cell">Node.js &amp; Express</span>
-                <span class="aura-tech-cell">PostgreSQL &amp; Prisma</span>
-                <span class="aura-tech-cell">Socket.IO Bus</span>
-                <span class="aura-tech-cell">RBAC &amp; JWT</span>
-                <span class="aura-tech-cell">AI Copilot &amp; Voice DSP</span>
-                <span class="aura-tech-cell">PWA (Desktop &amp; Android)</span>
-                <span class="aura-tech-cell">Docker</span>
-              </div>
-
-              <div class="aura-feat-matrix">
-                <div class="aura-feat-cell">
-                  <span class="aura-feat-idx">01//</span>
-                  <span data-es="Command Deck, telemetría horaria SLA/CSAT y exportación CSV" data-en="Command Deck, hourly SLA/CSAT telemetry & CSV export">Command Deck, telemetría horaria SLA/CSAT y exportación CSV</span>
-                </div>
-                <div class="aura-feat-cell">
-                  <span class="aura-feat-idx">02//</span>
-                  <span data-es="Ledger CRM 360, facturación y matriz de Tickets con SLA" data-en="CRM 360 Ledger, billing & SLA ticketing workflow">Ledger CRM 360, facturación y matriz de Tickets con SLA</span>
-                </div>
-                <div class="aura-feat-cell">
-                  <span class="aura-feat-idx">03//</span>
-                  <span data-es="Softphone CTI con tonos DTMF reales y Supervisión Whisper" data-en="CTI Softphone with live DTMF tones & Whisper supervision">Softphone CTI con tonos DTMF reales y Supervisión Whisper</span>
-                </div>
-                <div class="aura-feat-cell">
-                  <span class="aura-feat-idx">04//</span>
-                  <span data-es="Copiloto IA bilingüe, Laboratorio de Voz, QA y Simulador EE. UU." data-en="Bilingual AI Copilot, Voice Lab, 4-Axis QA & U.S. Simulator">Copiloto IA bilingüe, Laboratorio de Voz, QA y Simulador EE. UU.</span>
-                </div>
-              </div>
-
-              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
-                <button type="button" id="btnCardOpenAuraInline" class="btn btn-accent">
-                  <span data-es="VER DEMO AQUÍ (MENÚ 03)" data-en="OPEN EMBEDDED DEMO (TAB 03)">VER DEMO AQUÍ (MENÚ 03)</span> →
-                </button>
-                <a href="./aura.html" class="btn" style="border-color:var(--emerald); color:var(--emerald);">
-                  <span data-es="ABRIR SITIO INDEPENDIENTE" data-en="LAUNCH FULLSCREEN SITE">ABRIR SITIO INDEPENDIENTE</span> ↗
-                </a>
-                <button type="button" id="btnOpenAuraArch" class="btn">
-                  <span data-es="Ficha Técnica" data-en="Tech Spec">Ficha Técnica</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Right Column: Precision Hardware-OS Schematic Capture of AURA (Carbon + Signal Orange) -->
-            <div>
-              <button type="button" id="btnPreviewOpenAura" class="aura-screen-frame" aria-label="Abrir demostración interactiva AURA">
-                <div style="background:#0E0E11; padding:8px 12px; border-bottom:1px solid rgba(242,238,229,0.16); display:flex; align-items:center; justify-content:space-between; gap:8px;">
-                  <div style="display:flex; align-items:center; gap:6px;">
-                    <span style="width:8px; height:8px; background:#FF4D00; display:inline-block;"></span>
-                    <span class="mono" style="font-size:10px; color:#F2EEE5; font-weight:700;">AURA // TACTICAL CX-OS</span>
-                    <span class="mono" style="font-size:9.5px; color:#9A958B;">ivanosiris.github.io/MYWEB/aura.html</span>
-                  </div>
-                  <span class="mono" style="font-size:9.5px; color:#10B981; font-weight:700;">● 12/12 ONLINE</span>
-                </div>
-
-                <!-- Exact Vector Representation of AURA Carbon + Signal Orange Hardware OS -->
-                <svg viewBox="0 0 840 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interfaz táctica AURA CX-OS v5.0">
-                  <rect width="840" height="500" fill="#080809"/>
-                  <!-- Left Tactical Rack -->
-                  <rect x="0" y="0" width="184" height="500" fill="#0B0B0E"/>
-                  <line x1="184" y1="0" x2="184" y2="500" stroke="#2A2927" stroke-width="1"/>
-                  <rect x="12" y="14" width="28" height="28" fill="#22110A" stroke="#FF4D00" stroke-width="1.5"/>
-                  <circle cx="26" cy="28" r="8" fill="none" stroke="#FF4D00" stroke-width="1.5"/>
-                  <circle cx="26" cy="28" r="2.8" fill="#FF4D00"/>
-                  <text x="48" y="26" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#F2EEE5">AURA</text>
-                  <rect x="92" y="15" width="36" height="13" fill="#22110A" stroke="#FF4D00" stroke-width="0.8"/>
-                  <text x="110" y="24.5" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">OS·5.0</text>
-                  <text x="48" y="39" font-family="monospace" font-size="7.5" fill="#9A958B">TACTICAL CX TELEMETRY</text>
-
-                  <rect x="12" y="54" width="160" height="24" fill="#121216" stroke="#2F2E2B"/>
-                  <text x="20" y="69" font-family="monospace" font-size="8.5" fill="#9A958B">ÍNDICE_GLOBAL...   [⌘K]</text>
-
-                  <text x="14" y="96" font-family="monospace" font-size="7.5" font-weight="700" fill="#6E6A61">01 // PISO OPERATIVO</text>
-                  <rect x="10" y="103" width="164" height="25" fill="#FF4D00"/>
-                  <text x="18" y="119" font-family="monospace" font-size="9.5" font-weight="700" fill="#080809">01  Command Deck</text>
-                  <text x="18" y="144" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">02</tspan>  Consola Softphone CTI</text>
-                  <circle cx="164" cy="141" r="3.5" fill="#C6FF00"/>
-                  <text x="18" y="166" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">03</tspan>  Radar Supervisión</text>
-
-                  <text x="14" y="194" font-family="monospace" font-size="7.5" font-weight="700" fill="#6E6A61">02 // NÚCLEO IA, VOZ &amp; CRM</text>
-                  <text x="18" y="214" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">04</tspan>  Bot Neural Bilingüe</text>
-                  <text x="18" y="236" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">05</tspan>  Lab Acústico Voz</text>
-                  <text x="18" y="258" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">06</tspan>  Copiloto Táctico IA</text>
-                  <text x="18" y="280" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">07</tspan>  Ledger CRM 360</text>
-                  <text x="18" y="302" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">08</tspan>  Matriz Tickets &amp; SLA</text>
-
-                  <text x="14" y="330" font-family="monospace" font-size="7.5" font-weight="700" fill="#6E6A61">03 // ANALÍTICA &amp; QA</text>
-                  <text x="18" y="350" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">09</tspan>  Telemetría &amp; CSV</text>
-                  <text x="18" y="372" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">10</tspan>  Auditoría QA 4-Ejes</text>
-                  <text x="18" y="394" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">11</tspan>  Simulador EE. UU.</text>
-                  <text x="18" y="416" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">12</tspan>  Seguridad &amp; RBAC</text>
-
-                  <rect x="10" y="446" width="164" height="42" fill="#111115" stroke="#2A2927"/>
-                  <text x="20" y="463" font-family="monospace" font-size="8.5" font-weight="700" fill="#F2EEE5">Valeria Mendoza</text>
-                  <text x="20" y="477" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">CLR // ADMIN · AUTH_OK</text>
-
-                  <!-- Top Hardware Bus -->
-                  <rect x="185" y="0" width="655" height="44" fill="#0E0E11"/>
-                  <line x1="185" y1="44" x2="840" y2="44" stroke="#2A2927" stroke-width="1"/>
-                  <rect x="198" y="13" width="42" height="18" fill="#FF4D00"/>
-                  <text x="219" y="25" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#080809">CH.01</text>
-                  <text x="248" y="26" font-family="Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F2EEE5">COMMAND DECK</text>
-                  <polyline fill="none" stroke="#FF4D00" stroke-width="1.5" points="500,22 516,22 522,12 528,31 534,17 542,22 565,22 571,10 577,32 584,22 602,22"/>
-                  <rect x="618" y="12" width="104" height="20" fill="#07241A" stroke="#10B981" stroke-width="0.9"/>
-                  <text x="670" y="25" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="#6EE7B7">BUS_WS // ACTIVO</text>
-                  <rect x="730" y="12" width="96" height="20" fill="#22110A" stroke="#FF4D00" stroke-width="0.9"/>
-                  <text x="778" y="25" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">CARBON · ES/EN</text>
-
-                  <!-- 3 Subsystem Cells -->
-                  <rect x="198" y="56" width="206" height="58" fill="#0E0E11" stroke="#2A2927"/>
-                  <text x="208" y="72" font-family="monospace" font-size="7.8" font-weight="700" fill="#FF4D00">SUBSYS.01 // NEURAL_AI_CORE</text>
-                  <text x="208" y="86" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#F2EEE5">Motor Bilingüe ES/EN</text>
-                  <text x="208" y="103" font-family="monospace" font-size="7.5" fill="#FCD34D">[DEMO_MODE · ZERO_KEYS]</text>
-
-                  <rect x="410" y="56" width="206" height="58" fill="#0E0E11" stroke="#2A2927"/>
-                  <text x="420" y="72" font-family="monospace" font-size="7.8" font-weight="700" fill="#10B981">SUBSYS.02 // CTI_SIP_SWITCH</text>
-                  <text x="420" y="86" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#F2EEE5">Softphone &amp; DTMF Matrix</text>
-                  <text x="420" y="103" font-family="monospace" font-size="7.5" fill="#6EE7B7">[SIM_ACTIVE · ITU-T Q.23]</text>
-
-                  <rect x="622" y="56" width="204" height="58" fill="#0E0E11" stroke="#2A2927"/>
-                  <text x="632" y="72" font-family="monospace" font-size="7.8" font-weight="700" fill="#FF4D00">SUBSYS.03 // VOX_ACOUSTIC</text>
-                  <text x="632" y="86" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#F2EEE5">Síntesis ES-MX / EN-US</text>
-                  <text x="632" y="103" font-family="monospace" font-size="7.5" fill="#FCD34D">[WEB_SPEECH · ULAW_8000]</text>
-
-                  <!-- 6 Ruled KPI Matrix Cells -->
-                  <rect x="198" y="126" width="628" height="72" fill="#0E0E11" stroke="#3A3834"/>
-                  <line x1="302" y1="126" x2="302" y2="198" stroke="#2A2927"/>
-                  <line x1="407" y1="126" x2="407" y2="198" stroke="#2A2927"/>
-                  <line x1="512" y1="126" x2="512" y2="198" stroke="#2A2927"/>
-                  <line x1="617" y1="126" x2="617" y2="198" stroke="#2A2927"/>
-                  <line x1="722" y1="126" x2="722" y2="198" stroke="#2A2927"/>
-
-                  <text x="206" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">KPI.01 // ATENDIDAS</text>
-                  <text x="206" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">331</text>
-                  <rect x="206" y="177" width="76" height="3" fill="#FF4D00"/>
-                  <text x="206" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#FF4D00">1 EN LÍNEA AHORA</text>
-
-                  <text x="310" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">KPI.02 // DROP</text>
-                  <text x="310" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">17</text>
-                  <rect x="310" y="177" width="24" height="3" fill="#F43F5E"/>
-                  <text x="310" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#F43F5E">4.9% DROP_RATE</text>
-
-                  <text x="415" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">KPI.03 // AHT</text>
-                  <text x="415" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">03:53</text>
-                  <rect x="415" y="177" width="66" height="3" fill="#10B981"/>
-                  <text x="415" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#10B981">TARGET &lt; 04:15</text>
-
-                  <text x="520" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">KPI.04 // CSAT</text>
-                  <text x="520" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">4.81</text>
-                  <rect x="520" y="177" width="80" height="3" fill="#10B981"/>
-                  <text x="520" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#10B981">SCALE // 5.00</text>
-
-                  <text x="625" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">KPI.05 // SLA</text>
-                  <text x="625" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">94.4%</text>
-                  <rect x="625" y="177" width="78" height="3" fill="#FF4D00"/>
-                  <text x="625" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#FF4D00">2 SLA TICKETS</text>
-
-                  <text x="730" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">KPI.06 // QA</text>
-                  <text x="730" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">95.8%</text>
-                  <rect x="730" y="177" width="80" height="3" fill="#F59E0B"/>
-                  <text x="730" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#F59E0B">ES-MX &amp; EN-US</text>
-
-                  <!-- Hourly Tactical Matrix + Vector SLA Curve -->
-                  <rect x="198" y="210" width="406" height="226" fill="#0E0E11" stroke="#2A2927"/>
-                  <text x="212" y="228" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">TELEMETRY.01 // TIME_SERIES</text>
-                  <text x="212" y="242" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" fill="#F2EEE5">MATRIZ HORARIA DE TRÁFICO &amp; CURVA SLA</text>
-
-                  <rect x="232" y="338" width="30" height="66" fill="#FF4D00"/>
-                  <text x="247" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">08:00</text>
-                  <rect x="294" y="308" width="30" height="96" fill="#FF4D00"/>
-                  <text x="309" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">09:00</text>
-                  <rect x="356" y="280" width="30" height="124" fill="#FF4D00"/>
-                  <text x="371" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">10:00</text>
-                  <rect x="418" y="262" width="30" height="142" fill="#FF6A2B"/>
-                  <text x="433" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#F2EEE5">11:00</text>
-                  <rect x="480" y="290" width="30" height="114" fill="#FF4D00"/>
-                  <text x="495" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">12:00</text>
-                  <rect x="542" y="296" width="30" height="108" fill="#FF4D00"/>
-                  <text x="557" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">13:00</text>
-
-                  <polyline fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="4 2" points="247,292 309,296 371,306 433,276 495,282 557,266"/>
-
-                  <!-- Right Routing & Trunk Panel -->
-                  <rect x="614" y="210" width="212" height="226" fill="#0E0E11" stroke="#2A2927"/>
-                  <text x="626" y="228" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">TELEMETRY.02 // TRUNKS</text>
-                  <text x="626" y="248" font-family="monospace" font-size="8.5" fill="#F2EEE5">ESPAÑOL (MX/LATAM) 50%</text>
-                  <rect x="626" y="254" width="188" height="6" fill="#1C1C22"/>
-                  <rect x="626" y="254" width="94" height="6" fill="#FF4D00"/>
-
-                  <text x="626" y="278" font-family="monospace" font-size="8.5" fill="#F2EEE5">ENGLISH (U.S. B2B) 50%</text>
-                  <rect x="626" y="284" width="188" height="6" fill="#1C1C22"/>
-                  <rect x="626" y="284" width="94" height="6" fill="#10B981"/>
-
-                  <rect x="626" y="306" width="188" height="26" fill="#080809" stroke="#2A2927"/>
-                  <text x="633" y="322" font-family="monospace" font-size="7.8" fill="#6EE7B7">TRK.01 // AUSTIN_SIP · NOMINAL</text>
-
-                  <rect x="626" y="338" width="188" height="26" fill="#080809" stroke="#2A2927"/>
-                  <text x="633" y="354" font-family="monospace" font-size="7.8" fill="#FCD34D">TRK.03 // CHICAGO_SIP · WARN</text>
-
-                  <rect x="626" y="382" width="188" height="36" fill="#FF4D00"/>
-                  <text x="720" y="404" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#080809">EXPLORAR AURA CX-OS →</text>
-
-                  <!-- Active Call Bottom HUD -->
-                  <rect x="290" y="450" width="400" height="34" fill="#080809" stroke="#FF4D00" stroke-width="1.4"/>
-                  <circle cx="308" cy="467" r="4" fill="#10B981"/>
-                  <text x="320" y="470" font-family="monospace" font-size="9" font-weight="700" fill="#FF4D00">CALL-AURA-903</text>
-                  <text x="412" y="470" font-family="monospace" font-size="9" fill="#F2EEE5">// Rachel Sterling [IN_PROGRESS]</text>
-                  <rect x="618" y="456" width="62" height="22" fill="#FF4D00"/>
-                  <text x="649" y="470" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#080809">CTI →</text>
-                </svg>
-              </button>
-              <p class="mono" style="font-size:10.5px; color:var(--ink-sec); margin-top:8px; text-align:center;"
-                 data-es="Interfaz táctica unificada con el sistema de diseño Carbon & Signal Orange · Ábrela en el Menú 03 o como sitio independiente."
-                 data-en="Unified Carbon & Signal Orange tactical interface · Launch inline in Tab 03 or as a standalone full-screen OS.">
-                Interfaz táctica unificada con el sistema de diseño Carbon &amp; Signal Orange · Ábrela en el Menú 03 o como sitio independiente.
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>¿Qué es AURA y cómo funciona como call center automatizado?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                AURA es un sistema de call center automatizado que integra agentes de voz con inteligencia artificial bilingües (español e inglés), consola softphone CTI, CRM 360, sistema de tickets con SLA y supervisión QA en una sola plataforma para contestar sin esperas, resolver solicitudes frecuentes y transferir casos de alto valor con contexto completo.
               </p>
             </div>
-          </div>
-        </article>
+          </details>
 
-        <div class="port-cards">
-          <article class="p-card" data-pcat="ai">
-            <div>
-              <span class="mono" style="font-size:11px; color:var(--emerald); font-weight:700;">UPWORK · PRODUCTIVE PLAYHOUSE</span>
-              <h3 style="font-size:1.05rem; font-weight:800; margin:6px 0;" data-es="Evaluación de Modelos de IA" data-en="Conversational AI Model Evaluation">Evaluación de Modelos de IA</h3>
-              <p style="font-size:0.85rem; color:var(--ink-sec);"
-                 data-es="Auditoría bilingüe de sesiones de voz en vivo y texto para modelos de IA: veracidad factual, localización natural es-MX / en-US y protección de datos sensibles."
-                 data-en="Bilingual live voice and text evaluation for conversational AI models: factual grounding, natural es-MX / en-US localization, and PII safety.">
-                Auditoría bilingüe de sesiones de voz en vivo y texto para modelos de IA: veracidad factual, localización natural es-MX / en-US y protección de datos sensibles.
+          <details class="faq-item">
+            <summary>
+              <span>¿Los agentes de voz con IA reemplazan a los especialistas humanos?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                No: AURA está diseñado bajo un modelo híbrido inteligente. Los agentes de voz automatizan el volumen repetitivo 24/7 (triaje, estatus, agendamiento y captura inicial), mientras que tus especialistas humanos atienden los casos que requieren negociación, empatía compleja o autorización ejecutiva, recibiendo el expediente ya estructurado.
               </p>
             </div>
-            <a href="https://www.productiveplayhouse.com/" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:12px; color:var(--accent); text-decoration:none; font-weight:700;">Productive Playhouse ↗</a>
-          </article>
+          </details>
 
-          <article class="p-card" data-pcat="media">
-            <div>
-              <span class="mono" style="font-size:11px; color:var(--accent); font-weight:700;">YOUTUBE · @OSIRIS7998</span>
-              <h3 style="font-size:1.05rem; font-weight:800; margin:6px 0;" data-es="Canal @osiris7998 & Subtitulado SVG" data-en="YouTube @osiris7998 & SVG Subtitling">Canal @osiris7998 &amp; Subtitulado SVG</h3>
-              <p style="font-size:0.85rem; color:var(--ink-sec);"
-                 data-es="Edición audiovisual de alta retención para gaming y comedia respaldada por utilidades propias para generar subtítulos vectoriales limpios desde texto/SRT."
-                 data-en="High-retention gaming and comedy video editing supported by custom browser tools that convert text/SRT timing into crisp vector SVG captions.">
-                Edición audiovisual de alta retención para gaming y comedia respaldada por utilidades propias para generar subtítulos vectoriales limpios desde texto/SRT.
+          <details class="faq-item">
+            <summary>
+              <span>¿Cómo se diferencia la demostración pública de un despliegue telefónico en producción?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Por seguridad y transparencia técnica, tanto el simulador de esta página como la consola <a href="./aura.html" class="text-accent">AURA CX-OS de 12 módulos</a> operan en modo sandbox interactivo con datos ficticios claramente etiquetados y síntesis Web Speech/Web Audio en el navegador. En despliegues empresariales dedicados, AURA conecta su backend con troncales telefónicas SIP/WebRTC (Twilio o Genesys Cloud), voces neuronales dedicadas y PostgreSQL.
               </p>
             </div>
-            <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:12px; color:var(--accent); text-decoration:none; font-weight:700;">youtube.com/@osiris7998 ↗</a>
-          </article>
+          </details>
 
-          <article class="p-card" data-pcat="cx">
-            <div>
-              <span class="mono" style="font-size:11px; color:var(--ink-sec); font-weight:700;">AT&amp;T · CCSI · UBER EATS · COX</span>
-              <h3 style="font-size:1.05rem; font-weight:800; margin:6px 0;" data-es="Gestión B2B & Soporte EE. UU." data-en="U.S. B2B Account Care & Retention">Gestión B2B &amp; Soporte EE. UU.</h3>
-              <p style="font-size:0.85rem; color:var(--ink-sec);"
-                 data-es="Más de 4 años en ventas consultivas pymes, desescalada de clientes críticos en inglés y español, conciliación de cargos y documentación limpia en CRM."
-                 data-en="4+ years in consultative SMB sales, bilingual customer de-escalation, billing reconciliation, and accurate CRM case management.">
-                Más de 4 años en ventas consultivas pymes, desescalada de clientes críticos en inglés y español, conciliación de cargos y documentación limpia en CRM.
+          <details class="faq-item">
+            <summary>
+              <span>¿Cómo puedo solicitar una demostración o diagnóstico para mi operación?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Completa el formulario inferior en menos de un minuto o comunícate directamente por llamada o WhatsApp al <strong><a href="tel:+525650208544" class="text-accent">+52 56 5020 8544</a></strong> para analizar tus flujos de llamadas entrantes y salientes.
               </p>
             </div>
-            <a href="https://github.com/IvanOsiris/MYWEB" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:12px; color:var(--accent); text-decoration:none; font-weight:700;">GitHub @IvanOsiris ↗</a>
-          </article>
+          </details>
         </div>
+      </div>
+    </section>
 
-        <!-- SEPARATE STANDALONE CALL CENTER PROJECT BANNER -->
-        <div class="standalone-banner">
-          <div style="max-width:64ch;">
-            <span class="mono" style="font-size:11px; font-weight:700; color:var(--accent);" data-es="PROYECTO INDEPENDIENTE (VISTA SEPARADA)" data-en="STANDALONE ENGINEERING PROJECT (SEPARATE PAGE)">PROYECTO INDEPENDIENTE (VISTA SEPARADA)</span>
-            <h3 style="font-size:1.16rem; font-weight:800; margin-top:4px;" data-es="Suite Call Center & Consola Bilingüe CX" data-en="Call Center Suite & Bilingual CX Console">Suite Call Center &amp; Consola Bilingüe CX</h3>
-            <p style="font-size:0.86rem; color:var(--ink-sec); margin-top:4px;"
-               data-es="Explora en una página aparte mi consola offline de scripts para agentes y el demostrador híbrido Zero-Hold de resolución bilingüe + calculadora ROI."
-               data-en="Open a dedicated page view featuring my live Offline Agent Script Console and Zero-Hold Hybrid Bilingual Call Center demo + ROI calculator.">
-              Explora en una página aparte mi consola offline de scripts para agentes y el demostrador híbrido Zero-Hold de resolución bilingüe + calculadora ROI.
-            </p>
+    <!-- 7. B2B DEMO REQUEST & DIRECT CONTACT (+525650208544) -->
+    <section id="solicitar-demo" class="section reveal-block" aria-labelledby="contactHeading">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">06 // IMPLEMENTACIÓN Y DEMOSTRACIÓN PERSONALIZADA</p>
+          <h2 id="contactHeading" style="margin-top: 0.65rem;">Activa un Piloto de Atención Telefónica Automatizada en tu Empresa</h2>
+          <p class="lead-copy" style="margin-top: 0.9rem;">
+            Cuéntanos qué tipo de llamadas recibes o realizas hoy. Configuramos una sesión demostrativa enfocada en tus guiones, horarios, reglas de escalamiento e indicadores SLA.
+          </p>
+
+          <div class="card" style="margin-top: 1.5rem;">
+            <span class="card-tag">CONTACTO DIRECTO VERIFICADO</span>
+            <h3>Línea Comercial y WhatsApp Empresarial</h3>
+            <p>Atención directa en México y soporte para operaciones bilingües (ES / EN):</p>
+            <ul class="feature-checklist" style="margin-top: 0.5rem;">
+              <li>
+                <span class="check-icon" aria-hidden="true">☎</span>
+                <span>Teléfono directo: <a href="tel:+525650208544" class="mono text-accent" data-cta-loc="contact_card_tel"><strong>56 5020 8544</strong> (+52 56 5020 8544)</a></span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">💬</span>
+                <span>WhatsApp inmediato: <a href="https://wa.me/525650208544?text=Hola%2C%20solicito%20informaci%C3%B3n%20y%20demo%20de%20AURA%20Call%20Center%20Automatizado." target="_blank" rel="noopener noreferrer" class="mono text-emerald" data-cta-loc="contact_card_wa"><strong>wa.me/525650208544</strong></a></span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">⚡</span>
+                <span>Sandbox interactivo: <a href="./aura.html" class="text-accent" data-cta-loc="contact_card_console"><strong>Abrir Consola AURA CX-OS en línea</strong></a></span>
+              </li>
+            </ul>
           </div>
-          <button type="button" id="btnOpenCallCenterBanner" class="btn btn-accent">
-            <span data-es="Abrir Página del Proyecto Call Center →" data-en="Open Call Center Project Page →">Abrir Página del Proyecto Call Center →</span>
-          </button>
-        </div>
-      </section>
-
-      <!-- 6. HUB OFICIAL & CONTACTO DIRECTO (#contacto) -->
-      <section id="contacto" class="block reg-tl reg-br" style="border-bottom:none;">
-        <span class="sec-tag" data-es="05 // CANALES OFICIALES & CONTACTO" data-en="05 // OFFICIAL HUB & DIRECT CONTACT">05 // CANALES OFICIALES &amp; CONTACTO</span>
-        <h2 class="sec-title" data-es="Contacto Directo" data-en="Direct Contact">Contacto Directo</h2>
-
-        <div class="hub-links">
-          <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer" class="hub-node">
-            <span class="mono" style="font-size:10px; color:var(--emerald);">UPWORK · AI QA</span>
-            <strong style="font-size:0.86rem;">Productive Playhouse ↗</strong>
-          </a>
-          <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="hub-node">
-            <span class="mono" style="font-size:10px; color:var(--accent);">YOUTUBE</span>
-            <strong style="font-size:0.86rem;">@osiris7998 ↗</strong>
-          </a>
-          <a href="https://github.com/IvanOsiris/MYWEB" target="_blank" rel="noopener noreferrer" class="hub-node">
-            <span class="mono" style="font-size:10px; color:var(--ink-sec);">GITHUB</span>
-            <strong style="font-size:0.86rem;">IvanOsiris/MYWEB ↗</strong>
-          </a>
-          <a href="https://wa.me/525663656095" target="_blank" rel="noopener noreferrer" class="hub-node">
-            <span class="mono" style="font-size:10px; color:var(--emerald);">WHATSAPP</span>
-            <strong style="font-size:0.86rem;">+52 56 6365 6095 ↗</strong>
-          </a>
-          <button type="button" id="btnCopyEmailHub" class="hub-node">
-            <span class="mono" style="font-size:10px; color:var(--ink-sec);" data-es="COPIAR EMAIL" data-en="COPY EMAIL">COPIAR EMAIL</span>
-            <strong style="font-size:0.82rem; overflow-wrap:anywhere;">ivanolguin333@gmail.com</strong>
-          </button>
         </div>
 
-        <form id="personalContactForm" style="border:1px solid var(--line); background:var(--bg-panel); padding:18px;">
-          <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;">
-            <button type="button" class="ctrl-btn preset-btn" data-preset="cx" data-es="Vacante Bilingüe CX" data-en="Bilingual CX Role">Vacante Bilingüe CX</button>
-            <button type="button" class="ctrl-btn preset-btn" data-preset="ai" data-es="Proyecto IA / Upwork" data-en="AI Evaluation / Upwork">Proyecto IA / Upwork</button>
-            <button type="button" class="ctrl-btn preset-btn" data-preset="web" data-es="Proyecto Web / Colaboración" data-en="Web Project / Collab">Proyecto Web / Colaboración</button>
+        <form id="auraDemoForm" class="demo-form" novalidate aria-label="Formulario para solicitar demostración de AURA">
+          <h3>Solicitar Demostración de AURA</h3>
+          <p style="font-size: 0.88rem;">Todos los campos marcados con * son obligatorios para preparar tu diagnóstico operativo.</p>
+
+          <!-- Honeypot Anti-Spam -->
+          <div class="hp-trap" aria-hidden="true">
+            <label for="companyWebsiteTrap">No llenar este campo</label>
+            <input type="text" id="companyWebsiteTrap" name="companyWebsiteTrap" tabindex="-1" autocomplete="off" />
           </div>
 
-          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin-bottom:12px;">
-            <div>
-              <label for="cName" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="NOMBRE / EMPRESA" data-en="NAME / COMPANY">NOMBRE / EMPRESA</label>
-              <input id="cName" type="text" required placeholder="Ej. Reclutamiento / Empresa" style="width:100%; padding:10px 12px;" />
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="leadName">Nombre completo *</label>
+              <input type="text" id="leadName" name="leadName" class="form-control" autocomplete="name" placeholder="Ej. Alejandro Ramírez" required />
+              <span class="field-error" id="errLeadName" role="alert"></span>
             </div>
-            <div>
-              <label for="cTopic" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="ASUNTO" data-en="SUBJECT">ASUNTO</label>
-              <select id="cTopic" style="width:100%; padding:10px 12px;">
-                <option value="Vacante Customer Care Bilingüe">Vacante Customer Care Bilingüe</option>
-                <option value="Evaluación de Modelos IA / Upwork">Evaluación de Modelos IA / Upwork</option>
-                <option value="Herramienta Web / Colaboración">Herramienta Web / Colaboración</option>
+
+            <div class="field-group">
+              <label for="leadCompany">Empresa u organización *</label>
+              <input type="text" id="leadCompany" name="leadCompany" class="form-control" autocomplete="organization" placeholder="Ej. Grupo Logístico Norte" required />
+              <span class="field-error" id="errLeadCompany" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="leadPhone">Teléfono o WhatsApp (10+ dígitos) *</label>
+              <input type="tel" id="leadPhone" name="leadPhone" class="form-control" autocomplete="tel" placeholder="Ej. 56 5020 8544" required />
+              <span class="field-error" id="errLeadPhone" role="alert"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="leadVolume">Volumen mensual de llamadas</label>
+              <select id="leadVolume" name="leadVolume" class="form-control">
+                <option value="Menos de 1,000 llamadas/mes">Menos de 1,000 llamadas/mes</option>
+                <option value="1,000 a 5,000 llamadas/mes" selected>1,000 a 5,000 llamadas/mes</option>
+                <option value="5,000 a 20,000 llamadas/mes">5,000 a 20,000 llamadas/mes</option>
+                <option value="Más de 20,000 llamadas/mes">Más de 20,000 llamadas/mes</option>
               </select>
             </div>
           </div>
 
-          <div style="margin-bottom:14px;">
-            <label for="cMessage" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="MENSAJE" data-en="MESSAGE">MENSAJE</label>
-            <textarea id="cMessage" rows="3" required placeholder="Hola Iván, revisé tu perfil y me gustaría contactarte..." style="width:100%; padding:10px 12px;"></textarea>
+          <div class="field-group">
+            <label for="leadUseCase">¿Qué proceso telefónico deseas automatizar?</label>
+            <textarea id="leadUseCase" name="leadUseCase" rows="3" class="form-control" placeholder="Ej. Atención entrante 24/7, confirmación de citas, soporte con tickets SLA o atención bilingüe..."></textarea>
           </div>
 
-          <div style="display:flex; flex-wrap:wrap; gap:10px;">
-            <button type="submit" class="btn btn-emerald">
-              <span data-es="Enviar por WhatsApp" data-en="Send via WhatsApp">Enviar por WhatsApp</span> ↗
-            </button>
-            <button type="button" id="btnSendMailForm" class="btn">
-              <span data-es="Abrir en Cliente de Correo" data-en="Open in Email App">Abrir en Cliente de Correo</span>
-            </button>
+          <div id="demoFormStatus" class="form-status" role="status" aria-live="polite"></div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <button type="submit" class="btn btn-whatsapp" style="flex: 1 1 14rem;">Enviar Solicitud por WhatsApp →</button>
+            <button type="button" id="sendViaEmailBtn" class="btn btn-secondary" style="flex: 1 1 11rem;">Enviar por Correo</button>
           </div>
         </form>
-      </section>
-
-    </div>
-
-    <!-- ======================================================================
-         VIEW 2 (DEDICATED SUB-PAGE) // STANDALONE CALL CENTER & CX PROJECT
-         ====================================================================== -->
-    <div id="viewCallCenter" class="page-view">
-
-      <!-- Dedicated Return Bar -->
-      <div class="subpage-banner">
-        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
-          <button type="button" id="btnBackToPersonalTop" class="btn">
-            <span data-es="← Volver a Mi Página Personal" data-en="← Back to My Personal Profile">← Volver a Mi Página Personal</span>
-          </button>
-          <span class="mono" style="font-size:11px; color:var(--accent); font-weight:700;" data-es="SUB-PÁGINA INDEPENDIENTE // INGENIERÍA CX & CALL CENTER" data-en="DEDICATED SUB-PAGE // CALL CENTER & CX ENGINEERING">SUB-PÁGINA INDEPENDIENTE // INGENIERÍA CX &amp; CALL CENTER</span>
-        </div>
-        <h2 class="sec-title" style="margin-top:14px;" data-es="Suite Operativa de Call Center Bilingüe (Offline HUD + Zero-Hold Desk)" data-en="Bilingual Call Center Operations Suite (Offline HUD + Zero-Hold Desk)">Suite Operativa de Call Center Bilingüe (Offline HUD + Zero-Hold Desk)</h2>
-        <p class="sec-lead"
-           data-es="Proyecto técnico independiente desarrollado por Iván Olguín: combina una consola local de scripts y políticas para agentes en vivo con un sistema híbrido de recepción y traducción operativa sin tiempos de espera."
-           data-en="Standalone technical project engineered by Iván Olguín: combines a proxy-safe local script & policy console for frontline agents with a Zero-Hold hybrid bilingual resolution desk.">
-          Proyecto técnico independiente desarrollado por Iván Olguín: combina una consola local de scripts y políticas para agentes en vivo con un sistema híbrido de recepción y traducción operativa sin tiempos de espera.
-        </p>
       </div>
-
-      <!-- MODULE A: LIVE OFFLINE AGENT SCRIPT & POLICY CONSOLE -->
-      <section class="block reg-tl">
-        <span class="sec-tag" data-es="MÓDULO A // CONSOLA OFFLINE PARA AGENTES (CS-SCRIPTS-BIBLE)" data-en="MODULE A // OFFLINE AGENT SCRIPT & POLICY CONSOLE">MÓDULO A // CONSOLA OFFLINE PARA AGENTES (CS-SCRIPTS-BIBLE)</span>
-        <h3 class="sec-title" style="font-size:1.3rem;" data-es="Generador Dinámico de Scripts y Políticas (EN / ES)" data-en="Dynamic Bilingual Script & Policy Console (EN / ES)">Generador Dinámico de Scripts y Políticas (EN / ES)</h3>
-
-        <div class="console-box" style="margin-top:14px;">
-          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:10px;">
-            <div>
-              <label for="ccOrder" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;">ORDER #</label>
-              <input id="ccOrder" type="text" value="#HT-88412" style="width:100%; padding:9px 11px;" />
-            </div>
-            <div>
-              <label for="ccAmount" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;">AMOUNT ($)</label>
-              <input id="ccAmount" type="text" value="$74.90" style="width:100%; padding:9px 11px;" />
-            </div>
-            <div>
-              <label for="ccScenario" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;">SCENARIO</label>
-              <select id="ccScenario" style="width:100%; padding:9px 11px;">
-                <option value="wismo">WISMO / Carrier Tracking</option>
-                <option value="hold">Pending Bank Auth Hold</option>
-                <option value="pickup">In-Store Pickup Ready</option>
-                <option value="returns">30-Day Return &amp; Exchange</option>
-              </select>
-            </div>
-          </div>
-
-          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-top:12px;">
-            <span id="ccPolicyNote" class="mono" style="font-size:11px; color:var(--emerald);">POLICY: Verify 2 identifiers before disclosing tracking.</span>
-            <button type="button" id="btnCcToggleLang" class="ctrl-btn" style="border-color:var(--accent);">IDIOMA SCRIPT: EN ⇄ ES</button>
-          </div>
-
-          <div id="ccScriptBox" class="script-readout"></div>
-
-          <div style="display:flex; flex-wrap:wrap; gap:10px;">
-            <button type="button" id="btnCcCopy" class="btn btn-accent">
-              <span data-es="Copiar Script en 1 Toque" data-en="1-Tap Copy Script">Copiar Script en 1 Toque</span>
-            </button>
-            <button type="button" id="btnCcSpeak" class="btn">
-              <span data-es="Escuchar Voz TTS" data-en="TTS Voice Preview">Escuchar Voz TTS</span>
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <!-- MODULE B: ZERO-HOLD HYBRID BILINGUAL CALL CENTER DEMO + ROI CALCULATOR -->
-      <section class="block reg-tl" style="border-bottom:none;">
-        <span class="sec-tag" data-es="MÓDULO B // ZERO-HOLD HYBRID CALL CENTER DESK + ROI" data-en="MODULE B // ZERO-HOLD HYBRID CALL CENTER DESK + ROI">MÓDULO B // ZERO-HOLD HYBRID CALL CENTER DESK + ROI</span>
-        <h3 class="sec-title" style="font-size:1.3rem;" data-es="Resolución Operativa Bilingüe & Calculadora de Llamadas Perdidas" data-en="Zero-Hold Bilingual Ticket Resolver & Missed-Call ROI">Resolución Operativa Bilingüe &amp; Calculadora de Llamadas Perdidas</h3>
-
-        <div class="split-2" style="margin-top:16px;">
-          <!-- Left: Simulated Inbound US/MX Escalated Ticket Translator -->
-          <div class="console-box">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-              <strong class="mono" style="font-size:12px;" data-es="COLA ZERO-HOLD (TRADUCCIÓN ES → SMS EN)" data-en="ZERO-HOLD QUEUE (ES OPERATOR → NATIVE EN SMS)">COLA ZERO-HOLD (TRADUCCIÓN ES → SMS EN)</strong>
-              <span class="mono" style="font-size:10.5px; color:var(--accent);">LIVE DEMO</span>
-            </div>
-
-            <div id="ccTicketList">
-              <div class="ticket-card active" data-tk="0">
-                <div style="display:flex; justify-content:space-between; font-size:11px;" class="mono">
-                  <strong>TK-401 · Marcus Vance (Austin, TX)</strong>
-                  <span style="color:var(--accent);">URGENTE</span>
-                </div>
-                <p style="font-size:0.82rem; color:var(--ink-sec); margin-top:4px;">
-                  🇪🇸 Resumen Operador: Botas recibidas con suela dañada ($168 USD, orden #LS-4829). Solicita reemplazo express sin esperar escaneo de retorno.
-                </p>
-              </div>
-
-              <div class="ticket-card" data-tk="1">
-                <div style="display:flex; justify-content:space-between; font-size:11px;" class="mono">
-                  <strong>TK-402 · Elena Rodriguez (San Antonio, TX)</strong>
-                  <span style="color:var(--emerald);">CAMBIO</span>
-                </div>
-                <p style="font-size:0.82rem; color:var(--ink-sec); margin-top:4px;">
-                  🇪🇸 Resumen Operador: Llamó para corregir número interior (#14B en lugar de #4B) en pedido #LS-4791 antes de despacho.
-                </p>
-              </div>
-            </div>
-
-            <p class="mono" style="font-size:11px; color:var(--ink-sec); margin:10px 0 6px;" data-es="APROBAR ACCIÓN EN ESPAÑOL → GENERA SMS EN INGLÉS NATIVO:" data-en="SELECT RESOLUTION → GENERATES NATIVE ENGLISH SMS:">APROBAR ACCIÓN EN ESPAÑOL → GENERA SMS EN INGLÉS NATIVO:</p>
-            <div style="display:flex; flex-wrap:wrap; gap:6px;">
-              <button type="button" class="ctrl-btn tk-action" data-act="replace">Reemplazo Express</button>
-              <button type="button" class="ctrl-btn tk-action" data-act="refund">Reembolso Total</button>
-              <button type="button" class="ctrl-btn tk-action" data-act="address">Dirección Corregida</button>
-            </div>
-
-            <div id="ccSmsOutput" class="script-readout" style="min-height:88px;"></div>
-            <button type="button" id="btnCopySmsOut" class="btn btn-emerald" style="width:100%;">
-              <span data-es="Copiar SMS en Inglés Nativo" data-en="Copy Native English SMS">Copiar SMS en Inglés Nativo</span>
-            </button>
-          </div>
-
-          <!-- Right: Interactive Missed-Call ROI Calculator -->
-          <div class="console-box">
-            <strong class="mono" style="font-size:12px; display:block; margin-bottom:12px;" data-es="CALCULADORA ROI DE LLAMADAS NO CONTESTADAS" data-en="MISSED-CALL REVENUE & COST CALCULATOR">CALCULADORA ROI DE LLAMADAS NO CONTESTADAS</strong>
-
-            <div style="margin-bottom:14px;">
-              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
-                <span data-es="Llamadas entrantes por semana" data-en="Inbound calls per week">Llamadas entrantes por semana</span>
-                <span id="lblRoiCalls" class="mono">60</span>
-              </div>
-              <input id="rngRoiCalls" type="range" min="15" max="250" step="5" value="60" />
-            </div>
-
-            <div style="margin-bottom:14px;">
-              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
-                <span data-es="% Llamadas perdidas / buzón" data-en="% Missed / voicemail rate">% Llamadas perdidas / buzón</span>
-                <span id="lblRoiMissed" class="mono">30%</span>
-              </div>
-              <input id="rngRoiMissed" type="range" min="10" max="70" step="5" value="30" />
-            </div>
-
-            <div style="margin-bottom:16px;">
-              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
-                <span data-es="Valor promedio por orden / servicio (USD)" data-en="Average ticket / order value (USD)">Valor promedio por orden / servicio (USD)</span>
-                <span id="lblRoiTicket" class="mono">$140 USD</span>
-              </div>
-              <input id="rngRoiTicket" type="range" min="40" max="600" step="10" value="140" />
-            </div>
-
-            <div class="metrics-grid" style="margin:0 0 14px 0;">
-              <div class="metric-cell">
-                <small data-es="INGRESO EN RIESGO / MES" data-en="REVENUE AT RISK / MO">INGRESO EN RIESGO / MES</small>
-                <strong id="outRoiRisk" style="color:var(--amber);">$3,250</strong>
-              </div>
-              <div class="metric-cell">
-                <small data-es="1 AGENTE LOCAL EE. UU." data-en="1 U.S. IN-HOUSE AGENT">1 AGENTE LOCAL EE. UU.</small>
-                <strong>~$3,200/mo</strong>
-              </div>
-              <div class="metric-cell">
-                <small data-es="DESK HÍBRIDO BILINGÜE" data-en="HYBRID BILINGUAL DESK">DESK HÍBRIDO BILINGÜE</small>
-                <strong style="color:var(--emerald);">$697/mo</strong>
-              </div>
-            </div>
-
-            <button type="button" id="btnBackToPersonalBottom" class="btn" style="width:100%;">
-              <span data-es="← Regresar al Resumen Personal de Iván" data-en="← Return to Iván's Personal Profile">← Regresar al Resumen Personal de Iván</span>
-            </button>
-          </div>
-        </div>
-      </section>
-
-    </div>
-
-    <!-- ======================================================================
-         VIEW 3 (DEDICATED TOP-MENU WORKSPACE) // AURA TACTICAL CX-OS (IFRAME + FULLSCREEN)
-         ====================================================================== -->
-    <div id="viewAura" class="page-view">
-      <div class="subpage-banner">
-        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
-          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
-            <button type="button" id="btnBackFromAuraTop" class="btn">
-              <span data-es="← Volver a Mi Página Personal" data-en="← Back to My Personal Profile">← Volver a Mi Página Personal</span>
-            </button>
-            <span class="aura-stencil-pill">
-              <span class="status-dot"></span>
-              <span data-es="03 // AURA CX-OS · CONSOLA EMBEBIDA EN VIVO" data-en="03 // AURA CX-OS · LIVE EMBEDDED CONSOLE">03 // AURA CX-OS · CONSOLA EMBEBIDA EN VIVO</span>
-            </span>
-          </div>
-          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
-            <button type="button" id="btnReloadAuraFrame" class="ctrl-btn">
-              <span data-es="↻ Recargar Consola" data-en="↻ Reload Console">↻ Recargar Consola</span>
-            </button>
-            <a href="./aura.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
-              <span data-es="Abrir AURA en Pantalla Completa (aura.html) ↗" data-en="Open AURA Fullscreen Site (aura.html) ↗">Abrir AURA en Pantalla Completa (aura.html) ↗</span>
-            </a>
-          </div>
-        </div>
-        <h2 class="sec-title" style="margin-top:12px;" data-es="AURA — Sistema Operativo Táctico de Customer Experience & Contact Center Bilingüe" data-en="AURA — Tactical Bilingual Customer Experience & Contact Center OS">AURA — Sistema Operativo Táctico de Customer Experience &amp; Contact Center Bilingüe</h2>
-        <p class="sec-lead"
-           data-es="Interactúa aquí mismo con los 12 canales operativos (Command Deck, Softphone CTI con DTMF, Supervisión Whisper, Bot IA, Laboratorio de Voz, Copiloto, CRM 360, Tickets SLA, BI CSV, QA, Simulador EE. UU. y Matriz RBAC) o ábrelo en su propio sitio independiente."
-           data-en="Operate all 12 live channels right inside this embedded console (Command Deck, DTMF CTI Softphone, Whisper Supervision, Neural Bot, Voice Lab, Copilot, CRM 360, SLA Tickets, BI CSV, QA, U.S. Simulator & RBAC Matrix) or open its standalone site.">
-          Interactúa aquí mismo con los 12 canales operativos (Command Deck, Softphone CTI con DTMF, Supervisión Whisper, Bot IA, Laboratorio de Voz, Copiloto, CRM 360, Tickets SLA, BI CSV, QA, Simulador EE. UU. y Matriz RBAC) o ábrelo en su propio sitio independiente.
-        </p>
-      </div>
-
-      <section class="block" style="padding:12px; border-bottom:none;">
-        <div class="aura-iframe-wrap">
-          <iframe
-            id="auraEmbeddedIframe"
-            src="./aura.html"
-            title="AURA Tactical Customer Experience & Contact Center OS"
-            loading="lazy"
-            allow="microphone; clipboard-read; clipboard-write"
-          ></iframe>
-        </div>
-      </section>
-    </div>
-
-    <!-- FOOTER -->
-    <footer class="block mono" style="padding:18px 16px; background:var(--bg-panel); border-bottom:none; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-size:11px; color:var(--ink-sec);">
-      <span>© <span id="yrSpan">2026</span> IVÁN OSIRIS OLGUÍN BECERRA</span>
-      <span>ES / EN · GITHUB PAGES</span>
-    </footer>
-
+    </section>
   </main>
 
-  <!-- ERGONOMIC MOBILE BOTTOM DOCK (6 PERSONAL SECTIONS) -->
-  <nav class="mobile-dock" id="mobilePersonalDock" aria-label="Navegación móvil">
-    <a href="#inicio" class="dock-link active" data-dock="inicio">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-      <span data-es="Inicio" data-en="Home">Inicio</span>
-    </a>
-    <a href="#perfil" class="dock-link" data-dock="perfil">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
-      <span data-es="Perfil" data-en="About">Perfil</span>
-    </a>
-    <a href="#trayectoria" class="dock-link" data-dock="trayectoria">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
-      <span data-es="Exp" data-en="Exp">Exp</span>
-    </a>
-    <a href="#certificados" class="dock-link" data-dock="certificados">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
-      <span data-es="Certs" data-en="Certs">Certs</span>
-    </a>
-    <a href="#portafolio" class="dock-link" data-dock="portafolio">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-      <span data-es="Proyectos" data-en="Work">Proyectos</span>
-    </a>
-    <a href="#contacto" class="dock-link" data-dock="contacto">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-      <span data-es="Contacto" data-en="Contact">Contacto</span>
-    </a>
-  </nav>
-
-  <!-- FULLSCREEN CERTIFICATE ZOOM LIGHTBOX -->
-  <div id="certLightbox" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Certificado Google Actívate">
-    <div class="modal-window">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;" class="mono">
-        <span style="font-size:12px; font-weight:700;">GOOGLE ACTÍVATE · ID: FHL W57 T6K</span>
-        <button type="button" id="btnCloseLightbox" class="ctrl-btn">✕ CERRAR</button>
-      </div>
-      <div id="lightboxMount" style="background:#ffffff; border-radius:4px; overflow:hidden;"></div>
-    </div>
-  </div>
-
-  <!-- AURA CX-OS TECHNICAL ARCHITECTURE & TRANSPARENCY MODAL -->
-  <div id="auraArchModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="auraArchTitle">
-    <div class="modal-window" style="max-width:780px; padding:22px;">
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid var(--line); padding-bottom:12px; margin-bottom:14px;">
+  <!-- Structured Semantic Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
         <div>
-          <span class="mono" style="font-size:10.5px; color:var(--accent); font-weight:700;">AURA CX-OS // BUILD 5.0 · SWISS TACTICAL ARCHITECTURE</span>
-          <h3 id="auraArchTitle" style="font-size:1.2rem; font-weight:800; margin-top:2px;" data-es="Especificación Técnica, Arquitectura y Estado del Sistema" data-en="Technical Specification, Architecture & System Status">Especificación Técnica, Arquitectura y Estado del Sistema</h3>
+          <img src="./assets/images/logo/aura-logo.svg" alt="AURA — Sistema de Call Center Automatizado" width="184" height="42" loading="lazy" />
+          <p style="margin-top: 0.85rem; font-size: 0.9rem; max-width: 36ch;">
+            Plataforma tecnológica de call center automatizado, agentes de voz con inteligencia artificial bilingües, CRM 360 y supervisión QA en tiempo real.
+          </p>
         </div>
-        <button type="button" id="btnCloseAuraArch" class="ctrl-btn">✕ CERRAR</button>
-      </div>
 
-      <div class="aura-arch-grid">
-        <div class="aura-arch-box">
-          <strong class="mono" style="font-size:11px; color:var(--emerald); display:block; margin-bottom:6px;" data-es="INGENIERÍA FULL STACK (NÚCLEO DEL PROYECTO)" data-en="FULL STACK ENGINEERING (PROJECT CORE)">INGENIERÍA FULL STACK (NÚCLEO DEL PROYECTO)</strong>
-          <ul style="padding-left:16px; font-size:0.81rem; color:var(--ink-sec); display:flex; flex-direction:column; gap:5px;">
-            <li data-es="Frontend: React 18 + TypeScript + Vite + Sistema visual Swiss Tactical Carbon/Paper + PWA." data-en="Frontend: React 18 + TypeScript + Vite + Swiss Tactical Carbon/Paper Design System + PWA.">Frontend: React 18 + TypeScript + Vite + Sistema visual Swiss Tactical Carbon/Paper + PWA.</li>
-            <li data-es="Backend: Node.js + Express + Socket.IO + JWT con revocación y matriz RBAC de 15 permisos." data-en="Backend: Node.js + Express + Socket.IO + JWT revocation & 15-permission RBAC matrix.">Backend: Node.js + Express + Socket.IO + JWT con revocación y matriz RBAC de 15 permisos.</li>
-            <li data-es="Persistencia: PostgreSQL 15 + Prisma ORM (20 modelos relacionales) y Docker Compose." data-en="Persistence: PostgreSQL 15 + Prisma ORM (20 relational models) & Docker Compose.">Persistencia: PostgreSQL 15 + Prisma ORM (20 modelos relacionales) y Docker Compose.</li>
-            <li data-es="Audio & Conectores: Tonos DTMF ITU-T Q.23 Web Audio, síntesis vocal y webhooks firmados." data-en="Audio & Connectors: Web Audio ITU-T Q.23 DTMF tones, voice synthesis & signed webhooks.">Audio &amp; Conectores: Tonos DTMF ITU-T Q.23 Web Audio, síntesis vocal y webhooks firmados.</li>
+        <div>
+          <h3 style="font-size: 0.95rem;">Plataforma</h3>
+          <ul class="footer-links">
+            <li><a href="#capacidades">Agentes de Voz con IA</a></li>
+            <li><a href="#simulador">Simulador Telefónico</a></li>
+            <li><a href="#arquitectura">Arquitectura Full-Stack</a></li>
+            <li><a href="./aura.html" data-cta-loc="footer_console">Consola AURA CX-OS (Demo)</a></li>
           </ul>
         </div>
 
-        <div class="aura-arch-box">
-          <strong class="mono" style="font-size:11px; color:var(--amber); display:block; margin-bottom:6px;" data-es="TRANSPARENCIA DEL SANDBOX PÚBLICO (GITHUB PAGES)" data-en="PUBLIC SANDBOX TRANSPARENCY (GITHUB PAGES)">TRANSPARENCIA DEL SANDBOX PÚBLICO (GITHUB PAGES)</strong>
-          <ul style="padding-left:16px; font-size:0.81rem; color:var(--ink-sec); display:flex; flex-direction:column; gap:5px;">
-            <li data-es="Ejecuta los 12 canales reales de la interfaz mediante un motor relacional en memoria del navegador." data-en="Runs all 12 real UI channels backed by an in-browser relational sandbox engine.">Ejecuta los 12 canales reales de la interfaz mediante un motor relacional en memoria del navegador.</li>
-            <li data-es="Opera con datos ficticios de demostración etiquetados con claridad (cero credenciales o API keys expuestas)." data-en="Operates on clearly labeled sample demo records (zero private data or exposed API keys).">Opera con datos ficticios de demostración etiquetados con claridad (cero credenciales o API keys expuestas).</li>
-            <li data-es="Disponible tanto embebido en la pestaña 03 // AURA CX-OS de este menú como en su propio sitio aura.html." data-en="Accessible both embedded under Tab 03 // AURA CX-OS on this top menu and as standalone aura.html.">Disponible tanto embebido en la pestaña 03 // AURA CX-OS de este menú como en su propio sitio aura.html.</li>
+        <div>
+          <h3 style="font-size: 0.95rem;">Evaluación</h3>
+          <ul class="footer-links">
+            <li><a href="#comparativa">Calculadora de Concurrencia</a></li>
+            <li><a href="#comparativa">AURA vs. IVR Tradicional</a></li>
+            <li><a href="#preguntas-frecuentes">Preguntas Frecuentes</a></li>
+            <li><a href="#solicitar-demo">Agendar Demostración</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="font-size: 0.95rem;">Contacto Directo</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+525650208544" class="mono" data-cta-loc="footer_tel">Tel: +52 56 5020 8544</a></li>
+            <li><a href="https://wa.me/525650208544?text=Hola%2C%20me%20interesa%20AURA%20Call%20Center%20Automatizado." target="_blank" rel="noopener noreferrer" data-cta-loc="footer_wa">WhatsApp: 56 5020 8544</a></li>
+            <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
           </ul>
         </div>
       </div>
 
-      <div style="margin-top:16px; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:10px;">
-        <button type="button" id="btnModalOpenAuraTab" class="btn btn-accent">
-          <span data-es="Abrir en Pestaña 03 // AURA →" data-en="Open in Tab 03 // AURA →">Abrir en Pestaña 03 // AURA →</span>
-        </button>
-        <a href="./aura.html" class="btn" style="border-color:var(--emerald); color:var(--emerald);">
-          <span data-es="Abrir aura.html Pantalla Completa ↗" data-en="Launch aura.html Fullscreen ↗">Abrir aura.html Pantalla Completa ↗</span>
-        </a>
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> AURA · Sistema de Call Center Automatizado. Todos los derechos reservados.</span>
+        <span class="mono">Tel. Oficial: 5650208544 (+525650208544)</span>
       </div>
     </div>
-  </div>
-
-  <script>
-    (function () {
-      "use strict";
-
-      const EMAIL = "ivanolguin333@gmail.com";
-      const WA_NUMBER = "525663656095";
-      let lang = "es";
-      let currentView = "personal";
-
-      document.getElementById("yrSpan").textContent = new Date().getFullYear();
-
-      /* ========================================================================
-         1. STRICT MOBILE ANTI-ZOOM & GESTURE BLOCKERS
-         ======================================================================== */
-      ["gesturestart", "gesturechange", "gestureend"].forEach(function (ev) {
-        document.addEventListener(ev, function (e) { e.preventDefault(); }, { passive: false });
-      });
-
-      document.addEventListener("touchstart", function (e) {
-        if (e.touches && e.touches.length > 1) e.preventDefault();
-      }, { passive: false });
-
-      document.addEventListener("touchmove", function (e) {
-        if (e.touches && e.touches.length > 1) e.preventDefault();
-      }, { passive: false });
-
-      let lastTap = 0;
-      document.addEventListener("touchend", function (e) {
-        const now = Date.now();
-        if (now - lastTap < 280) e.preventDefault();
-        lastTap = now;
-      }, { passive: false });
-
-      document.addEventListener("wheel", function (e) {
-        if (e.ctrlKey) e.preventDefault();
-      }, { passive: false });
-
-      /* ========================================================================
-         2. THREE-VIEW ROUTER (01 PERSONAL | 02 CALL CENTER | 03 AURA CX-OS)
-         ======================================================================== */
-      const viewPersonal = document.getElementById("viewPersonal");
-      const viewCallCenter = document.getElementById("viewCallCenter");
-      const viewAura = document.getElementById("viewAura");
-      const tabPersonal = document.getElementById("tabViewPersonal");
-      const tabCallCenter = document.getElementById("tabViewCallCenter");
-      const tabAura = document.getElementById("tabViewAura");
-      const desktopNav = document.getElementById("personalDesktopNav");
-
-      function showView(targetView, targetHash) {
-        currentView = targetView;
-        const isPersonal = targetView === "personal";
-        const isCallCenter = targetView === "callcenter";
-        const isAura = targetView === "aura";
-
-        viewPersonal.classList.toggle("active", isPersonal);
-        viewCallCenter.classList.toggle("active", isCallCenter);
-        viewAura.classList.toggle("active", isAura);
-
-        tabPersonal.classList.toggle("active", isPersonal);
-        tabCallCenter.classList.toggle("active", isCallCenter);
-        tabAura.classList.toggle("active", isAura);
-        desktopNav.style.visibility = isPersonal ? "visible" : "hidden";
-
-        if (isCallCenter) {
-          if (history.replaceState) history.replaceState(null, "", "#proyecto-callcenter");
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        } else if (isAura) {
-          if (history.replaceState) history.replaceState(null, "", "#aura");
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        } else {
-          if (targetHash && document.querySelector(targetHash)) {
-            if (history.replaceState) history.replaceState(null, "", targetHash);
-            setTimeout(function () {
-              document.querySelector(targetHash).scrollIntoView({ behavior: "smooth" });
-            }, 40);
-          } else {
-            if (history.replaceState) history.replaceState(null, "", "#inicio");
-            window.scrollTo({ top: 0, behavior: "smooth" });
-          }
-        }
-      }
-
-      tabPersonal.onclick = function () { showView("personal", "#inicio"); };
-      tabCallCenter.onclick = function () { showView("callcenter"); };
-      tabAura.onclick = function () { showView("aura"); };
-      document.getElementById("btnOpenCallCenterBanner").onclick = function () { showView("callcenter"); };
-      document.getElementById("btnBackToPersonalTop").onclick = function () { showView("personal", "#portafolio"); };
-      document.getElementById("btnBackToPersonalBottom").onclick = function () { showView("personal", "#portafolio"); };
-      document.getElementById("btnBackFromAuraTop").onclick = function () { showView("personal", "#portafolio"); };
-      document.getElementById("btnHeroOpenAura").onclick = function () { showView("aura"); };
-      document.getElementById("btnCardOpenAuraInline").onclick = function () { showView("aura"); };
-      document.getElementById("btnPreviewOpenAura").onclick = function () { showView("aura"); };
-      document.getElementById("btnReloadAuraFrame").onclick = function () {
-        const fr = document.getElementById("auraEmbeddedIframe");
-        if (fr) fr.src = "./aura.html?t=" + Date.now();
-      };
-      document.getElementById("brandHomeBtn").onclick = function (e) {
-        if (currentView !== "personal") {
-          e.preventDefault();
-          showView("personal", "#inicio");
-        }
-      };
-
-      // Ensure mobile dock & desktop nav switch back to Personal View if clicked from View 2
-      document.querySelectorAll('#mobilePersonalDock a, #personalDesktopNav a').forEach(function (link) {
-        link.addEventListener("click", function (e) {
-          const h = link.getAttribute("href");
-          if (currentView !== "personal") {
-            e.preventDefault();
-            showView("personal", h);
-          }
-        });
-      });
-
-      /* ========================================================================
-         3. CLIPBOARD & TOAST FEEDBACK
-         ======================================================================== */
-      let toastTimeout = null;
-      function showToast(msg) {
-        const bar = document.getElementById("toastBar");
-        bar.textContent = msg;
-        bar.classList.add("show");
-        clearTimeout(toastTimeout);
-        toastTimeout = setTimeout(function () { bar.classList.remove("show"); }, 2400);
-      }
-
-      function copyToClipboard(text, label) {
-        const ta = document.createElement("textarea");
-        ta.value = text;
-        ta.setAttribute("readonly", "");
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand("copy"); } catch (_) {}
-        document.body.removeChild(ta);
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).catch(function () {});
-        }
-        showToast(label);
-      }
-
-      document.getElementById("btnCopyEmailHero").onclick = function () {
-        copyToClipboard(EMAIL, lang === "es" ? "Correo copiado: " + EMAIL : "Email copied: " + EMAIL);
-      };
-      document.getElementById("btnCopyEmailHub").onclick = function () {
-        copyToClipboard(EMAIL, lang === "es" ? "Correo copiado: " + EMAIL : "Email copied: " + EMAIL);
-      };
-      document.getElementById("btnCopyCert").onclick = function () {
-        copyToClipboard("FHL W57 T6K", lang === "es" ? "ID copiado: FHL W57 T6K" : "Certificate ID copied: FHL W57 T6K");
-      };
-
-      /* ========================================================================
-         4. THEME (DARK OBSIDIAN / PAPER EDITORIAL) & LIVE BILINGUAL (ES / EN)
-         ======================================================================== */
-      const themeLabel = document.getElementById("themeLabel");
-      function applyTheme(t) {
-        document.documentElement.setAttribute("data-theme", t);
-        themeLabel.textContent = t === "dark" ? "DARK" : "PAPER";
-        document.querySelector('meta[name="theme-color"]').setAttribute("content", t === "dark" ? "#0A0B0E" : "#F4F1EA");
-        try { localStorage.setItem("ivan_theme_pref", t); } catch (_) {}
-      }
-
-      try {
-        const savedT = localStorage.getItem("ivan_theme_pref");
-        if (savedT === "light" || savedT === "dark") applyTheme(savedT);
-      } catch (_) {}
-
-      document.getElementById("btnThemeToggle").onclick = function () {
-        const cur = document.documentElement.getAttribute("data-theme");
-        applyTheme(cur === "dark" ? "light" : "dark");
-      };
-
-      function applyLang(nextLang) {
-        lang = nextLang;
-        document.documentElement.lang = lang;
-        document.querySelectorAll("[data-es][data-en]").forEach(function (el) {
-          el.textContent = el.getAttribute("data-" + lang);
-        });
-        try { localStorage.setItem("ivan_lang_pref", lang); } catch (_) {}
-      }
-
-      document.getElementById("btnLangToggle").onclick = function () {
-        applyLang(lang === "es" ? "en" : "es");
-      };
-
-      try {
-        const savedL = localStorage.getItem("ivan_lang_pref");
-        if (savedL === "en" || savedL === "es") applyLang(savedL);
-      } catch (_) {}
-
-      /* ========================================================================
-         5. PORTFOLIO SUMMARY FILTERS & CERTIFICATE LIGHTBOX
-         ======================================================================== */
-      document.querySelectorAll("[data-pfilter]").forEach(function (btn) {
-        btn.onclick = function () {
-          const f = btn.dataset.pfilter;
-          document.querySelectorAll("[data-pfilter]").forEach(function (b) {
-            b.classList.toggle("active", b === btn);
-          });
-          document.querySelectorAll(".p-card").forEach(function (card) {
-            card.classList.toggle("hidden-item", !(f === "all" || card.dataset.pcat === f));
-          });
-        };
-      });
-
-      const lightbox = document.getElementById("certLightbox");
-      document.querySelectorAll("[data-zoom-svg]").forEach(function (el) {
-        el.onclick = function () {
-          const id = el.dataset.zoomSvg;
-          const svgNode = document.getElementById(id);
-          if (svgNode) {
-            document.getElementById("lightboxMount").innerHTML = svgNode.outerHTML;
-            lightbox.classList.add("open");
-          }
-        };
-      });
-      document.getElementById("btnCloseLightbox").onclick = function () { lightbox.classList.remove("open"); };
-      const auraArchModal = document.getElementById("auraArchModal");
-      document.getElementById("btnOpenAuraArch").onclick = function () { auraArchModal.classList.add("open"); };
-      document.getElementById("btnCloseAuraArch").onclick = function () { auraArchModal.classList.remove("open"); };
-      document.getElementById("btnModalOpenAuraTab").onclick = function () {
-        auraArchModal.classList.remove("open");
-        showView("aura");
-      };
-      auraArchModal.onclick = function (e) { if (e.target === auraArchModal) auraArchModal.classList.remove("open"); };
-      lightbox.onclick = function (e) { if (e.target === lightbox) lightbox.classList.remove("open"); };
-
-      /* ========================================================================
-         6. PERSONAL CONTACT FORM PRESETS
-         ======================================================================== */
-      const PRESETS = {
-        cx: {
-          idx: 0,
-          es: "Hola Iván, revisé tu página personal y experiencia en Customer Care Bilingüe. Me gustaría contactarte por una vacante.",
-          en: "Hi Iván, I reviewed your personal summary and Bilingual CX track record. I would love to connect regarding an open role."
-        },
-        ai: {
-          idx: 1,
-          es: "Hola Iván, vi tu perfil como Evaluador de Modelos de IA en Productive Playhouse (Upwork) y quiero invitarte a un proyecto.",
-          en: "Hi Iván, I saw your work as an AI Model Evaluator at Productive Playhouse (Upwork) and would like to invite you to a project."
-        },
-        web: {
-          idx: 2,
-          es: "Hola Iván, exploré tu portafolio y me interesa platicar contigo sobre una herramienta web o colaboración.",
-          en: "Hi Iván, I explored your portfolio and would like to discuss a custom web tool or collaboration."
-        }
-      };
-
-      document.querySelectorAll(".preset-btn").forEach(function (b) {
-        b.onclick = function () {
-          const p = PRESETS[b.dataset.preset];
-          if (!p) return;
-          document.getElementById("cTopic").selectedIndex = p.idx;
-          document.getElementById("cMessage").value = p[lang];
-          showToast(lang === "es" ? "Plantilla cargada" : "Preset loaded");
-        };
-      });
-
-      document.getElementById("personalContactForm").onsubmit = function (e) {
-        e.preventDefault();
-        const name = document.getElementById("cName").value.trim() || "Contacto Web";
-        const topic = document.getElementById("cTopic").value;
-        const msg = document.getElementById("cMessage").value.trim();
-        const text = "Hola Iván, soy " + name + " (" + topic + "). " + msg;
-        window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text), "_blank", "noopener,noreferrer");
-      };
-
-      document.getElementById("btnSendMailForm").onclick = function () {
-        const name = document.getElementById("cName").value.trim() || "Contacto Web";
-        const topic = document.getElementById("cTopic").value;
-        const msg = document.getElementById("cMessage").value.trim() || "Hola Iván, me gustaría conversar contigo.";
-        window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(topic + " - " + name) + "&body=" + encodeURIComponent(msg);
-      };
-
-      /* ========================================================================
-         7. VIEW 2 ENGINE: OFFLINE AGENT CONSOLE + ZERO-HOLD DESK + ROI
-         ======================================================================== */
-      let ccScriptLang = "en";
-      const CC_SCRIPTS = {
-        wismo: {
-          policy: "POLICY: Verify Full Name + Order #/ZIP before sharing live carrier tracking.",
-          en: function (o, a) {
-            return "Thank you for verifying that! I checked order " + o + " (" + a + ") right now—it is moving in transit with the carrier and scheduled for delivery within 24 to 48 business hours. I just sent your live tracking link straight to your email.";
-          },
-          es: function (o, a) {
-            return "¡Gracias por confirmar tus datos! Revisé la orden " + o + " (" + a + ") en este momento: avanza en tránsito con la paquetería con entrega estimada en 24 a 48 horas hábiles. Te acabo de enviar el enlace de rastreo en vivo a tu correo.";
-          }
-        },
-        hold: {
-          policy: "POLICY: Pending bank authorization holds drop automatically in 3–5 business days.",
-          en: function (o, a) {
-            return "I completely understand why seeing two entries for " + a + " on order " + o + " looks concerning. That second line is only a temporary bank authorization hold, not a final charge—your bank releases it automatically within 3 to 5 business days.";
-          },
-          es: function (o, a) {
-            return "Entiendo totalmente tu duda al ver dos registros por " + a + " en la orden " + o + ". El movimiento pendiente es solo una retención temporal de pre-autorización bancaria, no un cobro doble; tu banco lo libera en 3 a 5 días hábiles.";
-          }
-        },
-        pickup: {
-          policy: "POLICY: Free In-Store Pickup orders are held for 7 calendar days; valid photo ID required.",
-          en: function (o, a) {
-            return "Good news! Your In-Store Pickup order " + o + " (" + a + ") is ready at the store counter. Please bring a valid government photo ID and your confirmation email within the next 7 days to pick it up.";
-          },
-          es: function (o, a) {
-            return "¡Buenas noticias! Tu pedido " + o + " (" + a + ") ya está listo para recolección en tienda. Solo presenta una identificación oficial vigente y tu correo de confirmación dentro de los próximos 7 días.";
-          }
-        },
-        returns: {
-          policy: "POLICY: 30-day return window in original condition; refunds post in 5–7 business days.",
-          en: function (o, a) {
-            return "We can certainly help with order " + o + " (" + a + "). Since it is within our 30-day return window, I have generated your prepaid return label link—once scanned, your refund posts within 5 to 7 business days.";
-          },
-          es: function (o, a) {
-            return "Con gusto te apoyo con la orden " + o + " (" + a + "). Al estar dentro de nuestra ventana de 30 días, ya generé tu guía de devolución; una vez recibida, el reembolso se refleja en 5 a 7 días hábiles.";
-          }
-        }
-      };
-
-      function renderCcConsole() {
-        const o = document.getElementById("ccOrder").value.trim() || "#HT-88412";
-        const a = document.getElementById("ccAmount").value.trim() || "$74.90";
-        const sc = document.getElementById("ccScenario").value;
-        document.getElementById("ccPolicyNote").textContent = CC_SCRIPTS[sc].policy;
-        document.getElementById("ccScriptBox").textContent = CC_SCRIPTS[sc][ccScriptLang](o, a);
-      }
-
-      document.getElementById("ccOrder").oninput = renderCcConsole;
-      document.getElementById("ccAmount").oninput = renderCcConsole;
-      document.getElementById("ccScenario").onchange = renderCcConsole;
-      document.getElementById("btnCcToggleLang").onclick = function () {
-        ccScriptLang = ccScriptLang === "en" ? "es" : "en";
-        renderCcConsole();
-      };
-      document.getElementById("btnCcCopy").onclick = function () {
-        copyToClipboard(document.getElementById("ccScriptBox").textContent, "Script copiado al portapapeles");
-      };
-      document.getElementById("btnCcSpeak").onclick = function () {
-        if (!("speechSynthesis" in window)) {
-          showToast("TTS no disponible en este navegador");
-          return;
-        }
-        window.speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(document.getElementById("ccScriptBox").textContent);
-        u.lang = ccScriptLang === "en" ? "en-US" : "es-MX";
-        window.speechSynthesis.speak(u);
-      };
-
-      // Zero-Hold Ticket Translator
-      let selectedTk = 0;
-      const TK_ITEMS = [
-        { name: "Marcus", order: "#LS-4829", store: "Lone Star Outfitters" },
-        { name: "Elena", order: "#LS-4791", store: "Lone Star Outfitters" }
-      ];
-      let currentAction = "replace";
-
-      function renderZeroHoldSms() {
-        const item = TK_ITEMS[selectedTk];
-        let sms = "";
-        if (currentAction === "replace") {
-          sms = "Hi " + item.name + ", Supervisor Support at " + item.store + " here! We approved a free priority replacement for order " + item.order + "—no need to wait for a return scan. Your new tracking link will arrive via text shortly.";
-        } else if (currentAction === "refund") {
-          sms = "Hi " + item.name + ", " + item.store + " Care Desk confirming we issued a full refund to your original payment method for order " + item.order + ". Expect it reflected within 3–5 business days.";
-        } else {
-          sms = "Hi " + item.name + "! Confirming from " + item.store + " that we updated your apartment number to #14B on order " + item.order + " right before fulfillment. You're all set!";
-        }
-        document.getElementById("ccSmsOutput").textContent = sms;
-      }
-
-      document.querySelectorAll(".ticket-card").forEach(function (card) {
-        card.onclick = function () {
-          selectedTk = Number(card.dataset.tk);
-          document.querySelectorAll(".ticket-card").forEach(function (c) { c.classList.toggle("active", c === card); });
-          currentAction = selectedTk === 1 ? "address" : "replace";
-          renderZeroHoldSms();
-        };
-      });
-
-      document.querySelectorAll(".tk-action").forEach(function (btn) {
-        btn.onclick = function () {
-          currentAction = btn.dataset.act;
-          renderZeroHoldSms();
-        };
-      });
-
-      document.getElementById("btnCopySmsOut").onclick = function () {
-        copyToClipboard(document.getElementById("ccSmsOutput").textContent, "SMS en inglés nativo copiado");
-      };
-
-      // ROI Calculator
-      function renderRoi() {
-        const calls = Number(document.getElementById("rngRoiCalls").value);
-        const missed = Number(document.getElementById("rngRoiMissed").value);
-        const ticket = Number(document.getElementById("rngRoiTicket").value);
-        document.getElementById("lblRoiCalls").textContent = calls;
-        document.getElementById("lblRoiMissed").textContent = missed + "%";
-        document.getElementById("lblRoiTicket").textContent = "$" + ticket + " USD";
-        const monthlyRisk = Math.round(calls * 4.3 * (missed / 100) * 0.3 * ticket);
-        document.getElementById("outRoiRisk").textContent = "$" + monthlyRisk.toLocaleString("en-US");
-      }
-
-      ["rngRoiCalls", "rngRoiMissed", "rngRoiTicket"].forEach(function (id) {
-        document.getElementById(id).oninput = renderRoi;
-      });
-
-      /* ========================================================================
-         8. ACTIVE SECTION OBSERVER & CLEAN INITIAL HASH HANDLING (#portafolio)
-         ======================================================================== */
-      const secIds = ["inicio", "perfil", "trayectoria", "certificados", "portafolio", "contacto"];
-      if ("IntersectionObserver" in window) {
-        const obs = new IntersectionObserver(function (entries) {
-          if (currentView !== "personal") return;
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              const id = entry.target.id;
-              document.querySelectorAll(".dock-link").forEach(function (a) {
-                a.classList.toggle("active", a.dataset.dock === id);
-              });
-              document.querySelectorAll("#personalDesktopNav a").forEach(function (a) {
-                a.classList.toggle("active", a.dataset.sec === id);
-              });
-            }
-          });
-        }, { rootMargin: "-20% 0px -60% 0px" });
-
-        secIds.forEach(function (id) {
-          const el = document.getElementById(id);
-          if (el) obs.observe(el);
-        });
-      }
-
-      renderCcConsole();
-      renderZeroHoldSms();
-      renderRoi();
-
-      // Handle direct landing on #portafolio or #proyecto-callcenter
-      const initHash = window.location.hash;
-      if (initHash === "#proyecto-callcenter") {
-        showView("callcenter");
-      } else if (initHash === "#aura") {
-        showView("aura");
-      } else if (initHash && document.querySelector(initHash)) {
-        setTimeout(function () {
-          document.querySelector(initHash).scrollIntoView({ behavior: "smooth" });
-        }, 80);
-      }
-    })();
-  </script>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,108 @@
+{
+  "version": "6.0",
+  "mode": "DEMO_SIMULATION",
+  "scenarios": [
+    {
+      "id": "inbound-citas",
+      "title": "Atención Entrante & Agendamiento 24/7",
+      "industry": "Clínicas, Servicios y Despachos",
+      "lang": "es-MX",
+      "slaTargetSec": 2,
+      "intent": "BOOK_APPOINTMENT",
+      "crmAction": "Cita registrada + Confirmación enviada por WhatsApp",
+      "qaScore": "98/100",
+      "turns": [
+        {
+          "speaker": "AURA IA",
+          "lang": "es-MX",
+          "time": "00:01",
+          "text": "Gracias por comunicarte. Hablas con AURA, asistente telefónico automatizado. ¿Deseas agendar una cita, consultar estatus o hablar con un especialista?"
+        },
+        {
+          "speaker": "Cliente",
+          "lang": "es-MX",
+          "time": "00:07",
+          "text": "Hola, necesito agendar una valoración para mañana después de las cuatro de la tarde."
+        },
+        {
+          "speaker": "AURA IA",
+          "lang": "es-MX",
+          "time": "00:11",
+          "text": "Con gusto. Tengo disponibilidad mañana a las 16:30 y a las 17:15 horas. ¿Cuál horario prefieres que reserve a tu nombre?"
+        },
+        {
+          "speaker": "Cliente",
+          "lang": "es-MX",
+          "time": "00:17",
+          "text": "A las 16:30 está perfecto, a nombre de Mariana López."
+        },
+        {
+          "speaker": "AURA IA",
+          "lang": "es-MX",
+          "time": "00:21",
+          "text": "Listo, Mariana. Tu cita quedó confirmada mañana a las 16:30. Acabo de enviarte el folio al CRM y la confirmación directa a tu WhatsApp."
+        }
+      ]
+    },
+    {
+      "id": "soporte-sla",
+      "title": "Soporte Técnico & Escalamiento Híbrido",
+      "industry": "Telecomunicaciones, SaaS y E-Commerce",
+      "lang": "es-MX",
+      "slaTargetSec": 2,
+      "intent": "PRIORITY_ESCALATION",
+      "crmAction": "Ticket prioritario TCK-AURA-409 + Contexto transferido a agente",
+      "qaScore": "96/100",
+      "turns": [
+        {
+          "speaker": "Cliente",
+          "lang": "es-MX",
+          "time": "00:01",
+          "text": "Mi enlace empresarial lleva veinte minutos sin respuesta y tengo la operación detenida, necesito soporte urgente."
+        },
+        {
+          "speaker": "AURA IA",
+          "lang": "es-MX",
+          "time": "00:05",
+          "text": "Entiendo la urgencia. Ya identifiqué tu cuenta corporativa por tu número telefónico y ejecuté diagnóstico sobre tu nodo principal."
+        },
+        {
+          "speaker": "AURA IA",
+          "lang": "es-MX",
+          "time": "00:10",
+          "text": "Generé el ticket crítico TCK-AURA-409 con prioridad SLA nivel 1 y te transfiero en este instante con un ingeniero senior sin que tengas que repetir ningún dato."
+        }
+      ]
+    },
+    {
+      "id": "bilingual-us",
+      "title": "Bilingual US/LATAM Customer Care (EN-US)",
+      "industry": "Operaciones B2B/B2C Bilingües",
+      "lang": "en-US",
+      "slaTargetSec": 1,
+      "intent": "ORDER_RESOLUTION",
+      "crmAction": "Bilingual transcript synced + Instant CRM update",
+      "qaScore": "97/100",
+      "turns": [
+        {
+          "speaker": "AURA AI",
+          "lang": "en-US",
+          "time": "00:01",
+          "text": "Hello! You've reached AURA Automated Contact Desk. How can I help you with your account or order today?"
+        },
+        {
+          "speaker": "Caller",
+          "lang": "en-US",
+          "time": "00:06",
+          "text": "Hi, I need to verify the delivery window for commercial shipment 8490 and update our receiving contact."
+        },
+        {
+          "speaker": "AURA AI",
+          "lang": "en-US",
+          "time": "00:11",
+          "text": "Shipment 8490 is scheduled for delivery today between 2:00 PM and 4:00 PM. I've unlocked the receiving contact field in your CRM record and sent a live tracking link."
+        }
+      ]
+    }
+  ]
+}
