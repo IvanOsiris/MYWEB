@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0B0E" />
+  <title>Iván Osiris | Web Apps, Sistemas con IA &amp; Contenido Digital</title>
+  <meta name="description" content="Iván Osiris — Construcción de aplicaciones y herramientas web (Full-Stack &amp; Micro-Apps), contenido digital y marketing orientado a conversión (@osiris7998) y evaluación técnica de modelos de Inteligencia Artificial (Productive Playhouse · Upwork)." />
+  <meta name="author" content="Iván Osiris Olguín Becerra" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Iván Osiris | Web Apps, Sistemas con IA &amp; Contenido Digital" />
+  <meta name="twitter:description" content="Desarrollo de herramientas web interactivas, auditoría técnica de modelos de IA en tiempo real (Productive Playhouse · Upwork) y producción de contenido y growth (@osiris7998)." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/assets/images/portfolio/profile.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://ivanosiris.github.io/MYWEB/",
+    "name": "Iván Osiris | Web Apps, Sistemas con IA & Contenido Digital",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Iván Osiris Olguín Becerra",
+      "alternateName": "Iván Osiris",
+      "jobTitle": "Desarrollador de Aplicaciones Web, Evaluador Técnico de IA y Creador Digital",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "image": "https://ivanosiris.github.io/MYWEB/assets/images/portfolio/profile.jpg",
+      "email": "ivanolguin333@gmail.com",
+      "telephone": "+525650208544",
+      "sameAs": [
+        "https://www.youtube.com/@osiris7998",
+        "https://github.com/IvanOsiris"
+      ]
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/jpeg" href="./assets/images/portfolio/avatar.jpg" />
+  <link rel="apple-touch-icon" href="./assets/images/portfolio/avatar.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Iván Osiris | Web Apps, Sistemas con IA &amp; Contenido Digital" />
+  <meta property="og:description" content="Construcción de aplicaciones web Full-Stack y Micro-Apps, producción digital orientada a conversión (@osiris7998) y evaluación técnica de IA (Productive Playhouse · Upwork)." />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/assets/images/portfolio/profile.jpg" />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/portfolio.css" />
+</head>
+<body>
+
+  <!-- Toast Feedback -->
+  <div id="toastBar" class="toast-bar" role="status" aria-live="polite">Listo</div>
+
+  <!-- STICKY TOP HEADER WITH 2-TAB PAGE SWITCHER -->
+  <header class="topbar">
+    <div class="topbar-row">
+      <a href="#inicio" id="brandHomeBtn" class="brand">
+        <img src="./assets/images/portfolio/avatar.jpg" alt="Iván Osiris" class="brand-photo" />
+        <div>
+          <span class="brand-title">IVÁN OLGUÍN</span>
+          <span class="brand-sub">WEB APPS · AI · DIGITAL MEDIA</span>
+        </div>
+      </a>
+
+      <nav class="desktop-links" id="personalDesktopNav" aria-label="Navegación principal">
+        <a href="#inicio" data-sec="inicio" data-es="Inicio" data-en="Home">Inicio</a>
+        <a href="#perfil" data-sec="perfil" data-es="Qué Hago" data-en="What I Do">Qué Hago</a>
+        <a href="#portafolio" data-sec="portafolio" data-es="Portafolio" data-en="Portfolio">Portafolio</a>
+        <a href="#trayectoria" data-sec="trayectoria" data-es="Trayectoria" data-en="Experience">Trayectoria</a>
+        <a href="#contacto" data-sec="contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      </nav>
+
+      <div class="top-controls">
+        <button type="button" id="btnLangToggle" class="ctrl-btn" aria-label="Cambiar idioma ES / EN">ES / EN</button>
+        <button type="button" id="btnThemeToggle" class="ctrl-btn" aria-label="Cambiar tema oscuro o papel">
+          <span id="themeLabel">DARK</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Strictly Separated 2-View Switcher -->
+    <div class="view-switcher-bar">
+      <div class="view-switcher-inner">
+        <button type="button" id="tabViewPersonal" class="view-tab active">
+          <span data-es="01 // PERFIL &amp; PORTAFOLIO" data-en="01 // PROFILE &amp; PORTFOLIO">01 // PERFIL &amp; PORTAFOLIO</span>
+        </button>
+        <button type="button" id="tabViewVoktria" class="view-tab" style="color:var(--accent);">
+          <span data-es="02 // DEMO EN VIVO: VOKTRIA OS ✦" data-en="02 // LIVE DEMO: VOKTRIA OS ✦">02 // DEMO EN VIVO: VOKTRIA OS ✦</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+
+    <!-- ======================================================================
+         VIEW 1 (DEFAULT) // PERFIL TÉCNICO, COMERCIAL & PORTAFOLIO
+         ====================================================================== -->
+    <div id="viewPersonal" class="page-view active">
+
+      <!-- HERO (#inicio) -->
+      <section id="inicio" class="block reg-tl reg-br">
+        <div class="hero-layout">
+          <div>
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              <span data-es="Disponible para Proyectos &amp; Remoto · Desarrollo Web · IA · Contenido" data-en="Available for Projects &amp; Remote · Web Development · AI · Content">Disponible para Proyectos &amp; Remoto · Desarrollo Web · IA · Contenido</span>
+            </div>
+
+            <h1 class="hero-h1">
+              Iván Osiris —
+              <span class="accent-span" data-es="Construyo aplicaciones web, sistemas con IA y contenido digital que convierte." data-en="I build web applications, AI-powered systems, and digital content that converts.">Construyo aplicaciones web, sistemas con IA y contenido digital que convierte.</span>
+            </h1>
+
+            <p class="sec-lead" style="margin-top:12px; max-width:82ch;"
+               data-es="Desarrollo herramientas web interactivas, audito modelos de Inteligencia Artificial en tiempo real (Productive Playhouse · Upwork) y produzco contenido y estrategias de marketing digital (@osiris7998). De la idea al código funcional y al contenido publicado."
+               data-en="I build interactive web tools, audit real-time Artificial Intelligence models (Productive Playhouse · Upwork), and produce digital content and marketing strategies (@osiris7998). From raw idea to working code and shipped media.">
+              Desarrollo herramientas web interactivas, audito modelos de Inteligencia Artificial en tiempo real (Productive Playhouse · Upwork) y produzco contenido y estrategias de marketing digital (@osiris7998). De la idea al código funcional y al contenido publicado.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-cell">
+                <small data-es="DESARROLLO WEB" data-en="WEB DEVELOPMENT">DESARROLLO WEB</small>
+                <strong data-es="Full-Stack &amp; Micro-Apps" data-en="Full-Stack &amp; Micro-Apps">Full-Stack &amp; Micro-Apps</strong>
+                <span data-es="React, TypeScript, Node.js &amp; Automatización" data-en="React, TypeScript, Node.js &amp; Automation">React, TypeScript, Node.js &amp; Automatización</span>
+              </div>
+              <div class="metric-cell">
+                <small data-es="CONTENIDO &amp; GROWTH" data-en="CONTENT &amp; GROWTH">CONTENIDO &amp; GROWTH</small>
+                <strong data-es="Media &amp; Marketing" data-en="Media &amp; Marketing">Media &amp; Marketing</strong>
+                <span data-es="Producción @osiris7998, Tooling SVG &amp; Conversión" data-en="Production @osiris7998, SVG Tooling &amp; Conversion">Producción @osiris7998, Tooling SVG &amp; Conversión</span>
+              </div>
+              <div class="metric-cell">
+                <small data-es="INTELIGENCIA ARTIFICIAL" data-en="ARTIFICIAL INTELLIGENCE">INTELIGENCIA ARTIFICIAL</small>
+                <strong data-es="AI Evaluation &amp; QA" data-en="AI Evaluation &amp; QA">AI Evaluation &amp; QA</strong>
+                <span data-es="Auditoría de modelos de voz y texto · Upwork" data-en="Voice &amp; text AI model auditing · Upwork">Auditoría de modelos de voz y texto · Upwork</span>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a href="https://wa.me/525650208544?text=Hola%20Iv%C3%A1n%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
+                <span data-es="Hablemos por WhatsApp ↗" data-en="Chat on WhatsApp ↗">Hablemos por WhatsApp ↗</span>
+              </a>
+              <button type="button" id="btnCopyEmailHero" class="btn">
+                <span data-es="Copiar Email: ivanolguin333@gmail.com" data-en="Copy Email: ivanolguin333@gmail.com">Copiar Email: ivanolguin333@gmail.com</span>
+              </button>
+              <a href="#portafolio" class="btn btn-accent">
+                <span data-es="Ver Proyectos ↓" data-en="View Projects ↓">Ver Proyectos ↓</span>
+              </a>
+              <button type="button" id="btnHeroOpenVoktria" class="btn" style="border-color:var(--accent); color:var(--accent);">
+                <span data-es="02 // Probar VOKTRIA OS →" data-en="02 // Try VOKTRIA OS →">02 // Probar VOKTRIA OS →</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="portrait-card">
+            <img src="./assets/images/portfolio/profile.jpg" alt="Iván Osiris" class="portrait-img" />
+            <div style="margin-top:10px; display:flex; justify-content:space-between; align-items:center; gap:8px;" class="mono">
+              <span style="font-size:11px; font-weight:700;">IVÁN OSIRIS</span>
+              <span style="font-size:10.5px; color:var(--emerald);" data-es="MÉXICO / REMOTO" data-en="MEXICO / REMOTE">MÉXICO / REMOTO</span>
+            </div>
+            <p class="mono" style="font-size:10.5px; color:var(--ink-sec); margin-top:4px;">+52 56 5020 8544</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 01 // QUÉ HAGO (#perfil) -->
+      <section id="perfil" class="block reg-tl">
+        <div class="split-2">
+          <div>
+            <span class="sec-tag" data-es="01 // QUÉ HAGO" data-en="01 // WHAT I DO">01 // QUÉ HAGO</span>
+            <h2 class="sec-title" data-es="Código funcional, contenido con retención y ejecución rápida." data-en="Working code, high-retention content, and fast execution.">Código funcional, contenido con retención y ejecución rápida.</h2>
+            <p class="sec-lead" style="margin-top:12px;"
+               data-es="Diseño y construyo productos web listos para operar, herramientas propias para acelerar la producción de contenido y flujos auditados de Inteligencia Artificial enfocados en resultados reales."
+               data-en="I design and build production-ready web products, custom tools to accelerate content workflows, and audited Artificial Intelligence pipelines focused on real-world results.">
+              Diseño y construyo productos web listos para operar, herramientas propias para acelerar la producción de contenido y flujos auditados de Inteligencia Artificial enfocados en resultados reales.
+            </p>
+          </div>
+
+          <div>
+            <span class="sec-tag" data-es="PILARES DE EJECUCIÓN" data-en="EXECUTION PILLARS">PILARES DE EJECUCIÓN</span>
+            <div class="comp-stack">
+              <div class="comp-bar-card">
+                <div class="comp-bar-head">
+                  <span data-es="Construcción de Apps &amp; Herramientas Web" data-en="Web Apps &amp; Custom Tooling">Construcción de Apps &amp; Herramientas Web</span>
+                  <span class="comp-tag">DEV</span>
+                </div>
+                <p class="comp-desc"
+                   data-es="Aplicaciones completas, dashboards en tiempo real, PWAs y utilidades web hechas a medida para automatizar procesos."
+                   data-en="Full-stack applications, real-time dashboards, PWAs, and custom web utilities built to automate operational processes.">
+                  Aplicaciones completas, dashboards en tiempo real, PWAs y utilidades web hechas a medida para automatizar procesos.
+                </p>
+                <div class="comp-rail"></div>
+              </div>
+
+              <div class="comp-bar-card">
+                <div class="comp-bar-head">
+                  <span data-es="Contenido Digital &amp; Tooling Creativo" data-en="Digital Content &amp; Creative Tooling">Contenido Digital &amp; Tooling Creativo</span>
+                  <span class="comp-tag">MEDIA</span>
+                </div>
+                <p class="comp-desc"
+                   data-es="Edición audiovisual de alta retención (@osiris7998) respaldada por utilidades propias en código (generación automática de subtítulos vectoriales SVG desde SRT)."
+                   data-en="High-retention video production (@osiris7998) powered by custom code utilities (automated vector SVG caption generation from SRT files).">
+                  Edición audiovisual de alta retención (@osiris7998) respaldada por utilidades propias en código (generación automática de subtítulos vectoriales SVG desde SRT).
+                </p>
+                <div class="comp-rail"></div>
+              </div>
+
+              <div class="comp-bar-card">
+                <div class="comp-bar-head">
+                  <span data-es="Marketing Digital &amp; Conversión" data-en="Digital Marketing &amp; Conversion">Marketing Digital &amp; Conversión</span>
+                  <span class="comp-tag">GROWTH</span>
+                </div>
+                <p class="comp-desc"
+                   data-es="Estructuración de landing pages, copy directo, calculadoras interactivas de retorno (ROI) y distribución digital."
+                   data-en="Conversion-driven landing page architecture, direct copy, interactive return-on-investment (ROI) calculators, and digital distribution.">
+                  Estructuración de landing pages, copy directo, calculadoras interactivas de retorno (ROI) y distribución digital.
+                </p>
+                <div class="comp-rail"></div>
+              </div>
+
+              <div class="comp-bar-card">
+                <div class="comp-bar-head">
+                  <span data-es="Evaluación &amp; Flujos de IA" data-en="AI Evaluation &amp; Workflows">Evaluación &amp; Flujos de IA</span>
+                  <span class="comp-tag">AI QA</span>
+                </div>
+                <p class="comp-desc"
+                   data-es="Pruebas de estrés, validación factual, adherencia a instrucciones y naturalidad conversacional en modelos de voz y texto."
+                   data-en="Stress testing, factual validation, complex instruction adherence, and conversational naturalness across voice and text AI models.">
+                  Pruebas de estrés, validación factual, adherencia a instrucciones y naturalidad conversacional en modelos de voz y texto.
+                </p>
+                <div class="comp-rail"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 02 // PORTAFOLIO & PROYECTOS (#portafolio — MOVED UP BEFORE TRAYECTORIA) -->
+      <section id="portafolio" class="block reg-tl">
+        <span class="sec-tag" data-es="02 // PORTAFOLIO &amp; PROYECTOS" data-en="02 // PORTFOLIO &amp; PROJECTS">02 // PORTAFOLIO &amp; PROYECTOS</span>
+        <h2 class="sec-title" data-es="Aplicaciones, Sistemas con IA &amp; Media" data-en="Web Applications, AI Systems &amp; Media">Aplicaciones, Sistemas con IA &amp; Media</h2>
+        <p class="sec-lead"
+           data-es="Software en producción, herramientas creativas propias para contenido audiovisual y auditoría técnica de modelos conversacionales."
+           data-en="Production web software, custom creative automation tools for digital media, and technical evaluation of conversational AI models.">
+          Software en producción, herramientas creativas propias para contenido audiovisual y auditoría técnica de modelos conversacionales.
+        </p>
+
+        <div class="filter-row" role="tablist">
+          <button type="button" class="filter-chip active" data-pfilter="all" data-es="Todos" data-en="All">Todos</button>
+          <button type="button" class="filter-chip" data-pfilter="apps" data-es="Apps &amp; Full-Stack" data-en="Apps &amp; Full-Stack">Apps &amp; Full-Stack</button>
+          <button type="button" class="filter-chip" data-pfilter="media" data-es="Contenido &amp; Marketing" data-en="Content &amp; Marketing">Contenido &amp; Marketing</button>
+          <button type="button" class="filter-chip" data-pfilter="ai" data-es="IA &amp; Automatización" data-en="AI &amp; Automation">IA &amp; Automatización</button>
+        </div>
+
+        <!-- FEATURED PROJECT SHOWCASE: VOKTRIA OS·5.0 -->
+        <article class="voktria-showcase reg-tl reg-br p-card" data-pcat="apps ai" aria-labelledby="voktriaHeading">
+          <div style="margin-bottom:14px; border-bottom:1px solid var(--line); padding-bottom:10px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+            <span class="sec-tag" style="margin-bottom:0;" data-es="PROYECTO DESTACADO // INGENIERÍA FULL-STACK &amp; IA" data-en="FEATURED PROJECT // FULL-STACK ENGINEERING &amp; AI">PROYECTO DESTACADO // INGENIERÍA FULL-STACK &amp; IA</span>
+            <span class="voktria-stencil-pill">
+              <span class="status-dot"></span>
+              <span data-es="VOKTRIA OS·5.0 // 12 MÓDULOS EN TIEMPO REAL" data-en="VOKTRIA OS·5.0 // 12 REAL-TIME MODULES">VOKTRIA OS·5.0 // 12 MÓDULOS EN TIEMPO REAL</span>
+            </span>
+          </div>
+
+          <div class="voktria-grid">
+            <!-- Left Column: Engineering Identity, Copy, Stack, Matrix & Actions -->
+            <div>
+              <div class="voktria-brand-row">
+                <div style="display:inline-flex; align-items:center; gap:12px;">
+                  <div class="voktria-mark-box" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="8"/>
+                      <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                      <line x1="12" y1="1" x2="12" y2="5"/>
+                      <line x1="12" y1="19" x2="12" y2="23"/>
+                      <line x1="1" y1="12" x2="5" y2="12"/>
+                      <line x1="19" y1="12" x2="23" y2="12"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 id="voktriaHeading" style="font-size:1.45rem; font-weight:800; letter-spacing:-0.03em; line-height:1.1;">VOKTRIA OS·5.0</h3>
+                    <span class="mono" style="font-size:11px; color:var(--accent); font-weight:700;"
+                          data-es="Arquitectura Web Full-Stack en Tiempo Real &amp; Suite Operativa con IA"
+                          data-en="Real-Time Full-Stack Web Architecture &amp; AI Operations Suite">Arquitectura Web Full-Stack en Tiempo Real &amp; Suite Operativa con IA</span>
+                  </div>
+                </div>
+              </div>
+
+              <p style="font-size:0.9rem; color:var(--ink); font-weight:600; line-height:1.58;"
+                 data-es="Plataforma web de 12 módulos interactivos en tiempo real diseñada bajo estética Swiss Tactical × Hardware OS. Integra telemetría en vivo por WebSockets, motor relacional CRM/Tickets, autenticación RBAC/JWT, procesamiento acústico en navegador (Web Audio DSP), copiloto de IA y exportación analítica CSV."
+                 data-en="12-module real-time interactive web platform engineered under a Swiss Tactical × Hardware OS aesthetic. Integrates live WebSocket telemetry, a relational CRM/Ticketing engine, RBAC/JWT authentication, in-browser acoustic processing (Web Audio DSP), an AI copilot, and CSV analytics export.">
+                Plataforma web de 12 módulos interactivos en tiempo real diseñada bajo estética Swiss Tactical × Hardware OS. Integra telemetría en vivo por WebSockets, motor relacional CRM/Tickets, autenticación RBAC/JWT, procesamiento acústico en navegador (Web Audio DSP), copiloto de IA y exportación analítica CSV.
+              </p>
+
+              <div class="voktria-tech-matrix" aria-label="Stack tecnológico de VOKTRIA">
+                <span class="voktria-tech-cell">React 18</span>
+                <span class="voktria-tech-cell">TypeScript</span>
+                <span class="voktria-tech-cell">Tailwind</span>
+                <span class="voktria-tech-cell">Node.js</span>
+                <span class="voktria-tech-cell">PostgreSQL &amp; Prisma</span>
+                <span class="voktria-tech-cell">Socket.IO</span>
+                <span class="voktria-tech-cell">RBAC &amp; JWT</span>
+                <span class="voktria-tech-cell">Web Audio DSP</span>
+                <span class="voktria-tech-cell">Docker</span>
+                <span class="voktria-tech-cell">PWA</span>
+              </div>
+
+              <div class="voktria-feat-matrix">
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx">01//</span>
+                  <span data-es="Telemetría en vivo por WebSockets, Command Deck y exportación CSV" data-en="Live WebSocket telemetry, Command Deck &amp; CSV analytics export">Telemetría en vivo por WebSockets, Command Deck y exportación CSV</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx">02//</span>
+                  <span data-es="Motor relacional CRM 360, PostgreSQL/Prisma y matriz de Tickets SLA" data-en="Relational CRM 360 engine, PostgreSQL/Prisma &amp; SLA ticketing">Motor relacional CRM 360, PostgreSQL/Prisma y matriz de Tickets SLA</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx">03//</span>
+                  <span data-es="Procesamiento acústico Web Audio DSP (tonos DTMF ITU-T Q.23 y voz)" data-en="In-browser Web Audio DSP (ITU-T Q.23 DTMF synthesis &amp; voice lab)">Procesamiento acústico Web Audio DSP (tonos DTMF ITU-T Q.23 y voz)</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx">04//</span>
+                  <span data-es="Copiloto de IA integrado, auditoría QA multi-eje y control RBAC/JWT" data-en="Integrated AI Copilot, multi-axis QA auditing &amp; RBAC/JWT security">Copiloto de IA integrado, auditoría QA multi-eje y control RBAC/JWT</span>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+                <button type="button" id="btnCardOpenVoktriaInline" class="btn btn-accent">
+                  <span data-es="VER DEMO EN VIVO (PESTAÑA 02) →" data-en="LAUNCH LIVE DEMO (TAB 02) →">VER DEMO EN VIVO (PESTAÑA 02) →</span>
+                </button>
+                <a href="./voktria.html" target="_blank" rel="noopener noreferrer" class="btn" style="border-color:var(--emerald); color:var(--emerald);">
+                  <span data-es="ABRIR SITIO INDEPENDIENTE ↗" data-en="OPEN STANDALONE SITE ↗">ABRIR SITIO INDEPENDIENTE ↗</span>
+                </a>
+                <button type="button" id="btnOpenVoktriaArch" class="btn">
+                  <span data-es="Ficha Técnica" data-en="Tech Spec">Ficha Técnica</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Column: Precision Hardware-OS Schematic Capture of VOKTRIA (Carbon + Signal Orange) -->
+            <div>
+              <button type="button" id="btnPreviewOpenVoktria" class="voktria-screen-frame" aria-label="Abrir demostración interactiva VOKTRIA OS">
+                <div style="background:#0E0E11; padding:8px 12px; border-bottom:1px solid rgba(242,238,229,0.16); display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                  <div style="display:flex; align-items:center; gap:6px;">
+                    <span style="width:8px; height:8px; background:#FF4D00; display:inline-block;"></span>
+                    <span class="mono" style="font-size:10px; color:#F2EEE5; font-weight:700;">VOKTRIA // HARDWARE OS·5.0</span>
+                    <span class="mono" style="font-size:9.5px; color:#9A958B;">ivanosiris.github.io/MYWEB/voktria.html</span>
+                  </div>
+                  <span class="mono" style="font-size:9.5px; color:#10B981; font-weight:700;">● 12/12 ONLINE</span>
+                </div>
+
+                <!-- Exact Vector Representation of VOKTRIA Carbon + Signal Orange Hardware OS -->
+                <svg viewBox="0 0 840 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interfaz táctica VOKTRIA OS v5.0">
+                  <rect width="840" height="500" fill="#080809"/>
+                  <!-- Left Tactical Rack -->
+                  <rect x="0" y="0" width="184" height="500" fill="#0B0B0E"/>
+                  <line x1="184" y1="0" x2="184" y2="500" stroke="#2A2927" stroke-width="1"/>
+                  <rect x="12" y="14" width="28" height="28" fill="#22110A" stroke="#FF4D00" stroke-width="1.5"/>
+                  <circle cx="26" cy="28" r="8" fill="none" stroke="#FF4D00" stroke-width="1.5"/>
+                  <circle cx="26" cy="28" r="2.8" fill="#FF4D00"/>
+                  <text x="48" y="26" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#F2EEE5">VOKTRIA</text>
+                  <rect x="92" y="15" width="36" height="13" fill="#22110A" stroke="#FF4D00" stroke-width="0.8"/>
+                  <text x="110" y="24.5" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">OS·5.0</text>
+                  <text x="48" y="39" font-family="monospace" font-size="7.5" fill="#9A958B">REAL-TIME TELEMETRY</text>
+
+                  <rect x="12" y="54" width="160" height="24" fill="#121216" stroke="#2F2E2B"/>
+                  <text x="20" y="69" font-family="monospace" font-size="8.5" fill="#9A958B">ÍNDICE_GLOBAL...   [⌘K]</text>
+
+                  <text x="14" y="96" font-family="monospace" font-size="7.5" font-weight="700" fill="#6E6A61">01 // RUNTIME CORE</text>
+                  <rect x="10" y="103" width="164" height="25" fill="#FF4D00"/>
+                  <text x="18" y="119" font-family="monospace" font-size="9.5" font-weight="700" fill="#080809">01  Command Deck</text>
+                  <text x="18" y="144" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">02</tspan>  Web Audio CTI DSP</text>
+                  <circle cx="164" cy="141" r="3.5" fill="#C6FF00"/>
+                  <text x="18" y="166" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">03</tspan>  Live Stream Radar</text>
+
+                  <text x="14" y="194" font-family="monospace" font-size="7.5" font-weight="700" fill="#6E6A61">02 // NÚCLEO IA, VOZ &amp; CRM</text>
+                  <text x="18" y="214" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">04</tspan>  Neural Agent Engine</text>
+                  <text x="18" y="236" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">05</tspan>  Lab Acústico DSP</text>
+                  <text x="18" y="258" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">06</tspan>  Copiloto Táctico IA</text>
+                  <text x="18" y="280" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">07</tspan>  Ledger CRM 360</text>
+                  <text x="18" y="302" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">08</tspan>  Matriz Tickets &amp; SLA</text>
+
+                  <text x="14" y="330" font-family="monospace" font-size="7.5" font-weight="700" fill="#6E6A61">03 // ANALÍTICA &amp; RBAC</text>
+                  <text x="18" y="350" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">09</tspan>  Telemetría &amp; CSV</text>
+                  <text x="18" y="372" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">10</tspan>  Auditoría QA 4-Ejes</text>
+                  <text x="18" y="394" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">11</tspan>  Sandbox Simulator</text>
+                  <text x="18" y="416" font-family="monospace" font-size="9" fill="#C7C2B8"><tspan fill="#FF4D00" font-weight="700">12</tspan>  Seguridad &amp; RBAC</text>
+
+                  <rect x="10" y="446" width="164" height="42" fill="#111115" stroke="#2A2927"/>
+                  <text x="20" y="463" font-family="monospace" font-size="8.5" font-weight="700" fill="#F2EEE5">Valeria Mendoza</text>
+                  <text x="20" y="477" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">CLR // ADMIN · JWT_OK</text>
+
+                  <!-- Top Hardware Bus -->
+                  <rect x="185" y="0" width="655" height="44" fill="#0E0E11"/>
+                  <line x1="185" y1="44" x2="840" y2="44" stroke="#2A2927" stroke-width="1"/>
+                  <rect x="198" y="13" width="42" height="18" fill="#FF4D00"/>
+                  <text x="219" y="25" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#080809">CH.01</text>
+                  <text x="248" y="26" font-family="Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F2EEE5">COMMAND DECK</text>
+                  <polyline fill="none" stroke="#FF4D00" stroke-width="1.5" points="500,22 516,22 522,12 528,31 534,17 542,22 565,22 571,10 577,32 584,22 602,22"/>
+                  <rect x="618" y="12" width="104" height="20" fill="#07241A" stroke="#10B981" stroke-width="0.9"/>
+                  <text x="670" y="25" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="#6EE7B7">BUS_WS // ACTIVO</text>
+                  <rect x="730" y="12" width="96" height="20" fill="#22110A" stroke="#FF4D00" stroke-width="0.9"/>
+                  <text x="778" y="25" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">CARBON · OS 5.0</text>
+
+                  <!-- 3 Subsystem Cells -->
+                  <rect x="198" y="56" width="206" height="58" fill="#0E0E11" stroke="#2A2927"/>
+                  <text x="208" y="72" font-family="monospace" font-size="7.8" font-weight="700" fill="#FF4D00">SUBSYS.01 // NEURAL_AI_CORE</text>
+                  <text x="208" y="86" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#F2EEE5">Copilot &amp; Intent Engine</text>
+                  <text x="208" y="103" font-family="monospace" font-size="7.5" fill="#FCD34D">[SANDBOX · ZERO_KEYS]</text>
+
+                  <rect x="410" y="56" width="206" height="58" fill="#0E0E11" stroke="#2A2927"/>
+                  <text x="420" y="72" font-family="monospace" font-size="7.8" font-weight="700" fill="#10B981">SUBSYS.02 // WEB_AUDIO_DSP</text>
+                  <text x="420" y="86" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#F2EEE5">Oscillator &amp; DTMF Matrix</text>
+                  <text x="420" y="103" font-family="monospace" font-size="7.5" fill="#6EE7B7">[SIM_ACTIVE · ITU-T Q.23]</text>
+
+                  <rect x="622" y="56" width="204" height="58" fill="#0E0E11" stroke="#2A2927"/>
+                  <text x="632" y="72" font-family="monospace" font-size="7.8" font-weight="700" fill="#FF4D00">SUBSYS.03 // PRISMA_LEDGER</text>
+                  <text x="632" y="86" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#F2EEE5">Relational State &amp; RBAC</text>
+                  <text x="632" y="103" font-family="monospace" font-size="7.5" fill="#FCD34D">[20_MODELS · JWT_AUTH]</text>
+
+                  <!-- 6 Ruled KPI Matrix Cells -->
+                  <rect x="198" y="126" width="628" height="72" fill="#0E0E11" stroke="#3A3834"/>
+                  <line x1="302" y1="126" x2="302" y2="198" stroke="#2A2927"/>
+                  <line x1="407" y1="126" x2="407" y2="198" stroke="#2A2927"/>
+                  <line x1="512" y1="126" x2="512" y2="198" stroke="#2A2927"/>
+                  <line x1="617" y1="126" x2="617" y2="198" stroke="#2A2927"/>
+                  <line x1="722" y1="126" x2="722" y2="198" stroke="#2A2927"/>
+
+                  <text x="206" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">METRIC.01 // EVENTS</text>
+                  <text x="206" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">331</text>
+                  <rect x="206" y="177" width="76" height="3" fill="#FF4D00"/>
+                  <text x="206" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#FF4D00">WS STREAM LIVE</text>
+
+                  <text x="310" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">METRIC.02 // ERR</text>
+                  <text x="310" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">0.4%</text>
+                  <rect x="310" y="177" width="24" height="3" fill="#10B981"/>
+                  <text x="310" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#10B981">NOMINAL_BUS</text>
+
+                  <text x="415" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">METRIC.03 // LATENCY</text>
+                  <text x="415" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">42ms</text>
+                  <rect x="415" y="177" width="66" height="3" fill="#10B981"/>
+                  <text x="415" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#10B981">P95 &lt; 80ms</text>
+
+                  <text x="520" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">METRIC.04 // SCORE</text>
+                  <text x="520" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">4.81</text>
+                  <rect x="520" y="177" width="80" height="3" fill="#10B981"/>
+                  <text x="520" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#10B981">SCALE // 5.00</text>
+
+                  <text x="625" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">METRIC.05 // SLA</text>
+                  <text x="625" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">94.4%</text>
+                  <rect x="625" y="177" width="78" height="3" fill="#FF4D00"/>
+                  <text x="625" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#FF4D00">SLA ENGINE</text>
+
+                  <text x="730" y="141" font-family="monospace" font-size="7.5" fill="#8A8479">METRIC.06 // AI QA</text>
+                  <text x="730" y="168" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#F2EEE5">95.8%</text>
+                  <rect x="730" y="177" width="80" height="3" fill="#F59E0B"/>
+                  <text x="730" y="190" font-family="monospace" font-size="7" font-weight="700" fill="#F59E0B">4-AXIS RUBRIC</text>
+
+                  <!-- Hourly Tactical Matrix + Vector SLA Curve -->
+                  <rect x="198" y="210" width="406" height="226" fill="#0E0E11" stroke="#2A2927"/>
+                  <text x="212" y="228" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">TELEMETRY.01 // TIME_SERIES</text>
+                  <text x="212" y="242" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" fill="#F2EEE5">TELEMETRÍA EN TIEMPO REAL &amp; CURVA DE RENDIMIENTO</text>
+
+                  <rect x="232" y="338" width="30" height="66" fill="#FF4D00"/>
+                  <text x="247" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">08:00</text>
+                  <rect x="294" y="308" width="30" height="96" fill="#FF4D00"/>
+                  <text x="309" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">09:00</text>
+                  <rect x="356" y="280" width="30" height="124" fill="#FF4D00"/>
+                  <text x="371" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">10:00</text>
+                  <rect x="418" y="262" width="30" height="142" fill="#FF6A2B"/>
+                  <text x="433" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#F2EEE5">11:00</text>
+                  <rect x="480" y="290" width="30" height="114" fill="#FF4D00"/>
+                  <text x="495" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">12:00</text>
+                  <rect x="542" y="296" width="30" height="108" fill="#FF4D00"/>
+                  <text x="557" y="418" text-anchor="middle" font-family="monospace" font-size="8" fill="#9A958B">13:00</text>
+
+                  <polyline fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="4 2" points="247,292 309,296 371,306 433,276 495,282 557,266"/>
+
+                  <!-- Right Nodes Panel -->
+                  <rect x="614" y="210" width="212" height="226" fill="#0E0E11" stroke="#2A2927"/>
+                  <text x="626" y="228" font-family="monospace" font-size="8" font-weight="700" fill="#FF4D00">TELEMETRY.02 // NODES</text>
+                  <text x="626" y="248" font-family="monospace" font-size="8.5" fill="#F2EEE5">WEBSOCKET BUS · 99.9%</text>
+                  <rect x="626" y="254" width="188" height="6" fill="#1C1C22"/>
+                  <rect x="626" y="254" width="164" height="6" fill="#FF4D00"/>
+
+                  <text x="626" y="278" font-family="monospace" font-size="8.5" fill="#F2EEE5">AI COPILOT PIPELINE</text>
+                  <rect x="626" y="284" width="188" height="6" fill="#1C1C22"/>
+                  <rect x="626" y="284" width="150" height="6" fill="#10B981"/>
+
+                  <rect x="626" y="306" width="188" height="26" fill="#080809" stroke="#2A2927"/>
+                  <text x="633" y="322" font-family="monospace" font-size="7.8" fill="#6EE7B7">NODE.01 // POSTGRES_PRISMA</text>
+
+                  <rect x="626" y="338" width="188" height="26" fill="#080809" stroke="#2A2927"/>
+                  <text x="633" y="354" font-family="monospace" font-size="7.8" fill="#FCD34D">NODE.02 // RBAC_JWT_GUARD</text>
+
+                  <rect x="626" y="382" width="188" height="36" fill="#FF4D00"/>
+                  <text x="720" y="404" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#080809">PROBAR VOKTRIA OS →</text>
+
+                  <!-- Active Stream Bottom HUD -->
+                  <rect x="290" y="450" width="400" height="34" fill="#080809" stroke="#FF4D00" stroke-width="1.4"/>
+                  <circle cx="308" cy="467" r="4" fill="#10B981"/>
+                  <text x="320" y="470" font-family="monospace" font-size="9" font-weight="700" fill="#FF4D00">SYS-VOK-5.0</text>
+                  <text x="412" y="470" font-family="monospace" font-size="9" fill="#F2EEE5">// 12 Módulos Interactivos [ACTIVE]</text>
+                  <rect x="618" y="456" width="62" height="22" fill="#FF4D00"/>
+                  <text x="649" y="470" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#080809">OPEN →</text>
+                </svg>
+              </button>
+              <p class="mono" style="font-size:10.5px; color:var(--ink-sec); margin-top:8px; text-align:center;"
+                 data-es="Sistema de diseño Carbon &amp; Signal Orange · Pruébalo en la Pestaña 02 o como aplicación independiente."
+                 data-en="Carbon &amp; Signal Orange design system · Test live in Tab 02 or launch as a standalone web app.">
+                Sistema de diseño Carbon &amp; Signal Orange · Pruébalo en la Pestaña 02 o como aplicación independiente.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        
+        <!-- INDEPENDENT PROJECT SHOWCASE: AI CAPTIONS STUDIO -->
+        <article class="voktria-showcase reg-tl reg-br p-card" data-pcat="apps media ai" aria-labelledby="captionsStudioHeading" style="margin-top:18px;">
+          <div style="margin-bottom:14px; border-bottom:1px solid var(--line); padding-bottom:10px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+            <span class="sec-tag" style="margin-bottom:0;"
+                  data-es="PROYECTO INDEPENDIENTE // WEB APP &amp; AUDIO DSP"
+                  data-en="STANDALONE PROJECT // WEB APP &amp; AUDIO DSP">PROYECTO INDEPENDIENTE // WEB APP &amp; AUDIO DSP</span>
+            <span class="voktria-stencil-pill">
+              <span class="status-dot"></span>
+              <span data-es="AI CAPTIONS STUDIO // PWA INSTALABLE" data-en="AI CAPTIONS STUDIO // INSTALLABLE PWA">AI CAPTIONS STUDIO // PWA INSTALABLE</span>
+            </span>
+          </div>
+
+          <div class="voktria-grid">
+            <div>
+              <div class="voktria-brand-row">
+                <div style="display:inline-flex; align-items:center; gap:12px;">
+                  <div class="voktria-mark-box" aria-hidden="true" style="color:#FACC15; border-color:rgba(250,204,21,0.45);">
+                    <span class="mono" style="font-weight:800; font-size:13px;">CC</span>
+                  </div>
+                  <div>
+                    <h3 id="captionsStudioHeading" style="font-size:1.42rem; font-weight:800; letter-spacing:-0.03em; line-height:1.1;">AI CAPTIONS STUDIO</h3>
+                    <span class="mono" style="font-size:11px; color:var(--accent); font-weight:700;"
+                          data-es="Professional AI-Powered Video Captioning &amp; Editing Tool"
+                          data-en="Professional AI-Powered Video Captioning &amp; Editing Tool">Professional AI-Powered Video Captioning &amp; Editing Tool</span>
+                  </div>
+                </div>
+              </div>
+
+              <p style="font-size:0.9rem; color:var(--ink); font-weight:600; line-height:1.58;"
+                 data-es="Aplicación web para generar subtítulos sincronizados palabra por palabra, editar transcripciones y exportar contenido audiovisual optimizado para creadores digitales."
+                 data-en="Standalone web application to generate word-by-word synchronized captions, edit transcripts, and export audiovisual content optimized for digital creators.">
+                Aplicación web para generar subtítulos sincronizados palabra por palabra, editar transcripciones y exportar contenido audiovisual optimizado para creadores digitales.
+              </p>
+
+              <div class="voktria-tech-matrix" aria-label="Tecnologías de AI Captions Studio">
+                <span class="voktria-tech-cell">HTML5 Canvas</span>
+                <span class="voktria-tech-cell">Web Audio DSP</span>
+                <span class="voktria-tech-cell">MediaRecorder</span>
+                <span class="voktria-tech-cell">PKZIP CRC32</span>
+                <span class="voktria-tech-cell">CapCut &amp; PowerDirector</span>
+                <span class="voktria-tech-cell">SRT · VTT · ASS</span>
+                <span class="voktria-tech-cell">LocalStorage</span>
+                <span class="voktria-tech-cell">PWA Offline</span>
+              </div>
+
+              <div class="voktria-feat-matrix">
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx">01//</span>
+                  <span data-es="Sincronización de subtítulos palabra por palabra y procesamiento acústico de audio"
+                        data-en="Word-by-word subtitle synchronization and Web Audio DSP waveform processing">Sincronización de subtítulos palabra por palabra y procesamiento acústico de audio</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx">02//</span>
+                  <span data-es="Generación, división y edición interactiva de subtítulos y estilos en vivo"
+                        data-en="Interactive subtitle generation, block splitting, timeline editing, and live styling">Generación, división y edición interactiva de subtítulos y estilos en vivo</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx">03//</span>
+                  <span data-es="Exportación de video subtitulado en navegador y paquetes ZIP para CapCut y PowerDirector"
+                        data-en="In-browser burned-in subtitled video export and ZIP packages for CapCut &amp; PowerDirector">Exportación de video subtitulado en navegador y paquetes ZIP para CapCut y PowerDirector</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx">04//</span>
+                  <span data-es="Guardado automático local, interfaz Dark / Light y compatibilidad móvil PWA"
+                        data-en="Automatic local save, Dark / Light UI, and mobile-ready Android PWA support">Guardado automático local, interfaz Dark / Light y compatibilidad móvil PWA</span>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+                <a href="./ai-captions-studio.html" id="btnOpenAiCaptionsApp" class="btn btn-accent">
+                  <span data-es="ABRIR APLICACIÓN ↗" data-en="OPEN APPLICATION ↗">ABRIR APLICACIÓN ↗</span>
+                </a>
+                <a href="./ai-captions-studio.html" target="_blank" rel="noopener noreferrer" class="btn">
+                  <span data-es="Abrir en Nueva Pestaña ↗" data-en="Open in New Tab ↗">Abrir en Nueva Pestaña ↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Hardware-OS Schematic Preview of AI Captions Studio -->
+            <div>
+              <a href="./ai-captions-studio.html" class="voktria-screen-frame" style="display:block; text-decoration:none;" aria-label="Abrir aplicación independiente AI Captions Studio">
+                <div style="background:#0E0E11; padding:8px 12px; border-bottom:1px solid rgba(242,238,229,0.16); display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                  <div style="display:flex; align-items:center; gap:6px;">
+                    <span style="width:8px; height:8px; background:#FACC15; display:inline-block;"></span>
+                    <span class="mono" style="font-size:10px; color:#F2EEE5; font-weight:700;">AI CAPTIONS STUDIO // WEB APP</span>
+                    <span class="mono" style="font-size:9.5px; color:#9A958B;">/ai-captions-studio.html</span>
+                  </div>
+                  <span class="mono" style="font-size:9.5px; color:#10B981; font-weight:700;">● PWA READY</span>
+                </div>
+
+                <svg viewBox="0 0 840 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista esquemática de AI Captions Studio">
+                  <rect width="840" height="440" fill="#090B10"/>
+                  <!-- Left 9:16 Vertical Stage Preview -->
+                  <rect x="24" y="20" width="230" height="398" rx="6" fill="#11151E" stroke="#262E40" stroke-width="1.5"/>
+                  <text x="38" y="42" font-family="monospace" font-size="9.5" font-weight="700" fill="#FACC15">01 // MONITOR 9:16 · DSP</text>
+                  <rect x="44" y="56" width="190" height="292" rx="5" fill="#0C1220" stroke="#38445E"/>
+                  <circle cx="139" cy="158" r="34" fill="rgba(250,204,21,0.14)" stroke="#FACC15" stroke-width="2.5"/>
+                  <text x="139" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="900" fill="#FACC15">CONVIERTE</text>
+                  <text x="139" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="900" fill="#FFFFFF">CUALQUIER VIDEO</text>
+                  <!-- Waveform bars -->
+                  <rect x="44" y="362" width="190" height="38" rx="4" fill="#06080D" stroke="#262E40"/>
+                  <rect x="54" y="374" width="6" height="16" fill="#FACC15"/>
+                  <rect x="64" y="368" width="6" height="26" fill="#FACC15"/>
+                  <rect x="74" y="372" width="6" height="18" fill="#FACC15"/>
+                  <rect x="84" y="366" width="6" height="30" fill="#FACC15"/>
+                  <rect x="94" y="376" width="6" height="12" fill="#334155"/>
+                  <rect x="104" y="370" width="6" height="24" fill="#334155"/>
+                  <rect x="114" y="367" width="6" height="28" fill="#334155"/>
+                  <rect x="124" y="373" width="6" height="18" fill="#334155"/>
+                  <rect x="134" y="369" width="6" height="25" fill="#334155"/>
+                  <rect x="144" y="377" width="6" height="10" fill="#334155"/>
+                  <rect x="154" y="370" width="6" height="24" fill="#334155"/>
+                  <rect x="164" y="366" width="6" height="30" fill="#334155"/>
+                  <rect x="174" y="372" width="6" height="18" fill="#334155"/>
+                  <rect x="184" y="375" width="6" height="14" fill="#334155"/>
+
+                  <!-- Right Timeline & Exporters Panel -->
+                  <rect x="274" y="20" width="542" height="398" rx="6" fill="#11151E" stroke="#262E40" stroke-width="1.5"/>
+                  <rect x="292" y="36" width="160" height="28" rx="4" fill="#FACC15"/>
+                  <text x="372" y="54" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="800" fill="#090B10">01 // SUBTÍTULOS</text>
+                  <rect x="460" y="36" width="155" height="28" rx="4" fill="#171C28" stroke="#262E40"/>
+                  <text x="537" y="54" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#9BA6BC">02 // ESTILOS</text>
+                  <rect x="623" y="36" width="175" height="28" rx="4" fill="#171C28" stroke="#262E40"/>
+                  <text x="710" y="54" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#9BA6BC">03 // CAPCUT &amp; ZIP</text>
+
+                  <!-- Active word-synced block -->
+                  <rect x="292" y="82" width="506" height="92" rx="5" fill="#171C28" stroke="#FACC15" stroke-width="1.5"/>
+                  <text x="308" y="104" font-family="monospace" font-size="10" font-weight="700" fill="#FACC15">#1 · 0.20s → 1.58s · WORD-BY-WORD SYNC</text>
+                  <rect x="308" y="114" width="474" height="28" rx="4" fill="#0B0E15" stroke="#38445E"/>
+                  <text x="318" y="132" font-family="Arial, sans-serif" font-size="11.5" fill="#F3F6FC">Convierte cualquier video</text>
+                  <text x="308" y="162" font-family="monospace" font-size="9.5" fill="#9BA6BC">[Convierte · 0.20s]  [cualquier · 0.69s]  [video · 1.16s]</text>
+
+                  <!-- Second block -->
+                  <rect x="292" y="188" width="506" height="78" rx="5" fill="#171C28" stroke="#262E40"/>
+                  <text x="308" y="210" font-family="monospace" font-size="10" font-weight="700" fill="#22D3EE">#2 · 1.65s → 3.05s · HORMOZI / NEON PRESET</text>
+                  <text x="308" y="234" font-family="Arial, sans-serif" font-size="11.5" fill="#F3F6FC">en subtítulos dinámicos</text>
+                  <text x="308" y="254" font-family="monospace" font-size="9.5" fill="#9BA6BC">[en · 1.65s]  [subtítulos · 1.83s]  [dinámicos · 2.43s]</text>
+
+                  <!-- Bottom Export Capabilities Strip -->
+                  <rect x="292" y="284" width="246" height="114" rx="5" fill="#171C28" stroke="#38445E"/>
+                  <text x="308" y="308" font-family="Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F3F6FC">Quemado Video &amp; CapCut ZIP</text>
+                  <text x="308" y="328" font-family="monospace" font-size="9" fill="#9BA6BC">MediaRecorder WebM + draft_content.json</text>
+                  <rect x="308" y="352" width="150" height="28" rx="4" fill="#FACC15"/>
+                  <text x="383" y="370" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="800" fill="#090B10">CAPCUT .ZIP</text>
+
+                  <rect x="552" y="284" width="246" height="114" rx="5" fill="#171C28" stroke="#38445E"/>
+                  <text x="568" y="308" font-family="Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F3F6FC">PowerDirector &amp; ASS Karaoke</text>
+                  <text x="568" y="328" font-family="monospace" font-size="9" fill="#9BA6BC">UTF-8 BOM + CRLF + 40ms + SRT/VTT</text>
+                  <rect x="568" y="352" width="175" height="28" rx="4" fill="rgba(34,211,238,0.18)" stroke="#22D3EE"/>
+                  <text x="655" y="370" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#22D3EE">POWERDIRECTOR .ZIP</text>
+                </svg>
+              </a>
+              <p class="mono" style="font-size:10.5px; color:var(--ink-sec); margin-top:8px; text-align:center;"
+                 data-es="Aplicación web independiente · Haz clic en ABRIR APLICACIÓN para ejecutar ai-captions-studio.html."
+                 data-en="Standalone web application · Click OPEN APPLICATION to launch ai-captions-studio.html.">
+                Aplicación web independiente · Haz clic en ABRIR APLICACIÓN para ejecutar ai-captions-studio.html.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- INDEPENDENT PROJECT & CAREER IMPACT SHOWCASE: HOT TOPIC CS KNOWLEDGE BASE + MINI-AGENT -->
+        <article id="hot-topic-kb" class="voktria-showcase reg-tl reg-br p-card" data-pcat="apps ai" aria-labelledby="hotTopicKbHeading" style="margin-top:18px; border-top-color:#E50914;">
+          <div style="margin-bottom:14px; border-bottom:1px solid var(--line); padding-bottom:10px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+            <span class="sec-tag" style="margin-bottom:0; color:#FF3B4E;"
+                  data-es="CASO DE ESTUDIO &amp; HERRAMIENTA OPERATIVA // KNOWLEDGE ENGINEERING &amp; NLP"
+                  data-en="CASE STUDY &amp; OPERATIONAL TOOL // KNOWLEDGE ENGINEERING &amp; NLP">CASO DE ESTUDIO &amp; HERRAMIENTA OPERATIVA // KNOWLEDGE ENGINEERING &amp; NLP</span>
+            <span class="voktria-stencil-pill" style="border-color:#E50914; color:#FF4D5E; background:rgba(229,9,20,0.11);">
+              <span class="status-dot" style="background:#10B981;"></span>
+              <span data-es="HOT TOPIC CS // 100% OFFLINE · EN / ES" data-en="HOT TOPIC CS // 100% OFFLINE · EN / ES">HOT TOPIC CS // 100% OFFLINE · EN / ES</span>
+            </span>
+          </div>
+
+          <div class="voktria-grid">
+            <!-- Left Column: Project Origin, Technical Stack, Capabilities & Direct Launchers -->
+            <div>
+              <div class="voktria-brand-row">
+                <div style="display:inline-flex; align-items:center; gap:12px;">
+                  <div class="voktria-mark-box" aria-hidden="true" style="color:#FF4D5E; border-color:#E50914; background:rgba(229,9,20,0.12);">
+                    <span class="mono" style="font-weight:800; font-size:12.5px;">HT</span>
+                  </div>
+                  <div>
+                    <h3 id="hotTopicKbHeading" style="font-size:1.38rem; font-weight:800; letter-spacing:-0.03em; line-height:1.12;">HOT TOPIC CS — KB &amp; MINI-AGENT</h3>
+                    <span class="mono" style="font-size:11px; color:#FF4D5E; font-weight:700;"
+                          data-es="Sistema Bilingüe (EN/ES) de Gestión de Conocimiento &amp; Asistencia Operativa"
+                          data-en="Bilingual (EN/ES) Knowledge Management &amp; Agent Assistance System">Sistema Bilingüe (EN/ES) de Gestión de Conocimiento &amp; Asistencia Operativa</span>
+                  </div>
+                </div>
+              </div>
+
+              <p style="font-size:0.9rem; color:var(--ink); font-weight:600; line-height:1.58;"
+                 data-es="Iniciativa desarrollada durante mi experiencia como agente de Customer Care Service en Hot Topic tras identificar brechas reales en la operación: falta de herramientas centralizadas de consulta, materiales estructurados de capacitación y recursos ágiles para el trabajo diario en llamadas y chats."
+                 data-en="Initiative developed during my work experience as a Customer Care Service Agent at Hot Topic after identifying real operational gaps: lack of centralized lookup tools, structured training materials, and fast daily support resources for live calls and chats.">
+                Iniciativa desarrollada durante mi experiencia como agente de Customer Care Service en Hot Topic tras identificar brechas reales en la operación: falta de herramientas centralizadas de consulta, materiales estructurados de capacitación y recursos ágiles para el trabajo diario en llamadas y chats.
+              </p>
+
+              <div class="voktria-tech-matrix" aria-label="Stack técnico de Hot Topic CS Knowledge Base">
+                <span class="voktria-tech-cell">HTML5 / CSS3</span>
+                <span class="voktria-tech-cell">Vanilla JS Offline</span>
+                <span class="voktria-tech-cell">NFD NLP Scorer</span>
+                <span class="voktria-tech-cell">29 Scenarios · 443 KW</span>
+                <span class="voktria-tech-cell">14 Return Rules</span>
+                <span class="voktria-tech-cell">8×7 Shipping Matrix</span>
+                <span class="voktria-tech-cell">FDA MoCRA Protocol</span>
+                <span class="voktria-tech-cell">Zero-Dependency</span>
+              </div>
+
+              <div class="voktria-feat-matrix">
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx" style="color:#FF4D5E;">01//</span>
+                  <span data-es="Mini-Agent Solver bilingüe (EN/ES) con normalización Unicode NFD, 29 escenarios y macros de 1 clic"
+                        data-en="Bilingual (EN/ES) Mini-Agent Solver with Unicode NFD normalization, 29 scenarios, and 1-click macros">Mini-Agent Solver bilingüe (EN/ES) con normalización Unicode NFD, 29 escenarios y macros de 1 clic</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx" style="color:#FF4D5E;">02//</span>
+                  <span data-es="Calculadora tarifaria de envíos (8 rangos × 7 destinos) y verificador de devoluciones de 14 categorías"
+                        data-en="Live Shipping Rate Calculator (8 tiers × 7 destinations) and 14-category Return Eligibility Checker">Calculadora tarifaria de envíos (8 rangos × 7 destinos) y verificador de devoluciones de 14 categorías</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx" style="color:#FF4D5E;">03//</span>
+                  <span data-es="Hub centralizado (A–H): BOPIS, 12 excepciones Final Sale, Pre-Orders FTC, aduanas y alerta FDA MoCRA"
+                        data-en="Centralized Policy Hub (A–H): BOPIS, 12 Final Sale rules, FTC Pre-Orders, customs, and FDA MoCRA alert">Hub centralizado (A–H): BOPIS, 12 excepciones Final Sale, Pre-Orders FTC, aduanas y alerta FDA MoCRA</span>
+                </div>
+                <div class="voktria-feat-cell">
+                  <span class="voktria-feat-idx" style="color:#FF4D5E;">04//</span>
+                  <span data-es="Arquitectura 100% offline en archivo único sin dependencias externas para operación real en piso"
+                        data-en="100% offline single-file architecture with zero external dependencies built for real contact-center use">Arquitectura 100% offline en archivo único sin dependencias externas para operación real en piso</span>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+                <a href="./hot-topic-knowledge-base.html" id="btnOpenHotTopicCase" class="btn btn-accent" style="background:#E50914; border-color:#E50914; color:#FFFFFF;">
+                  <span data-es="VER HISTORIA &amp; PROYECTO ↗" data-en="OPEN CASE STUDY &amp; APP ↗">VER HISTORIA &amp; PROYECTO ↗</span>
+                </a>
+                <a href="./hot-topic-knowledge-base.html#live" target="_blank" rel="noopener noreferrer" class="btn" style="border-color:var(--emerald); color:var(--emerald);">
+                  <span data-es="PROBAR MINI-AGENT EN VIVO ↗" data-en="LAUNCH LIVE MINI-AGENT ↗">PROBAR MINI-AGENT EN VIVO ↗</span>
+                </a>
+                <a href="./Hot-Topic-KB-Technical-Case-Study.pdf" target="_blank" rel="noopener noreferrer" class="btn">
+                  <span data-es="PDF Técnico ↗" data-en="Technical PDF ↗">PDF Técnico ↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Hardware-OS Vector Schematic Preview of Hot Topic CS Knowledge Base -->
+            <div>
+              <a href="./hot-topic-knowledge-base.html#live" class="voktria-screen-frame" style="display:block; text-decoration:none;" aria-label="Abrir sistema interactivo Hot Topic CS Knowledge Base & Mini-Agent Solver">
+                <div style="background:#0E0E11; padding:8px 12px; border-bottom:1px solid rgba(242,238,229,0.16); display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                  <div style="display:flex; align-items:center; gap:6px;">
+                    <span style="width:8px; height:8px; background:#E50914; display:inline-block;"></span>
+                    <span class="mono" style="font-size:10px; color:#F2EEE5; font-weight:700;">HOT TOPIC CS // MEGA KB + SOLVER</span>
+                    <span class="mono" style="font-size:9.5px; color:#9A958B;">/hot-topic-knowledge-base.html</span>
+                  </div>
+                  <span class="mono" style="font-size:9.5px; color:#10B981; font-weight:700;">● 100% OFFLINE</span>
+                </div>
+
+                <svg viewBox="0 0 840 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema técnico de Hot Topic CS MEGA Knowledge Base y Mini-Agent Solver">
+                  <rect width="840" height="440" fill="#0A0C10"/>
+                  <!-- Left Navigation Rack -->
+                  <rect x="0" y="0" width="186" height="440" fill="#10131B"/>
+                  <line x1="186" y1="0" x2="186" y2="440" stroke="#262D3F" stroke-width="1"/>
+                  <rect x="14" y="14" width="158" height="28" rx="4" fill="#E50914"/>
+                  <text x="93" y="32" text-anchor="middle" font-family="monospace" font-size="10" font-weight="800" fill="#FFFFFF">HOT TOPIC // CS HUB</text>
+
+                  <text x="16" y="64" font-family="monospace" font-size="8" font-weight="700" fill="#64748B">ASSISTANT &amp; TOOLS</text>
+                  <rect x="12" y="72" width="162" height="26" rx="4" fill="rgba(229,9,20,0.18)" stroke="#E50914" stroke-width="1"/>
+                  <text x="22" y="89" font-family="monospace" font-size="9.5" font-weight="700" fill="#FF6B7A">01  Mini-Agent Solver</text>
+                  <text x="22" y="114" font-family="monospace" font-size="9" fill="#CBD5E1">02  Return &amp; Ship Calc</text>
+                  <text x="22" y="136" font-family="monospace" font-size="9" fill="#CBD5E1">03  Top 29 Scenarios</text>
+                  <text x="22" y="158" font-family="monospace" font-size="9" fill="#CBD5E1">04  12 Call Phrases EN</text>
+
+                  <text x="16" y="186" font-family="monospace" font-size="8" font-weight="700" fill="#64748B">POLICY MODULES (A–H)</text>
+                  <text x="22" y="206" font-family="monospace" font-size="8.8" fill="#94A3B8">A.  BOPIS &amp; Ship-Store</text>
+                  <text x="22" y="226" font-family="monospace" font-size="8.8" fill="#94A3B8">B.  Returns &amp; Final Sale</text>
+                  <text x="22" y="246" font-family="monospace" font-size="8.8" fill="#94A3B8">C.  Orders &amp; Pre-Orders</text>
+                  <text x="22" y="266" font-family="monospace" font-size="8.8" fill="#94A3B8">D.  8x7 Rate Matrix</text>
+                  <text x="22" y="286" font-family="monospace" font-size="8.8" fill="#94A3B8">E.  Intl &amp; Customs</text>
+                  <text x="22" y="306" font-family="monospace" font-size="8.8" fill="#94A3B8">F.  Payments &amp; Comenity</text>
+                  <text x="22" y="326" font-family="monospace" font-size="8.8" fill="#94A3B8">G.  Rewards &amp; Hot Cash</text>
+                  <text x="22" y="346" font-family="monospace" font-size="8.8" fill="#94A3B8">H.  FDA MoCRA Escalation</text>
+
+                  <rect x="12" y="370" width="162" height="54" rx="4" fill="#171B26" stroke="#E50914" stroke-width="0.9"/>
+                  <text x="22" y="388" font-family="monospace" font-size="8" font-weight="700" fill="#FF6B7A">CRITICAL GUARDRAILS</text>
+                  <text x="22" y="403" font-family="monospace" font-size="8" fill="#CBD5E1">• FDA MoCRA: Escalate</text>
+                  <text x="22" y="416" font-family="monospace" font-size="8" fill="#CBD5E1">• Cancel: 30m Strict</text>
+
+                  <!-- Right Solver Workspace -->
+                  <rect x="204" y="16" width="618" height="94" rx="6" fill="#141822" stroke="#E50914" stroke-width="1.2"/>
+                  <text x="220" y="38" font-family="monospace" font-size="9.5" font-weight="700" fill="#FF6B7A">BILINGUAL NLP MINI-AGENT // INSTANT POLICY &amp; SCRIPT SOLVER</text>
+                  <rect x="220" y="50" width="474" height="36" rx="4" fill="#0B0E15" stroke="#334155"/>
+                  <text x="234" y="72" font-family="monospace" font-size="10.5" fill="#F8FAFC">&gt; query: "loungefly return window" / "devolucion mochila"</text>
+                  <rect x="704" y="50" width="102" height="36" rx="4" fill="#E50914"/>
+                  <text x="755" y="72" text-anchor="middle" font-family="monospace" font-size="10" font-weight="800" fill="#FFFFFF">SOLVE ⚡</text>
+
+                  <!-- Matched Policy Output Box -->
+                  <rect x="204" y="124" width="618" height="132" rx="6" fill="#141822" stroke="#262D3F"/>
+                  <rect x="204" y="124" width="618" height="4" fill="#E50914"/>
+                  <text x="220" y="150" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC">Collectibles, Figures, Bags &amp; Loungefly Mini Backpacks</text>
+                  <rect x="652" y="135" width="154" height="22" rx="11" fill="rgba(245,158,11,0.18)" stroke="#F59E0B"/>
+                  <text x="729" y="149" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#FBBF24">STRICT 7-DAY WINDOW</text>
+                  <rect x="220" y="164" width="586" height="44" rx="4" fill="#1A2030" stroke="#2D364D"/>
+                  <text x="232" y="183" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">Official Policy: Strict 7-day return window from purchase or delivery date with original tags</text>
+                  <text x="232" y="199" font-family="Arial, sans-serif" font-size="10" fill="#94A3B8">and packaging intact. Bulk purchases (&gt;4 bags total or &gt;5 same SKU) are Final Sale.</text>
+                  <text x="220" y="236" font-family="monospace" font-size="9" fill="#34D399">✓ Action Checklist Verified   ✓ Bilingual EN/ES Sync   ✓ 443 Indexed Keywords</text>
+
+                  <!-- Dual Output Panels: Call Script + Chat Macro -->
+                  <rect x="204" y="270" width="302" height="152" rx="6" fill="rgba(37,99,235,0.11)" stroke="#3B82F6"/>
+                  <text x="220" y="292" font-family="monospace" font-size="9.5" font-weight="800" fill="#60A5FA">CALL SCRIPT (READ ALOUD — EN)</text>
+                  <text x="220" y="314" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">"Please note that Collectibles, Figures,</text>
+                  <text x="220" y="330" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">Bags, and Mini Backpacks—including</text>
+                  <text x="220" y="346" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">Loungefly—have a strict 7-day return</text>
+                  <text x="220" y="362" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">window with original tags intact..."</text>
+                  <rect x="220" y="384" width="136" height="26" rx="4" fill="#1E293B" stroke="#3B82F6"/>
+                  <text x="288" y="401" text-anchor="middle" font-family="monospace" font-size="8.8" font-weight="700" fill="#93C5FD">COPY CALL SCRIPT</text>
+
+                  <rect x="520" y="270" width="302" height="152" rx="6" fill="rgba(16,185,129,0.10)" stroke="#10B981"/>
+                  <text x="536" y="292" font-family="monospace" font-size="9.5" font-weight="800" fill="#34D399">CHAT MACRO (1-CLICK COPY — EN)</text>
+                  <text x="536" y="314" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">"Collectibles, Figures, Bags, and Mini</text>
+                  <text x="536" y="330" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">Backpacks (including Loungefly) have a</text>
+                  <text x="536" y="346" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">strict 7-day return window from delivery</text>
+                  <text x="536" y="362" font-family="Arial, sans-serif" font-size="10" fill="#E2E8F0">in brand-new condition with tags..."</text>
+                  <rect x="536" y="384" width="144" height="26" rx="4" fill="#10B981"/>
+                  <text x="608" y="401" text-anchor="middle" font-family="monospace" font-size="8.8" font-weight="800" fill="#041E15">COPY CHAT MACRO</text>
+                </svg>
+              </a>
+              <p class="mono" style="font-size:10.5px; color:var(--ink-sec); margin-top:8px; text-align:center;"
+                 data-es="Herramienta web 100% offline · Incluye Caso de Estudio, Mini-Agent en vivo y PDF técnico."
+                 data-en="100% offline web application · Includes Case Study, live Mini-Agent demo, and Technical PDF.">
+                Herramienta web 100% offline · Incluye Caso de Estudio, Mini-Agent en vivo y PDF técnico.
+              </p>
+            </div>
+          </div>
+
+          <!-- DEDICATED VISUAL SECTION: PROFESSIONAL IMPACT & RECOGNITION -->
+          <div style="margin-top:22px; padding-top:18px; border-top:1px solid var(--line-strong);">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px;">
+              <div style="display:inline-flex; align-items:center; gap:8px;">
+                <span style="width:10px; height:10px; background:#E50914; display:inline-block;"></span>
+                <h4 class="mono" style="font-size:0.92rem; font-weight:800; letter-spacing:0.06em; color:var(--ink); margin:0;">PROFESSIONAL IMPACT &amp; RECOGNITION</h4>
+              </div>
+              <span class="mono" style="font-size:10.5px; font-weight:700; color:var(--emerald); padding:3px 9px; border:1px solid var(--emerald); background:var(--emerald-soft);"
+                    data-es="INICIATIVA PROPIA → ASCENSO &amp; NUEVAS OPORTUNIDADES"
+                    data-en="INDEPENDENT INITIATIVE → PROMOTION &amp; NEW OPPORTUNITIES">INICIATIVA PROPIA → ASCENSO &amp; NUEVAS OPORTUNIDADES</span>
+            </div>
+
+            <blockquote style="margin:0 0 14px 0; padding:13px 16px; border:1px solid var(--line-strong); border-left:4px solid #E50914; background:var(--bg);">
+              <p style="font-size:0.9rem; font-style:italic; font-weight:600; color:var(--ink); line-height:1.6; margin:0;">
+                &ldquo;Beyond my responsibilities as a Customer Care Agent, I identified operational gaps and independently developed a bilingual knowledge management and agent assistance solution. This initiative contributed to my professional recognition, resulting in a promotion and additional opportunities within the company.&rdquo;
+              </p>
+              <p style="font-size:0.82rem; color:var(--ink-sec); line-height:1.52; margin-top:8px;"
+                 data-es="No me limité a cumplir mis funciones habituales: identifiqué una oportunidad real de mejora en las operaciones, desarrollé por iniciativa propia este sistema para cubrirla y mi trabajo fue reconocido con un ascenso y nuevas oportunidades dentro de la empresa."
+                 data-en="Rather than limiting my work to routine duties, I identified a concrete operational improvement opportunity, built a working software solution to address it, and earned formal recognition through a promotion and new internal opportunities.">
+                No me limité a cumplir mis funciones habituales: identifiqué una oportunidad real de mejora en las operaciones, desarrollé por iniciativa propia este sistema para cubrirla y mi trabajo fue reconocido con un ascenso y nuevas oportunidades dentro de la empresa.
+              </p>
+            </blockquote>
+
+            <div class="voktria-feat-matrix" style="margin:0;">
+              <div class="voktria-feat-cell">
+                <span class="voktria-feat-idx" style="color:var(--emerald);">01//</span>
+                <span data-es="Iniciativa y capacidad de liderazgo para actuar sin esperar asignación previa"
+                      data-en="Initiative and leadership capacity—acting proactively without waiting for assignment">Iniciativa y capacidad de liderazgo para actuar sin esperar asignación previa</span>
+              </div>
+              <div class="voktria-feat-cell">
+                <span class="voktria-feat-idx" style="color:var(--emerald);">02//</span>
+                <span data-es="Identificación de problemas empresariales reales en consulta y capacitación"
+                      data-en="Business problem identification across live policy lookup and agent training">Identificación de problemas empresariales reales en consulta y capacitación</span>
+              </div>
+              <div class="voktria-feat-cell">
+                <span class="voktria-feat-idx" style="color:var(--emerald);">03//</span>
+                <span data-es="Pensamiento orientado a soluciones mediante flujos deterministas y macros"
+                      data-en="Solution-oriented thinking translating complex rules into deterministic workflows">Pensamiento orientado a soluciones mediante flujos deterministas y macros</span>
+              </div>
+              <div class="voktria-feat-cell">
+                <span class="voktria-feat-idx" style="color:var(--emerald);">04//</span>
+                <span data-es="Desarrollo de herramientas funcionales diseñadas para operaciones reales"
+                      data-en="Development of practical, offline-ready tooling built for live operations">Desarrollo de herramientas funcionales diseñadas para operaciones reales</span>
+              </div>
+              <div class="voktria-feat-cell">
+                <span class="voktria-feat-idx" style="color:var(--emerald);">05//</span>
+                <span data-es="Contribución más allá de las responsabilidades habituales del puesto"
+                      data-en="Contribution beyond core Customer Care Agent responsibilities">Contribución más allá de las responsabilidades habituales del puesto</span>
+              </div>
+              <div class="voktria-feat-cell">
+                <span class="voktria-feat-idx" style="color:var(--emerald);">06//</span>
+                <span data-es="Reconocimiento profesional traducido en un ascenso y nuevas oportunidades"
+                      data-en="Professional recognition resulting in a promotion and additional opportunities">Reconocimiento profesional traducido en un ascenso y nuevas oportunidades</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 SECONDARY PORTFOLIO CARDS -->
+        <div class="port-cards">
+          <article class="p-card" data-pcat="media">
+            <div>
+              <span class="mono" style="font-size:11px; color:var(--accent); font-weight:700;">YOUTUBE · @OSIRIS7998</span>
+              <h3 style="font-size:1.05rem; font-weight:800; margin:6px 0;" data-es="Producción @osiris7998 &amp; Motor SVG" data-en="@osiris7998 Production &amp; SVG Engine">Producción @osiris7998 &amp; Motor SVG</h3>
+              <p style="font-size:0.85rem; color:var(--ink-sec);"
+                 data-es="Creación audiovisual de alta retención respaldada por herramientas propias para transformar texto y archivos SRT en subtítulos vectoriales SVG limpios."
+                 data-en="High-retention audiovisual production backed by custom code utilities that transform raw text and SRT files into clean vector SVG captions.">
+                Creación audiovisual de alta retención respaldada por herramientas propias para transformar texto y archivos SRT en subtítulos vectoriales SVG limpios.
+              </p>
+            </div>
+            <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:12px; color:var(--accent); text-decoration:none; font-weight:700;">youtube.com/@osiris7998 ↗</a>
+          </article>
+
+          <article class="p-card" data-pcat="ai">
+            <div>
+              <span class="mono" style="font-size:11px; color:var(--emerald); font-weight:700;">UPWORK · PRODUCTIVE PLAYHOUSE</span>
+              <h3 style="font-size:1.05rem; font-weight:800; margin:6px 0;" data-es="Auditoría Técnica de Modelos de IA" data-en="Technical AI Model Auditing">Auditoría Técnica de Modelos de IA</h3>
+              <p style="font-size:0.85rem; color:var(--ink-sec);"
+                 data-es="Evaluación en tiempo real de modelos conversacionales de voz y texto: precisión factual, seguimiento de instrucciones complejas y seguridad de datos (PII)."
+                 data-en="Real-time evaluation of conversational voice and text AI models: factual accuracy, complex instruction adherence, and data privacy (PII) safety.">
+                Evaluación en tiempo real de modelos conversacionales de voz y texto: precisión factual, seguimiento de instrucciones complejas y seguridad de datos (PII).
+              </p>
+            </div>
+            <a href="https://www.productiveplayhouse.com/" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:12px; color:var(--accent); text-decoration:none; font-weight:700;">Productive Playhouse · Upwork ↗</a>
+          </article>
+
+          <article class="p-card" data-pcat="apps media ai">
+            <div>
+              <span class="mono" style="font-size:11px; color:var(--amber); font-weight:700;">MICRO-APPS &amp; GROWTH TOOLING</span>
+              <h3 style="font-size:1.05rem; font-weight:800; margin:6px 0;" data-es="Automatización Web &amp; Calculadora ROI" data-en="Web Automation &amp; ROI Calculator">Automatización Web &amp; Calculadora ROI</h3>
+              <p style="font-size:0.85rem; color:var(--ink-sec);"
+                 data-es="Herramientas web ligeras offline-first: generador dinámico de flujos operativos en un clic y simulador interactivo de captura de ingresos para negocios."
+                 data-en="Lightweight offline-first web tools: one-click dynamic operational workflow generator and interactive revenue-capture ROI simulator for businesses.">
+                Herramientas web ligeras offline-first: generador dinámico de flujos operativos en un clic y simulador interactivo de captura de ingresos para negocios.
+              </p>
+            </div>
+            <button type="button" id="btnOpenCallCenterBanner" class="ctrl-btn" style="border-color:var(--accent); color:var(--accent); width:fit-content;">
+              <span data-es="Abrir Micro-Apps Interactivas →" data-en="Open Interactive Micro-Apps →">Abrir Micro-Apps Interactivas →</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 03 // TRAYECTORIA & CREDENCIALES (#trayectoria) -->
+      <section id="trayectoria" class="block reg-tl">
+        <span class="sec-tag" data-es="03 // TRAYECTORIA &amp; CREDENCIALES" data-en="03 // EXPERIENCE &amp; CREDENTIALS">03 // TRAYECTORIA &amp; CREDENCIALES</span>
+        <h2 class="sec-title" data-es="Trayectoria &amp; Credenciales" data-en="Experience &amp; Credentials">Trayectoria &amp; Credenciales</h2>
+
+        <div class="timeline-stack">
+          <article class="tl-card" style="border-left-color:var(--emerald);">
+            <div class="tl-top">
+              <div>
+                <h3 style="font-size:1.02rem; font-weight:800;" data-es="AI Model Evaluator" data-en="AI Model Evaluator">AI Model Evaluator</h3>
+                <p class="mono" style="font-size:12px; color:var(--emerald); font-weight:700;" data-es="Productive Playhouse · Remoto (Upwork)" data-en="Productive Playhouse · Remote (Upwork)">Productive Playhouse · Remoto (Upwork)</p>
+              </div>
+              <span class="tl-period" data-es="2026 – Presente" data-en="2026 – Present">2026 – Presente</span>
+            </div>
+            <p style="font-size:0.87rem; color:var(--ink-sec);"
+               data-es="Auditoría técnica de modelos conversacionales de voz y texto en tiempo real: coherencia factual, seguimiento de instrucciones complejas, localización natural y resguardo de privacidad (PII)."
+               data-en="Technical auditing of real-time conversational voice and text AI models: factual consistency, complex instruction adherence, natural localization, and data privacy (PII) protection.">
+              Auditoría técnica de modelos conversacionales de voz y texto en tiempo real: coherencia factual, seguimiento de instrucciones complejas, localización natural y resguardo de privacidad (PII).
+            </p>
+          </article>
+
+          <article class="tl-card">
+            <div class="tl-top">
+              <div>
+                <h3 style="font-size:1.02rem; font-weight:800;" data-es="Desarrollador Web &amp; Creador Digital Independiente" data-en="Independent Web Developer &amp; Digital Creator">Desarrollador Web &amp; Creador Digital Independiente</h3>
+                <p class="mono" style="font-size:12px; color:var(--accent); font-weight:700;" data-es="Proyectos Propios / @osiris7998" data-en="Independent Projects / @osiris7998">Proyectos Propios / @osiris7998</p>
+              </div>
+              <span class="tl-period" data-es="Activo" data-en="Active">Activo</span>
+            </div>
+            <p style="font-size:0.87rem; color:var(--ink-sec);"
+               data-es="Construcción de aplicaciones web full-stack, micro-herramientas de automatización creativa (SVG/video), landing pages orientadas a conversión y producción de contenido digital."
+               data-en="Building full-stack web applications, creative automation micro-tools (SVG/video), conversion-focused landing pages, and digital media production.">
+              Construcción de aplicaciones web full-stack, micro-herramientas de automatización creativa (SVG/video), landing pages orientadas a conversión y producción de contenido digital.
+            </p>
+          </article>
+
+          <article class="tl-card" style="border-left-color:var(--line-strong);">
+            <div class="tl-top">
+              <div>
+                <h3 style="font-size:1.02rem; font-weight:800;" data-es="Background Comercial: Operaciones B2B &amp; E-Commerce (U.S. Market)" data-en="Commercial Background: B2B &amp; E-Commerce Operations (U.S. Market)">Background Comercial: Operaciones B2B &amp; E-Commerce (U.S. Market)</h3>
+                <p class="mono" style="font-size:12px; color:var(--ink-sec); font-weight:700;">AT&amp;T Business, CCSI, Concentrix, Cox</p>
+              </div>
+              <span class="tl-period">2021 – 2026</span>
+            </div>
+            <p style="font-size:0.87rem; color:var(--ink-sec);"
+               data-es="+4 años en ventas consultivas B2B, negociación y operaciones digitales en vivo para cuentas en EE. UU. (EN/ES). Base práctica de negocio de donde surgieron los flujos que hoy automatizo con software."
+               data-en="4+ years in consultative B2B sales, negotiation, and live digital operations for U.S. accounts (EN/ES). The practical business foundation behind the operational workflows I now automate with software.">
+              +4 años en ventas consultivas B2B, negociación y operaciones digitales en vivo para cuentas en EE. UU. (EN/ES). Base práctica de negocio de donde surgieron los flujos que hoy automatizo con software.
+            </p>
+          </article>
+        </div>
+
+        <!-- COMPACT VERIFIED CREDENTIAL BAR (EXACT ORIGINAL GOOGLE ACTÍVATE SVG PRESERVED FOR THUMB + MODAL) -->
+        <div id="certificados" class="cred-compact-bar">
+          <div class="cred-compact-left">
+            <div class="cred-thumb" data-zoom-svg="origCertSvg1" title="Ampliar certificado oficial">
+              <svg id="origCertSvg1" viewBox="0 0 1000 536" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Certificado Oficial Google Actívate Iván Osiris Olguín Becerra">
+                <rect width="1000" height="536" fill="#ffffff"/>
+                <rect x="0" y="0" width="250" height="12" fill="#4285F4"/>
+                <rect x="250" y="0" width="250" height="12" fill="#EA4335"/>
+                <rect x="500" y="0" width="250" height="12" fill="#FBBC05"/>
+                <rect x="750" y="0" width="250" height="12" fill="#34A853"/>
+
+                <text x="52" y="78" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">
+                  <tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan><tspan fill="#202124"> Actívate</tspan>
+                </text>
+                <text x="948" y="62" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#3c4043">IAB Europe · The Open University</text>
+                <text x="948" y="82" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#5f6368">Grow with Google</text>
+
+                <text x="52" y="138" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#5f6368">CERTIFICADO OFICIAL DE FINALIZACIÓN</text>
+                <text x="52" y="192" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#202124">Iván Osiris Olguín Becerra</text>
+                <line x1="52" y1="214" x2="948" y2="214" stroke="#dadce0" stroke-width="1.5"/>
+
+                <text x="52" y="252" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#3c4043">Se otorga el presente reconocimiento por haber completado y aprobado el examen final del curso:</text>
+                <text x="52" y="298" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#1a73e8">Fundamentos de Marketing Digital</text>
+                <text x="52" y="334" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#3c4043">Duración acreditada: 40 horas (26 módulos completados)</text>
+
+                <line x1="52" y1="376" x2="948" y2="376" stroke="#dadce0" stroke-width="1.5"/>
+
+                <text x="52" y="416" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3c4043">Fecha de finalización: <tspan font-weight="700">6 de diciembre de 2021</tspan></text>
+                <text x="52" y="444" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#3c4043">Cuenta acreditada: <tspan font-weight="700">ivanolguin333@gmail.com</tspan></text>
+                <text x="52" y="472" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1a73e8">https://learndigital.withgoogle.com/link/1nur091p2ww</text>
+
+                <rect x="716" y="400" width="232" height="84" rx="8" fill="#f8f9fa" stroke="#dadce0" stroke-width="1.5"/>
+                <text x="832" y="428" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#5f6368">ID DEL CERTIFICADO</text>
+                <text x="832" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#202124">FHL W57 T6K</text>
+              </svg>
+            </div>
+
+            <div>
+              <span class="mono" style="font-size:10.5px; color:var(--accent); font-weight:700; display:block;"
+                    data-es="CREDENCIAL VERIFICADA // GOOGLE ACTÍVATE · IAB EUROPE · THE OPEN UNIVERSITY"
+                    data-en="VERIFIED CREDENTIAL // GOOGLE ACTÍVATE · IAB EUROPE · THE OPEN UNIVERSITY">CREDENCIAL VERIFICADA // GOOGLE ACTÍVATE · IAB EUROPE · THE OPEN UNIVERSITY</span>
+              <strong style="font-size:0.98rem; font-weight:800; display:block; margin-top:2px;"
+                      data-es="Fundamentos de Marketing Digital"
+                      data-en="Fundamentals of Digital Marketing">Fundamentos de Marketing Digital</strong>
+              <span class="mono" style="font-size:11.5px; color:var(--ink-sec); display:block; margin-top:2px;"
+                    data-es="40 horas · 26 módulos · ID: FHL W57 T6K"
+                    data-en="40 hours · 26 modules · ID: FHL W57 T6K">40 horas · 26 módulos · ID: FHL W57 T6K</span>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+            <button type="button" id="btnCopyCert" class="ctrl-btn" title="Copiar ID de credencial">
+              ID: FHL W57 T6K
+            </button>
+            <button type="button" class="ctrl-btn" data-zoom-svg="origCertSvg1" data-es="Ampliar Certificado ⤢" data-en="Expand Certificate ⤢">Ampliar Certificado ⤢</button>
+            <a href="https://learndigital.withgoogle.com/link/1nur091p2ww" target="_blank" rel="noopener noreferrer" class="btn btn-accent" style="padding:7px 12px; font-size:0.78rem;">
+              <span data-es="Verificar Credencial ↗" data-en="Verify Credential ↗">Verificar Credencial ↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 04 // CONTACTO DIRECTO (#contacto) -->
+      <section id="contacto" class="block reg-tl reg-br" style="border-bottom:none;">
+        <span class="sec-tag" data-es="04 // CONTACTO DIRECTO" data-en="04 // DIRECT CONTACT">04 // CONTACTO DIRECTO</span>
+        <h2 class="sec-title" data-es="Contacto Directo" data-en="Direct Contact">Contacto Directo</h2>
+
+        <div class="hub-links">
+          <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--emerald);">UPWORK · AI QA</span>
+            <strong style="font-size:0.86rem;">Productive Playhouse ↗</strong>
+          </a>
+          <a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--accent);">YOUTUBE</span>
+            <strong style="font-size:0.86rem;">@osiris7998 ↗</strong>
+          </a>
+          <a href="https://github.com/IvanOsiris" target="_blank" rel="noopener noreferrer" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--ink-sec);">GITHUB</span>
+            <strong style="font-size:0.86rem;">@IvanOsiris ↗</strong>
+          </a>
+          <a href="https://wa.me/525650208544" target="_blank" rel="noopener noreferrer" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--emerald);">WHATSAPP</span>
+            <strong style="font-size:0.86rem;">+52 56 5020 8544 ↗</strong>
+          </a>
+          <button type="button" id="btnCopyEmailHub" class="hub-node">
+            <span class="mono" style="font-size:10px; color:var(--ink-sec);" data-es="COPIAR EMAIL" data-en="COPY EMAIL">COPIAR EMAIL</span>
+            <strong style="font-size:0.82rem; overflow-wrap:anywhere;">ivanolguin333@gmail.com</strong>
+          </button>
+        </div>
+
+        <form id="personalContactForm" style="border:1px solid var(--line); background:var(--bg-panel); padding:18px;">
+          <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;">
+            <button type="button" class="ctrl-btn preset-btn" data-preset="web" data-es="Desarrollo de App / Herramienta Web" data-en="Web App / Custom Tool Development">Desarrollo de App / Herramienta Web</button>
+            <button type="button" class="ctrl-btn preset-btn" data-preset="media" data-es="Contenido &amp; Marketing Digital" data-en="Digital Content &amp; Marketing">Contenido &amp; Marketing Digital</button>
+            <button type="button" class="ctrl-btn preset-btn" data-preset="ai" data-es="Proyecto de IA / Automatización" data-en="AI / Automation Project">Proyecto de IA / Automatización</button>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin-bottom:12px;">
+            <div>
+              <label for="cName" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="NOMBRE / EMPRESA" data-en="NAME / COMPANY">NOMBRE / EMPRESA</label>
+              <input id="cName" type="text" required placeholder="Ej. Nombre / Proyecto o Empresa" data-ph-es="Ej. Nombre / Proyecto o Empresa" data-ph-en="E.g. Name / Project or Company" style="width:100%; padding:10px 12px;" />
+            </div>
+            <div>
+              <label for="cTopic" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="ASUNTO" data-en="SUBJECT">ASUNTO</label>
+              <select id="cTopic" style="width:100%; padding:10px 12px;">
+                <option value="Desarrollo de App / Herramienta Web" data-es="Desarrollo de App / Herramienta Web" data-en="Web App / Custom Tool Development">Desarrollo de App / Herramienta Web</option>
+                <option value="Contenido &amp; Marketing Digital" data-es="Contenido &amp; Marketing Digital" data-en="Digital Content &amp; Marketing">Contenido &amp; Marketing Digital</option>
+                <option value="Proyecto de IA / Automatización" data-es="Proyecto de IA / Automatización" data-en="AI / Automation Project">Proyecto de IA / Automatización</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-bottom:14px;">
+            <label for="cMessage" class="mono" style="font-size:11px; color:var(--ink-sec); display:block; margin-bottom:4px;" data-es="MENSAJE" data-en="MESSAGE">MENSAJE</label>
+            <textarea id="cMessage" rows="3" required placeholder="Hola Iván, me interesa platicar sobre un proyecto..." data-ph-es="Hola Iván, me interesa platicar sobre un proyecto..." data-ph-en="Hi Iván, I'd like to discuss a project..." style="width:100%; padding:10px 12px;"></textarea>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button type="submit" class="btn btn-emerald">
+              <span data-es="Enviar por WhatsApp ↗" data-en="Send via WhatsApp ↗">Enviar por WhatsApp ↗</span>
+            </button>
+            <button type="button" id="btnSendMailForm" class="btn">
+              <span data-es="Abrir en Cliente de Correo" data-en="Open in Email App">Abrir en Cliente de Correo</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+    </div>
+
+    <!-- ======================================================================
+         SUB-VIEW (LINKED FROM MICRO-APPS CARD) // DYNAMIC WORKFLOWS & ROI
+         ====================================================================== -->
+    <div id="viewCallCenter" class="page-view">
+
+      <div class="subpage-banner">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+          <button type="button" id="btnBackToPersonalTop" class="btn">
+            <span data-es="← Volver al Portafolio" data-en="← Back to Portfolio">← Volver al Portafolio</span>
+          </button>
+          <span class="mono" style="font-size:11px; color:var(--accent); font-weight:700;" data-es="MICRO-APPS INTERACTIVAS // AUTOMATIZACIÓN WEB &amp; GROWTH TOOLING" data-en="INTERACTIVE MICRO-APPS // WEB AUTOMATION &amp; GROWTH TOOLING">MICRO-APPS INTERACTIVAS // AUTOMATIZACIÓN WEB &amp; GROWTH TOOLING</span>
+        </div>
+        <h2 class="sec-title" style="margin-top:14px;" data-es="Micro-Apps Web: Generador Dinámico de Flujos &amp; Simulador ROI" data-en="Web Micro-Apps: Dynamic Workflow Generator &amp; ROI Simulator">Micro-Apps Web: Generador Dinámico de Flujos &amp; Simulador ROI</h2>
+        <p class="sec-lead"
+           data-es="Utilidades web ligeras offline-first construidas en JavaScript sin dependencias: motor parametrizable de flujos operativos en un clic con síntesis Web Speech TTS y simulador interactivo de captura de ingresos."
+           data-en="Dependency-free offline-first web utilities built in vanilla JavaScript: one-click parameterized workflow generator with Web Speech TTS and interactive revenue-capture ROI simulator.">
+          Utilidades web ligeras offline-first construidas en JavaScript sin dependencias: motor parametrizable de flujos operativos en un clic con síntesis Web Speech TTS y simulador interactivo de captura de ingresos.
+        </p>
+      </div>
+
+      <!-- MODULE A: DYNAMIC WORKFLOW GENERATOR -->
+      <section class="block reg-tl">
+        <span class="sec-tag" data-es="MÓDULO A // AUTOMATIZACIÓN WEB OFFLINE-FIRST" data-en="MODULE A // OFFLINE-FIRST WEB AUTOMATION">MÓDULO A // AUTOMATIZACIÓN WEB OFFLINE-FIRST</span>
+        <h3 class="sec-title" style="font-size:1.3rem;" data-es="Generador Dinámico de Flujos Operativos en 1 Clic" data-en="1-Click Dynamic Operational Workflow Generator">Generador Dinámico de Flujos Operativos en 1 Clic</h3>
+
+        <div class="console-box" style="margin-top:14px;">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:10px;">
+            <div>
+              <label for="ccOrder" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;">ORDER / ID #</label>
+              <input id="ccOrder" type="text" value="#HT-88412" style="width:100%; padding:9px 11px;" />
+            </div>
+            <div>
+              <label for="ccAmount" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;">AMOUNT ($)</label>
+              <input id="ccAmount" type="text" value="$74.90" style="width:100%; padding:9px 11px;" />
+            </div>
+            <div>
+              <label for="ccScenario" class="mono" style="font-size:10.5px; color:var(--ink-sec); display:block; margin-bottom:4px;">WORKFLOW TRIGGER</label>
+              <select id="ccScenario" style="width:100%; padding:9px 11px;">
+                <option value="wismo">Logistics / Live Carrier Tracking</option>
+                <option value="hold">Payment Gateway Pre-Auth Hold</option>
+                <option value="pickup">Fulfillment Pickup Ready</option>
+                <option value="returns">Automated RMA Return Label</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-top:12px;">
+            <span id="ccPolicyNote" class="mono" style="font-size:11px; color:var(--emerald);">RULE: Validate 2 order identifiers before dispatching tracking payload.</span>
+            <button type="button" id="btnCcToggleLang" class="ctrl-btn" style="border-color:var(--accent);" data-es="SALIDA: EN ⇄ ES" data-en="OUTPUT: EN ⇄ ES">SALIDA: EN ⇄ ES</button>
+          </div>
+
+          <div id="ccScriptBox" class="script-readout"></div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button type="button" id="btnCcCopy" class="btn btn-accent">
+              <span data-es="Copiar Respuesta en 1 Clic" data-en="1-Click Copy Payload">Copiar Respuesta en 1 Clic</span>
+            </button>
+            <button type="button" id="btnCcSpeak" class="btn">
+              <span data-es="Sintetizar Audio TTS" data-en="Web Speech TTS Preview">Sintetizar Audio TTS</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODULE B: AUTOMATED DISPATCH + ROI SIMULATOR -->
+      <section class="block reg-tl" style="border-bottom:none;">
+        <span class="sec-tag" data-es="MÓDULO B // GROWTH TOOLING &amp; CONVERSIÓN COMERCIAL" data-en="MODULE B // GROWTH TOOLING &amp; REVENUE CONVERSION">MÓDULO B // GROWTH TOOLING &amp; CONVERSIÓN COMERCIAL</span>
+        <h3 class="sec-title" style="font-size:1.3rem;" data-es="Despacho Instantáneo SMS &amp; Simulador Interactivo de ROI" data-en="Instant SMS Dispatch &amp; Interactive Revenue ROI Simulator">Despacho Instantáneo SMS &amp; Simulador Interactivo de ROI</h3>
+
+        <div class="split-2" style="margin-top:16px;">
+          <!-- Left: Automated Action-to-SMS Payload Builder -->
+          <div class="console-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <strong class="mono" style="font-size:12px;" data-es="MOTOR DE RESOLUCIÓN RÁPIDA (1 CLIC → SMS)" data-en="RAPID RESOLUTION ENGINE (1 CLICK → SMS)">MOTOR DE RESOLUCIÓN RÁPIDA (1 CLIC → SMS)</strong>
+              <span class="mono" style="font-size:10.5px; color:var(--accent);">LIVE TOOL</span>
+            </div>
+
+            <div id="ccTicketList">
+              <div class="ticket-card active" data-tk="0">
+                <div style="display:flex; justify-content:space-between; font-size:11px;" class="mono">
+                  <strong>CASE-401 · Marcus Vance (Austin, TX)</strong>
+                  <span style="color:var(--accent);" data-es="PRIORIDAD" data-en="PRIORITY">PRIORIDAD</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--ink-sec); margin-top:4px;"
+                   data-es="Orden #LS-4829 ($168 USD): producto reportado con defecto de fábrica; requiere despacho de reemplazo express automatizado."
+                   data-en="Order #LS-4829 ($168 USD): item reported with factory defect; triggers automated express replacement workflow.">
+                  Orden #LS-4829 ($168 USD): producto reportado con defecto de fábrica; requiere despacho de reemplazo express automatizado.
+                </p>
+              </div>
+
+              <div class="ticket-card" data-tk="1">
+                <div style="display:flex; justify-content:space-between; font-size:11px;" class="mono">
+                  <strong>CASE-402 · Elena Rodriguez (San Antonio, TX)</strong>
+                  <span style="color:var(--emerald);" data-es="ACTUALIZACIÓN" data-en="UPDATE">ACTUALIZACIÓN</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--ink-sec); margin-top:4px;"
+                   data-es="Orden #LS-4791: actualización de dirección (#14B en lugar de #4B) antes del cierre de guía logística."
+                   data-en="Order #LS-4791: shipping unit update (#14B instead of #4B) prior to fulfillment batch lock.">
+                  Orden #LS-4791: actualización de dirección (#14B en lugar de #4B) antes del cierre de guía logística.
+                </p>
+              </div>
+            </div>
+
+            <p class="mono" style="font-size:11px; color:var(--ink-sec); margin:10px 0 6px;" data-es="SELECCIONAR FLUJO → GENERAR MENSAJE TRANSACCIONAL:" data-en="SELECT WORKFLOW → GENERATE TRANSACTIONAL SMS:">SELECCIONAR FLUJO → GENERAR MENSAJE TRANSACCIONAL:</p>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" class="ctrl-btn tk-action" data-act="replace" data-es="Reemplazo Express" data-en="Express Replacement">Reemplazo Express</button>
+              <button type="button" class="ctrl-btn tk-action" data-act="refund" data-es="Reembolso Total" data-en="Full Refund">Reembolso Total</button>
+              <button type="button" class="ctrl-btn tk-action" data-act="address" data-es="Dirección Corregida" data-en="Address Updated">Dirección Corregida</button>
+            </div>
+
+            <div id="ccSmsOutput" class="script-readout" style="min-height:88px;"></div>
+            <button type="button" id="btnCopySmsOut" class="btn btn-emerald" style="width:100%;">
+              <span data-es="Copiar Mensaje Transaccional" data-en="Copy Transactional SMS">Copiar Mensaje Transaccional</span>
+            </button>
+          </div>
+
+          <!-- Right: Interactive Revenue Capture ROI Simulator -->
+          <div class="console-box">
+            <strong class="mono" style="font-size:12px; display:block; margin-bottom:12px;" data-es="SIMULADOR INTERACTIVO DE CAPTURA DE INGRESOS (ROI)" data-en="INTERACTIVE REVENUE CAPTURE &amp; ROI SIMULATOR">SIMULADOR INTERACTIVO DE CAPTURA DE INGRESOS (ROI)</strong>
+
+            <div style="margin-bottom:14px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
+                <span data-es="Leads / contactos entrantes por semana" data-en="Inbound leads / inquiries per week">Leads / contactos entrantes por semana</span>
+                <span id="lblRoiCalls" class="mono">60</span>
+              </div>
+              <input id="rngRoiCalls" type="range" min="15" max="250" step="5" value="60" />
+            </div>
+
+            <div style="margin-bottom:14px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
+                <span data-es="% Fuga por demora de respuesta" data-en="% Drop-off from slow response">% Fuga por demora de respuesta</span>
+                <span id="lblRoiMissed" class="mono">30%</span>
+              </div>
+              <input id="rngRoiMissed" type="range" min="10" max="70" step="5" value="30" />
+            </div>
+
+            <div style="margin-bottom:16px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.83rem; font-weight:700; margin-bottom:4px;">
+                <span data-es="Ticket promedio por venta / servicio (USD)" data-en="Average order / deal value (USD)">Ticket promedio por venta / servicio (USD)</span>
+                <span id="lblRoiTicket" class="mono">$140 USD</span>
+              </div>
+              <input id="rngRoiTicket" type="range" min="40" max="600" step="10" value="140" />
+            </div>
+
+            <div class="metrics-grid" style="margin:0 0 14px 0;">
+              <div class="metric-cell">
+                <small data-es="INGRESO EN RIESGO / MES" data-en="REVENUE AT RISK / MO">INGRESO EN RIESGO / MES</small>
+                <strong id="outRoiRisk" style="color:var(--amber);">$3,250</strong>
+              </div>
+              <div class="metric-cell">
+                <small data-es="OPERACIÓN MANUAL TRADICIONAL" data-en="TRADITIONAL MANUAL COST">OPERACIÓN MANUAL TRADICIONAL</small>
+                <strong>~$3,200/mo</strong>
+              </div>
+              <div class="metric-cell">
+                <small data-es="FLUJO WEB AUTOMATIZADO" data-en="AUTOMATED WEB WORKFLOW">FLUJO WEB AUTOMATIZADO</small>
+                <strong style="color:var(--emerald);">$697/mo</strong>
+              </div>
+            </div>
+
+            <button type="button" id="btnBackToPersonalBottom" class="btn" style="width:100%;">
+              <span data-es="← Regresar al Portafolio Principal" data-en="← Return to Main Portfolio">← Regresar al Portafolio Principal</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ======================================================================
+         VIEW 2 (TOP TAB 02) // DEMO EN VIVO: VOKTRIA OS (IFRAME + FULLSCREEN)
+         ====================================================================== -->
+    <div id="viewVoktria" class="page-view">
+      <div class="subpage-banner">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+            <button type="button" id="btnBackFromVoktriaTop" class="btn">
+              <span data-es="← Volver a Perfil &amp; Portafolio" data-en="← Back to Profile &amp; Portfolio">← Volver a Perfil &amp; Portafolio</span>
+            </button>
+            <span class="voktria-stencil-pill">
+              <span class="status-dot"></span>
+              <span data-es="02 // VOKTRIA OS·5.0 · DEMO INTERACTIVA EN VIVO" data-en="02 // VOKTRIA OS·5.0 · LIVE INTERACTIVE DEMO">02 // VOKTRIA OS·5.0 · DEMO INTERACTIVA EN VIVO</span>
+            </span>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+            <button type="button" id="btnReloadVoktriaFrame" class="ctrl-btn">
+              <span data-es="↻ Recargar Aplicación" data-en="↻ Reload App">↻ Recargar Aplicación</span>
+            </button>
+            <a href="./voktria.html" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+              <span data-es="Abrir VOKTRIA en Pantalla Completa (voktria.html) ↗" data-en="Open VOKTRIA Fullscreen (voktria.html) ↗">Abrir VOKTRIA en Pantalla Completa (voktria.html) ↗</span>
+            </a>
+          </div>
+        </div>
+        <h2 class="sec-title" style="margin-top:12px;" data-es="VOKTRIA OS·5.0 — Arquitectura Web Full-Stack en Tiempo Real &amp; Suite Operativa con IA" data-en="VOKTRIA OS·5.0 — Real-Time Full-Stack Web Architecture &amp; AI Operations Suite">VOKTRIA OS·5.0 — Arquitectura Web Full-Stack en Tiempo Real &amp; Suite Operativa con IA</h2>
+        <p class="sec-lead"
+           data-es="Explora en vivo los 12 módulos interactivos del sistema (telemetría WebSockets, motor relacional CRM/Tickets, síntesis acústica Web Audio DSP, copiloto de IA, exportación CSV y matriz RBAC/JWT) o ábrelo en pantalla completa."
+           data-en="Explore all 12 real-time interactive modules right here (WebSocket telemetry, relational CRM/Ticketing engine, Web Audio DSP synthesis, AI copilot, CSV export &amp; RBAC/JWT matrix) or open in fullscreen.">
+          Explora en vivo los 12 módulos interactivos del sistema (telemetría WebSockets, motor relacional CRM/Tickets, síntesis acústica Web Audio DSP, copiloto de IA, exportación CSV y matriz RBAC/JWT) o ábrelo en pantalla completa.
+        </p>
+      </div>
+
+      <section class="block" style="padding:12px; border-bottom:none;">
+        <div class="voktria-iframe-wrap">
+          <iframe
+            id="voktriaEmbeddedIframe"
+            src="./voktria.html"
+            title="VOKTRIA OS 5.0 Full-Stack Web & AI Platform"
+            loading="lazy"
+            allow="microphone; clipboard-read; clipboard-write"
+          ></iframe>
+        </div>
+      </section>
+    </div>
+
+    <!-- FOOTER WITH UPDATED NAVIGATION ORDER -->
+    <footer class="block mono" style="padding:18px 16px; background:var(--bg-panel); border-bottom:none; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; font-size:11px; color:var(--ink-sec);">
+      <span>© <span id="yrSpan">2026</span> IVÁN OSIRIS</span>
+      <nav class="footer-nav" id="footerPersonalNav" aria-label="Enlaces del pie de página">
+        <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+        <a href="#perfil" data-es="Qué Hago" data-en="What I Do">Qué Hago</a>
+        <a href="#portafolio" data-es="Portafolio" data-en="Portfolio">Portafolio</a>
+        <a href="#trayectoria" data-es="Trayectoria" data-en="Experience">Trayectoria</a>
+        <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+      </nav>
+      <span>WEB APPS · AI · DIGITAL MEDIA</span>
+    </footer>
+
+  </main>
+
+  <!-- ERGONOMIC MOBILE BOTTOM DOCK (5 SECTIONS IN NEW ORDER) -->
+  <nav class="mobile-dock" id="mobilePersonalDock" aria-label="Navegación móvil">
+    <a href="#inicio" class="dock-link active" data-dock="inicio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span data-es="Inicio" data-en="Home">Inicio</span>
+    </a>
+    <a href="#perfil" class="dock-link" data-dock="perfil">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <span data-es="Qué Hago" data-en="What I Do">Qué Hago</span>
+    </a>
+    <a href="#portafolio" class="dock-link" data-dock="portafolio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      <span data-es="Portafolio" data-en="Portfolio">Portafolio</span>
+    </a>
+    <a href="#trayectoria" class="dock-link" data-dock="trayectoria">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+      <span data-es="Trayectoria" data-en="Experience">Trayectoria</span>
+    </a>
+    <a href="#contacto" class="dock-link" data-dock="contacto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span data-es="Contacto" data-en="Contact">Contacto</span>
+    </a>
+  </nav>
+
+  <!-- FULLSCREEN CERTIFICATE ZOOM LIGHTBOX -->
+  <div id="certLightbox" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Certificado Google Actívate">
+    <div class="modal-window">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;" class="mono">
+        <span style="font-size:12px; font-weight:700;">GOOGLE ACTÍVATE · ID: FHL W57 T6K</span>
+        <button type="button" id="btnCloseLightbox" class="ctrl-btn" data-es="✕ CERRAR" data-en="✕ CLOSE">✕ CERRAR</button>
+      </div>
+      <div id="lightboxMount" style="background:#ffffff; border-radius:4px; overflow:hidden;"></div>
+    </div>
+  </div>
+
+  <!-- VOKTRIA OS·5.0 TECHNICAL ARCHITECTURE & TRANSPARENCY MODAL -->
+  <div id="voktriaArchModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="voktriaArchTitle">
+    <div class="modal-window" style="max-width:780px; padding:22px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid var(--line); padding-bottom:12px; margin-bottom:14px;">
+        <div>
+          <span class="mono" style="font-size:10.5px; color:var(--accent); font-weight:700;">VOKTRIA OS·5.0 // SWISS TACTICAL FULL-STACK ARCHITECTURE</span>
+          <h3 id="voktriaArchTitle" style="font-size:1.2rem; font-weight:800; margin-top:2px;" data-es="Ficha Técnica, Stack &amp; Arquitectura del Sistema" data-en="Technical Specification, Stack &amp; System Architecture">Ficha Técnica, Stack &amp; Arquitectura del Sistema</h3>
+        </div>
+        <button type="button" id="btnCloseVoktriaArch" class="ctrl-btn" data-es="✕ CERRAR" data-en="✕ CLOSE">✕ CERRAR</button>
+      </div>
+
+      <div class="voktria-arch-grid">
+        <div class="voktria-arch-box">
+          <strong class="mono" style="font-size:11px; color:var(--emerald); display:block; margin-bottom:6px;" data-es="INGENIERÍA FULL-STACK (NÚCLEO DEL PROYECTO)" data-en="FULL-STACK ENGINEERING (PROJECT CORE)">INGENIERÍA FULL-STACK (NÚCLEO DEL PROYECTO)</strong>
+          <ul style="padding-left:16px; font-size:0.81rem; color:var(--ink-sec); display:flex; flex-direction:column; gap:5px;">
+            <li data-es="Frontend: React 18 + TypeScript + Tailwind + Sistema visual Swiss Tactical Carbon/Paper + PWA." data-en="Frontend: React 18 + TypeScript + Tailwind + Swiss Tactical Carbon/Paper Design System + PWA.">Frontend: React 18 + TypeScript + Tailwind + Sistema visual Swiss Tactical Carbon/Paper + PWA.</li>
+            <li data-es="Backend: Node.js + Express + Socket.IO + JWT con revocación y matriz RBAC de 15 permisos." data-en="Backend: Node.js + Express + Socket.IO + JWT revocation &amp; 15-permission RBAC matrix.">Backend: Node.js + Express + Socket.IO + JWT con revocación y matriz RBAC de 15 permisos.</li>
+            <li data-es="Persistencia: PostgreSQL 15 + Prisma ORM (20 modelos relacionales) y Docker Compose." data-en="Persistence: PostgreSQL 15 + Prisma ORM (20 relational models) &amp; Docker Compose.">Persistencia: PostgreSQL 15 + Prisma ORM (20 modelos relacionales) y Docker Compose.</li>
+            <li data-es="Audio DSP &amp; IA: Síntesis Web Audio ITU-T Q.23 DTMF, copiloto asistido por IA y exportación CSV." data-en="Audio DSP &amp; AI: Web Audio ITU-T Q.23 DTMF synthesis, AI-assisted copilot &amp; CSV analytics export.">Audio DSP &amp; IA: Síntesis Web Audio ITU-T Q.23 DTMF, copiloto asistido por IA y exportación CSV.</li>
+          </ul>
+        </div>
+
+        <div class="voktria-arch-box">
+          <strong class="mono" style="font-size:11px; color:var(--amber); display:block; margin-bottom:6px;" data-es="DEMO INTERACTIVA PÚBLICA (SANDBOX EN NAVEGADOR)" data-en="PUBLIC INTERACTIVE DEMO (IN-BROWSER SANDBOX)">DEMO INTERACTIVA PÚBLICA (SANDBOX EN NAVEGADOR)</strong>
+          <ul style="padding-left:16px; font-size:0.81rem; color:var(--ink-sec); display:flex; flex-direction:column; gap:5px;">
+            <li data-es="Ejecuta los 12 módulos interactivos mediante un motor de estado relacional en memoria del navegador." data-en="Runs all 12 interactive modules backed by an in-memory relational browser state engine.">Ejecuta los 12 módulos interactivos mediante un motor de estado relacional en memoria del navegador.</li>
+            <li data-es="Opera con registros sintéticos de demostración (cero credenciales privadas ni API keys expuestas)." data-en="Operates on synthetic demonstration records (zero private data or exposed API keys).">Opera con registros sintéticos de demostración (cero credenciales privadas ni API keys expuestas).</li>
+            <li data-es="Disponible en vivo en la Pestaña 02 // DEMO EN VIVO: VOKTRIA OS o en pantalla completa en voktria.html." data-en="Available live under Tab 02 // LIVE DEMO: VOKTRIA OS or fullscreen via voktria.html.">Disponible en vivo en la Pestaña 02 // DEMO EN VIVO: VOKTRIA OS o en pantalla completa en voktria.html.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:16px; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:10px;">
+        <button type="button" id="btnModalOpenVoktriaTab" class="btn btn-accent">
+          <span data-es="Abrir en Pestaña 02 // VOKTRIA OS →" data-en="Open in Tab 02 // VOKTRIA OS →">Abrir en Pestaña 02 // VOKTRIA OS →</span>
+        </button>
+        <a href="./voktria.html" target="_blank" rel="noopener noreferrer" class="btn" style="border-color:var(--emerald); color:var(--emerald);">
+          <span data-es="Abrir voktria.html Pantalla Completa ↗" data-en="Launch voktria.html Fullscreen ↗">Abrir voktria.html Pantalla Completa ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/portfolio.js"></script>
+</body>
+</html>
