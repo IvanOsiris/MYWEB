@@ -1,0 +1,21 @@
+# Dependencias y compilaciones locales
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Variables de entorno y secretos (nunca versionar)
+.env
+.env.*
+*.pem
+*.key
+
+# Archivos temporales de sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+tmp/
+_preview_*.html
