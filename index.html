@@ -124,10 +124,10 @@
       </nav>
 
       <div class="top-controls">
-        <a href="./blog/" class="ctrl-btn" style="border-color:var(--emerald); color:var(--emerald); text-decoration:none; display:inline-flex; align-items:center; gap:4px; font-weight:800;">
+        <a href="./blog/" class="ctrl-btn ctrl-btn-blog">
           <span data-es="Blog ↗" data-en="Blog ↗">Blog ↗</span>
         </a>
-        <button type="button" id="btnProjectsMenuToggle" class="ctrl-btn" style="border-color:var(--accent); color:var(--accent);" aria-expanded="false" aria-controls="projectsQuickDrawer">
+        <button type="button" id="btnProjectsMenuToggle" class="ctrl-btn ctrl-btn-demos" aria-expanded="false" aria-controls="projectsQuickDrawer">
           <span data-es="Demos ▾" data-en="Demos ▾">Demos ▾</span>
         </button>
         <button type="button" id="btnLangToggle" class="ctrl-btn" aria-label="Cambiar idioma Español o Inglés">
@@ -1782,9 +1782,9 @@
     </div>
 
     <!-- ================= FOOTER COMERCIAL ================= -->
-    <footer class="block mono" style="padding:20px 18px; background:var(--bg-panel); border-bottom:none; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; font-size:11px; color:var(--ink-sec);">
+    <footer class="block mono site-footer-bar">
       <div>
-        <strong style="color:var(--ink);">© <span id="yrSpan">2026</span> OSIRIS DIGITAL</strong>
+        <strong>© <span id="yrSpan">2026</span> OSIRIS DIGITAL</strong>
         <span> · Iván Osiris Olguín Becerra</span>
       </div>
       <nav class="footer-nav" id="footerPersonalNav" aria-label="Enlaces del pie de página">
@@ -1803,7 +1803,7 @@
   </main>
 
   <!-- ================= BARRA MÓVIL INFERIOR ERGONÓMICA ================= -->
-  <nav class="mobile-dock" id="mobilePersonalDock" aria-label="Navegación móvil rápida" style="grid-template-columns: repeat(6, 1fr);">
+  <nav class="mobile-dock" id="mobilePersonalDock" aria-label="Navegación móvil rápida">
     <a href="#inicio" class="dock-link active" data-dock="inicio">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
       <span data-es="Inicio" data-en="Home">Inicio</span>
