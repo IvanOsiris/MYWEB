@@ -1,7 +1,8 @@
 User-agent: *
 Allow: /
 
-# Evitar indexación de recursos internos de documentación markdown
+# Excluir carpetas internas de documentación Markdown y scripts de generación
 Disallow: /docs/
+Disallow: /scripts/
 
 Sitemap: https://ivanosiris.github.io/MYWEB/sitemap.xml
