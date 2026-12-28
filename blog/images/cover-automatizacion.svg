@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Automatización empresarial de flujos de trabajo">
+  <rect width="800" height="450" fill="#0A0D14"/>
+  <g stroke="rgba(244,241,234,0.06)" stroke-width="1">
+    <line x1="0" y1="112" x2="800" y2="112"/><line x1="0" y1="225" x2="800" y2="225"/><line x1="0" y1="337" x2="800" y2="337"/>
+    <line x1="200" y1="0" x2="200" y2="450"/><line x1="400" y1="0" x2="400" y2="450"/><line x1="600" y1="0" x2="600" y2="450"/>
+  </g>
+  <rect x="52" y="168" width="152" height="114" rx="10" fill="#131722" stroke="#FF5500" stroke-width="2"/>
+  <text x="128" y="204" text-anchor="middle" fill="#FF5500" font-family="monospace" font-size="11" font-weight="bold">01 · DISPARADOR</text>
+  <text x="128" y="229" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="14" font-weight="bold">Formulario Web</text>
+  <text x="128" y="250" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11">Solicitud Cliente</text>
+
+  <rect x="248" y="168" width="152" height="114" rx="10" fill="#131722" stroke="#22D3EE" stroke-width="2"/>
+  <text x="324" y="204" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="11" font-weight="bold">02 · VALIDACIÓN</text>
+  <text x="324" y="229" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="14" font-weight="bold">Reglas &amp; Datos</text>
+  <text x="324" y="250" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11">JSON Estructurado</text>
+
+  <rect x="444" y="168" width="152" height="114" rx="10" fill="#131722" stroke="#818CF8" stroke-width="2"/>
+  <text x="520" y="204" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="11" font-weight="bold">03 · ENRUTAMIENTO</text>
+  <text x="520" y="229" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="14" font-weight="bold">API / Webhook</text>
+  <text x="520" y="250" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11">CRM + WhatsApp</text>
+
+  <rect x="634" y="168" width="124" height="114" rx="10" fill="#102620" stroke="#10B981" stroke-width="2"/>
+  <text x="696" y="204" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="11" font-weight="bold">04 · ACCIÓN</text>
+  <text x="696" y="229" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">0 Cero Copia</text>
+  <text x="696" y="250" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="11">Manual</text>
+
+  <line x1="204" y1="225" x2="248" y2="225" stroke="#FF5500" stroke-width="2.5"/>
+  <line x1="400" y1="225" x2="444" y2="225" stroke="#22D3EE" stroke-width="2.5"/>
+  <line x1="596" y1="225" x2="634" y2="225" stroke="#10B981" stroke-width="2.5"/>
+</svg>
