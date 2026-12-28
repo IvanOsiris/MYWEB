@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Sistema de gestión del conocimiento y capacitación para equipos de Customer Experience">
+  <rect width="800" height="450" fill="#0B0E17"/>
+  <rect x="74" y="62" width="652" height="326" rx="12" fill="#121723" stroke="#818CF8" stroke-width="1.6"/>
+  <rect x="104" y="92" width="592" height="44" rx="8" fill="#0B0E17" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="132" y="119" fill="#22D3EE" font-family="monospace" font-size="13" font-weight="bold">🔍 Buscar política, devolución, envío o protocolo de escalación...</text>
+
+  <rect x="104" y="158" width="184" height="198" rx="8" fill="#161D2E" stroke="rgba(255,255,255,0.1)"/>
+  <text x="196" y="186" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="11" font-weight="bold">BASE CENTRALIZADA</text>
+  <text x="196" y="214" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="13" font-weight="bold">Políticas Claras</text>
+  <text x="196" y="240" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="11">Búsqueda instantánea</text>
+  <text x="196" y="260" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="11">Bilingüe ES / EN</text>
+  <rect x="132" y="294" width="128" height="32" rx="5" fill="rgba(34,211,238,0.14)"/>
+  <text x="196" y="314" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="10.5" font-weight="bold">100% Accesible</text>
+
+  <rect x="308" y="158" width="184" height="198" rx="8" fill="#161D2E" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="186" text-anchor="middle" fill="#FF5500" font-family="monospace" font-size="11" font-weight="bold">MINI-AGENT SOLVER</text>
+  <text x="400" y="214" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="13" font-weight="bold">Árbol de Decisión</text>
+  <text x="400" y="240" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="11">Reglas verificables</text>
+  <text x="400" y="260" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="11">Cero improvisación</text>
+  <rect x="336" y="294" width="128" height="32" rx="5" fill="rgba(255,85,0,0.16)"/>
+  <text x="400" y="314" text-anchor="middle" fill="#FF5500" font-family="monospace" font-size="10.5" font-weight="bold">Guía Paso a Paso</text>
+
+  <rect x="512" y="158" width="184" height="198" rx="8" fill="#161D2E" stroke="rgba(255,255,255,0.1)"/>
+  <text x="604" y="186" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="11" font-weight="bold">CAPACITACIÓN ÁGIL</text>
+  <text x="604" y="214" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="13" font-weight="bold">Macros &amp; Guiones</text>
+  <text x="604" y="240" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="11">Onboarding estructurado</text>
+  <text x="604" y="260" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="11">Calidad uniforme</text>
+  <rect x="540" y="294" width="128" height="32" rx="5" fill="rgba(16,185,129,0.16)"/>
+  <text x="604" y="314" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="10.5" font-weight="bold">Operación Sólida</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Arquitectura de conversión web B2B frente a diseño meramente estético">
+  <rect width="800" height="450" fill="#0B0D13"/>
+  <rect x="88" y="64" width="624" height="324" rx="12" fill="#121620" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <circle cx="116" cy="88" r="5" fill="#EF4444"/><circle cx="134" cy="88" r="5" fill="#F59E0B"/><circle cx="152" cy="88" r="5" fill="#10B981"/>
+  <rect x="180" y="78" width="320" height="20" rx="4" fill="#0B0D13"/>
+  <text x="340" y="92" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">https://osiris-digital-architecture.mx</text>
+  <line x1="88" y1="110" x2="712" y2="110" stroke="rgba(255,255,255,0.1)"/>
+
+  <!-- Hero Wireframe -->
+  <rect x="122" y="136" width="160" height="18" rx="4" fill="rgba(255,85,0,0.18)"/>
+  <text x="202" y="149" text-anchor="middle" fill="#FF5500" font-family="monospace" font-size="10" font-weight="bold">PROPUESTA CLARA</text>
+  <rect x="122" y="166" width="330" height="22" rx="4" fill="#F8FAFC"/>
+  <rect x="122" y="198" width="270" height="14" rx="3" fill="#64748B"/>
+  <rect x="122" y="232" width="150" height="38" rx="6" fill="#FF5500"/>
+  <text x="197" y="255" text-anchor="middle" fill="#0A0B0E" font-family="sans-serif" font-size="12" font-weight="bold">Solicitar Cotización →</text>
+  <rect x="286" y="232" width="136" height="38" rx="6" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="354" y="255" text-anchor="middle" fill="#22D3EE" font-family="sans-serif" font-size="11" font-weight="bold">Ver Demos Reales</text>
+
+  <!-- Conversion Funnel Card -->
+  <rect x="494" y="136" width="184" height="218" rx="8" fill="#0D111A" stroke="#10B981" stroke-width="1.6"/>
+  <text x="586" y="162" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="11" font-weight="bold">ARQUITECTURA CRO</text>
+  <rect x="514" y="178" width="144" height="32" rx="4" fill="#162032"/>
+  <text x="586" y="198" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="11">1. Claridad en 5 seg</text>
+  <rect x="524" y="220" width="124" height="32" rx="4" fill="#162032"/>
+  <text x="586" y="240" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="11">2. Prueba Funcional</text>
+  <rect x="534" y="262" width="104" height="32" rx="4" fill="#10B981"/>
+  <text x="586" y="282" text-anchor="middle" fill="#062319" font-family="sans-serif" font-size="11" font-weight="bold">3. Prospecto</text>
+  <text x="586" y="330" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">Velocidad + Confianza</text>
+
+  <!-- Bottom Trust Blocks -->
+  <rect x="122" y="294" width="110" height="60" rx="6" fill="#171C28" stroke="rgba(255,255,255,0.1)"/>
+  <text x="177" y="322" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="11" font-weight="bold">SEO TÉCNICO</text>
+  <text x="177" y="340" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="9.5">Schema + Móvil</text>
+
+  <rect x="246" y="294" width="110" height="60" rx="6" fill="#171C28" stroke="rgba(255,255,255,0.1)"/>
+  <text x="301" y="322" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="11" font-weight="bold">UX RÁPIDA</text>
+  <text x="301" y="340" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="9.5">Android Ready</text>
+
+  <rect x="370" y="294" width="104" height="60" rx="6" fill="#171C28" stroke="rgba(255,255,255,0.1)"/>
+  <text x="422" y="322" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="11" font-weight="bold">CTA REAL</text>
+  <text x="422" y="340" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="9.5">Cero Fricción</text>
+</svg>
