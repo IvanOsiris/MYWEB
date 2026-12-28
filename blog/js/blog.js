@@ -397,7 +397,7 @@
 
       relatedMount.innerHTML = scored.map(function (item) {
         var art = item.art;
-        var relHref = "../" + art.url;
+        var relHref = "./" + art.slug + ".html";
         var relImg = "../" + art.coverImage;
         return (
           '<article class="article-card">' +

@@ -2,128 +2,70 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ivanosiris.github.io/MYWEB/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/ai-captions-studio.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.92</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/hot-topic-knowledge-base.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.92</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/voktria.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/voktria/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.88</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-ventas-retencion.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.82</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-ecommerce-logistica.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.82</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-b2b-bilingue.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.82</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-crm-tickets-sla.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.82</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-capacitacion-qa-agentes.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.82</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/voktria/contacto.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/Hot-Topic-KB-Technical-Case-Study.pdf</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.78</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/Captions-Live-Technical-Manual.pdf</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.78</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/Osiris-Digital-Manual-Comercial-y-Mantenimiento.pdf</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://ivanosiris.github.io/MYWEB/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.94</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/blog/articles/ia-pequena-empresa.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.86</priority>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html</loc>
     <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.86</priority>
-  </url>
-  <url>
-    <loc>https://ivanosiris.github.io/MYWEB/blog/articles/pagina-web-bonita-vs-conseguir-clientes.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.86</priority>
   </url>
   <url>
     <loc>https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/blog/articles/ia-pequena-empresa.html</loc>
     <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.86</priority>
   </url>
   <url>
     <loc>https://ivanosiris.github.io/MYWEB/blog/articles/ia-subtitulado-automatico-contenido.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.86</priority>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ivanosiris.github.io/MYWEB/Osiris-Digital-Manual-del-Blog.pdf</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
+    <loc>https://ivanosiris.github.io/MYWEB/blog/articles/pagina-web-bonita-vs-conseguir-clientes.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/ai-captions-studio.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/hot-topic-knowledge-base.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/voktria.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/voktria/contacto.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/voktria/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-b2b-bilingue.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-capacitacion-qa-agentes.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-crm-tickets-sla.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-ecommerce-logistica.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ivanosiris.github.io/MYWEB/voktria/soluciones-ventas-retencion.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>

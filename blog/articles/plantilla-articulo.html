@@ -1,67 +1,27 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es-MX" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0A0B0E" />
-  <title>Título de tu Nuevo Artículo — Guía Práctica de OSIRIS DIGITAL | Blog OSIRIS DIGITAL</title>
-  <meta name="description" content="Plantilla editorial lista para duplicar y publicar nuevos artículos en el blog oficial de OSIRIS DIGITAL en GitHub Pages." />
+  <title>Plantilla Editorial Interna (No Indexar) | Blog OSIRIS DIGITAL</title>
+  <meta name="description" content="Plantilla base interna para crear nuevos artículos en el blog oficial de OSIRIS DIGITAL." />
   <meta name="author" content="Iván Osiris — OSIRIS DIGITAL" />
-  <meta name="robots" content="noindex, follow" />
-  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/blog/articles/plantilla-articulo.html" />
-
-  <!-- Open Graph -->
+  <!-- IMPORTANTE AL PUBLICAR UN ARTÍCULO NUEVO:
+       1. Cambia content="noindex, nofollow" por content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+       2. Descomenta <link rel="canonical" ...> y el bloque <script type="application/ld+json"> con la URL y título reales de tu artículo. -->
+  <meta name="robots" content="noindex, nofollow" />
+  <!--
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/blog/articles/tu-nuevo-slug.html" />
   <meta property="og:type" content="article" />
   <meta property="og:locale" content="es_MX" />
   <meta property="og:site_name" content="OSIRIS DIGITAL Blog" />
-  <meta property="og:title" content="Título de tu Nuevo Artículo — Guía Práctica de OSIRIS DIGITAL" />
-  <meta property="og:description" content="Plantilla editorial lista para duplicar y publicar nuevos artículos en el blog oficial de OSIRIS DIGITAL en GitHub Pages." />
-  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/blog/articles/plantilla-articulo.html" />
+  <meta property="og:title" content="Título real del artículo" />
+  <meta property="og:description" content="Descripción única de 140 a 155 caracteres." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/blog/articles/tu-nuevo-slug.html" />
   <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
-  <meta property="article:published_time" content="2026-12-27" />
-  <meta property="article:author" content="Iván Osiris" />
-  <meta property="article:section" content="Tecnología" />
-
-  <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Título de tu Nuevo Artículo — Guía Práctica de OSIRIS DIGITAL | OSIRIS DIGITAL" />
-  <meta name="twitter:description" content="Plantilla editorial lista para duplicar y publicar nuevos artículos en el blog oficial de OSIRIS DIGITAL en GitHub Pages." />
-  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
-
-  <!-- Schema.org BlogPosting -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/plantilla-articulo.html"
-  },
-  "headline": "Título de tu Nuevo Artículo — Guía Práctica de OSIRIS DIGITAL",
-  "alternativeHeadline": "Subtítulo breve de 1 a 2 líneas que resume qué problema resuelve este artículo para el lector.",
-  "description": "Plantilla editorial lista para duplicar y publicar nuevos artículos en el blog oficial de OSIRIS DIGITAL en GitHub Pages.",
-  "image": "https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg",
-  "datePublished": "2026-12-27",
-  "dateModified": "2026-12-27",
-  "inLanguage": "es-MX",
-  "articleSection": "Tecnología",
-  "keywords": "OSIRIS DIGITAL, Guía Práctica, Software",
-  "author": {
-    "@type": "Person",
-    "name": "Iván Osiris",
-    "url": "https://ivanosiris.github.io/MYWEB/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "OSIRIS DIGITAL",
-    "url": "https://ivanosiris.github.io/MYWEB/",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://ivanosiris.github.io/MYWEB/assets/images/portfolio/avatar.jpg"
-    }
-  }
-}
-  </script>
+  -->
 
   <link rel="icon" type="image/jpeg" href="../../assets/images/portfolio/avatar.jpg" />
   <link rel="apple-touch-icon" href="../../assets/images/portfolio/avatar.jpg" />
@@ -77,7 +37,7 @@
 
   <header class="blog-header">
     <div class="blog-header-inner">
-      <a href="../index.html" class="blog-brand" aria-label="OSIRIS DIGITAL Blog Inicio">
+      <a href="../" class="blog-brand" aria-label="OSIRIS DIGITAL Blog Inicio">
         <span class="blog-brand-mark" aria-hidden="true">OD</span>
         <span class="blog-brand-text">
           <strong>OSIRIS DIGITAL <span style="color:var(--b-accent); font-weight:700;">// BLOG</span></strong>
@@ -86,14 +46,14 @@
       </a>
 
       <nav class="blog-nav-desktop" aria-label="Navegación del blog">
-        <a href="../index.html">Inicio</a>
-        <a href="../index.html#explorar-articulos">Blog</a>
-        <a href="../index.html#categorias">Categorías</a>
-        <a href="../index.html#sobre-osiris">Sobre OSIRIS DIGITAL</a>
+        <a href="../">Inicio</a>
+        <a href="../#explorar-articulos">Blog</a>
+        <a href="../#categorias">Categorías</a>
+        <a href="../#sobre-osiris">Sobre OSIRIS DIGITAL</a>
       </nav>
 
       <div class="blog-header-actions">
-        <a href="../../index.html" class="btn-back-portfolio">← Regresar al portafolio</a>
+        <a href="../../" class="btn-back-portfolio">← Regresar al portafolio</a>
         <button type="button" id="blogThemeToggle" class="icon-ctrl-btn" aria-label="Cambiar tema oscuro o claro">
           <span id="blogThemeLabel">OSCURO</span>
         </button>
@@ -105,11 +65,11 @@
 
     <div id="blogMobileDrawer" class="blog-mobile-drawer" role="region" aria-label="Menú móvil del blog">
       <nav>
-        <a href="../index.html">Inicio del Blog</a>
-        <a href="../index.html#explorar-articulos">Explorar Artículos</a>
-        <a href="../index.html#categorias">Categorías Temáticas</a>
-        <a href="../index.html#sobre-osiris">Sobre OSIRIS DIGITAL</a>
-        <a href="../../index.html" class="highlight-back">← Regresar al Portafolio Principal</a>
+        <a href="../">Inicio del Blog</a>
+        <a href="../#explorar-articulos">Explorar Artículos</a>
+        <a href="../#categorias">Categorías Temáticas</a>
+        <a href="../#sobre-osiris">Sobre OSIRIS DIGITAL</a>
+        <a href="../../" class="highlight-back">← Regresar al Portafolio Principal</a>
       </nav>
     </div>
   </header>
@@ -119,14 +79,14 @@
       <header class="blog-section corner-mark">
         <div class="article-header-wrap">
           <nav class="breadcrumb" aria-label="Ruta de navegación">
-            <a href="../../index.html">Portafolio OSIRIS DIGITAL</a>
+            <a href="../../">Portafolio OSIRIS DIGITAL</a>
             <span>/</span>
-            <a href="../index.html">Blog</a>
+            <a href="../">Blog</a>
             <span>/</span>
-            <a href="../index.html?categoria=Tecnología">Tecnología</a>
+            <a href="../?categoria=Tecnolog%C3%ADa" rel="nofollow">Tecnología</a>
           </nav>
 
-          <a href="../index.html?categoria=Tecnología" class="cat-badge" data-cat="Tecnología">Tecnología</a>
+          <a href="../?categoria=Tecnolog%C3%ADa" class="cat-badge" data-cat="Tecnología" rel="nofollow">Tecnología</a>
 
           <h1 class="article-h1">Título de tu Nuevo Artículo — Guía Práctica de OSIRIS DIGITAL</h1>
           <p class="article-subtitle">Subtítulo breve de 1 a 2 líneas que resume qué problema resuelve este artículo para el lector.</p>
@@ -144,7 +104,7 @@
 
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
               <button type="button" id="btnCopyArticleLink" class="icon-ctrl-btn">🔗 Copiar enlace</button>
-              <a href="../index.html" class="icon-ctrl-btn" style="text-decoration:none;">← Todos los artículos</a>
+              <a href="../" class="icon-ctrl-btn" style="text-decoration:none;">← Todos los artículos</a>
             </div>
           </div>
         </div>
@@ -195,14 +155,14 @@
                 </p>
               </div>
               <div style="display:flex; flex-wrap:wrap; gap:10px;">
-                <a href="../../index.html#contacto" class="b-btn b-btn-primary">Solicitar cotización en el portafolio →</a>
-                <a href="../../index.html#proyectos" class="b-btn">Explorar demos en vivo</a>
+                <a href="../../#contacto" class="b-btn b-btn-primary">Solicitar cotización en el portafolio →</a>
+                <a href="../../#proyectos" class="b-btn">Explorar demos en vivo</a>
               </div>
             </div>
 
             <div class="article-bottom-nav">
-              <a href="../index.html" class="b-btn">← Regresar al blog</a>
-              <a href="../../index.html" class="b-btn">Ir al portafolio principal de OSIRIS DIGITAL →</a>
+              <a href="../" class="b-btn">← Regresar al blog</a>
+              <a href="../../" class="b-btn">Ir al portafolio principal de OSIRIS DIGITAL →</a>
             </div>
           </div>
 
@@ -218,7 +178,7 @@
               <p style="font-size:0.79rem; color:var(--b-ink-muted); line-height:1.5; margin-bottom:10px;">
                 Escrito por <strong style="color:var(--b-ink);">Iván Osiris</strong>. Desarrollo de software, automatización e IA aplicada a negocios.
               </p>
-              <a href="../../index.html" class="read-link" style="font-size:0.79rem;">Ver portafolio completo →</a>
+              <a href="../../" class="read-link" style="font-size:0.79rem;">Ver portafolio completo →</a>
             </div>
           </aside>
         </div>
@@ -231,7 +191,7 @@
           <span class="mono" style="font-size:0.73rem; color:var(--b-accent); font-weight:800;">CONTINÚA EXPLORANDO</span>
           <h2 id="relHeading" style="font-size:1.45rem; font-weight:800; margin-top:4px;">Artículos relacionados</h2>
         </div>
-        <a href="../index.html" class="read-link">Ver todo el archivo →</a>
+        <a href="../" class="read-link">Ver todo el archivo →</a>
       </div>
       <div id="relatedArticlesGrid" class="articles-grid">
           <article class="article-card">
@@ -306,19 +266,19 @@
         <div class="footer-col">
           <h3>Explorar</h3>
           <ul class="footer-links">
-            <li><a href="../../index.html">Portafolio Principal (OSIRIS DIGITAL)</a></li>
-            <li><a href="../index.html">Inicio del Blog</a></li>
-            <li><a href="../index.html?categoria=Inteligencia+Artificial">Inteligencia Artificial</a></li>
-            <li><a href="../index.html?categoria=Automatizaci%C3%B3n">Automatización Empresarial</a></li>
-            <li><a href="../index.html?categoria=Desarrollo+Web">Desarrollo Web &amp; CRO</a></li>
-            <li><a href="../index.html?categoria=Customer+Experience">Customer Experience (CX)</a></li>
+            <li><a href="../../">Portafolio Principal (OSIRIS DIGITAL)</a></li>
+            <li><a href="../">Inicio del Blog</a></li>
+            <li><a href="../?categoria=Inteligencia%20Artificial" rel="nofollow">Inteligencia Artificial</a></li>
+            <li><a href="../?categoria=Automatizaci%C3%B3n" rel="nofollow">Automatización Empresarial</a></li>
+            <li><a href="../?categoria=Desarrollo%20Web" rel="nofollow">Desarrollo Web &amp; CRO</a></li>
+            <li><a href="../?categoria=Customer%20Experience" rel="nofollow">Customer Experience (CX)</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h3>Contacto &amp; Redes Reales</h3>
           <ul class="footer-links">
-            <li><a href="../../index.html#contacto">Solicitar cotización de proyecto →</a></li>
+            <li><a href="../../#contacto">Solicitar cotización de proyecto →</a></li>
             <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
             <li><a href="https://wa.me/525650208544" target="_blank" rel="noopener noreferrer">WhatsApp Comercial (+52 56 5020 8544)</a></li>
             <li><a href="https://github.com/IvanOsiris" target="_blank" rel="noopener noreferrer">GitHub · @IvanOsiris ↗</a></li>

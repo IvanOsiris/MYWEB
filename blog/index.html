@@ -1,100 +1,154 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es-MX" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0A0B0E" />
-  <title>Blog Oficial de OSIRIS DIGITAL | IA, Automatización y Desarrollo de Software</title>
-  <meta name="description" content="Artículos, guías prácticas y análisis sobre inteligencia artificial aplicada a negocios, automatización empresarial, desarrollo web, Customer Experience y software personalizado por Iván Osiris." />
+  <title>Blog de OSIRIS DIGITAL | IA, Automatización y Software B2B</title>
+  <meta name="description" content="Artículos y guías prácticas sobre inteligencia artificial para negocios, automatización empresarial, desarrollo web, CRO y Customer Experience en México." />
   <meta name="author" content="Iván Osiris — OSIRIS DIGITAL" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/blog/" />
+  <!-- Google Search Console: opcional si verificas subcarpeta /blog/ por separado -->
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_MX" />
   <meta property="og:site_name" content="OSIRIS DIGITAL Blog" />
-  <meta property="og:title" content="Blog Oficial de OSIRIS DIGITAL | Tecnología que transforma ideas en soluciones reales" />
-  <meta property="og:description" content="Artículos, herramientas y conocimiento sobre inteligencia artificial, automatización y desarrollo digital aplicado a los negocios." />
+  <meta property="og:title" content="Blog Oficial de OSIRIS DIGITAL | IA, Automatización y Software B2B" />
+  <meta property="og:description" content="Artículos y guías prácticas sobre inteligencia artificial para negocios, automatización empresarial, desarrollo web, CRO y Customer Experience en México." />
   <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/blog/" />
   <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Blog Oficial de OSIRIS DIGITAL — Inteligencia Artificial, Automatización y Software" />
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Blog Oficial de OSIRIS DIGITAL | IA, Automatización &amp; Software" />
-  <meta name="twitter:description" content="Publicación tecnológica de OSIRIS DIGITAL: guías prácticas, casos operativos y arquitectura digital para empresas." />
+  <meta name="twitter:title" content="Blog de OSIRIS DIGITAL | IA, Automatización y Software B2B" />
+  <meta name="twitter:description" content="Artículos y guías prácticas sobre inteligencia artificial para negocios, automatización empresarial, desarrollo web, CRO y Customer Experience." />
   <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
+  <meta name="twitter:image:alt" content="Blog Oficial de OSIRIS DIGITAL — Inteligencia Artificial, Automatización y Software" />
 
-  <!-- Schema.org Blog -->
+  <!-- Schema.org Blog + Organization + Person + BreadcrumbList -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Blog",
-  "@id": "https://ivanosiris.github.io/MYWEB/blog/#blog",
-  "url": "https://ivanosiris.github.io/MYWEB/blog/",
-  "name": "Blog Oficial de OSIRIS DIGITAL",
-  "description": "Artículos, herramientas y conocimiento sobre inteligencia artificial, automatización, Customer Experience y desarrollo digital aplicado a los negocios.",
-  "inLanguage": "es-MX",
-  "publisher": {
-    "@type": "Organization",
-    "name": "OSIRIS DIGITAL",
-    "url": "https://ivanosiris.github.io/MYWEB/"
-  },
-  "author": {
-    "@type": "Person",
-    "name": "Iván Osiris",
-    "url": "https://ivanosiris.github.io/MYWEB/"
-  },
-  "blogPost": [
+  "@graph": [
     {
-      "@type": "BlogPosting",
-      "headline": "¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?",
-      "url": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-pequena-empresa.html",
-      "datePublished": "2026-12-27",
-      "author": {
-        "@type": "Person",
-        "name": "Iván Osiris"
+      "@type": "Organization",
+      "@id": "https://ivanosiris.github.io/MYWEB/#studio",
+      "name": "OSIRIS DIGITAL",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ivanosiris.github.io/MYWEB/assets/images/portfolio/avatar.jpg"
       }
     },
     {
-      "@type": "BlogPosting",
-      "headline": "Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo",
-      "url": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html",
-      "datePublished": "2026-12-27",
-      "author": {
-        "@type": "Person",
-        "name": "Iván Osiris"
-      }
+      "@type": "Person",
+      "@id": "https://ivanosiris.github.io/MYWEB/#founder",
+      "name": "Iván Osiris",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "sameAs": [
+        "https://github.com/IvanOsiris",
+        "https://www.youtube.com/@osiris7998"
+      ]
     },
     {
-      "@type": "BlogPosting",
-      "headline": "¿Por qué una página web bonita no siempre consigue clientes?",
-      "url": "https://ivanosiris.github.io/MYWEB/blog/articles/pagina-web-bonita-vs-conseguir-clientes.html",
-      "datePublished": "2026-12-26",
-      "author": {
-        "@type": "Person",
-        "name": "Iván Osiris"
-      }
+      "@type": "BreadcrumbList",
+      "@id": "https://ivanosiris.github.io/MYWEB/blog/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portafolio OSIRIS DIGITAL",
+          "item": "https://ivanosiris.github.io/MYWEB/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog Oficial de OSIRIS DIGITAL",
+          "item": "https://ivanosiris.github.io/MYWEB/blog/"
+        }
+      ]
     },
     {
-      "@type": "BlogPosting",
-      "headline": "Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo",
-      "url": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html",
-      "datePublished": "2026-12-25",
+      "@type": "Blog",
+      "@id": "https://ivanosiris.github.io/MYWEB/blog/#blog",
+      "url": "https://ivanosiris.github.io/MYWEB/blog/",
+      "name": "Blog Oficial de OSIRIS DIGITAL",
+      "description": "Artículos y guías prácticas sobre inteligencia artificial para negocios, automatización empresarial, desarrollo web, CRO y Customer Experience en México.",
+      "inLanguage": "es-MX",
+      "publisher": {
+        "@id": "https://ivanosiris.github.io/MYWEB/#studio"
+      },
       "author": {
-        "@type": "Person",
-        "name": "Iván Osiris"
-      }
-    },
-    {
-      "@type": "BlogPosting",
-      "headline": "Inteligencia artificial aplicada al subtitulado: nuevas posibilidades para la creación de contenido",
-      "url": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-subtitulado-automatico-contenido.html",
-      "datePublished": "2026-12-24",
-      "author": {
-        "@type": "Person",
-        "name": "Iván Osiris"
-      }
+        "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+      },
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-pequena-empresa.html#article",
+          "headline": "¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-pequena-empresa.html",
+          "datePublished": "2026-12-27",
+          "dateModified": "2026-12-27",
+          "articleSection": "Inteligencia Artificial",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html#article",
+          "headline": "Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html",
+          "datePublished": "2026-12-27",
+          "dateModified": "2026-12-27",
+          "articleSection": "Automatización",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/pagina-web-bonita-vs-conseguir-clientes.html#article",
+          "headline": "¿Por qué una página web bonita no siempre consigue clientes?",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/pagina-web-bonita-vs-conseguir-clientes.html",
+          "datePublished": "2026-12-26",
+          "dateModified": "2026-12-26",
+          "articleSection": "Desarrollo Web",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html#article",
+          "headline": "Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html",
+          "datePublished": "2026-12-25",
+          "dateModified": "2026-12-25",
+          "articleSection": "Customer Experience",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-subtitulado-automatico-contenido.html#article",
+          "headline": "Inteligencia artificial aplicada al subtitulado: nuevas posibilidades para la creación de contenido",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-subtitulado-automatico-contenido.html",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "articleSection": "Tecnología",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        }
+      ]
     }
   ]
 }
@@ -113,7 +167,7 @@
 
   <header class="blog-header">
     <div class="blog-header-inner">
-      <a href="./index.html" class="blog-brand" aria-label="OSIRIS DIGITAL Blog Inicio">
+      <a href="./" class="blog-brand" aria-label="OSIRIS DIGITAL Blog Inicio">
         <span class="blog-brand-mark" aria-hidden="true">OD</span>
         <span class="blog-brand-text">
           <strong>OSIRIS DIGITAL <span style="color:var(--b-accent); font-weight:700;">// BLOG</span></strong>
@@ -122,14 +176,14 @@
       </a>
 
       <nav class="blog-nav-desktop" aria-label="Navegación del blog">
-        <a href="./index.html" aria-current="page">Inicio</a>
+        <a href="./" aria-current="page">Inicio</a>
         <a href="#explorar-articulos">Blog</a>
         <a href="#categorias">Categorías</a>
         <a href="#sobre-osiris">Sobre OSIRIS DIGITAL</a>
       </nav>
 
       <div class="blog-header-actions">
-        <a href="../index.html" class="btn-back-portfolio">← Regresar al portafolio</a>
+        <a href="../" class="btn-back-portfolio">← Regresar al portafolio</a>
         <button type="button" id="blogThemeToggle" class="icon-ctrl-btn" aria-label="Cambiar tema oscuro o claro">
           <span id="blogThemeLabel">OSCURO</span>
         </button>
@@ -141,11 +195,11 @@
 
     <div id="blogMobileDrawer" class="blog-mobile-drawer" role="region" aria-label="Menú móvil del blog">
       <nav>
-        <a href="./index.html">Inicio del Blog</a>
+        <a href="./">Inicio del Blog</a>
         <a href="#explorar-articulos">Explorar Artículos</a>
         <a href="#categorias">Categorías Temáticas</a>
         <a href="#sobre-osiris">Sobre OSIRIS DIGITAL</a>
-        <a href="../index.html" class="highlight-back">← Regresar al Portafolio Principal</a>
+        <a href="../" class="highlight-back">← Regresar al Portafolio Principal</a>
       </nav>
     </div>
   </header>
@@ -347,9 +401,9 @@
             <strong>OSIRIS DIGITAL</strong> es el estudio tecnológico independiente dirigido por <strong>Iván Osiris</strong>. Combinamos experiencia directa en operaciones de Customer Experience con ingeniería de software, desarrollo web empresarial, automatización e inteligencia artificial para construir herramientas prácticas que resuelven cuellos de botella reales.
           </p>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="../index.html" class="b-btn b-btn-primary">Explorar Portafolio Principal →</a>
-            <a href="../index.html#proyectos" class="b-btn">Probar Demos en Vivo (AURA · Captions · KB)</a>
-            <a href="../index.html#contacto" class="b-btn">Solicitar Cotización</a>
+            <a href="../" class="b-btn b-btn-primary">Explorar Portafolio Principal →</a>
+            <a href="../#proyectos" class="b-btn">Probar Demos en Vivo (AURA · Captions · KB)</a>
+            <a href="../#contacto" class="b-btn">Solicitar Cotización</a>
           </div>
         </div>
 
@@ -392,19 +446,19 @@
         <div class="footer-col">
           <h3>Explorar</h3>
           <ul class="footer-links">
-            <li><a href="../index.html">Portafolio Principal (OSIRIS DIGITAL)</a></li>
-            <li><a href="./index.html">Inicio del Blog</a></li>
-            <li><a href="./index.html?categoria=Inteligencia+Artificial" data-select-category="Inteligencia Artificial">Inteligencia Artificial</a></li>
-            <li><a href="./index.html?categoria=Automatizaci%C3%B3n" data-select-category="Automatización">Automatización Empresarial</a></li>
-            <li><a href="./index.html?categoria=Desarrollo+Web" data-select-category="Desarrollo Web">Desarrollo Web &amp; CRO</a></li>
-            <li><a href="./index.html?categoria=Customer+Experience" data-select-category="Customer Experience">Customer Experience (CX)</a></li>
+            <li><a href="../">Portafolio Principal (OSIRIS DIGITAL)</a></li>
+            <li><a href="./">Inicio del Blog</a></li>
+            <li><a href="./?categoria=Inteligencia%20Artificial" data-select-category="Inteligencia Artificial" rel="nofollow">Inteligencia Artificial</a></li>
+            <li><a href="./?categoria=Automatizaci%C3%B3n" data-select-category="Automatización" rel="nofollow">Automatización Empresarial</a></li>
+            <li><a href="./?categoria=Desarrollo%20Web" data-select-category="Desarrollo Web" rel="nofollow">Desarrollo Web &amp; CRO</a></li>
+            <li><a href="./?categoria=Customer%20Experience" data-select-category="Customer Experience" rel="nofollow">Customer Experience (CX)</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h3>Contacto &amp; Redes Reales</h3>
           <ul class="footer-links">
-            <li><a href="../index.html#contacto">Solicitar cotización de proyecto →</a></li>
+            <li><a href="../#contacto">Solicitar cotización de proyecto →</a></li>
             <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
             <li><a href="https://wa.me/525650208544" target="_blank" rel="noopener noreferrer">WhatsApp Comercial (+52 56 5020 8544)</a></li>
             <li><a href="https://github.com/IvanOsiris" target="_blank" rel="noopener noreferrer">GitHub · @IvanOsiris ↗</a></li>

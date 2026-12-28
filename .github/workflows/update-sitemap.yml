@@ -1,0 +1,38 @@
+name: Actualizar Sitemap SEO Automáticamente
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.html'
+      - 'scripts/generate_sitemap.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Regenerar sitemap.xml con páginas públicas indexables
+        run: python3 scripts/generate_sitemap.py
+
+      - name: Guardar cambios en sitemap.xml si hubo artículos nuevos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet sitemap.xml; then
+            git add sitemap.xml
+            git commit -m "chore(seo): actualizar sitemap.xml automáticamente"
+            git push
+          fi
