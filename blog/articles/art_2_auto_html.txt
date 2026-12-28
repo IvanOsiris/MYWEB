@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0B0E" />
+  <title>Automatización Empresarial: Ahorra Tiempo | OSIRIS DIGITAL</title>
+  <meta name="description" content="Método práctico para detectar tareas manuales costosas, conectar formularios, WhatsApp y CRM con webhooks validados y liberar horas en equipos B2B." />
+  <meta name="author" content="Iván Osiris — OSIRIS DIGITAL" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="OSIRIS DIGITAL Blog" />
+  <meta property="og:title" content="Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo" />
+  <meta property="og:description" content="Método práctico para detectar tareas manuales costosas, conectar formularios, WhatsApp y CRM con webhooks validados y liberar horas en equipos B2B." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Esquema de cuatro etapas de automatización empresarial desde formulario web hasta CRM y WhatsApp" />
+  <meta property="article:published_time" content="2026-12-27" />
+  <meta property="article:modified_time" content="2026-12-27" />
+  <meta property="article:author" content="Iván Osiris" />
+  <meta property="article:section" content="Automatización" />
+  <meta property="article:tag" content="Flujos de trabajo" />
+  <meta property="article:tag" content="Webhooks" />
+  <meta property="article:tag" content="APIs" />
+  <meta property="article:tag" content="Operaciones" />
+  <meta property="article:tag" content="Eficiencia" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Automatización Empresarial: Ahorra Tiempo | OSIRIS DIGITAL" />
+  <meta name="twitter:description" content="Método práctico para detectar tareas manuales costosas, conectar formularios, WhatsApp y CRM con webhooks validados y liberar horas en equipos B2B." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
+  <meta name="twitter:image:alt" content="Esquema de cuatro etapas de automatización empresarial desde formulario web hasta CRM y WhatsApp" />
+
+  <!-- Schema.org BlogPosting + BreadcrumbList + Organization + Person -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ivanosiris.github.io/MYWEB/#studio",
+      "name": "OSIRIS DIGITAL",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ivanosiris.github.io/MYWEB/assets/images/portfolio/avatar.jpg"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ivanosiris.github.io/MYWEB/#founder",
+      "name": "Iván Osiris",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "sameAs": [
+        "https://github.com/IvanOsiris",
+        "https://www.youtube.com/@osiris7998"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portafolio OSIRIS DIGITAL",
+          "item": "https://ivanosiris.github.io/MYWEB/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ivanosiris.github.io/MYWEB/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo",
+          "item": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html"
+      },
+      "isPartOf": {
+        "@id": "https://ivanosiris.github.io/MYWEB/blog/#blog"
+      },
+      "headline": "Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo",
+      "alternativeHeadline": "Cómo detectar cuellos de botella invisibles y conectar formularios, WhatsApp, correo y registros internos sin perder el trato humano.",
+      "description": "Método práctico para detectar tareas manuales costosas, conectar formularios, WhatsApp y CRM con webhooks validados y liberar horas en equipos B2B.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27",
+      "wordCount": 721,
+      "inLanguage": "es-MX",
+      "articleSection": "Automatización",
+      "keywords": "Flujos de trabajo, Webhooks, APIs, Operaciones, Eficiencia",
+      "author": {
+        "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+      },
+      "publisher": {
+        "@id": "https://ivanosiris.github.io/MYWEB/#studio"
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/jpeg" href="../../assets/images/portfolio/avatar.jpg" />
+  <link rel="apple-touch-icon" href="../../assets/images/portfolio/avatar.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/blog.css" />
+</head>
+<body data-article-slug="automatizacion-empresarial-procesos">
+
+  <div id="readingProgressBar" class="reading-progress" aria-hidden="true"></div>
+  <a href="#contenido-articulo" class="skip-link">Saltar al contenido del artículo</a>
+
+  <header class="blog-header">
+    <div class="blog-header-inner">
+      <a href="../" class="blog-brand" aria-label="OSIRIS DIGITAL Blog Inicio">
+        <span class="blog-brand-mark" aria-hidden="true">OD</span>
+        <span class="blog-brand-text">
+          <strong>OSIRIS DIGITAL <span style="color:var(--b-accent); font-weight:700;">// BLOG</span></strong>
+          <span>Tecnología con propósito · Ingeniería &amp; IA</span>
+        </span>
+      </a>
+
+      <nav class="blog-nav-desktop" aria-label="Navegación del blog">
+        <a href="../../">← Portafolio Principal</a>
+        <a href="../">Portada del Blog</a>
+        <a href="../#explorar-articulos">Artículos</a>
+        <a href="../#categorias">Categorías</a>
+        <a href="../#sobre-osiris">Sobre OSIRIS</a>
+      </nav>
+
+      <div class="blog-header-actions">
+        <a href="../../" class="btn-back-portfolio">← Portafolio</a>
+        <button type="button" id="blogThemeToggle" class="icon-ctrl-btn" aria-label="Cambiar tema oscuro o claro">
+          <span id="blogThemeLabel">OSCURO</span>
+        </button>
+        <button type="button" id="blogMobileMenuBtn" class="icon-ctrl-btn mobile-menu-toggle" aria-expanded="false" aria-controls="blogMobileDrawer" aria-label="Abrir menú de navegación">
+          <span>MENÚ ▾</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="blogMobileDrawer" class="blog-mobile-drawer" role="region" aria-label="Menú móvil del blog">
+      <nav>
+        <a href="../../" class="highlight-back">← Ir al Portafolio Principal (Inicio)</a>
+        <a href="../">Portada del Blog</a>
+        <a href="../#explorar-articulos">Explorar Artículos</a>
+        <a href="../#categorias">Categorías Temáticas</a>
+        <a href="../#sobre-osiris">Sobre OSIRIS DIGITAL</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="blog-shell">
+    <article id="contenido-articulo">
+      <header class="blog-section corner-mark">
+        <div class="article-header-wrap">
+          <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a href="../../">Portafolio OSIRIS DIGITAL</a>
+            <span>/</span>
+            <a href="../">Blog</a>
+            <span>/</span>
+            <a href="../?categoria=Automatizaci%C3%B3n" rel="nofollow">Automatización</a>
+          </nav>
+
+          <a href="../?categoria=Automatizaci%C3%B3n" class="cat-badge" data-cat="Automatización" rel="nofollow">Automatización</a>
+
+          <h1 class="article-h1">Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo</h1>
+          <p class="article-subtitle">Cómo detectar cuellos de botella invisibles y conectar formularios, WhatsApp, correo y registros internos sin perder el trato humano.</p>
+
+          <div class="author-bar">
+            <div class="author-info">
+              <img src="../../assets/images/portfolio/avatar.jpg" alt="Iván Osiris" class="author-avatar" width="42" height="42" />
+              <div>
+                <div class="author-name">Iván Osiris · <span style="color:var(--b-accent);">OSIRIS DIGITAL</span></div>
+                <div class="author-role">
+                  <time datetime="2026-12-27">27 dic 2026</time> · 6 min de lectura
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" id="btnCopyArticleLink" class="icon-ctrl-btn">🔗 Copiar enlace</button>
+              <a href="../" class="icon-ctrl-btn" style="text-decoration:none;">← Todos los artículos</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img src="../images/cover-automatizacion.svg" alt="Esquema de cuatro etapas de automatización empresarial desde formulario web hasta CRM y WhatsApp" width="800" height="450" />
+        </figure>
+      </header>
+
+      <div class="blog-section">
+        <div class="article-layout">
+          <div class="article-prose">
+<h2 id="costo-invisible">1. El costo invisible del "copiar y pegar" diario</h2>
+          <p>
+            En la mayoría de las empresas en crecimiento, la pérdida de tiempo rara vez ocurre en un único proceso gigante. Ocurre en decenas de micro-fricciones repetidas todos los días: alguien recibe un mensaje por redes sociales, pregunta los mismos cuatro datos básicos, los copia manualmente a una hoja de cálculo, redacta un correo desde cero y horas más tarde olvida dar seguimiento porque entró otra urgencia.
+          </p>
+          <p>
+            Automatizar procesos empresariales no consiste en llenar la oficina de robots ni en volver frío el trato con el cliente. Consiste en <strong>hacer que los sistemas pasen los datos estructurados de un punto a otro sin intervención manual</strong>, para que las personas dediquen su energía a diagnosticar, negociar y resolver.
+          </p>
+
+          <h2 id="anatomia-flujo">2. Anatomía de una automatización confiable en 4 bloques</h2>
+          <p>
+            Cuando diseñamos flujos de automatización en <strong>OSIRIS DIGITAL</strong>, evitamos las cadenas frágiles donde un pequeño error detiene toda la operación. Todo flujo robusto se compone de cuatro piezas claras:
+          </p>
+          <ol>
+            <li><strong>Disparador estructurado (Trigger):</strong> Un formulario web bien diseñado, un botón de servicio específico o un evento en un panel interno que captura la información en campos definidos en lugar de texto suelto.</li>
+            <li><strong>Validación inmediata en origen:</strong> Antes de enviar cualquier dato, el sistema comprueba que existan un medio de contacto válido, el tipo de servicio requerido y el contexto mínimo.</li>
+            <li><strong>Transporte estándar (API / Webhook JSON):</strong> Los datos viajan en un formato limpio hacia tu correo comercial, hoja de control, CRM o canal de mensajería.</li>
+            <li><strong>Respaldo directo (Human Fallback):</strong> Si un servicio externo tarda o el cliente prefiere atención inmediata, siempre existe un canal directo (como WhatsApp prellenado o correo electrónico) que garantiza cero pérdida de oportunidades.</li>
+          </ol>
+
+          <figure class="article-figure">
+            <svg viewBox="0 0 720 175" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flujo de captura estructurada hacia doble canal comercial">
+              <rect width="720" height="175" rx="8" fill="#0D1017"/>
+              <rect x="28" y="48" width="170" height="80" rx="6" fill="#171B26" stroke="#FF5500" stroke-width="1.6"/>
+              <text x="113" y="82" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="bold">Solicitud en Sitio Web</text>
+              <text x="113" y="103" text-anchor="middle" fill="#FF5500" font-family="monospace" font-size="10">Servicio + Industria</text>
+
+              <rect x="258" y="48" width="170" height="80" rx="6" fill="#171B26" stroke="#22D3EE" stroke-width="1.6"/>
+              <text x="343" y="82" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="bold">Ficha Estructurada</text>
+              <text x="343" y="103" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="10">Validación JS Local</text>
+
+              <rect x="496" y="22" width="194" height="56" rx="6" fill="#10251F" stroke="#10B981" stroke-width="1.6"/>
+              <text x="593" y="48" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11.5" font-weight="bold">Canal Directo WhatsApp</text>
+              <text x="593" y="65" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="9.5">Atención inmediata</text>
+
+              <rect x="496" y="96" width="194" height="56" rx="6" fill="#171B26" stroke="#818CF8" stroke-width="1.6"/>
+              <text x="593" y="122" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11.5" font-weight="bold">Registro Webhook / CRM</text>
+              <text x="593" y="139" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="9.5">Respaldo y trazabilidad</text>
+
+              <line x1="198" y1="88" x2="258" y2="88" stroke="#FF5500" stroke-width="2"/>
+              <path d="M428 80 C460 80, 465 50, 496 50" fill="none" stroke="#10B981" stroke-width="2"/>
+              <path d="M428 96 C460 96, 465 124, 496 124" fill="none" stroke="#818CF8" stroke-width="2"/>
+            </svg>
+            <figcaption>Patrón de doble vía: el prospecto inicia conversación inmediata mientras el registro estructurado queda listo para seguimiento en CRM.</figcaption>
+          </figure>
+
+          <h2 id="ejemplo-webhook">3. Ejemplo práctico: envío estructurado desde el navegador</h2>
+          <p>
+            Incluso en arquitecturas web ligeras alojadas en infraestructura estática, puedes preparar un conector limpio en JavaScript que envíe un objeto JSON ordenado a cualquier receptor (como un endpoint serverless, Formspree, Make o tu propio backend) sin bloquear la experiencia móvil del usuario:
+          </p>
+
+          <div class="code-block-wrap">
+            <div class="code-block-header">
+              <span>despacho-cotizacion.js</span>
+              <button type="button" class="copy-code-btn">Copiar código</button>
+            </div>
+            <pre><code>async function enviarSolicitudEstructurada(datos, webhookUrl) {
+  const fichaComercial = {
+    empresa_o_contacto: datos.nombre.trim(),
+    medio_respuesta: datos.contacto.trim(),
+    servicio: datos.servicio,
+    sector: datos.industria,
+    descripcion: datos.mensaje.trim(),
+    fecha_iso: new Date().toISOString()
+  };
+
+  // Si existe un endpoint configurado, registra en segundo plano
+  if (webhookUrl) {
+    await fetch(webhookUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(fichaComercial)
+    });
+  }
+  return fichaComercial;
+}</code></pre>
+          </div>
+
+          <h2 id="que-no-automatizar">4. Qué conviene automatizar primero y qué conservar humano</h2>
+          <p>
+            Para que una automatización mejore la percepción de tu marca en lugar de deteriorarla, aplica esta regla sencilla:
+          </p>
+          <ul>
+            <li><strong>Automatiza sin dudar:</strong> Recolección inicial de datos, confirmación de recepción, enrutamiento por tipo de servicio, generación de plantillas estándar (como vimos en nuestras <a href="../../#micro-apps">Micro-Apps NEXUS CX</a>) y recordatorios internos de seguimiento.</li>
+            <li><strong>Mantén siempre humano:</strong> El diagnóstico final de un problema complejo, la negociación de alcances personalizados y la resolución de casos sensibles donde un cliente necesita empatía y criterio real.</li>
+          </ul>
+
+          <div class="editorial-callout">
+            <strong class="callout-label">Conclusión Operativa</strong>
+            La mejor automatización no es la más compleja técnicamente, sino aquella que todo tu equipo entiende, usa a diario y evita que un cliente potencial se quede esperando respuesta.
+          </div>
+
+            <div class="card-tags" style="margin-top:28px;">
+            <span class="tag-chip">#Flujos de trabajo</span>
+            <span class="tag-chip">#Webhooks</span>
+            <span class="tag-chip">#APIs</span>
+            <span class="tag-chip">#Operaciones</span>
+            <span class="tag-chip">#Eficiencia</span>
+            </div>
+
+            <div class="article-cta-box">
+              <div>
+                <span class="mono" style="font-size:0.72rem; color:var(--b-accent); font-weight:800;">OSIRIS DIGITAL · TECNOLOGÍA CON PROPÓSITO</span>
+                <h3 style="margin:6px 0 6px; font-size:1.2rem;">¿Quieres implementar una solución similar en tu empresa?</h3>
+                <p style="margin:0; font-size:0.93rem; color:var(--b-ink-muted);">
+                  Desarrollamos aplicaciones web, herramientas con inteligencia artificial, bases de conocimiento y automatizaciones diseñadas a la medida de tu operación.
+                </p>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                <a href="../../#contacto" class="b-btn b-btn-primary">Solicitar cotización en el portafolio →</a>
+                <a href="../../#proyectos" class="b-btn">Explorar demos en vivo</a>
+              </div>
+            </div>
+
+            <div class="article-bottom-nav">
+              <a href="../" class="b-btn">← Regresar al blog</a>
+              <a href="../../" class="b-btn">Ir al portafolio principal de OSIRIS DIGITAL →</a>
+            </div>
+          </div>
+
+          <aside class="article-toc" aria-label="Tabla de contenido del artículo">
+            <div class="toc-heading">En este artículo</div>
+            <ul class="toc-list">
+              <li><a href="#costo-invisible">1. El costo invisible del copiar y pegar</a></li>
+              <li><a href="#anatomia-flujo">2. Anatomía de una automatización confiable</a></li>
+              <li><a href="#ejemplo-webhook">3. Ejemplo técnico: captura y despacho limpio</a></li>
+              <li><a href="#que-no-automatizar">4. Qué sí y qué NO debes automatizar</a></li>
+            </ul>
+            <div style="margin-top:18px; padding-top:14px; border-top:1px solid var(--b-line);">
+              <span class="mono" style="font-size:0.69rem; color:var(--b-ink-dim); display:block; margin-bottom:8px;">AUTOR &amp; ESTUDIO</span>
+              <p style="font-size:0.79rem; color:var(--b-ink-muted); line-height:1.5; margin-bottom:10px;">
+                Escrito por <strong style="color:var(--b-ink);">Iván Osiris</strong>. Desarrollo de software, automatización e IA aplicada a negocios.
+              </p>
+              <a href="../../" class="read-link" style="font-size:0.79rem;">Ver portafolio completo →</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </article>
+
+    <section class="blog-section" aria-labelledby="relHeading">
+      <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:22px;">
+        <div>
+          <span class="mono" style="font-size:0.73rem; color:var(--b-accent); font-weight:800;">CONTINÚA EXPLORANDO</span>
+          <h2 id="relHeading" style="font-size:1.45rem; font-weight:800; margin-top:4px;">Artículos relacionados</h2>
+        </div>
+        <a href="../" class="read-link">Ver todo el archivo →</a>
+      </div>
+      <div id="relatedArticlesGrid" class="articles-grid">
+          <article class="article-card">
+            <a href="./customer-experience-conocimiento-capacitacion.html" class="card-cover-link">
+              <img src="../images/cover-cx-knowledge.svg" alt="Arquitectura de base de conocimiento centralizada, Mini-Agent Solver y capacitación estructurada en Customer Experience" width="800" height="450" loading="lazy" />
+            </a>
+            <div class="card-content">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <span class="cat-badge" data-cat="Customer Experience">Customer Experience</span>
+                <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">8 min de lectura</span>
+              </div>
+              <h3 class="card-title"><a href="./customer-experience-conocimiento-capacitacion.html">Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo</a></h3>
+              <p class="card-excerpt">Cómo estructurar una base de conocimiento ágil con buscador instantáneo, árboles de decisión y guiones bilingües para equipos de Customer Experience.</p>
+              <div class="card-footer">
+                <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-25">25 dic 2026</time>
+                <a href="./customer-experience-conocimiento-capacitacion.html" class="read-link">Leer artículo →</a>
+              </div>
+            </div>
+          </article>
+          <article class="article-card">
+            <a href="./ia-pequena-empresa.html" class="card-cover-link">
+              <img src="../images/cover-ia-pymes.svg" alt="Diagrama de inteligencia artificial aplicada a consultas, conocimiento y tareas operativas en una pequeña empresa" width="800" height="450" loading="lazy" />
+            </a>
+            <div class="card-content">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <span class="cat-badge" data-cat="Inteligencia Artificial">Inteligencia Artificial</span>
+                <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">7 min de lectura</span>
+              </div>
+              <h3 class="card-title"><a href="./ia-pequena-empresa.html">¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?</a></h3>
+              <p class="card-excerpt">Descubre dónde aporta valor real la inteligencia artificial en una PyME: clasificación de consultas, asistentes internos y reglas de negocio rentables.</p>
+              <div class="card-footer">
+                <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-27">27 dic 2026</time>
+                <a href="./ia-pequena-empresa.html" class="read-link">Leer artículo →</a>
+              </div>
+            </div>
+          </article>
+          <article class="article-card">
+            <a href="./pagina-web-bonita-vs-conseguir-clientes.html" class="card-cover-link">
+              <img src="../images/cover-web-conversion.svg" alt="Comparativa visual de arquitectura web orientada a conversión B2B, SEO técnico y experiencia móvil" width="800" height="450" loading="lazy" />
+            </a>
+            <div class="card-content">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <span class="cat-badge" data-cat="Desarrollo Web">Desarrollo Web</span>
+                <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">7 min de lectura</span>
+              </div>
+              <h3 class="card-title"><a href="./pagina-web-bonita-vs-conseguir-clientes.html">¿Por qué una página web bonita no siempre consigue clientes?</a></h3>
+              <p class="card-excerpt">Diferencia entre diseño web decorativo y arquitectura de conversión (CRO): propuesta clara en 5 segundos, velocidad móvil y llamados a acción efectivos.</p>
+              <div class="card-footer">
+                <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-26">26 dic 2026</time>
+                <a href="./pagina-web-bonita-vs-conseguir-clientes.html" class="read-link">Leer artículo →</a>
+              </div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <footer class="blog-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+            <span class="blog-brand-mark" aria-hidden="true">OD</span>
+            <div>
+              <strong style="display:block; font-size:0.96rem;">OSIRIS DIGITAL</strong>
+              <span class="mono" style="font-size:0.72rem; color:var(--b-accent);">Tecnología con propósito.</span>
+            </div>
+          </div>
+          <p style="font-size:0.87rem; color:var(--b-ink-muted); max-width:44ch; line-height:1.6;">
+            Desarrollo de soluciones digitales, software personalizado, inteligencia artificial y automatización para resolver problemas reales de negocios.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="../../">Portafolio Principal (OSIRIS DIGITAL)</a></li>
+            <li><a href="../">Inicio del Blog</a></li>
+            <li><a href="../?categoria=Inteligencia%20Artificial" rel="nofollow">Inteligencia Artificial</a></li>
+            <li><a href="../?categoria=Automatizaci%C3%B3n" rel="nofollow">Automatización Empresarial</a></li>
+            <li><a href="../?categoria=Desarrollo%20Web" rel="nofollow">Desarrollo Web &amp; CRO</a></li>
+            <li><a href="../?categoria=Customer%20Experience" rel="nofollow">Customer Experience (CX)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contacto &amp; Redes Reales</h3>
+          <ul class="footer-links">
+            <li><a href="../../#contacto">Solicitar cotización de proyecto →</a></li>
+            <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
+            <li><a href="https://wa.me/525650208544" target="_blank" rel="noopener noreferrer">WhatsApp Comercial (+52 56 5020 8544)</a></li>
+            <li><a href="https://github.com/IvanOsiris" target="_blank" rel="noopener noreferrer">GitHub · @IvanOsiris ↗</a></li>
+            <li><a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer">YouTube · @osiris7998 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="blogYear">2026</span> OSIRIS DIGITAL · Iván Osiris Olguín Becerra</span>
+        <span>Software Development | AI Automation | Digital Solutions</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../js/articles-data.js"></script>
+  <script src="../js/blog.js"></script>
+</body>
+</html>
