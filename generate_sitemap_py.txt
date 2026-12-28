@@ -15,7 +15,7 @@ from pathlib import Path
 BASE_URL = "https://ivanosiris.github.io/MYWEB/"
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-EXCLUDED_DIRS = {".git", ".github", "docs", "scripts", "node_modules"}
+EXCLUDED_DIRS = {".git", ".github", "docs", "scripts", "node_modules", "academy"}
 EXCLUDED_FILES = {"404.html", "plantilla-articulo.html"}
 
 
