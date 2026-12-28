@@ -159,7 +159,7 @@
     link.addEventListener("click", function (e) {
       closeProjectsDrawer();
       var h = link.getAttribute("href");
-      if (currentView !== "personal") {
+      if (h && h.charAt(0) === "#" && currentView !== "personal") {
         e.preventDefault();
         showView("personal", h);
       }
