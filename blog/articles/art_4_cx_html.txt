@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0B0E" />
+  <title>Base de Conocimiento y Capacitación en CX | OSIRIS DIGITAL</title>
+  <meta name="description" content="Cómo estructurar una base de conocimiento ágil con buscador instantáneo, árboles de decisión y guiones bilingües para equipos de Customer Experience." />
+  <meta name="author" content="Iván Osiris — OSIRIS DIGITAL" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="OSIRIS DIGITAL Blog" />
+  <meta property="og:title" content="Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo" />
+  <meta property="og:description" content="Cómo estructurar una base de conocimiento ágil con buscador instantáneo, árboles de decisión y guiones bilingües para equipos de Customer Experience." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Arquitectura de base de conocimiento centralizada, Mini-Agent Solver y capacitación estructurada en Customer Experience" />
+  <meta property="article:published_time" content="2026-12-25" />
+  <meta property="article:modified_time" content="2026-12-25" />
+  <meta property="article:author" content="Iván Osiris" />
+  <meta property="article:section" content="Customer Experience" />
+  <meta property="article:tag" content="Knowledge Base" />
+  <meta property="article:tag" content="Capacitación" />
+  <meta property="article:tag" content="Contact Center" />
+  <meta property="article:tag" content="Soporte" />
+  <meta property="article:tag" content="Sistemas Internos" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Base de Conocimiento y Capacitación en CX | OSIRIS DIGITAL" />
+  <meta name="twitter:description" content="Cómo estructurar una base de conocimiento ágil con buscador instantáneo, árboles de decisión y guiones bilingües para equipos de Customer Experience." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
+  <meta name="twitter:image:alt" content="Arquitectura de base de conocimiento centralizada, Mini-Agent Solver y capacitación estructurada en Customer Experience" />
+
+  <!-- Schema.org BlogPosting + BreadcrumbList + Organization + Person -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ivanosiris.github.io/MYWEB/#studio",
+      "name": "OSIRIS DIGITAL",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ivanosiris.github.io/MYWEB/assets/images/portfolio/avatar.jpg"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ivanosiris.github.io/MYWEB/#founder",
+      "name": "Iván Osiris",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "sameAs": [
+        "https://github.com/IvanOsiris",
+        "https://www.youtube.com/@osiris7998"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portafolio OSIRIS DIGITAL",
+          "item": "https://ivanosiris.github.io/MYWEB/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ivanosiris.github.io/MYWEB/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo",
+          "item": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html"
+      },
+      "isPartOf": {
+        "@id": "https://ivanosiris.github.io/MYWEB/blog/#blog"
+      },
+      "headline": "Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo",
+      "alternativeHeadline": "Lecciones reales desde la operación para centralizar políticas dispersas, acelerar el aprendizaje y evitar respuestas contradictorias.",
+      "description": "Cómo estructurar una base de conocimiento ágil con buscador instantáneo, árboles de decisión y guiones bilingües para equipos de Customer Experience.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "wordCount": 790,
+      "inLanguage": "es-MX",
+      "articleSection": "Customer Experience",
+      "keywords": "Knowledge Base, Capacitación, Contact Center, Soporte, Sistemas Internos",
+      "author": {
+        "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+      },
+      "publisher": {
+        "@id": "https://ivanosiris.github.io/MYWEB/#studio"
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/jpeg" href="../../assets/images/portfolio/avatar.jpg" />
+  <link rel="apple-touch-icon" href="../../assets/images/portfolio/avatar.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/blog.css" />
+</head>
+<body data-article-slug="customer-experience-conocimiento-capacitacion">
+
+  <div id="readingProgressBar" class="reading-progress" aria-hidden="true"></div>
+  <a href="#contenido-articulo" class="skip-link">Saltar al contenido del artículo</a>
+
+  <header class="blog-header">
+    <div class="blog-header-inner">
+      <a href="../" class="blog-brand" aria-label="OSIRIS DIGITAL Blog Inicio">
+        <span class="blog-brand-mark" aria-hidden="true">OD</span>
+        <span class="blog-brand-text">
+          <strong>OSIRIS DIGITAL <span style="color:var(--b-accent); font-weight:700;">// BLOG</span></strong>
+          <span>Tecnología con propósito · Ingeniería &amp; IA</span>
+        </span>
+      </a>
+
+      <nav class="blog-nav-desktop" aria-label="Navegación del blog">
+        <a href="../">Inicio</a>
+        <a href="../#explorar-articulos">Blog</a>
+        <a href="../#categorias">Categorías</a>
+        <a href="../#sobre-osiris">Sobre OSIRIS DIGITAL</a>
+      </nav>
+
+      <div class="blog-header-actions">
+        <a href="../../" class="btn-back-portfolio">← Regresar al portafolio</a>
+        <button type="button" id="blogThemeToggle" class="icon-ctrl-btn" aria-label="Cambiar tema oscuro o claro">
+          <span id="blogThemeLabel">OSCURO</span>
+        </button>
+        <button type="button" id="blogMobileMenuBtn" class="icon-ctrl-btn mobile-menu-toggle" aria-expanded="false" aria-controls="blogMobileDrawer" aria-label="Abrir menú de navegación">
+          <span>MENÚ ▾</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="blogMobileDrawer" class="blog-mobile-drawer" role="region" aria-label="Menú móvil del blog">
+      <nav>
+        <a href="../">Inicio del Blog</a>
+        <a href="../#explorar-articulos">Explorar Artículos</a>
+        <a href="../#categorias">Categorías Temáticas</a>
+        <a href="../#sobre-osiris">Sobre OSIRIS DIGITAL</a>
+        <a href="../../" class="highlight-back">← Regresar al Portafolio Principal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="blog-shell">
+    <article id="contenido-articulo">
+      <header class="blog-section corner-mark">
+        <div class="article-header-wrap">
+          <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a href="../../">Portafolio OSIRIS DIGITAL</a>
+            <span>/</span>
+            <a href="../">Blog</a>
+            <span>/</span>
+            <a href="../?categoria=Customer%20Experience" rel="nofollow">Customer Experience</a>
+          </nav>
+
+          <a href="../?categoria=Customer%20Experience" class="cat-badge" data-cat="Customer Experience" rel="nofollow">Customer Experience</a>
+
+          <h1 class="article-h1">Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo</h1>
+          <p class="article-subtitle">Lecciones reales desde la operación para centralizar políticas dispersas, acelerar el aprendizaje y evitar respuestas contradictorias.</p>
+
+          <div class="author-bar">
+            <div class="author-info">
+              <img src="../../assets/images/portfolio/avatar.jpg" alt="Iván Osiris" class="author-avatar" width="42" height="42" />
+              <div>
+                <div class="author-name">Iván Osiris · <span style="color:var(--b-accent);">OSIRIS DIGITAL</span></div>
+                <div class="author-role">
+                  <time datetime="2026-12-25">25 dic 2026</time> · 8 min de lectura
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" id="btnCopyArticleLink" class="icon-ctrl-btn">🔗 Copiar enlace</button>
+              <a href="../" class="icon-ctrl-btn" style="text-decoration:none;">← Todos los artículos</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img src="../images/cover-cx-knowledge.svg" alt="Arquitectura de base de conocimiento centralizada, Mini-Agent Solver y capacitación estructurada en Customer Experience" width="800" height="450" />
+        </figure>
+      </header>
+
+      <div class="blog-section">
+        <div class="article-layout">
+          <div class="article-prose">
+<h2 id="problema-piso">1. El verdadero cuello de botella en atención al cliente</h2>
+          <p>
+            Quienes hemos trabajado directamente atendiendo llamadas, chats y casos complejos en operaciones de Customer Care sabemos una verdad que rara vez aparece en las presentaciones ejecutivas: cuando un agente tarda en responder o comete un error en una política, casi nunca es por falta de actitud; es porque <strong>la información crítica está fragmentada en decenas de documentos, correos antiguos y notas sueltas</strong>.
+          </p>
+          <p>
+            Tener a un cliente esperando en línea mientras el agente abre cinco archivos distintos genera estrés interno, alarga la curva de aprendizaje de los nuevos ingresos y provoca que dos agentes distintos den respuestas diferentes ante el mismo escenario.
+          </p>
+
+          <h2 id="cuatro-pilares-kb">2. Los 4 componentes de un sistema de conocimiento que sí se usa en vivo</h2>
+          <p>
+            Para que una herramienta de gestión del conocimiento y capacitación funcione bajo la presión de una operación real, necesita ir mucho más allá de un documento PDF estático:
+          </p>
+          <ul>
+            <li><strong>1. Búsqueda instantánea por palabras clave reales:</strong> El agente debe poder escribir términos cotidianos (por ejemplo, <em>"devolución sin etiqueta"</em>, <em>"envío internacional"</em> o <em>"cargo duplicado"</em>) y obtener la regla exacta en menos de un segundo.</li>
+            <li><strong>2. Verificadores paso a paso (Árboles de decisión):</strong> Cuando una política tiene excepciones, una calculadora o asistente guiado evita errores humanos al verificar condiciones una por una.</li>
+            <li><strong>3. Guiones y plantillas listas para usar:</strong> Saber la regla técnica es solo la mitad del trabajo; incluir frases claras y empáticas (en español e inglés cuando la operación es bilingüe) estandariza la calidad hacia el cliente.</li>
+            <li><strong>4. Módulos estructurados de capacitación:</strong> Organizar los escenarios desde los más frecuentes hasta los casos especiales de escalación convierte a la misma herramienta de consulta en un sistema vivo de entrenamiento.</li>
+          </ul>
+
+          <h2 id="caso-practico-kb">3. De necesidad operativa real a solución funcional</h2>
+          <p>
+            Esta filosofía fue precisamente el origen de <a href="../../hot-topic-knowledge-base.html">Hot Topic CS — MEGA Knowledge Base &amp; Mini-Agent Solver</a>, un proyecto incluido en el portafolio de <strong>OSIRIS DIGITAL</strong> que nació al identificar brechas reales de consulta centralizada y materiales de capacitación durante mi experiencia laboral como agente de Customer Care.
+          </p>
+          <p>
+            Una decisión técnica clave en ese tipo de entornos operativos es la <strong>arquitectura autocontenida (100% offline en un único archivo HTML5/CSS/JS sin servidores externos)</strong>. ¿Por qué? Porque en pisos de operación con restricciones estrictas de red o sin presupuesto para licencias SaaS externas, un sistema ligero que abre instantáneamente en cualquier navegador local resuelve el problema desde el primer día. Esa iniciativa independiente demostró cómo la tecnología bien enfocada impacta la operación real y contribuyó directamente a mi reconocimiento profesional, un ascenso y nuevas oportunidades dentro de la empresa.
+          </p>
+
+          <h2 id="estructura-datos">4. Ejemplo práctico: cómo modelar un escenario de soporte en JSON</h2>
+          <p>
+            Si estás planeando ordenar el conocimiento interno de tu empresa, empieza estructurando cada caso con campos uniformes en lugar de párrafos libres. Observa cómo se modela un escenario limpio para alimentar tanto un buscador como un asistente de resolución:
+          </p>
+
+          <div class="code-block-wrap">
+            <div class="code-block-header">
+              <span>escenario-soporte-kb.js</span>
+              <button type="button" class="copy-code-btn">Copiar código</button>
+            </div>
+            <pre><code>const escenarioOperativo = {
+  id: "politica-cambios-envio",
+  categoria: "Pedidos y Logística",
+  keywords: ["cambio direccion", "envio", "paquete en transito", "guia"],
+  condicionClave: "Verificar primero si el pedido ya tiene número de rastreo activo.",
+  pasosAgente: [
+    "1. Consultar estado actual de la orden en el panel administrativo.",
+    "2. Si aún no sale de almacén, actualizar dirección y confirmar por correo.",
+    "3. Si ya está en tránsito con paquetería, indicar proceso de redirección o recolección."
+  ],
+  plantillaRespuestaES: "Con gusto revisé tu pedido. Actualmente se encuentra en [Estado], por lo que el paso más seguro para ti es..."
+};</code></pre>
+          </div>
+
+          <div class="editorial-callout">
+            <strong class="callout-label">Impacto Directo en Customer Experience</strong>
+            Cuando le entregas a tu equipo una herramienta clara, rápida y pensada desde la trinchera operativa, reduces la incertidumbre del personal y el cliente final percibe seguridad y profesionalismo en cada contacto.
+          </div>
+
+            <div class="card-tags" style="margin-top:28px;">
+            <span class="tag-chip">#Knowledge Base</span>
+            <span class="tag-chip">#Capacitación</span>
+            <span class="tag-chip">#Contact Center</span>
+            <span class="tag-chip">#Soporte</span>
+            <span class="tag-chip">#Sistemas Internos</span>
+            </div>
+
+            <div class="article-cta-box">
+              <div>
+                <span class="mono" style="font-size:0.72rem; color:var(--b-accent); font-weight:800;">OSIRIS DIGITAL · TECNOLOGÍA CON PROPÓSITO</span>
+                <h3 style="margin:6px 0 6px; font-size:1.2rem;">¿Quieres implementar una solución similar en tu empresa?</h3>
+                <p style="margin:0; font-size:0.93rem; color:var(--b-ink-muted);">
+                  Desarrollamos aplicaciones web, herramientas con inteligencia artificial, bases de conocimiento y automatizaciones diseñadas a la medida de tu operación.
+                </p>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                <a href="../../#contacto" class="b-btn b-btn-primary">Solicitar cotización en el portafolio →</a>
+                <a href="../../#proyectos" class="b-btn">Explorar demos en vivo</a>
+              </div>
+            </div>
+
+            <div class="article-bottom-nav">
+              <a href="../" class="b-btn">← Regresar al blog</a>
+              <a href="../../" class="b-btn">Ir al portafolio principal de OSIRIS DIGITAL →</a>
+            </div>
+          </div>
+
+          <aside class="article-toc" aria-label="Tabla de contenido del artículo">
+            <div class="toc-heading">En este artículo</div>
+            <ul class="toc-list">
+              <li><a href="#problema-piso">1. Lo que ocurre cuando la información está dispersa</a></li>
+              <li><a href="#cuatro-pilares-kb">2. Los 4 pilares de una Knowledge Base útil</a></li>
+              <li><a href="#caso-practico-kb">3. Ingeniería ligera: sistemas 100% offline</a></li>
+              <li><a href="#estructura-datos">4. Cómo modelar escenarios operativos</a></li>
+            </ul>
+            <div style="margin-top:18px; padding-top:14px; border-top:1px solid var(--b-line);">
+              <span class="mono" style="font-size:0.69rem; color:var(--b-ink-dim); display:block; margin-bottom:8px;">AUTOR &amp; ESTUDIO</span>
+              <p style="font-size:0.79rem; color:var(--b-ink-muted); line-height:1.5; margin-bottom:10px;">
+                Escrito por <strong style="color:var(--b-ink);">Iván Osiris</strong>. Desarrollo de software, automatización e IA aplicada a negocios.
+              </p>
+              <a href="../../" class="read-link" style="font-size:0.79rem;">Ver portafolio completo →</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </article>
+
+    <section class="blog-section" aria-labelledby="relHeading">
+      <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:22px;">
+        <div>
+          <span class="mono" style="font-size:0.73rem; color:var(--b-accent); font-weight:800;">CONTINÚA EXPLORANDO</span>
+          <h2 id="relHeading" style="font-size:1.45rem; font-weight:800; margin-top:4px;">Artículos relacionados</h2>
+        </div>
+        <a href="../" class="read-link">Ver todo el archivo →</a>
+      </div>
+      <div id="relatedArticlesGrid" class="articles-grid">
+          <article class="article-card">
+            <a href="./automatizacion-empresarial-procesos.html" class="card-cover-link">
+              <img src="../images/cover-automatizacion.svg" alt="Esquema de cuatro etapas de automatización empresarial desde formulario web hasta CRM y WhatsApp" width="800" height="450" loading="lazy" />
+            </a>
+            <div class="card-content">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <span class="cat-badge" data-cat="Automatización">Automatización</span>
+                <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">6 min de lectura</span>
+              </div>
+              <h3 class="card-title"><a href="./automatizacion-empresarial-procesos.html">Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo</a></h3>
+              <p class="card-excerpt">Método práctico para detectar tareas manuales costosas, conectar formularios, WhatsApp y CRM con webhooks validados y liberar horas en equipos B2B.</p>
+              <div class="card-footer">
+                <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-27">27 dic 2026</time>
+                <a href="./automatizacion-empresarial-procesos.html" class="read-link">Leer artículo →</a>
+              </div>
+            </div>
+          </article>
+          <article class="article-card">
+            <a href="./ia-pequena-empresa.html" class="card-cover-link">
+              <img src="../images/cover-ia-pymes.svg" alt="Diagrama de inteligencia artificial aplicada a consultas, conocimiento y tareas operativas en una pequeña empresa" width="800" height="450" loading="lazy" />
+            </a>
+            <div class="card-content">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <span class="cat-badge" data-cat="Inteligencia Artificial">Inteligencia Artificial</span>
+                <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">7 min de lectura</span>
+              </div>
+              <h3 class="card-title"><a href="./ia-pequena-empresa.html">¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?</a></h3>
+              <p class="card-excerpt">Descubre dónde aporta valor real la inteligencia artificial en una PyME: clasificación de consultas, asistentes internos y reglas de negocio rentables.</p>
+              <div class="card-footer">
+                <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-27">27 dic 2026</time>
+                <a href="./ia-pequena-empresa.html" class="read-link">Leer artículo →</a>
+              </div>
+            </div>
+          </article>
+          <article class="article-card">
+            <a href="./pagina-web-bonita-vs-conseguir-clientes.html" class="card-cover-link">
+              <img src="../images/cover-web-conversion.svg" alt="Comparativa visual de arquitectura web orientada a conversión B2B, SEO técnico y experiencia móvil" width="800" height="450" loading="lazy" />
+            </a>
+            <div class="card-content">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <span class="cat-badge" data-cat="Desarrollo Web">Desarrollo Web</span>
+                <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">7 min de lectura</span>
+              </div>
+              <h3 class="card-title"><a href="./pagina-web-bonita-vs-conseguir-clientes.html">¿Por qué una página web bonita no siempre consigue clientes?</a></h3>
+              <p class="card-excerpt">Diferencia entre diseño web decorativo y arquitectura de conversión (CRO): propuesta clara en 5 segundos, velocidad móvil y llamados a acción efectivos.</p>
+              <div class="card-footer">
+                <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-26">26 dic 2026</time>
+                <a href="./pagina-web-bonita-vs-conseguir-clientes.html" class="read-link">Leer artículo →</a>
+              </div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <footer class="blog-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+            <span class="blog-brand-mark" aria-hidden="true">OD</span>
+            <div>
+              <strong style="display:block; font-size:0.96rem;">OSIRIS DIGITAL</strong>
+              <span class="mono" style="font-size:0.72rem; color:var(--b-accent);">Tecnología con propósito.</span>
+            </div>
+          </div>
+          <p style="font-size:0.87rem; color:var(--b-ink-muted); max-width:44ch; line-height:1.6;">
+            Desarrollo de soluciones digitales, software personalizado, inteligencia artificial y automatización para resolver problemas reales de negocios.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="../../">Portafolio Principal (OSIRIS DIGITAL)</a></li>
+            <li><a href="../">Inicio del Blog</a></li>
+            <li><a href="../?categoria=Inteligencia%20Artificial" rel="nofollow">Inteligencia Artificial</a></li>
+            <li><a href="../?categoria=Automatizaci%C3%B3n" rel="nofollow">Automatización Empresarial</a></li>
+            <li><a href="../?categoria=Desarrollo%20Web" rel="nofollow">Desarrollo Web &amp; CRO</a></li>
+            <li><a href="../?categoria=Customer%20Experience" rel="nofollow">Customer Experience (CX)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contacto &amp; Redes Reales</h3>
+          <ul class="footer-links">
+            <li><a href="../../#contacto">Solicitar cotización de proyecto →</a></li>
+            <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
+            <li><a href="https://wa.me/525650208544" target="_blank" rel="noopener noreferrer">WhatsApp Comercial (+52 56 5020 8544)</a></li>
+            <li><a href="https://github.com/IvanOsiris" target="_blank" rel="noopener noreferrer">GitHub · @IvanOsiris ↗</a></li>
+            <li><a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer">YouTube · @osiris7998 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="blogYear">2026</span> OSIRIS DIGITAL · Iván Osiris Olguín Becerra</span>
+        <span>Software Development | AI Automation | Digital Solutions</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../js/articles-data.js"></script>
+  <script src="../js/blog.js"></script>
+</body>
+</html>
