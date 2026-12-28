@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0A0B0E" />
+  <title>Blog de OSIRIS DIGITAL | IA, Automatización y Software B2B</title>
+  <meta name="description" content="Artículos y guías prácticas sobre inteligencia artificial para negocios, automatización empresarial, desarrollo web, CRO y Customer Experience en México." />
+  <meta name="author" content="Iván Osiris — OSIRIS DIGITAL" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://ivanosiris.github.io/MYWEB/blog/" />
+  <!-- Google Search Console: opcional si verificas subcarpeta /blog/ por separado -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="OSIRIS DIGITAL Blog" />
+  <meta property="og:title" content="Blog Oficial de OSIRIS DIGITAL | IA, Automatización y Software B2B" />
+  <meta property="og:description" content="Artículos y guías prácticas sobre inteligencia artificial para negocios, automatización empresarial, desarrollo web, CRO y Customer Experience en México." />
+  <meta property="og:url" content="https://ivanosiris.github.io/MYWEB/blog/" />
+  <meta property="og:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Blog Oficial de OSIRIS DIGITAL — Inteligencia Artificial, Automatización y Software" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Blog de OSIRIS DIGITAL | IA, Automatización y Software B2B" />
+  <meta name="twitter:description" content="Artículos y guías prácticas sobre inteligencia artificial para negocios, automatización empresarial, desarrollo web, CRO y Customer Experience." />
+  <meta name="twitter:image" content="https://ivanosiris.github.io/MYWEB/blog/images/osiris-blog-og.jpg" />
+  <meta name="twitter:image:alt" content="Blog Oficial de OSIRIS DIGITAL — Inteligencia Artificial, Automatización y Software" />
+
+  <!-- Schema.org Blog + Organization + Person + BreadcrumbList -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ivanosiris.github.io/MYWEB/#studio",
+      "name": "OSIRIS DIGITAL",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ivanosiris.github.io/MYWEB/assets/images/portfolio/avatar.jpg"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ivanosiris.github.io/MYWEB/#founder",
+      "name": "Iván Osiris",
+      "url": "https://ivanosiris.github.io/MYWEB/",
+      "sameAs": [
+        "https://github.com/IvanOsiris",
+        "https://www.youtube.com/@osiris7998"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ivanosiris.github.io/MYWEB/blog/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portafolio OSIRIS DIGITAL",
+          "item": "https://ivanosiris.github.io/MYWEB/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog Oficial de OSIRIS DIGITAL",
+          "item": "https://ivanosiris.github.io/MYWEB/blog/"
+        }
+      ]
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://ivanosiris.github.io/MYWEB/blog/#blog",
+      "url": "https://ivanosiris.github.io/MYWEB/blog/",
+      "name": "Blog Oficial de OSIRIS DIGITAL",
+      "description": "Artículos y guías prácticas sobre inteligencia artificial para negocios, automatización empresarial, desarrollo web, CRO y Customer Experience en México.",
+      "inLanguage": "es-MX",
+      "publisher": {
+        "@id": "https://ivanosiris.github.io/MYWEB/#studio"
+      },
+      "author": {
+        "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+      },
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-pequena-empresa.html#article",
+          "headline": "¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-pequena-empresa.html",
+          "datePublished": "2026-12-27",
+          "dateModified": "2026-12-27",
+          "articleSection": "Inteligencia Artificial",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html#article",
+          "headline": "Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/automatizacion-empresarial-procesos.html",
+          "datePublished": "2026-12-27",
+          "dateModified": "2026-12-27",
+          "articleSection": "Automatización",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/pagina-web-bonita-vs-conseguir-clientes.html#article",
+          "headline": "¿Por qué una página web bonita no siempre consigue clientes?",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/pagina-web-bonita-vs-conseguir-clientes.html",
+          "datePublished": "2026-12-26",
+          "dateModified": "2026-12-26",
+          "articleSection": "Desarrollo Web",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html#article",
+          "headline": "Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/customer-experience-conocimiento-capacitacion.html",
+          "datePublished": "2026-12-25",
+          "dateModified": "2026-12-25",
+          "articleSection": "Customer Experience",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-subtitulado-automatico-contenido.html#article",
+          "headline": "Inteligencia artificial aplicada al subtitulado: nuevas posibilidades para la creación de contenido",
+          "url": "https://ivanosiris.github.io/MYWEB/blog/articles/ia-subtitulado-automatico-contenido.html",
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24",
+          "articleSection": "Tecnología",
+          "author": {
+            "@id": "https://ivanosiris.github.io/MYWEB/#founder"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/jpeg" href="../assets/images/portfolio/avatar.jpg" />
+  <link rel="apple-touch-icon" href="../assets/images/portfolio/avatar.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/blog.css" />
+</head>
+<body>
+
+  <a href="#explorar-articulos" class="skip-link">Saltar al listado de artículos</a>
+
+  <header class="blog-header">
+    <div class="blog-header-inner">
+      <a href="./" class="blog-brand" aria-label="OSIRIS DIGITAL Blog Inicio">
+        <span class="blog-brand-mark" aria-hidden="true">OD</span>
+        <span class="blog-brand-text">
+          <strong>OSIRIS DIGITAL <span style="color:var(--b-accent); font-weight:700;">// BLOG</span></strong>
+          <span>Tecnología con propósito · Ingeniería &amp; IA</span>
+        </span>
+      </a>
+
+      <nav class="blog-nav-desktop" aria-label="Navegación del blog">
+        <a href="../">← Portafolio Principal</a>
+        <a href="./" aria-current="page">Portada del Blog</a>
+        <a href="#explorar-articulos">Artículos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#sobre-osiris">Sobre OSIRIS</a>
+      </nav>
+
+      <div class="blog-header-actions">
+        <a href="../" class="btn-back-portfolio">← Portafolio</a>
+        <button type="button" id="blogThemeToggle" class="icon-ctrl-btn" aria-label="Cambiar tema oscuro o claro">
+          <span id="blogThemeLabel">OSCURO</span>
+        </button>
+        <button type="button" id="blogMobileMenuBtn" class="icon-ctrl-btn mobile-menu-toggle" aria-expanded="false" aria-controls="blogMobileDrawer" aria-label="Abrir menú de navegación">
+          <span>MENÚ ▾</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="blogMobileDrawer" class="blog-mobile-drawer" role="region" aria-label="Menú móvil del blog">
+      <nav>
+        <a href="../" class="highlight-back">← Ir al Portafolio Principal (Inicio)</a>
+        <a href="./">Portada del Blog</a>
+        <a href="#explorar-articulos">Explorar Artículos</a>
+        <a href="#categorias">Categorías Temáticas</a>
+        <a href="#sobre-osiris">Sobre OSIRIS DIGITAL</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="blog-shell">
+
+    <!-- ================= B. HERO PRINCIPAL + ARTÍCULO DESTACADO ================= -->
+    <section id="inicio-blog" class="blog-section corner-mark">
+      <div class="hero-kicker">
+        <span class="kicker-dot" aria-hidden="true"></span>
+        <span>OSIRIS DIGITAL · PUBLICACIÓN EDITORIAL &amp; INGENIERÍA APLICADA</span>
+      </div>
+
+      <h1 class="blog-hero-title">Tecnología que transforma ideas en soluciones reales.</h1>
+      <p class="blog-hero-subtitle">
+        Artículos, herramientas y conocimiento sobre inteligencia artificial, automatización y desarrollo digital aplicado a los negocios.
+      </p>
+
+      <div id="featuredArticleMount">
+        <article class="featured-card">
+          <a href="./articles/ia-pequena-empresa.html" class="featured-media" aria-label="Leer ¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?">
+            <img src="./images/cover-ia-pymes.svg" alt="Diagrama de inteligencia artificial aplicada a consultas, conocimiento y tareas operativas en una pequeña empresa" width="800" height="450" />
+          </a>
+          <div class="featured-body">
+            <div>
+              <div class="featured-meta-top">
+                <span class="featured-label">★ Artículo Destacado</span>
+                <span class="cat-badge" data-cat="Inteligencia Artificial">Inteligencia Artificial</span>
+              </div>
+              <h2 class="featured-title"><a href="./articles/ia-pequena-empresa.html">¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?</a></h2>
+              <p class="featured-desc">Analizamos dónde aporta valor real la inteligencia artificial en una PyME —desde clasificación de consultas hasta asistentes internos— y cuándo conviene combinarla con reglas de negocio claras.</p>
+            </div>
+            <div>
+              <div class="article-meta-row" style="margin-bottom:14px;">
+                <span>Por Iván Osiris · OSIRIS DIGITAL</span>
+                <span>•</span>
+                <time datetime="2026-12-27">27 dic 2026</time>
+                <span>•</span>
+                <span>7 min de lectura</span>
+              </div>
+              <a href="./articles/ia-pequena-empresa.html" class="b-btn b-btn-primary">Leer artículo destacado →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= C, D, E. BUSCADOR, CATEGORÍAS Y ARTÍCULOS ================= -->
+    <section id="explorar-articulos" class="blog-section corner-mark" aria-labelledby="explorerTitle">
+      <div style="margin-bottom:22px;">
+        <span class="mono" style="font-size:0.73rem; color:var(--b-accent); font-weight:800;">BIBLIOTECA TÉCNICA &amp; ESTRATÉGICA</span>
+        <h2 id="explorerTitle" style="font-size:clamp(1.42rem, 3vw, 1.95rem); font-weight:800; letter-spacing:-0.02em; margin-top:4px;">Artículos y guías prácticas</h2>
+      </div>
+
+      <div id="categorias" class="explorer-toolbar">
+        <div class="search-row">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              type="search"
+              id="blogSearchInput"
+              class="search-input"
+              placeholder="Buscar por título, tema o etiqueta (ej. IA, CRM, subtítulos, CRO)..."
+              aria-label="Buscar artículos en el blog de OSIRIS DIGITAL"
+              autocomplete="off"
+            />
+            <button type="button" id="blogSearchClear" class="search-clear-btn" aria-label="Limpiar búsqueda">✕</button>
+          </div>
+          <div id="resultsCounter" class="results-counter" aria-live="polite">Mostrando 5 de 5 artículos</div>
+        </div>
+
+        <div id="categoriesFilterBar" class="categories-bar" role="toolbar" aria-label="Filtrar artículos por categoría">
+          <button type="button" class="cat-filter-btn active" data-category="Todos" aria-pressed="true">Todos <span class="cat-count">(5)</span></button>
+          <button type="button" class="cat-filter-btn" data-category="Inteligencia Artificial" aria-pressed="false">Inteligencia Artificial</button>
+          <button type="button" class="cat-filter-btn" data-category="Automatización" aria-pressed="false">Automatización</button>
+          <button type="button" class="cat-filter-btn" data-category="Desarrollo Web" aria-pressed="false">Desarrollo Web</button>
+          <button type="button" class="cat-filter-btn" data-category="Software y Aplicaciones" aria-pressed="false">Software y Aplicaciones</button>
+          <button type="button" class="cat-filter-btn" data-category="Customer Experience" aria-pressed="false">Customer Experience</button>
+          <button type="button" class="cat-filter-btn" data-category="Tutoriales" aria-pressed="false">Tutoriales</button>
+          <button type="button" class="cat-filter-btn" data-category="Tecnología" aria-pressed="false">Tecnología</button>
+        </div>
+      </div>
+
+      <div id="articlesGrid" class="articles-grid">
+        <article class="article-card">
+          <a href="./articles/ia-pequena-empresa.html" class="card-cover-link" aria-label="Leer ¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?">
+            <img src="./images/cover-ia-pymes.svg" alt="Diagrama de inteligencia artificial aplicada a consultas, conocimiento y tareas operativas en una pequeña empresa" width="800" height="450" loading="lazy" />
+          </a>
+          <div class="card-content">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+              <span class="cat-badge" data-cat="Inteligencia Artificial">Inteligencia Artificial</span>
+              <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">7 min de lectura</span>
+            </div>
+            <h3 class="card-title"><a href="./articles/ia-pequena-empresa.html">¿Cómo puede la inteligencia artificial ayudar realmente a una pequeña empresa?</a></h3>
+            <p class="card-excerpt">Analizamos dónde aporta valor real la inteligencia artificial en una PyME —desde clasificación de consultas hasta asistentes internos— y cuándo conviene combinarla con reglas de negocio claras.</p>
+            <div class="card-tags">
+              <span class="tag-chip">#PyMEs</span><span class="tag-chip">#Agentes de IA</span><span class="tag-chip">#AURA</span>
+            </div>
+            <div class="card-footer">
+              <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-27">27 dic 2026</time>
+              <a href="./articles/ia-pequena-empresa.html" class="read-link">Leer artículo →</a>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <a href="./articles/automatizacion-empresarial-procesos.html" class="card-cover-link" aria-label="Leer Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo">
+            <img src="./images/cover-automatizacion.svg" alt="Esquema de cuatro etapas de automatización empresarial desde formulario web hasta CRM y WhatsApp" width="800" height="450" loading="lazy" />
+          </a>
+          <div class="card-content">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+              <span class="cat-badge" data-cat="Automatización">Automatización</span>
+              <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">6 min de lectura</span>
+            </div>
+            <h3 class="card-title"><a href="./articles/automatizacion-empresarial-procesos.html">Automatización empresarial: cómo reducir tareas repetitivas y ahorrar tiempo</a></h3>
+            <p class="card-excerpt">Un método paso a paso para identificar tareas manuales costosas, estructurar flujos confiables mediante validación y webhooks, y liberar tiempo operativo en equipos comerciales.</p>
+            <div class="card-tags">
+              <span class="tag-chip">#Flujos de trabajo</span><span class="tag-chip">#Webhooks</span><span class="tag-chip">#APIs</span>
+            </div>
+            <div class="card-footer">
+              <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-27">27 dic 2026</time>
+              <a href="./articles/automatizacion-empresarial-procesos.html" class="read-link">Leer artículo →</a>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <a href="./articles/pagina-web-bonita-vs-conseguir-clientes.html" class="card-cover-link" aria-label="Leer ¿Por qué una página web bonita no siempre consigue clientes?">
+            <img src="./images/cover-web-conversion.svg" alt="Comparativa visual de arquitectura web orientada a conversión B2B, SEO técnico y experiencia móvil" width="800" height="450" loading="lazy" />
+          </a>
+          <div class="card-content">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+              <span class="cat-badge" data-cat="Desarrollo Web">Desarrollo Web</span>
+              <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">7 min de lectura</span>
+            </div>
+            <h3 class="card-title"><a href="./articles/pagina-web-bonita-vs-conseguir-clientes.html">¿Por qué una página web bonita no siempre consigue clientes?</a></h3>
+            <p class="card-excerpt">Revisamos la diferencia entre diseño decorativo y arquitectura de conversión (CRO): claridad de propuesta en 5 segundos, velocidad en Android, pruebas reales y llamados a la acción conectados.</p>
+            <div class="card-tags">
+              <span class="tag-chip">#CRO</span><span class="tag-chip">#Landing Pages</span><span class="tag-chip">#SEO Técnico</span>
+            </div>
+            <div class="card-footer">
+              <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-26">26 dic 2026</time>
+              <a href="./articles/pagina-web-bonita-vs-conseguir-clientes.html" class="read-link">Leer artículo →</a>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <a href="./articles/customer-experience-conocimiento-capacitacion.html" class="card-cover-link" aria-label="Leer Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo">
+            <img src="./images/cover-cx-knowledge.svg" alt="Arquitectura de base de conocimiento centralizada, Mini-Agent Solver y capacitación estructurada en Customer Experience" width="800" height="450" loading="lazy" />
+          </a>
+          <div class="card-content">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+              <span class="cat-badge" data-cat="Customer Experience">Customer Experience</span>
+              <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">8 min de lectura</span>
+            </div>
+            <h3 class="card-title"><a href="./articles/customer-experience-conocimiento-capacitacion.html">Customer Experience: cómo organizar el conocimiento y la capacitación de un equipo</a></h3>
+            <p class="card-excerpt">Cómo estructurar una base de conocimiento ágil con buscador instantáneo, árboles de decisión deterministas y guiones bilingües inspirada en sistemas reales de atención al cliente.</p>
+            <div class="card-tags">
+              <span class="tag-chip">#Knowledge Base</span><span class="tag-chip">#Capacitación</span><span class="tag-chip">#Contact Center</span>
+            </div>
+            <div class="card-footer">
+              <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-25">25 dic 2026</time>
+              <a href="./articles/customer-experience-conocimiento-capacitacion.html" class="read-link">Leer artículo →</a>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <a href="./articles/ia-subtitulado-automatico-contenido.html" class="card-cover-link" aria-label="Leer Inteligencia artificial aplicada al subtitulado: nuevas posibilidades para la creación de contenido">
+            <img src="./images/cover-subtitulado-ia.svg" alt="Flujo técnico de audio en vivo procesado con Whisper ONNX en Web Worker hacia subtítulos sincronizados" width="800" height="450" loading="lazy" />
+          </a>
+          <div class="card-content">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+              <span class="cat-badge" data-cat="Tecnología">Tecnología</span>
+              <span class="mono" style="font-size:0.71rem; color:var(--b-ink-dim);">7 min de lectura</span>
+            </div>
+            <h3 class="card-title"><a href="./articles/ia-subtitulado-automatico-contenido.html">Inteligencia artificial aplicada al subtitulado: nuevas posibilidades para la creación de contenido</a></h3>
+            <p class="card-excerpt">Exploramos la ingeniería detrás del subtitulado automático con Whisper ONNX y Web Workers en el navegador, formatos SRT/VTT/ASS y flujos prácticos con AI Captions Studio.</p>
+            <div class="card-tags">
+              <span class="tag-chip">#Subtitulado IA</span><span class="tag-chip">#AI Captions Studio</span><span class="tag-chip">#Whisper ONNX</span>
+            </div>
+            <div class="card-footer">
+              <time class="mono" style="font-size:0.72rem; color:var(--b-ink-dim);" datetime="2026-12-24">24 dic 2026</time>
+              <a href="./articles/ia-subtitulado-automatico-contenido.html" class="read-link">Leer artículo →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= F. SOBRE OSIRIS DIGITAL ================= -->
+    <section id="sobre-osiris" class="blog-section corner-mark" aria-labelledby="aboutStudioTitle">
+      <div class="studio-banner">
+        <div>
+          <span class="mono" style="font-size:0.73rem; color:var(--b-accent); font-weight:800;">SOBRE OSIRIS DIGITAL · TECNOLOGÍA CON PROPÓSITO</span>
+          <h2 id="aboutStudioTitle" style="font-size:clamp(1.38rem, 2.8vw, 1.85rem); font-weight:800; line-height:1.2; margin:8px 0 12px;">
+            No solo escribimos sobre tecnología: diseñamos y programamos soluciones reales para empresas.
+          </h2>
+          <p style="color:var(--b-ink-muted); font-size:0.96rem; line-height:1.65; margin-bottom:18px;">
+            <strong>OSIRIS DIGITAL</strong> es el estudio tecnológico independiente dirigido por <strong>Iván Osiris</strong>. Combinamos experiencia directa en operaciones de Customer Experience con ingeniería de software, desarrollo web empresarial, automatización e inteligencia artificial para construir herramientas prácticas que resuelven cuellos de botella reales.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="../" class="b-btn b-btn-primary">Explorar Portafolio Principal →</a>
+            <a href="../#proyectos" class="b-btn">Probar Demos en Vivo (AURA · Captions · KB)</a>
+            <a href="../#contacto" class="b-btn">Solicitar Cotización</a>
+          </div>
+        </div>
+
+        <div class="studio-pillars">
+          <div class="pillar-item">
+            <strong>Desarrollo Web &amp; CRO</strong>
+            <span>Sitios comerciales, landing pages y portales rápidos enfocados en conversión.</span>
+          </div>
+          <div class="pillar-item">
+            <strong>IA &amp; Automatización</strong>
+            <span>Agentes inteligentes, flujos conectados a WhatsApp/CRM y evaluación de modelos.</span>
+          </div>
+          <div class="pillar-item">
+            <strong>Software &amp; CX</strong>
+            <span>Bases de conocimiento (Knowledge Base), sistemas de capacitación y paneles.</span>
+          </div>
+          <div class="pillar-item">
+            <strong>Herramientas Audiovisuales</strong>
+            <span>Subtitulado automático con IA en navegador (AI Captions Studio) y activos digitales.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="blog-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+            <span class="blog-brand-mark" aria-hidden="true">OD</span>
+            <div>
+              <strong style="display:block; font-size:0.96rem;">OSIRIS DIGITAL</strong>
+              <span class="mono" style="font-size:0.72rem; color:var(--b-accent);">Tecnología con propósito.</span>
+            </div>
+          </div>
+          <p style="font-size:0.87rem; color:var(--b-ink-muted); max-width:44ch; line-height:1.6;">
+            Desarrollo de soluciones digitales, software personalizado, inteligencia artificial y automatización para resolver problemas reales de negocios.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="../">Portafolio Principal (OSIRIS DIGITAL)</a></li>
+            <li><a href="./">Inicio del Blog</a></li>
+            <li><a href="./?categoria=Inteligencia%20Artificial" data-select-category="Inteligencia Artificial" rel="nofollow">Inteligencia Artificial</a></li>
+            <li><a href="./?categoria=Automatizaci%C3%B3n" data-select-category="Automatización" rel="nofollow">Automatización Empresarial</a></li>
+            <li><a href="./?categoria=Desarrollo%20Web" data-select-category="Desarrollo Web" rel="nofollow">Desarrollo Web &amp; CRO</a></li>
+            <li><a href="./?categoria=Customer%20Experience" data-select-category="Customer Experience" rel="nofollow">Customer Experience (CX)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contacto &amp; Redes Reales</h3>
+          <ul class="footer-links">
+            <li><a href="../#contacto">Solicitar cotización de proyecto →</a></li>
+            <li><a href="mailto:ivanolguin333@gmail.com">ivanolguin333@gmail.com</a></li>
+            <li><a href="https://wa.me/525650208544" target="_blank" rel="noopener noreferrer">WhatsApp Comercial (+52 56 5020 8544)</a></li>
+            <li><a href="https://github.com/IvanOsiris" target="_blank" rel="noopener noreferrer">GitHub · @IvanOsiris ↗</a></li>
+            <li><a href="https://www.youtube.com/@osiris7998" target="_blank" rel="noopener noreferrer">YouTube · @osiris7998 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="blogYear">2026</span> OSIRIS DIGITAL · Iván Osiris Olguín Becerra</span>
+        <span>Software Development | AI Automation | Digital Solutions</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./js/articles-data.js"></script>
+  <script src="./js/blog.js"></script>
+</body>
+</html>
