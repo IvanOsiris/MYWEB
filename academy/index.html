@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>OSIRIS DIGITAL ACADEMY | De HTML Básico a Desarrollador Autónomo</title>
+  <meta name="description" content="Plataforma interactiva de formación en ingeniería de software y arquitectura web construida sobre el código real del ecosistema OSIRIS DIGITAL (MYWEB)." />
+  <style>
+    :root, [data-theme="dark"] {
+      --bg: #0A0B0F;
+      --surface: #12151E;
+      --elev: #191D29;
+      --code-bg: #0B0E15;
+      --ink: #F3F2EC;
+      --ink-body: #D6DCE8;
+      --muted: #93A0B4;
+      --dim: #667287;
+      --line: rgba(243, 242, 236, 0.11);
+      --line-strong: rgba(243, 242, 236, 0.24);
+      --accent: #FF5500;
+      --accent-ink: #0A0B0F;
+      --accent-soft: rgba(255, 85, 0, 0.14);
+      --cyan: #22D3EE;
+      --cyan-soft: rgba(34, 211, 238, 0.13);
+      --emerald: #10B981;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+    }
+
+    [data-theme="light"] {
+      --bg: #F6F5F0;
+      --surface: #FFFFFF;
+      --elev: #ECE9E0;
+      --code-bg: #111622;
+      --ink: #11141B;
+      --ink-body: #252C38;
+      --muted: #505E73;
+      --dim: #6E7C91;
+      --line: rgba(17, 20, 27, 0.11);
+      --line-strong: rgba(17, 20, 27, 0.24);
+      --accent: #D94600;
+      --accent-ink: #FFFFFF;
+      --accent-soft: rgba(217, 70, 0, 0.10);
+      --cyan: #0369A1;
+      --cyan-soft: rgba(3, 105, 161, 0.10);
+      --emerald: #047857;
+      --emerald-soft: rgba(4, 120, 87, 0.11);
+      --amber: #B45309;
+      --amber-soft: rgba(180, 83, 9, 0.11);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      min-width: 0;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: clip;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, textarea, select, a {
+      font-family: inherit;
+      touch-action: manipulation;
+    }
+
+    input, textarea, select {
+      font-size: 16px !important;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--line-strong);
+      border-radius: 7px;
+      padding: 10px 12px;
+      outline: none;
+    }
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--accent);
+    }
+
+    button:focus-visible, a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    /* TOPBAR */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 900;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 0.96rem;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .progress-cluster {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1 1 220px;
+      max-width: 360px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 9px;
+      background: var(--elev);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--emerald));
+      transition: width 0.25s ease;
+    }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 7px 13px;
+      border-radius: 7px;
+      border: 1px solid var(--line-strong);
+      background: var(--elev);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .btn-emerald {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border-color: var(--emerald);
+    }
+
+    /* NAV TABS */
+    .nav-tabs-bar {
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-tabs-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 8px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab-btn:hover { color: var(--ink); background: var(--surface); }
+    .tab-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--accent);
+    }
+
+    /* MAIN CONTAINER */
+    .shell {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+
+    .view-panel { display: none; }
+    .view-panel.active { display: block; }
+
+    /* TAB 1: 12 MODULES LAYOUT */
+    .academy-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 960px) {
+      .academy-grid {
+        grid-template-columns: 295px minmax(0, 1fr);
+        align-items: start;
+      }
+    }
+
+    .modules-sidebar {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+    }
+    @media (min-width: 960px) {
+      .modules-sidebar {
+        position: sticky;
+        top: 118px;
+        max-height: calc(100vh - 136px);
+        overflow-y: auto;
+      }
+    }
+
+    .mod-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .mod-nav-item {
+      width: 100%;
+      text-align: left;
+      padding: 10px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      transition: border-color 0.15s ease;
+    }
+    .mod-nav-item:hover { border-color: var(--accent); }
+    .mod-nav-item.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .mod-num {
+      font-size: 0.69rem;
+      font-weight: 800;
+      color: var(--accent);
+      display: block;
+    }
+    .mod-name {
+      font-size: 0.81rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .mod-status-dot {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--emerald);
+      flex-shrink: 0;
+    }
+
+    /* LESSON CONTENT */
+    .lesson-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px 18px;
+    }
+    @media (min-width: 720px) {
+      .lesson-card { padding: 30px 32px; }
+    }
+
+    .lesson-header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .lesson-kicker {
+      font-size: 0.73rem;
+      font-weight: 800;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .lesson-title {
+      font-size: clamp(1.35rem, 2.8vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-top: 4px;
+    }
+
+    .sec-block {
+      margin-bottom: 24px;
+    }
+
+    .sec-block h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sec-block p {
+      color: var(--ink-body);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .sec-block ul {
+      padding-left: 20px;
+      color: var(--ink-body);
+      font-size: 0.93rem;
+    }
+    .sec-block li { margin-bottom: 6px; }
+
+    .analogy-box {
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: var(--cyan-soft);
+      border-left: 4px solid var(--cyan);
+      margin: 12px 0;
+      font-size: 0.92rem;
+    }
+
+    .warning-box {
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: var(--amber-soft);
+      border-left: 4px solid var(--amber);
+      margin: 12px 0;
+      font-size: 0.91rem;
+    }
+
+    .code-panel {
+      border-radius: 9px;
+      overflow: hidden;
+      border: 1px solid var(--line-strong);
+      background: var(--code-bg);
+      margin: 12px 0;
+    }
+
+    .code-header {
+      padding: 8px 13px;
+      background: rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.73rem;
+      color: #94A3B8;
+    }
+
+    .code-panel pre {
+      padding: 14px;
+      overflow-x: auto;
+      color: #E2E8F0;
+      font-size: 0.82rem;
+      line-height: 1.52;
+    }
+
+    .quiz-card {
+      padding: 18px;
+      border-radius: 10px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      margin-top: 14px;
+    }
+
+    .quiz-opt {
+      width: 100%;
+      text-align: left;
+      padding: 10px 13px;
+      margin-top: 8px;
+      border-radius: 7px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.89rem;
+      cursor: pointer;
+    }
+    .quiz-opt:hover { border-color: var(--accent); }
+    .quiz-opt.correct {
+      border-color: var(--emerald);
+      background: var(--emerald-soft);
+    }
+    .quiz-opt.wrong {
+      border-color: #EF4444;
+      background: rgba(239, 68, 68, 0.13);
+    }
+
+    /* CARDS FOR AUDIT, PROJECTS & GLOSSARY */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 760px) {
+      .cards-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* TOAST & MODAL */
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 200;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(0, 0, 0, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: 12px;
+      max-width: 440px;
+      width: 100%;
+      padding: 22px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="toastMsg" class="toast" role="status" aria-live="polite">Guardado</div>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge mono">OA</span>
+        <div>
+          <div class="brand-title">OSIRIS DIGITAL ACADEMY</div>
+          <div class="brand-sub mono">De HTML básico a desarrollador autónomo · Iván Osiris</div>
+        </div>
+      </div>
+
+      <div class="progress-cluster" aria-label="Progreso total de formación">
+        <div class="progress-track">
+          <div id="globalProgressFill" class="progress-fill"></div>
+        </div>
+        <span id="globalProgressText" class="mono" style="font-size:0.75rem; font-weight:800;">0%</span>
+      </div>
+
+      <div class="top-actions">
+        <a href="https://ivanosiris.github.io/MYWEB/" target="_blank" rel="noopener noreferrer" class="btn">← Portafolio MYWEB</a>
+        <button type="button" id="btnExportProgress" class="btn mono">Exportar Avance</button>
+        <button type="button" id="btnOpenResetModal" class="btn mono">Reiniciar</button>
+        <button type="button" id="btnToggleTheme" class="btn mono">Tema: OSCURO</button>
+      </div>
+    </div>
+
+    <div class="nav-tabs-bar">
+      <nav class="nav-tabs-inner" aria-label="Secciones de la academia">
+        <button type="button" class="tab-btn active" data-tab="modules">1. Curso de 12 Módulos</button>
+        <button type="button" class="tab-btn" data-tab="audit">2. Auditoría Real MYWEB &amp; Stack</button>
+        <button type="button" class="tab-btn" data-tab="projects">3. Laboratorio (7 Proyectos + Plan 90 Días)</button>
+        <button type="button" class="tab-btn" data-tab="glossary">4. Glosario Técnico (EN → ES)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+
+    <!-- VISTA 1: CURSO DE 12 MÓDULOS -->
+    <section id="view-modules" class="view-panel active" aria-label="Módulos del curso">
+      <div class="academy-grid">
+        <aside class="modules-sidebar" aria-label="Índice de los 12 módulos">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <span class="mono" style="font-size:0.72rem; font-weight:800; color:var(--accent);">ÍNDICE DE MÓDULOS</span>
+            <span id="modulesCountLabel" class="mono" style="font-size:0.72rem; color:var(--muted);">0 / 12</span>
+          </div>
+          <div id="modulesSidebarList" class="mod-list"></div>
+        </aside>
+
+        <div id="lessonMount" class="lesson-card"></div>
+      </div>
+    </section>
+
+    <!-- VISTA 2: AUDITORÍA FORENSE E INVENTARIOS -->
+    <section id="view-audit" class="view-panel" aria-label="Auditoría técnica del repositorio">
+      <div style="margin-bottom:20px;">
+        <span class="pill mono">AUDITORÍA FORENSE · COMMIT 46a9620</span>
+        <h1 style="font-size:1.65rem; font-weight:800; margin-top:8px;">Radiografía Real de IvanOsiris/MYWEB: Código vs. Documentación</h1>
+        <p style="color:var(--muted); font-size:0.95rem; max-width:75ch; margin-top:4px;">
+          Contraste directo entre lo que dicen los documentos del repositorio y lo que realmente ejecuta el código en producción hoy mismo.
+        </p>
+      </div>
+
+      <div id="auditCardsGrid" class="cards-grid" style="margin-bottom:28px;"></div>
+
+      <div class="cards-grid">
+        <div class="info-card">
+          <span class="pill mono" style="background:var(--emerald-soft); color:var(--emerald); align-self:flex-start;">INVENTARIO A · YA EN TU REPOSITORIO</span>
+          <h2 style="font-size:1.18rem; font-weight:800;">Tecnologías que Ya Utilizas (Para Dominar a Fondo)</h2>
+          <ul style="padding-left:18px; font-size:0.9rem; color:var(--ink-body); display:flex; flex-direction:column; gap:6px;">
+            <li><strong>HTML5 Semántico + Accesibilidad ARIA:</strong> Estructura de <code>index.html</code>, formularios y <code>data-*</code> bilingües.</li>
+            <li><strong>SEO Técnico y Datos Estructurados:</strong> <code>Schema.org JSON-LD</code> (<code>ProfessionalService</code>, <code>BlogPosting</code>), Open Graph y <code>sitemap.xml</code> (21 URLs).</li>
+            <li><strong>CSS3 Modular y Responsivo:</strong> Variables <code>:root</code>, CSS Grid, Flexbox, tipografía fluida <code>clamp()</code> y 25+ Media Queries.</li>
+            <li><strong>JavaScript ES6+ Nativo:</strong> Manipulación del DOM, eventos, <code>localStorage</code> / <code>sessionStorage</code>, <code>fetch</code> y normalización Unicode <code>NFD</code>.</li>
+            <li><strong>Ingeniería Multimedia y PWA:</strong> <code>AudioContext</code> (16 kHz mono), Web Workers con Whisper ONNX, <code>Canvas 2D</code>, <code>MediaRecorder</code> (4.5 Mbps), generador binario PKZIP (<code>DataView</code> + <code>crc32</code>) y Service Worker aislado (<code>ai-captions-sw.js</code>).</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <span class="pill mono" style="background:var(--cyan-soft); color:var(--cyan); align-self:flex-start;">INVENTARIO B · SIGUIENTE ESCALÓN</span>
+          <h2 style="font-size:1.18rem; font-weight:800;">Tecnologías que Necesitas Aprender (Autonomía Full-Stack)</h2>
+          <ul style="padding-left:18px; font-size:0.9rem; color:var(--ink-body); display:flex; flex-direction:column; gap:6px;">
+            <li><strong>Terminal (CLI) y Git Local en VS Code:</strong> Clonar, crear ramas, resolver conflictos y probar con servidor local sin depender de la interfaz web.</li>
+            <li><strong>TypeScript (TS):</strong> Tipado estático para evitar errores de datos nulos o propiedades mal escritas en proyectos medianos y grandes.</li>
+            <li><strong>Vite + React Modular desde Código Fuente:</strong> Trabajar con componentes separados <code>.tsx</code> en lugar de bundles ya compilados como <code>voktria.html</code>.</li>
+            <li><strong>Backend Real (Node.js + Express / Cloudflare Workers):</strong> Crear tus propios endpoints seguros, guardar secretos en variables de entorno y procesar webhooks.</li>
+            <li><strong>Bases de Datos SQL (PostgreSQL / Supabase + Prisma) y Autenticación JWT:</strong> Persistir usuarios, clientes y tickets reales más allá de la memoria del navegador.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISTA 3: LABORATORIO DE 7 PROYECTOS Y PLAN 90 DÍAS -->
+    <section id="view-projects" class="view-panel" aria-label="Ejercicios progresivos y ruta de aprendizaje">
+      <div style="margin-bottom:20px;">
+        <span class="pill mono">ENTRENAMIENTO PRÁCTICO PROGRESIVO</span>
+        <h1 style="font-size:1.65rem; font-weight:800; margin-top:8px;">7 Proyectos Desde Cero + Ruta de Autonomía en 90 Días</h1>
+        <p style="color:var(--muted); font-size:0.95rem; max-width:75ch; margin-top:4px;">
+          Marca cada proyecto y etapa conforme los construyas en tu propia carpeta de práctica sin copiar plantillas completas.
+        </p>
+      </div>
+
+      <h2 style="font-size:1.18rem; font-weight:800; margin-bottom:12px;">Plan Escalonado de 90 Días</h2>
+      <div id="roadmapGrid" class="cards-grid" style="margin-bottom:28px;"></div>
+
+      <h2 style="font-size:1.18rem; font-weight:800; margin-bottom:12px;">Los 7 Proyectos Progresivos (Módulo 11)</h2>
+      <div id="projectsLabGrid" class="cards-grid"></div>
+    </section>
+
+    <!-- VISTA 4: GLOSARIO TÉCNICO BUSCABLE -->
+    <section id="view-glossary" class="view-panel" aria-label="Glosario técnico bilingüe">
+      <div style="margin-bottom:18px; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:14px;">
+        <div>
+          <span class="pill mono">TERMINOLOGÍA EN INGLÉS EXPLICADA EN ESPAÑOL</span>
+          <h1 style="font-size:1.65rem; font-weight:800; margin-top:8px;">Glosario de Ingeniería de Software</h1>
+        </div>
+        <div style="flex:1 1 280px; max-width:420px;">
+          <input type="search" id="glossarySearchInput" placeholder="Buscar término (ej. DOM, API, Promise, PWA, JWT)..." aria-label="Buscar término en el glosario" style="width:100%;" />
+        </div>
+      </div>
+
+      <div id="glossaryGrid" class="cards-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- MODAL DE CONFIRMACIÓN PARA REINICIAR PROGRESO -->
+  <div id="resetModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+    <div class="modal-box">
+      <h3 id="resetModalTitle" style="font-size:1.12rem; font-weight:800; margin-bottom:8px;">¿Reiniciar progreso de estudio?</h3>
+      <p style="font-size:0.9rem; color:var(--muted); margin-bottom:18px;">
+        Se desmarcarán los módulos completados, respuestas de autoevaluación y notas guardadas en este navegador.
+      </p>
+      <div style="display:flex; justify-content:flex-end; gap:10px;">
+        <button type="button" id="btnCancelReset" class="btn">Cancelar</button>
+        <button type="button" id="btnConfirmReset" class="btn btn-primary">Sí, reiniciar avance</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    "use strict";
+
+    var STORAGE_KEY = "osiris_academy_progress_v1";
+
+    var MODULES = [
+      {
+        id: "m1",
+        num: "MÓDULO 01",
+        title: "Fundamentos de Internet, Servidores, Git y GitHub Pages",
+        concept: "Internet conecta navegadores (clientes) con servidores mediante direcciones traducidas por DNS. En un alojamiento estático como GitHub Pages, el servidor entrega tus archivos HTML, CSS y JS intactos por HTTPS, y toda la lógica interactiva se ejecuta en el navegador del visitante (Frontend).",
+        analogy: "Imagina Git como una máquina del tiempo que guarda fotos exactas (commits) de tus planos en tu computadora, GitHub como la bóveda en la nube donde respaldas ese historial, y GitHub Pages como la vitrina pública conectada a la rama 'main'.",
+        codeFile: "index.html (líneas 11, 94 y 1869)",
+        realCode: '<link rel="canonical" href="https://ivanosiris.github.io/MYWEB/" />\n<link rel="stylesheet" href="./css/portfolio.css" />\n<!-- Al final del body para no bloquear el pintado visual: -->\n<script src="./js/portfolio.js"><\/script>',
+        explanation: [
+          "El prefijo './' indica ruta relativa al directorio actual (/MYWEB/). Si escribieras '/css/portfolio.css' sin punto, el navegador buscaría en la raíz ivanosiris.github.io/css/ y daría error 404.",
+          "El CSS se coloca en <head> para pintar la página con diseño desde el primer milisegundo; el JS va antes de </body> para que los elementos HTML ya existan cuando el script arranque."
+        ],
+        mistakes: "Asumir que GitHub Pages puede correr scripts de servidor como PHP o bases de datos internas, o usar diagonales absolutas '/assets/...' que ignoran la subcarpeta '/MYWEB/'.",
+        exercise: "Abre tu portafolio en Chrome, presiona F12 -> pestaña Network (Red), recarga la página e identifica qué código HTTP devuelve cada recurso cargado.",
+        solution: "Todos los archivos propios (index.html, portfolio.css, portfolio.js, avatar.jpg) deben mostrar código 200 (OK) o 304 (En caché sin cambios). Cualquier fila en rojo con 404 revela un nombre o ruta mal escrita.",
+        quiz: {
+          q: "¿Por qué AI Captions Studio puede ejecutar inteligencia artificial si GitHub Pages es un servidor estático?",
+          opts: [
+            "Porque GitHub Pages enciende un servidor Python oculto cuando detecta audio.",
+            "Porque el modelo Whisper ONNX se descarga al navegador del usuario y corre en el Frontend mediante WebAssembly/WebGPU.",
+            "Porque los archivos HTML estáticos convierten el código en una base de datos SQL."
+          ],
+          correct: 1,
+          feedback: "¡Exacto! Estático significa que el servidor entrega archivos fijos, pero el navegador moderno del visitante tiene potencia suficiente para ejecutar motores completos en el cliente."
+        },
+        challenge: "Levanta tu repositorio localmente con 'python3 -m http.server 8080' y navega entre el portafolio y '/blog/' comprobando la pestaña Network."
+      },
+      {
+        id: "m2",
+        num: "MÓDULO 02",
+        title: "HTML5 Semántico: La Estructura Real de tus Páginas",
+        concept: "HTML5 define el significado estructural de cada bloque. Usar etiquetas semánticas (<header>, <nav>, <main>, <section>, <article>, <footer>) en vez de puros <div> mejora el posicionamiento SEO en Google, la accesibilidad por teclado y el orden de tu código.",
+        analogy: "Un <div> es una caja de cartón sin etiqueta; un <article>, <nav> o <form> es un contenedor rotulado que le dice tanto a Google como a lectores de pantalla exactamente qué contiene.",
+        codeFile: "index.html — Formulario consultivo (#projectQuoteForm)",
+        realCode: '<form id="projectQuoteForm" novalidate>\n  <label for="cName" class="field-label" data-es="Nombre y Empresa *" data-en="Name & Company *">\n    Nombre y Empresa *\n  </label>\n  <input id="cName" name="name" type="text" required />\n  <button type="submit" class="btn btn-accent">Enviar por WhatsApp</button>\n</form>',
+        explanation: [
+          "El atributo for='cName' del <label> se enlaza con id='cName' del <input>: al tocar el texto en móvil, el cursor entra directo al campo.",
+          "Los atributos data-es y data-en guardan datos personalizados válidos en HTML5 para que applyLang() cambie el idioma sin duplicar páginas.",
+          "Un <button type='submit'> dispara el evento 'submit' del formulario, mientras que type='button' ejecuta acciones auxiliares sin enviarlo."
+        ],
+        mistakes: "Repetir el mismo id='...' en varios elementos (los IDs son únicos; las clases class='...' sí se repiten), colocar más de un <h1> por página o usar <div> como botón perdiendo foco de teclado.",
+        exercise: "Redacta en HTML5 semántico una tarjeta para un nuevo servicio con etiqueta de categoría, título H3 bilingüe, descripción y botón de acción.",
+        solution: '<article class="service-card">\n  <span class="mono">AUTOMATIZACIÓN</span>\n  <h3 data-es="Bots de Citas" data-en="Booking Bots">Bots de Citas</h3>\n  <p>Confirmación automática de agenda.</p>\n  <button type="button" class="btn" data-quote-trigger="true">Solicitar información</button>\n</article>',
+        quiz: {
+          q: "¿Cuál es la diferencia correcta entre <a href='...'> y <button type='button'>?",
+          opts: [
+            "Son idénticos; solo cambia el color por defecto.",
+            "<a> sirve para navegar a una URL o ancla (#seccion), mientras que <button> ejecuta una acción interactiva en la pantalla actual.",
+            "<button> solo puede existir dentro de archivos JavaScript."
+          ],
+          correct: 1,
+          feedback: "Correcto. Respetar <a> para navegación y <button> para acciones garantiza accesibilidad, SEO limpio y funcionamiento del clic derecho ('Abrir en pestaña nueva')."
+        },
+        challenge: "Inspecciona cualquiera de tus artículos en 'blog/articles/' y verifica cómo se anidan <main>, <article>, <header> y <aside>."
+      },
+      {
+        id: "m3",
+        num: "MÓDULO 03",
+        title: "CSS3 Profesional: Variables, Grid, Flexbox y Diseño Móvil",
+        concept: "El diseño profesional moderno se apoya en Variables CSS (:root) para temas consistentes, Box Model con border-box, Flexbox para alineación en una fila/columna, CSS Grid para cuadrículas de tarjetas y enfoque Mobile-First con Media Queries.",
+        analogy: "Las variables CSS en :root son como el interruptor maestro de iluminación de un estudio: cambias un valor en un solo renglón y todas las lámparas conectadas a esa variable cambian al instante.",
+        codeFile: "css/portfolio.css y blog/css/blog.css",
+        realCode: ':root, [data-theme="dark"] {\n  --bg: #0A0B0E;\n  --ink: #F4F1EA;\n  --accent: #FF5500;\n}\n.articles-grid {\n  display: grid;\n  grid-template-columns: 1fr;\n  gap: 22px;\n}\n@media (min-width: 1040px) {\n  .articles-grid { grid-template-columns: repeat(3, 1fr); }\n}',
+        explanation: [
+          "En pantallas pequeñas (<1040px) .articles-grid usa 1fr (una sola columna limpia que ocupa el ancho disponible sin desbordarse).",
+          "Cuando la pantalla mide 1040px o más, @media activa repeat(3, 1fr), repartiendo el espacio en 3 columnas idénticas.",
+          "En inputs móviles aplicamos font-size: 16px para evitar que Android e iOS hagan zoom brusco al escribir."
+        ],
+        mistakes: "Usar anchos fijos como 'width: 600px' en contenedores (provoca scroll horizontal en teléfonos de 360px). Siempre prefiere 'width: 100%; max-width: 600px;'.",
+        exercise: "Escribe una regla CSS con clamp() para un título que mida mínimo 1.5rem en celular, escale a 4vw y tenga un tope máximo de 2.6rem en escritorio.",
+        solution: ".titulo-seccion {\n  font-size: clamp(1.5rem, 4vw, 2.6rem);\n  line-height: 1.2;\n  font-weight: 800;\n}",
+        quiz: {
+          q: "¿Qué propiedad evita que el padding y el border sumen píxeles extra al width: 100% de una tarjeta?",
+          opts: [
+            "display: inline",
+            "box-sizing: border-box",
+            "position: absolute"
+          ],
+          correct: 1,
+          feedback: "¡Bien! Por eso todas tus hojas CSS inician con *, *::before, *::after { box-sizing: border-box; }."
+        },
+        challenge: "Abre DevTools (F12) en tu blog, activa el modo móvil (360x800) y prueba desactivar 'box-sizing: border-box' un segundo para observar por qué es tan importante."
+      },
+      {
+        id: "m4",
+        num: "MÓDULO 04",
+        title: "JavaScript Aplicado: DOM, Eventos, LocalStorage y Async/Fetch",
+        concept: "JavaScript conecta la interfaz HTML (DOM) con la lógica de negocio: escucha acciones del usuario (addEventListener), procesa arreglos y objetos, guarda estado persistente en localStorage mediante JSON y ejecuta peticiones de red asíncronas (async/await + fetch) con manejo de errores try/catch.",
+        analogy: "Una Promesa (async/await) es como el localizador vibrador que te dan en un restaurante: mientras la cocina (la red) prepara la respuesta, tú puedes seguir usando tu teléfono sin quedarte congelado frente al mostrador.",
+        codeFile: "js/portfolio.js (Despacho sincrónico + Webhook opcional)",
+        realCode: 'var brief = formatStructuredBrief(data);\nvar waUrl = "https://wa.me/" + STUDIO_CONFIG.whatsappNumber + "?text=" + encodeURIComponent(brief);\n// Se abre sincrónicamente dentro del clic para evitar bloqueo de popups en móvil:\nwindow.open(waUrl, "_blank", "noopener,noreferrer");\nvar webhookSent = STUDIO_CONFIG.formWebhookEndpoint ? await postOptionalWebhook(data) : false;',
+        explanation: [
+          "encodeURIComponent(brief) transforma espacios, saltos de línea y acentos en códigos seguros para URL (%20, %0A) para que WhatsApp reciba el texto completo sin cortarse.",
+          "window.open() se ejecuta ANTES de cualquier 'await' para conservar el permiso del gesto humano en Safari y Chrome móvil.",
+          "postOptionalWebhook() usa fetch() envuelto en try/catch: si falla internet, devuelve false limpiamente sin romper la página."
+        ],
+        mistakes: "Olvidar JSON.stringify() al guardar un objeto en localStorage (guardaría el texto inútil '[object Object]') o llamar métodos sobre getElementById() sin verificar antes que el elemento exista.",
+        exercise: "Escribe una función que filtre un arreglo de servicios dejando solo los de categoría 'IA' usando .filter().",
+        solution: 'const servicios = [\n  { nombre: "Landing CRO", cat: "Web" },\n  { nombre: "Agente Soporte", cat: "IA" },\n  { nombre: "Subtitulador", cat: "IA" }\n];\nconst soloIA = servicios.filter(item => item.cat === "IA");',
+        quiz: {
+          q: "¿Qué ocurre si guardas un objeto con localStorage.setItem('cfg', { tema: 'dark' }) sin usar JSON.stringify?",
+          opts: [
+            "Se guarda perfectamente como base de datos.",
+            "JavaScript lo convierte en la cadena literal '[object Object]' y pierdes las propiedades reales.",
+            "El navegador borra el disco duro."
+          ],
+          correct: 1,
+          feedback: "Exacto. localStorage solo almacena cadenas (strings): siempre usa JSON.stringify() al guardar y JSON.parse() al leer."
+        },
+        challenge: "Revisa 'blog/js/blog.js' e identifica cómo combinamos .filter() y .map() para transformar datos en tarjetas HTML."
+      },
+      {
+        id: "m5",
+        num: "MÓDULO 05",
+        title: "Arquitectura Modular, Carpetas y Rutas en MYWEB",
+        concept: "Un ecosistema sostenible separa responsabilidades: cada aplicación tiene sus propios estilos, scripts y espacio de almacenamiento para que actualizar una herramienta jamás desconfigure otra dentro del mismo repositorio.",
+        analogy: "En lugar de un solo cuarto donde se mezclan herramientas mecánicas, cocina y oficina, MYWEB funciona como un campus con edificios independientes conectados por pasillos bien señalizados (rutas relativas).",
+        codeFile: "blog/js/blog.js (Encapsulación IIFE + rutas por nivel)",
+        realCode: '(function () {\n  "use strict";\n  var THEME_KEY = "ivan_theme_pref";\n  var articles = Array.isArray(window.OSIRIS_BLOG_ARTICLES) ? window.OSIRIS_BLOG_ARTICLES : [];\n  // En blog/articles/*.html subimos un nivel ("../") para apuntar a otros artículos:\n  var relHref = "../" + art.url;\n})();',
+        explanation: [
+          "La función autoejecutable (function(){ 'use strict'; ... })() evita variables globales accidentales.",
+          "Compartir únicamente la llave 'ivan_theme_pref' en localStorage permite que el portafolio y el blog respeten el tema oscuro/claro elegido por el usuario sin mezclar sus hojas CSS.",
+          "Cada '../' sube exactamente una carpeta: desde 'blog/articles/post.html', '../index.html' lleva al blog y '../../index.html' lleva al portafolio."
+        ],
+        mistakes: "Modificar una clase compartida creyendo que solo se usa en una sección, o borrar archivos como 'css/main.css' sin revisar que el subsitio '/voktria/' depende de ellos.",
+        exercise: "Si creas una página en '/MYWEB/demos/cotizador/index.html', escribe la ruta relativa exacta hacia la foto '/MYWEB/assets/images/portfolio/avatar.jpg'.",
+        solution: '../../assets/images/portfolio/avatar.jpg\n// Subes de cotizador/ -> demos/ (../) y de demos/ -> raíz MYWEB/ (../../), luego entras a assets/.',
+        quiz: {
+          q: "¿Qué ventaja tiene separar los metadatos de artículos en 'blog/js/articles-data.js' separado del motor 'blog/js/blog.js'?",
+          opts: [
+            "Hace que el archivo pese el triple.",
+            "Separa Datos de Lógica: puedes publicar artículos nuevos editando solo la lista de datos sin riesgo de romper el código del buscador o los filtros.",
+            "Obliga a pagar un servidor externo."
+          ],
+          correct: 1,
+          feedback: "¡Mentalidad de arquitecto! Separar datos (configuración/catálogo) de lógica (funciones del motor) reduce drásticamente los errores de mantenimiento."
+        },
+        challenge: "Dibuja el árbol de carpetas de un futuro micro-proyecto '/MYWEB/propuestas/' siguiendo el mismo estándar de aislamiento."
+      },
+      {
+        id: "m6",
+        num: "MÓDULO 06",
+        title: "AI Captions Studio: Audio 16kHz, Whisper Worker, Canvas y ZIP",
+        concept: "Captions Live v3.0 combina 7 tecnologías avanzadas del navegador: Web Audio API para decodificar y remuestrear audio a 16 kHz mono, Web Workers para correr Whisper ONNX sin congelar la UI, Canvas 2D + MediaRecorder para quemar subtítulos en video, generación binaria PKZIP con DataView y un Service Worker PWA con alcance quirúrgico.",
+        analogy: "El Web Worker es una cabina de traducción insonorizada aparte: hace el trabajo pesado de escuchar y transcribir mientras el presentador principal (la interfaz) sigue moviéndose con total fluidez.",
+        codeFile: "captions-live/captions-live-core.js (decodeBlobToMono16k & buildZipBlob)",
+        realCode: 'var decoded = await ctx.decodeAudioData(arrayBuffer.slice(0));\nvar ch0 = decoded.getChannelData(0);\nvar mono = decoded.numberOfChannels > 1 ? new Float32Array(ch0.length) : ch0;\nif (decoded.numberOfChannels > 1) {\n  var ch1 = decoded.getChannelData(1);\n  for (var i = 0; i < ch0.length; i++) mono[i] = (ch0[i] + ch1[i]) * 0.5;\n}',
+        explanation: [
+          "Whisper requiere exactamente 1 canal (mono) a 16,000 Hz. Si el video viene en estéreo (2 canales), el bucle promedia izquierda y derecha: (ch0[i] + ch1[i]) * 0.5.",
+          "En buildZipBlob(), 'lv.setUint32(0, 0x04034b50, true)' escribe la firma binaria oficial del estándar ZIP directamente en memoria sin cargar librerías pesadas.",
+          "En ai-captions-sw.js, isCaptionsAsset() filtra las rutas para cachear solo archivos de Captions Live sin interferir con el portafolio."
+        ],
+        mistakes: "Editar captions-live-core.js y olvidar incrementar CACHE_NAME en ai-captions-sw.js (los usuarios con la PWA instalada seguirían viendo el script anterior en caché).",
+        exercise: "Explica por qué la llave opcional BYOK_SESSION_KEY se guarda en sessionStorage en lugar de localStorage.",
+        solution: "Porque sessionStorage se destruye automáticamente en cuanto el usuario cierra la pestaña, protegiendo credenciales temporales para que nunca queden grabadas permanentemente en una computadora compartida.",
+        quiz: {
+          q: "¿Qué API del navegador permite grabar los fotogramas dibujados en <canvas> junto con el audio para exportar un video con subtítulos incrustados?",
+          opts: [
+            "localStorage.recordVideo()",
+            "canvas.captureStream() combinado con MediaRecorder",
+            "JSON.stringify()"
+          ],
+          correct: 1,
+          feedback: "Exacto. captureStream() convierte el lienzo Canvas en una pista de video en vivo y MediaRecorder codifica los fragmentos (chunks) a 4.5 Mbps."
+        },
+        challenge: "Revisa las funciones formatSrtTime() y formatVttTime() en captions-live-core.js y compara cómo formatean los milisegundos."
+      },
+      {
+        id: "m7",
+        num: "MÓDULO 07",
+        title: "VOKTRIA OS 5.0: React Real vs. Arquitectura Backend Empresarial",
+        concept: "En voktria.html corre una aplicación React 18 real compilada (con gestión de estado vía useState y síntesis acústica Web Audio API). Sin embargo, al estar alojada en GitHub Pages, las capas de servidor empresarial (Node.js, Express, Socket.IO, PostgreSQL, Prisma, JWT y RBAC) están simuladas en la memoria del navegador como demostración funcional (Sandbox).",
+        analogy: "voktria.html es como el simulador de vuelo profesional de una cabina de avión: todos los controles e instrumentos responden en tiempo real en pantalla, aunque aún no esté conectado a motores de turbina físicos (el servidor backend y la base de datos SQL).",
+        codeFile: "Patrón React + Estado equivalente a los módulos SLA de voktria.html",
+        realCode: 'function ModuloTicketsSLA() {\n  const [filtro, setFiltro] = React.useState("abiertos");\n  const visibles = tickets.filter(t => filtro === "todos" || t.estado === filtro);\n  return (\n    <button onClick={() => setFiltro("criticos")}>\n      Ver Críticos ({visibles.length})\n    </button>\n  );\n}',
+        explanation: [
+          "En React no modificas el HTML a mano tras un clic: actualizas el estado con setFiltro('criticos') y React vuelve a pintar automáticamente los componentes afectados.",
+          "En un despliegue Full-Stack real, React pediría los datos a una API Node.js/Express (fetch('/api/tickets')), Express validaría tu token JWT y rol RBAC, y Prisma consultaría las tablas reales en PostgreSQL.",
+          "Auditoría clave: docs/architecture.md mencionaba archivos antiguos (console-app.js y fotos AVIF) que ya no existen porque voktria.html se empaquetó como bundle autónomo."
+        ],
+        mistakes: "Confiar en validaciones de permisos (RBAC) hechas solo en el navegador cuando ya manejas datos reales de clientes: toda regla de seguridad real debe verificarse en el servidor backend.",
+        exercise: "Diseña las 4 columnas esenciales que tendría una tabla SQL 'tickets_soporte' en PostgreSQL para VOKTRIA.",
+        solution: "1. id (UUID Primary Key)\n2. cliente_id (Foreign Key hacia tabla clientes)\n3. estado (VARCHAR: 'abierto' | 'en_proceso' | 'resuelto')\n4. sla_vence_en (TIMESTAMP para calcular alertas reales)",
+        quiz: {
+          q: "¿Qué ocurre con un ticket nuevo que creas dentro de la demo pública voktria.html cuando recargas la página con F5?",
+          opts: [
+            "Queda guardado en un servidor PostgreSQL oculto en GitHub.",
+            "Vuelve al estado inicial limpio porque vive en la memoria RAM de React (useState) dentro de tu navegador.",
+            "Se envía por correo a todos los visitantes."
+          ],
+          correct: 1,
+          feedback: "¡Exactamente! Entender la diferencia entre estado efímero en memoria (useState), persistencia local por navegador (localStorage) y base de datos multiusuario (PostgreSQL) es la base de la arquitectura Full-Stack."
+        },
+        challenge: "Inspecciona 'assets/media/scenarios.json' en tu repositorio para ver cómo el subsitio comercial '/voktria/' consume diálogos estructurados en JSON."
+      },
+      {
+        id: "m8",
+        num: "MÓDULO 08",
+        title: "Hot Topic Knowledge Base & Mini-Agent: NLP Básico y Reglas",
+        concept: "Convertir un problema operativo real en software exige dos herramientas: búsqueda inteligente tolerante al lenguaje humano (normalización + eliminación de palabras vacías + puntaje ponderado) y reglas deterministas que calculen tarifas o políticas sin margen de error.",
+        analogy: "Un motor generativo libre improvisa como un orador; un motor determinista con scoring como tu Mini-Agent Solver actúa como un juez que aplica el reglamento exacto artículo por artículo.",
+        codeFile: "hot-topic-knowledge-base.html (searchAgentKB — líneas de scoring)",
+        realCode: 'var tokens = normQ.split(" ").filter(function (t) {\n  return t.length >= 2 && !STOP_WORDS[t];\n});\nfor (var k = 0; k < kws.length; k++) {\n  var kwNorm = normalize(kws[k]);\n  if (normQ.indexOf(kwNorm) !== -1) {\n    score += kwNorm.indexOf(" ") !== -1 ? 14 : 9;\n  }\n}',
+        explanation: [
+          "STOP_WORDS descarta conectores sin valor temático ('el', 'como', 'the', 'for') en ambos idiomas.",
+          "El algoritmo premia la especificidad: si coincide una frase compuesta (tiene espacio interno, ej. 'final sale'), suma 14 puntos; una palabra clave individual suma 9 puntos; un token suelto suma 7.",
+          "Al final ordena de mayor a menor puntaje (b.score - a.score) presentando la solución exacta arriba."
+        ],
+        mistakes: "Pintar la búsqueda del usuario en innerHTML sin pasarla por escapeHtml(), o dejar políticas numéricas (como tarifas de envío) a textos ambiguos en vez de condicionales exactos.",
+        exercise: "¿Cuántos puntos obtiene un escenario con keywords ['envio internacional', 'aduana'] si el agente busca 'costo de envio internacional'?",
+        solution: "Obtiene 14 puntos por coincidir exactamente la frase compuesta 'envio internacional' dentro de la consulta normalizada.",
+        quiz: {
+          q: "¿Por qué Hot Topic CS Knowledge Base se diseñó en un único archivo HTML sin dependencias externas?",
+          opts: [
+            "Porque HTML no permite usar carpetas.",
+            "Para funcionar 100% offline, abrir al instante en entornos operativos restringidos y distribuirse como una herramienta portátil indestructible.",
+            "Para que pesara más megabytes."
+          ],
+          correct: 1,
+          feedback: "Correcto. Un buen arquitecto elige la arquitectura según las restricciones reales del entorno donde se usará el software."
+        },
+        challenge: "Piensa en otro sector (ej. una clínica dental o inmobiliaria) y define 5 escenarios y 3 reglas deterministas para ofrecerles su propia Knowledge Base."
+      },
+      {
+        id: "m9",
+        num: "MÓDULO 09",
+        title: "GitHub, Ramas, Jekyll vs. Blog Híbrido y Publicación Móvil",
+        concept: "Tu flujo de publicación profesional se basa en ramas (branches) y Pull Requests hacia 'main'. Mientras que blogs antiguos en GitHub Pages usan Jekyll (_posts/ y Front Matter en Ruby), tu blog en /MYWEB/blog/ usa HTML5 directo + catálogo central articles-data.js para ofrecer buscador instantáneo, filtros reales y SEO BlogPosting sin pasos de compilación.",
+        analogy: "Editar directo en 'main' es operar a corazón abierto sin respaldo; crear una rama es trabajar en un clon de laboratorio y solo pasar el cambio al paciente cuando ya comprobaste que todo late perfecto.",
+        codeFile: "blog/js/articles-data.js (Registro de nuevo artículo)",
+        realCode: 'window.OSIRIS_BLOG_ARTICLES = [\n  {\n    id: "art-06",\n    slug: "automatizar-citas-clinicas",\n    url: "articles/automatizar-citas-clinicas.html",\n    title: "Cómo reducir inasistencias en clínicas con recordatorios",\n    primaryCategory: "Automatización",\n    categories: ["Automatización", "Software y Aplicaciones"],\n    featured: true\n  },\n  // ...artículos anteriores\n];',
+        explanation: [
+          "Para publicar desde tu teléfono Android sin IA: 1) Crea una rama en GitHub móvil, 2) Copia el contenido Raw de 'blog/articles/plantilla-articulo.html', 3) Crea el nuevo archivo .html en 'blog/articles/' cambiando 'noindex' a 'index, follow', 4) Agrega su ficha arriba en 'articles-data.js', y 5) Abre y fusiona el Pull Request.",
+          "Si algún día ves un repositorio con carpeta '_posts/' y encabezado '--- layout: post ---', sabrás que usa Jekyll (generador estático integrado de GitHub)."
+        ],
+        mistakes: "Olvidar la coma final '},' al insertar un nuevo objeto arriba del arreglo en articles-data.js, o dejar la metaetiqueta 'noindex' de la plantilla en un artículo real.",
+        exercise: "Escribe los 4 comandos Git para actualizar tu rama main local y abrir una rama nueva llamada 'blog/articulo-crm'.",
+        solution: "git checkout main\ngit pull origin main\ngit checkout -b blog/articulo-crm\n# Tras editar:\ngit add blog/ sitemap.xml && git commit -m 'docs(blog): nuevo artículo CRM'",
+        quiz: {
+          q: "¿Qué botón de GitHub te permite deshacer limpiamente un Pull Request recién fusionado si detectas un error en producción?",
+          opts: [
+            "Delete repository",
+            "Revert (dentro del Pull Request fusionado)",
+            "Fork"
+          ],
+          correct: 1,
+          feedback: "¡Exacto! El botón 'Revert' genera automáticamente un commit inverso limpio que devuelve 'main' al estado previo en segundos."
+        },
+        challenge: "Practica crear una rama de prueba en GitHub, editar una línea de prueba y cerrarla sin fusionar para perderle todo el miedo a las ramas."
+      },
+      {
+        id: "m10",
+        num: "MÓDULO 10",
+        title: "Inteligencia Artificial para Desarrolladores: Dirigir y Auditar",
+        concept: "La IA no sustituye al arquitecto: amplifica a quien sabe especificar y auditar. Para no depender ciegamente de Gemini o ChatGPT debes dar instrucciones acotadas por archivo y función, prohibir cambios fuera de alcance y auditar rutas, IDs, seguridad y consola antes de publicar.",
+        analogy: "Tú eres el director de obra con los planos estructurales; la IA es un albañil rapidísimo. Si le dices 'remodela la casa como quieras', tirará muros de carga; si le marcas el plano exacto de una ventana, hará un trabajo impecable.",
+        codeFile: "Estructura de Prompt Técnico de 5 Capas",
+        realCode: '1. ARCHIVO OBJETIVO: Modifica solo "blog/js/blog.js" (función initArticlePage).\n2. PROHIBICIÓN: No modifiques "index.html", "blog.css" ni agregues librerías.\n3. CONTRATO: Conecta #btnShareWa para abrir wa.me con título + URL codificados.\n4. FORMATO: Entrégame únicamente el bloque modificado (diff), no todo el archivo.\n5. AUDITORÍA: Explícame qué casos borde validaste.',
+        explanation: [
+          "Pedir únicamente la función o parche ('diff') te obliga a leer dónde se inserta y evita que la IA trunque archivos largos con comentarios como '// ... resto del código'.",
+          "Tu experiencia profesional como Evaluador Técnico de Modelos de IA es una ventaja enorme aquí: aplica esa misma mirada crítica a cada línea generada."
+        ],
+        mistakes: "Copiar y pegar un archivo completo generado por IA directamente en 'main' sin revisar qué borró ni abrir la consola F12 del navegador.",
+        exercise: "Menciona 3 cosas que debes revisar siempre que una IA te entregue código HTML/JS para GitHub Pages.",
+        solution: "1. Que ninguna ruta empiece con '/' rompiendo el subdirectorio /MYWEB/.\n2. Que todos los IDs buscados en JS existan en el HTML.\n3. Que no haya llamadas a servidores inexistentes ni errores rojos en F12 -> Console.",
+        quiz: {
+          q: "Si un archivo mide 800 líneas y solo quieres mejorar una validación de 10 líneas, ¿cuál es la práctica más segura al usar IA?",
+          opts: [
+            "Pedirle que regenere las 800 líneas completas cada vez.",
+            "Pasarle solo la función de 10 líneas con su contexto, pedir únicamente la función corregida e integrarla tú mismo verificando en local.",
+            "Borrar el archivo y empezar de nuevo."
+          ],
+          correct: 1,
+          feedback: "Correcto. Acotar el radio de cambio protege el 99% restante de tu sistema y acelera tu aprendizaje real."
+        },
+        challenge: "En tu próxima mejora de código, escríbela primero tú mismo y pídele a la IA solo una revisión de código ('Code Review') sin que la reescriba por ti."
+      },
+      {
+        id: "m11",
+        num: "MÓDULO 11",
+        title: "Desarrollo de Proyectos Propios: El Patrón Estado → Render",
+        concept: "Casi cualquier aplicación web interactiva —desde una calculadora de precios hasta un dashboard o un mini-CRM— sigue el mismo ciclo fundamental de tres pasos: 1) Definir el Estado en datos (arrays/objetos), 2) Modificar ese Estado cuando ocurre un evento, y 3) Re-renderizar la vista HTML a partir del Estado actualizado.",
+        analogy: "El Estado es la hoja contable oficial; la pantalla HTML es solo el proyector que muestra esa hoja en la pared. Nunca pintas con plumón sobre la pared: actualizas la hoja y el proyector refleja el cambio solo.",
+        codeFile: "Patrón Base Estado -> Persistencia -> Renderizado Seguro",
+        realCode: 'let tareas = JSON.parse(localStorage.getItem("osiris_tareas") || "[]");\n\nfunction render() {\n  localStorage.setItem("osiris_tareas", JSON.stringify(tareas));\n  contenedorLista.innerHTML = tareas.map((t, i) =>\n    `<li>${escapeHtml(t.titulo)} <button data-idx="${i}">✓</button></li>`\n  ).join("");\n}',
+        explanation: [
+          "Con este patrón único puedes construir los 7 proyectos de la pestaña 'Laboratorio': solo cambia la forma de los objetos dentro del arreglo.",
+          "Usar atributos data-idx en botones dinámicos y delegación de eventos permite manejar listas de 5 o de 500 elementos con un solo listener."
+        ],
+        mistakes: "Guardar datos importantes únicamente leyendo el texto de etiquetas HTML en pantalla en lugar de mantener un arreglo/objeto limpio en JavaScript.",
+        exercise: "Ve a la pestaña '3. Laboratorio (7 Proyectos)' de esta academia, revisa el Proyecto 2 (Calculadora Interactiva) y planea qué variables compondrían su objeto de estado.",
+        solution: "const estadoCotizador = { tipoServicio: 'landing', numSecciones: 5, incluyeIA: true, bilingue: false }; // El total siempre se calcula en vivo a partir de estas 4 propiedades.",
+        quiz: {
+          q: "En el patrón Estado -> Render, ¿qué debes hacer cuando el usuario elimina un elemento de una lista?",
+          opts: [
+            "Solo ocultar el <li> con CSS y olvidar el arreglo.",
+            "Eliminar el elemento del arreglo de Estado (ej. con .filter o .splice), guardar en localStorage y llamar a render().",
+            "Recargar toda la página desde el servidor."
+          ],
+          correct: 1,
+          feedback: "¡Exacto! Así la memoria, el almacenamiento local y lo que ve el usuario permanecen 100% sincronizados."
+        },
+        challenge: "Completa esta semana los Proyectos 1 y 2 del Laboratorio en tu computadora usando cero código generado por IA."
+      },
+      {
+        id: "m12",
+        num: "MÓDULO 12",
+        title: "Mentalidad de Ingeniero, Depuración Científica y Autonomía",
+        concept: "La autonomía técnica no significa no volver a tener errores; significa saber diagnosticar cualquier error con calma leyendo la consola, aislando la causa con puntos de interrupción (breakpoints), consultando documentación primaria (MDN) y diseñando estructuras de datos limpias antes de programar.",
+        analogy: "Un principiante adivina cambiando líneas al azar hasta que 'parece funcionar'; un ingeniero actúa como médico clínico: lee el síntoma exacto en la consola, mide las variables en la línea del fallo y aplica una corrección quirúrgica.",
+        codeFile: "Flujo de Depuración Profesional en Navegador (DevTools F12)",
+        realCode: '// 1. Verificar qué datos llegan realmente a tu función:\nconsole.table(articulosFiltrados);\n\n// 2. Pausar el navegador exactamente aquí si abres DevTools (F12):\n// debugger;\n\n// 3. Validar sintaxis desde terminal antes de subir a GitHub:\n// node --check js/portfolio.js',
+        explanation: [
+          "console.table() imprime arreglos de objetos como una tabla ordenada en la consola de Chrome para detectar al instante campos vacíos o mal escritos.",
+          "La instrucción 'debugger;' (o hacer clic en el número de línea en F12 -> Sources) congela el tiempo justo antes de un fallo y te deja pasar el cursor sobre cada variable para ver su valor real.",
+          "Ejecutar 'node --check archivo.js' tarda 0.1 segundos y atrapa cualquier llave o coma olvidada antes de hacer git commit."
+        ],
+        mistakes: "Frustrarse ante un mensaje de error en inglés en vez de leer la primera línea y el archivo:renglón (por ejemplo 'Uncaught ReferenceError: jumpToQuote is not defined at portfolio.js:291'). ¡El navegador te está diciendo dónde mirar!",
+        exercise: "Si un botón nuevo en tu página no hace nada al hacer clic y la consola está totalmente vacía (sin errores), ¿cuáles son las 2 causas más probables?",
+        solution: "1. El selector en querySelector / getElementById no coincide con el id o atributo del botón (devolvió null o lista vacía).\n2. El script se ejecutó antes de que cargara el botón o estás editando un archivo distinto al que está en caché (recarga forzada con Ctrl+Shift+R).",
+        quiz: {
+          q: "¿Cuál es el primer paso de un ingeniero autónomo antes de escribir código para una herramienta nueva?",
+          opts: [
+            "Elegir las animaciones y degradados CSS.",
+            "Definir con claridad el problema a resolver, las entradas/salidas y la estructura de datos que representará la información.",
+            "Instalar 15 librerías de NPM por si acaso."
+          ],
+          correct: 1,
+          feedback: "¡Mentalidad senior! Cuando el problema y los datos están claros, la interfaz y el código fluyen con orden y simplicidad."
+        },
+        challenge: "Sigue el Plan de 90 Días de la pestaña 'Laboratorio' y celebra cada herramienta que construyas y comprendas línea por línea."
+      }
+    ];
+
+    var AUDIT_SYSTEMS = [
+      {
+        name: "1. Portafolio Matriz (index.html)",
+        files: "index.html · css/portfolio.css (32 KB) · js/portfolio.js (34 KB)",
+        status: "Producción · 100% Verificado",
+        real: "Arquitectura comercial B2B en español con cambio limpio a inglés (ivan_lang_pref), tema oscuro/claro (ivan_theme_pref), prellenado CRO (jumpToQuoteForm), apertura sincrónica anti-bloqueo a WhatsApp/correo y gancho formWebhookEndpoint.",
+        contrast: "En las carpetas css/ y js/ existen otros 8 CSS y 5 JS (main.css, components.css, navigation.js...) que NO usa index.html, sino el subsitio /voktria/. No deben borrarse."
+      },
+      {
+        name: "2. AI Captions Studio (Captions Live v3.0)",
+        files: "ai-captions-studio.html · captions-live/captions-live-core.js (168 KB) · ai-captions-sw.js",
+        status: "Producción PWA · IA en Navegador",
+        real: "Decodificación Web Audio a 16 kHz mono, VAD acústico, Web Worker con Whisper ONNX (@huggingface/transformers), quemado de video con Canvas + MediaRecorder (4.5 Mbps), exportador binario PKZIP (crc32) y Service Worker aislado.",
+        contrast: "Hallazgo forense: captions-pwa/sw.js (436 B) es un archivo heredado inactivo; el Service Worker real registrado en producción es ai-captions-sw.js en la raíz."
+      },
+      {
+        name: "3. AURA · VOKTRIA OS 5.0",
+        files: "voktria.html (490 KB) y subsitio /voktria/*.html (7 páginas)",
+        status: "Frontend React Real + Backend Simulado",
+        real: "voktria.html ejecuta un paquete compilado real de React 18 (180 llamadas a useState) con 12 módulos interactivos y síntesis acústica Web Audio API. El subsitio /voktria/ consume assets/media/scenarios.json.",
+        contrast: "Discrepancia en docs/architecture.md: ese documento antiguo menciona console-app.css, console-app.js e imágenes AVIF/WebP que no existen. Además, Node.js, PostgreSQL, Prisma, Socket.IO y JWT están simulados en memoria RAM del navegador."
+      },
+      {
+        name: "4. Hot Topic CS Knowledge Base & Mini-Agent",
+        files: "hot-topic-knowledge-base.html (232 KB · Archivo Único)",
+        status: "Producción 100% Offline",
+        real: "29 escenarios indexados con 443 keywords bilingües, buscador searchAgentKB() con filtrado STOP_WORDS y puntaje ponderado (14/9/7 pts), verificador de 14 reglas de devolución y calculadora determinista de envíos en 8 niveles.",
+        contrast: "Coincide 100% con su caso de estudio técnico PDF. Cero dependencias de red."
+      },
+      {
+        name: "5. Blog Oficial de OSIRIS DIGITAL",
+        files: "blog/index.html · blog/css/blog.css · blog/js/articles-data.js · blog/js/blog.js · blog/articles/*.html",
+        status: "Producción Editorial Híbrida (PR #11)",
+        real: "5 artículos HTML5 independientes con Schema.org BlogPosting + plantilla reutilizable, registro central articles-data.js, buscador sin acentos (NFD) y 7 filtros de categorías reales.",
+        contrast: "Registrado en sitemap.xml (21 rutas), pendiente únicamente de agregarse a la tabla informativa del README.md raíz en tu próxima edición."
+      }
+    ];
+
+    var ROADMAP = [
+      {
+        id: "d30",
+        stage: "DÍAS 1 – 30 · FUNDAMENTOS SÓLIDOS",
+        title: "Dominio de HTML5, CSS Grid/Flexbox, DOM y Git por Ramas",
+        desc: "Estudiar Módulos 1 al 5 + 8 y 9. Construir a mano los Proyectos 1 al 4 del Laboratorio y publicar 2 artículos nuevos en /blog/ sin ayuda de IA."
+      },
+      {
+        id: "d60",
+        stage: "DÍAS 31 – 60 · ASINCRONÍA, APIS Y ARQUITECTURA",
+        title: "Fetch, Webhooks Reales, Módulos ES6, Canvas y PWA",
+        desc: "Estudiar Módulos 6 y 10. Construir los Proyectos 5 al 7 y activar un endpoint real (Formspree o Cloudflare Worker) en STUDIO_CONFIG.formWebhookEndpoint."
+      },
+      {
+        id: "d90",
+        stage: "DÍAS 61 – 90 · SALTO A FULL-STACK",
+        title: "TypeScript, Vite + React Modular, Node.js y Base de Datos SQL",
+        desc: "Estudiar Módulos 7 y 12. Crear tu primera aplicación con código fuente React (.tsx) conectada a una API propia y tabla real en PostgreSQL / Supabase."
+      }
+    ];
+
+    var LAB_PROJECTS = [
+      { id: "p1", level: "NIVEL 1 · HTML + CSS", title: "1. Landing Page Comercial Desde Cero", goal: "Crear una página para un nicho (ej. clínicas) con Hero, 3 beneficios en CSS Grid, tabla de alcance y botón WhatsApp sin copiar código previo.", hint: "Usa <header>, <main>, <section>, variables en :root y @media (min-width: 768px)." },
+      { id: "p2", level: "NIVEL 2 · EVENTOS DOM", title: "2. Calculadora Interactiva de Cotizaciones", goal: "Formulario con selectores y checkboxes que calcula en vivo el presupuesto estimado al cambiar cualquier opción.", hint: "Escucha el evento 'change' e 'input', suma valores numéricos y formatea con Intl.NumberFormat('es-MX')." },
+      { id: "p3", level: "NIVEL 3 · ARRAYS JS", title: "3. Pequeño Dashboard Operativo", goal: "Panel con 4 indicadores superiores (total, abiertos, críticos, cerrados) calculados automáticamente desde un arreglo de tickets filtrable.", hint: "Usa .filter() para la tabla visible y .reduce() o .length para recalcular las tarjetas KPI." },
+      { id: "p4", level: "NIVEL 4 · PERSISTENCIA", title: "4. Mini-CRM de Prospectos con LocalStorage", goal: "Aplicación donde agregas prospectos reales, cambias su estado comercial, los eliminas y permanecen guardados al cerrar el navegador.", hint: "Aplica el patrón Estado -> JSON.stringify en localStorage -> render() con escapeHtml()." },
+      { id: "p5", level: "NIVEL 5 · AUTOMATIZACIÓN", title: "5. Generador Automático de Propuestas y Mensajes", goal: "Capturar 5 datos de un cliente y generar al instante texto para WhatsApp, correo formal y descarga de resumen .txt/.json.", hint: "Usa Template Literals (`...`), navigator.clipboard.writeText y new Blob([texto]) con URL.createObjectURL." },
+      { id: "p6", level: "NIVEL 6 · BÚSQUEDA & SCORING", title: "6. Sistema de Consulta de Información (Mini-KB)", goal: "Buscador instantáneo de políticas o preguntas frecuentes tolerante a mayúsculas y errores de acentuación, ordenado por relevancia.", hint: "Usa .normalize('NFD').replace(/[\\u0300-\\u036f]/g, '') y suma puntos por coincidencia de keywords." },
+      { id: "p7", level: "NIVEL 7 · ARQUITECTURA COMPLETA", title: "7. Aplicación Web Independiente Instalable (PWA)", goal: "Empaquetar tu Mini-CRM o Mini-KB con carpetas limpias (index.html, css/, js/), tema oscuro/claro, manifest.webmanifest y Service Worker.", hint: "Aísla las rutas en el evento 'fetch' del Service Worker igual que en ai-captions-sw.js." }
+    ];
+
+    var GLOSSARY = [
+      { term: "API (Application Programming Interface)", cat: "Arquitectura", def: "Contrato de comunicación (generalmente mediante URLs y JSON) que permite que tu frontend pida o envíe información a otro sistema o servidor." },
+      { term: "Array (Arreglo)", cat: "JavaScript", def: "Lista ordenada de elementos encerrada entre corchetes [a, b, c]. Se recorre y transforma con métodos como .map(), .filter() y .forEach()." },
+      { term: "Async / Await", cat: "JavaScript", def: "Palabras clave para esperar el resultado de una Promesa (como fetch o decodificar audio) escribiendo código limpio sin congelar la pantalla." },
+      { term: "Box Model (Modelo de Caja)", cat: "CSS", def: "Estructura rectangular de cada elemento HTML: contenido + padding (relleno) + border (borde) + margin (margen exterior)." },
+      { term: "Branch (Rama Git)", cat: "Git & GitHub", def: "Línea de trabajo paralela en tu repositorio para desarrollar cambios sin poner en riesgo la versión pública de la rama 'main'." },
+      { term: "Callback", cat: "JavaScript", def: "Función que pasas como argumento a otra función para que se ejecute cuando ocurra un evento (ej. al hacer clic o terminar un temporizador)." },
+      { term: "Canvas 2D", cat: "Web APIs", def: "Lienzo gráfico de HTML5 donde JavaScript dibuja píxeles, fotogramas de video y subtítulos estilizados en tiempo real." },
+      { term: "Commit", cat: "Git & GitHub", def: "Punto de guardado permanente en el historial de Git identificado por un código único (hash SHA) y un mensaje descriptivo." },
+      { term: "DOM (Document Object Model)", cat: "HTML & JS", def: "Representación en árbol de objetos vivos que crea el navegador a partir de tu HTML para que JavaScript pueda leer o modificar la página." },
+      { term: "Deterministic Logic (Lógica Determinista)", cat: "Ingeniería", def: "Código basado en reglas exactas donde la misma entrada produce siempre el mismo resultado verificable (como tu calculadora de envíos)." },
+      { term: "Event Listener", cat: "JavaScript", def: "Observador conectado con elemento.addEventListener('click', fn) que reacciona cuando el usuario interactúa con la interfaz." },
+      { term: "Fetch API", cat: "Web APIs", def: "Función nativa del navegador para realizar peticiones HTTP (GET, POST) hacia servidores, webhooks o archivos externos." },
+      { term: "Frontend vs. Backend", cat: "Arquitectura", def: "Frontend es lo que corre en el navegador del usuario (HTML/CSS/JS); Backend es el código privado y base de datos que corren en un servidor." },
+      { term: "IIFE", cat: "JavaScript", def: "Immediately Invoked Function Expression: función (function(){ ... })() que se ejecuta al instante creando un ámbito privado de variables." },
+      { term: "JSON (JavaScript Object Notation)", cat: "Datos", def: "Formato ligero de texto basado en pares clave-valor usado universalmente para guardar configuraciones e intercambiar datos." },
+      { term: "JWT (JSON Web Token)", cat: "Seguridad", def: "Credencial digital firmada criptográficamente por un servidor backend para identificar a un usuario autenticado en cada petición." },
+      { term: "LocalStorage / SessionStorage", cat: "Web APIs", def: "Memoria clave-valor del navegador. LocalStorage persiste al cerrar la aplicación; SessionStorage dura únicamente mientras la pestaña siga abierta." },
+      { term: "Media Query (@media)", cat: "CSS", def: "Condicional de CSS que aplica estilos distintos según el ancho de la pantalla para lograr un diseño responsivo perfecto en móviles y monitores." },
+      { term: "ORM (Prisma)", cat: "Backend", def: "Object-Relational Mapping: puente que traduce código TypeScript/JavaScript a consultas seguras SQL para bases de datos como PostgreSQL." },
+      { term: "PWA & Service Worker", cat: "Web APIs", def: "Aplicación Web Progresiva instalable cuyo Service Worker intercepta peticiones de red para administrar caché y permitir uso offline." },
+      { term: "RBAC (Role-Based Access Control)", cat: "Seguridad", def: "Control de acceso basado en roles (ej. Agente, Supervisor, Administrador) validado en servidor para proteger operaciones sensibles." },
+      { term: "State & Props (React)", cat: "Frontend", def: "En React, 'Props' son datos pasados de un componente padre a un hijo; 'State' (useState) es la memoria reactiva interna del componente." },
+      { term: "Web Worker", cat: "Web APIs", def: "Hilo de ejecución en segundo plano que permite correr tareas pesadas (como IA Whisper ONNX) sin trabar los botones ni el scroll de la página." },
+      { term: "XSS (Cross-Site Scripting)", cat: "Seguridad", def: "Fallo de seguridad al inyectar texto sin limpiar dentro de innerHTML. Se previene convirtiendo <, >, & con funciones como escapeHtml()." }
+    ];
+
+    /* STATE MANAGEMENT */
+    var defaultState = {
+      theme: "dark",
+      activeTab: "modules",
+      activeModuleId: "m1",
+      completedModules: {},
+      completedProjects: {},
+      completedMilestones: {},
+      quizAnswers: {},
+      notes: {}
+    };
+
+    var state = loadState();
+
+    function loadState() {
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return cloneDefault();
+        var parsed = JSON.parse(raw);
+        return {
+          theme: parsed.theme === "light" ? "light" : "dark",
+          activeTab: parsed.activeTab || "modules",
+          activeModuleId: parsed.activeModuleId || "m1",
+          completedModules: parsed.completedModules || {},
+          completedProjects: parsed.completedProjects || {},
+          completedMilestones: parsed.completedMilestones || {},
+          quizAnswers: parsed.quizAnswers || {},
+          notes: parsed.notes || {}
+        };
+      } catch (_) {
+        return cloneDefault();
+      }
+    }
+
+    function cloneDefault() {
+      return JSON.parse(JSON.stringify(defaultState));
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (_) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function normalizeText(str) {
+      return String(str || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    }
+
+    var toastTimer = null;
+    function showToast(msg) {
+      var el = document.getElementById("toastMsg");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2200);
+    }
+
+    function copyText(text, msg) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (_) {}
+      document.body.removeChild(ta);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(function () {});
+      }
+      showToast(msg || "Copiado al portapapeles");
+    }
+
+    /* THEME & PROGRESS */
+    function renderTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      var btn = document.getElementById("btnToggleTheme");
+      if (btn) btn.textContent = "Tema: " + (state.theme === "dark" ? "OSCURO" : "CLARO");
+    }
+
+    function renderGlobalProgress() {
+      var modDone = MODULES.filter(function (m) { return Boolean(state.completedModules[m.id]); }).length;
+      var projDone = LAB_PROJECTS.filter(function (p) { return Boolean(state.completedProjects[p.id]); }).length;
+      var totalItems = MODULES.length + LAB_PROJECTS.length;
+      var pct = Math.round(((modDone + projDone) / totalItems) * 100);
+
+      var fill = document.getElementById("globalProgressFill");
+      var txt = document.getElementById("globalProgressText");
+      var mCount = document.getElementById("modulesCountLabel");
+      if (fill) fill.style.width = pct + "%";
+      if (txt) txt.textContent = pct + "% (" + modDone + "/12 Mód · " + projDone + "/7 Proy)";
+      if (mCount) mCount.textContent = modDone + " / " + MODULES.length + " listos";
+    }
+
+    /* TABS */
+    function switchTab(tabName) {
+      state.activeTab = tabName;
+      saveState();
+      document.querySelectorAll(".tab-btn").forEach(function (b) {
+        b.classList.toggle("active", b.getAttribute("data-tab") === tabName);
+      });
+      ["modules", "audit", "projects", "glossary"].forEach(function (name) {
+        var panel = document.getElementById("view-" + name);
+        if (panel) panel.classList.toggle("active", name === tabName);
+      });
+    }
+
+    /* VIEW 1: MODULES */
+    function renderModulesSidebar() {
+      var listEl = document.getElementById("modulesSidebarList");
+      if (!listEl) return;
+      listEl.innerHTML = MODULES.map(function (m) {
+        var isAct = m.id === state.activeModuleId;
+        var isDone = Boolean(state.completedModules[m.id]);
+        return (
+          '<button type="button" class="mod-nav-item' + (isAct ? ' active' : '') + '" data-mod-select="' + m.id + '">' +
+            '<div>' +
+              '<span class="mod-num mono">' + escapeHtml(m.num) + '</span>' +
+              '<span class="mod-name">' + escapeHtml(m.title) + '</span>' +
+            '</div>' +
+            '<span class="mod-status-dot mono">' + (isDone ? '✓' : '○') + '</span>' +
+          '</button>'
+        );
+      }).join("");
+
+      listEl.querySelectorAll("[data-mod-select]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.activeModuleId = btn.getAttribute("data-mod-select") || "m1";
+          saveState();
+          renderModulesSidebar();
+          renderActiveLesson();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+    }
+
+    function renderActiveLesson() {
+      var mount = document.getElementById("lessonMount");
+      if (!mount) return;
+      var modIdx = MODULES.findIndex(function (m) { return m.id === state.activeModuleId; });
+      if (modIdx === -1) modIdx = 0;
+      var mod = MODULES[modIdx];
+      var isDone = Boolean(state.completedModules[mod.id]);
+      var chosenAns = state.quizAnswers[mod.id];
+      var savedNote = state.notes[mod.id] || "";
+
+      var explainBullets = mod.explanation.map(function (line) {
+        return '<li>' + escapeHtml(line) + '</li>';
+      }).join("");
+
+      var quizOptsHtml = mod.quiz.opts.map(function (optText, idx) {
+        var cls = "quiz-opt";
+        if (typeof chosenAns === "number") {
+          if (idx === mod.quiz.correct) cls += " correct";
+          else if (idx === chosenAns && chosenAns !== mod.quiz.correct) cls += " wrong";
+        }
+        return '<button type="button" class="' + cls + '" data-quiz-idx="' + idx + '">' + escapeHtml(optText) + '</button>';
+      }).join("");
+
+      var quizFeedbackHtml = "";
+      if (typeof chosenAns === "number") {
+        var ok = chosenAns === mod.quiz.correct;
+        quizFeedbackHtml =
+          '<p style="margin-top:10px; font-size:0.88rem; font-weight:700; color:' + (ok ? 'var(--emerald)' : '#F87171') + ';">' +
+            (ok ? '✓ Respuesta correcta: ' : '✕ Revisa este detalle: ') + escapeHtml(mod.quiz.feedback) +
+          '</p>';
+      }
+
+      var prevMod = modIdx > 0 ? MODULES[modIdx - 1] : null;
+      var nextMod = modIdx < MODULES.length - 1 ? MODULES[modIdx + 1] : null;
+
+      mount.innerHTML =
+        '<div class="lesson-header">' +
+          '<div>' +
+            '<span class="lesson-kicker mono">' + escapeHtml(mod.num) + ' · FORMACIÓN PERSONALIZADA</span>' +
+            '<h1 class="lesson-title">' + escapeHtml(mod.title) + '</h1>' +
+          '</div>' +
+          '<button type="button" id="btnToggleModuleDone" class="btn ' + (isDone ? 'btn-emerald' : 'btn-primary') + '">' +
+            (isDone ? '✓ Módulo Completado' : 'Marcar como Completado') +
+          '</button>' +
+        '</div>' +
+
+        '<div class="sec-block">' +
+          '<h3>1. Explicación Conceptual</h3>' +
+          '<p>' + escapeHtml(mod.concept) + '</p>' +
+          '<div class="analogy-box"><strong>Analogía para recordar:</strong> ' + escapeHtml(mod.analogy) + '</div>' +
+        '</div>' +
+
+        '<div class="sec-block">' +
+          '<h3>2. Código Real en tu Repositorio MYWEB</h3>' +
+          '<div class="code-panel">' +
+            '<div class="code-header mono">' +
+              '<span>Archivo: ' + escapeHtml(mod.codeFile) + '</span>' +
+              '<button type="button" id="btnCopyLessonCode" class="btn" style="min-height:26px; padding:2px 9px; font-size:0.71rem;">Copiar código</button>' +
+            '</div>' +
+            '<pre class="mono"><code>' + escapeHtml(mod.realCode) + '</code></pre>' +
+          '</div>' +
+          '<h3 style="margin-top:14px;">3. Disección Paso a Paso</h3>' +
+          '<ul>' + explainBullets + '</ul>' +
+        '</div>' +
+
+        '<div class="sec-block">' +
+          '<h3>4. Errores Frecuentes que Debes Evitar</h3>' +
+          '<div class="warning-box">' + escapeHtml(mod.mistakes) + '</div>' +
+        '</div>' +
+
+        '<div class="sec-block">' +
+          '<h3>5. Ejercicio Práctico y Solución Explicada</h3>' +
+          '<p><strong>Tu misión:</strong> ' + escapeHtml(mod.exercise) + '</p>' +
+          '<button type="button" id="btnToggleSolution" class="btn">Mostrar / Ocultar Solución Comentada</button>' +
+          '<div id="solutionBox" style="display:none; margin-top:10px;">' +
+            '<div class="code-panel">' +
+              '<div class="code-header mono"><span>Solución de referencia</span></div>' +
+              '<pre class="mono"><code>' + escapeHtml(mod.solution) + '</code></pre>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+
+        '<div class="sec-block">' +
+          '<h3>6. Pregunta de Autoevaluación</h3>' +
+          '<div class="quiz-card">' +
+            '<p style="font-weight:700; color:var(--ink);">' + escapeHtml(mod.quiz.q) + '</p>' +
+            '<div>' + quizOptsHtml + '</div>' +
+            quizFeedbackHtml +
+          '</div>' +
+        '</div>' +
+
+        '<div class="sec-block">' +
+          '<h3>7. Reto Aplicado a OSIRIS DIGITAL y Tus Notas Personales</h3>' +
+          '<p><strong>Reto práctico:</strong> ' + escapeHtml(mod.challenge) + '</p>' +
+          '<label for="moduleNotesArea" class="mono" style="display:block; font-size:0.74rem; color:var(--muted); margin:10px 0 6px;">TUS APUNTES DE ESTE MÓDULO (SE GUARDAN AUTOMÁTICAMENTE EN ESTE NAVEGADOR):</label>' +
+          '<textarea id="moduleNotesArea" rows="3" placeholder="Escribe aquí tus dudas resueltas, comandos o ideas para tus proyectos..." style="width:100%;">' + escapeHtml(savedNote) + '</textarea>' +
+        '</div>' +
+
+        '<div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; padding-top:16px; border-top:1px solid var(--line);">' +
+          (prevMod
+            ? '<button type="button" id="btnPrevMod" class="btn">← ' + escapeHtml(prevMod.num) + '</button>'
+            : '<span></span>') +
+          (nextMod
+            ? '<button type="button" id="btnNextMod" class="btn btn-primary">Siguiente: ' + escapeHtml(nextMod.num) + ' →</button>'
+            : '<button type="button" id="btnGoProjectsEnd" class="btn btn-primary">Ir al Laboratorio de 7 Proyectos →</button>') +
+        '</div>';
+
+      var btnDone = document.getElementById("btnToggleModuleDone");
+      if (btnDone) {
+        btnDone.addEventListener("click", function () {
+          state.completedModules[mod.id] = !state.completedModules[mod.id];
+          saveState();
+          renderGlobalProgress();
+          renderModulesSidebar();
+          renderActiveLesson();
+          showToast(state.completedModules[mod.id] ? "Módulo marcado como completado" : "Módulo marcado como pendiente");
+        });
+      }
+
+      var btnCopy = document.getElementById("btnCopyLessonCode");
+      if (btnCopy) {
+        btnCopy.addEventListener("click", function () {
+          copyText(mod.realCode, "Fragmento de código copiado");
+        });
+      }
+
+      var btnSol = document.getElementById("btnToggleSolution");
+      var solBox = document.getElementById("solutionBox");
+      if (btnSol && solBox) {
+        btnSol.addEventListener("click", function () {
+          solBox.style.display = solBox.style.display === "none" ? "block" : "none";
+        });
+      }
+
+      mount.querySelectorAll("[data-quiz-idx]").forEach(function (qBtn) {
+        qBtn.addEventListener("click", function () {
+          state.quizAnswers[mod.id] = parseInt(qBtn.getAttribute("data-quiz-idx") || "0", 10);
+          saveState();
+          renderActiveLesson();
+        });
+      });
+
+      var notesEl = document.getElementById("moduleNotesArea");
+      if (notesEl) {
+        notesEl.addEventListener("input", function () {
+          state.notes[mod.id] = notesEl.value;
+          saveState();
+        });
+      }
+
+      var btnPrev = document.getElementById("btnPrevMod");
+      if (btnPrev && prevMod) {
+        btnPrev.addEventListener("click", function () {
+          state.activeModuleId = prevMod.id;
+          saveState();
+          renderModulesSidebar();
+          renderActiveLesson();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      var btnNext = document.getElementById("btnNextMod");
+      if (btnNext && nextMod) {
+        btnNext.addEventListener("click", function () {
+          state.activeModuleId = nextMod.id;
+          saveState();
+          renderModulesSidebar();
+          renderActiveLesson();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      var btnGoProj = document.getElementById("btnGoProjectsEnd");
+      if (btnGoProj) {
+        btnGoProj.addEventListener("click", function () {
+          switchTab("projects");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    }
+
+    /* VIEW 2: AUDIT */
+    function renderAuditView() {
+      var grid = document.getElementById("auditCardsGrid");
+      if (!grid) return;
+      grid.innerHTML = AUDIT_SYSTEMS.map(function (sys) {
+        return (
+          '<article class="info-card">' +
+            '<div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; align-items:center;">' +
+              '<h3 style="font-size:1.05rem; font-weight:800;">' + escapeHtml(sys.name) + '</h3>' +
+              '<span class="pill mono">' + escapeHtml(sys.status) + '</span>' +
+            '</div>' +
+            '<div class="mono" style="font-size:0.74rem; color:var(--cyan);">' + escapeHtml(sys.files) + '</div>' +
+            '<p style="font-size:0.89rem; color:var(--ink-body);"><strong>Implementado en código:</strong> ' + escapeHtml(sys.real) + '</p>' +
+            '<p style="font-size:0.86rem; color:var(--muted); border-top:1px solid var(--line); padding-top:8px;"><strong>Hallazgo de auditoría:</strong> ' + escapeHtml(sys.contrast) + '</p>' +
+          '</article>'
+        );
+      }).join("");
+    }
+
+    /* VIEW 3: ROADMAP & 7 PROJECTS */
+    function renderProjectsView() {
+      var rGrid = document.getElementById("roadmapGrid");
+      if (rGrid) {
+        rGrid.innerHTML = ROADMAP.map(function (r) {
+          var done = Boolean(state.completedMilestones[r.id]);
+          return (
+            '<article class="info-card">' +
+              '<span class="mono" style="font-size:0.72rem; font-weight:800; color:var(--accent);">' + escapeHtml(r.stage) + '</span>' +
+              '<h3 style="font-size:1.02rem; font-weight:800;">' + escapeHtml(r.title) + '</h3>' +
+              '<p style="font-size:0.88rem; color:var(--ink-body); flex:1;">' + escapeHtml(r.desc) + '</p>' +
+              '<button type="button" class="btn ' + (done ? 'btn-emerald' : '') + '" data-milestone-id="' + r.id + '">' +
+                (done ? '✓ Etapa Completada' : 'Marcar Etapa Completada') +
+              '</button>' +
+            '</article>'
+          );
+        }).join("");
+
+        rGrid.querySelectorAll("[data-milestone-id]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var id = b.getAttribute("data-milestone-id");
+            state.completedMilestones[id] = !state.completedMilestones[id];
+            saveState();
+            renderProjectsView();
+          });
+        });
+      }
+
+      var pGrid = document.getElementById("projectsLabGrid");
+      if (pGrid) {
+        pGrid.innerHTML = LAB_PROJECTS.map(function (p) {
+          var done = Boolean(state.completedProjects[p.id]);
+          return (
+            '<article class="info-card">' +
+              '<div style="display:flex; justify-content:space-between; gap:8px; align-items:center;">' +
+                '<span class="pill mono">' + escapeHtml(p.level) + '</span>' +
+                '<span class="mono" style="font-size:0.76rem; color:var(--emerald); font-weight:800;">' + (done ? '✓ CONSTRUIDO' : 'PENDIENTE') + '</span>' +
+              '</div>' +
+              '<h3 style="font-size:1.04rem; font-weight:800;">' + escapeHtml(p.title) + '</h3>' +
+              '<p style="font-size:0.89rem; color:var(--ink-body);">' + escapeHtml(p.goal) + '</p>' +
+              '<p class="mono" style="font-size:0.77rem; color:var(--muted); background:var(--bg); padding:10px; border-radius:6px; border:1px solid var(--line);">Pista técnica: ' + escapeHtml(p.hint) + '</p>' +
+              '<button type="button" class="btn ' + (done ? 'btn-emerald' : 'btn-primary') + '" data-proj-id="' + p.id + '">' +
+                (done ? '✓ Proyecto Terminado' : 'Marcar Proyecto Terminado') +
+              '</button>' +
+            '</article>'
+          );
+        }).join("");
+
+        pGrid.querySelectorAll("[data-proj-id]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var id = b.getAttribute("data-proj-id");
+            state.completedProjects[id] = !state.completedProjects[id];
+            saveState();
+            renderGlobalProgress();
+            renderProjectsView();
+            showToast(state.completedProjects[id] ? "¡Proyecto registrado en tu avance!" : "Proyecto desmarcado");
+          });
+        });
+      }
+    }
+
+    /* VIEW 4: GLOSSARY */
+    function renderGlossary(filterText) {
+      var gGrid = document.getElementById("glossaryGrid");
+      if (!gGrid) return;
+      var q = normalizeText(filterText || "");
+      var items = GLOSSARY.filter(function (g) {
+        if (!q) return true;
+        return normalizeText(g.term + " " + g.cat + " " + g.def).indexOf(q) !== -1;
+      });
+
+      if (!items.length) {
+        gGrid.innerHTML = '<div class="info-card"><p>No se encontraron términos para esa búsqueda.</p></div>';
+        return;
+      }
+
+      gGrid.innerHTML = items.map(function (g) {
+        return (
+          '<article class="info-card">' +
+            '<div style="display:flex; justify-content:space-between; gap:8px; align-items:center;">' +
+              '<strong style="font-size:1rem; color:var(--ink);">' + escapeHtml(g.term) + '</strong>' +
+              '<span class="pill mono">' + escapeHtml(g.cat) + '</span>' +
+            '</div>' +
+            '<p style="font-size:0.89rem; color:var(--ink-body);">' + escapeHtml(g.def) + '</p>' +
+          '</article>'
+        );
+      }).join("");
+    }
+
+    /* TOP ACTIONS & BOOT */
+    function initControls() {
+      document.querySelectorAll(".tab-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          switchTab(btn.getAttribute("data-tab") || "modules");
+        });
+      });
+
+      var themeBtn = document.getElementById("btnToggleTheme");
+      if (themeBtn) {
+        themeBtn.addEventListener("click", function () {
+          state.theme = state.theme === "dark" ? "light" : "dark";
+          saveState();
+          renderTheme();
+        });
+      }
+
+      var expBtn = document.getElementById("btnExportProgress");
+      if (expBtn) {
+        expBtn.addEventListener("click", function () {
+          var blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement("a");
+          a.href = url;
+          a.download = "osiris-academy-progreso.json";
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 500);
+          showToast("Respaldo JSON descargado");
+        });
+      }
+
+      var modal = document.getElementById("resetModal");
+      var openReset = document.getElementById("btnOpenResetModal");
+      var cancelReset = document.getElementById("btnCancelReset");
+      var confirmReset = document.getElementById("btnConfirmReset");
+
+      if (openReset && modal) {
+        openReset.addEventListener("click", function () { modal.classList.add("open"); });
+      }
+      if (cancelReset && modal) {
+        cancelReset.addEventListener("click", function () { modal.classList.remove("open"); });
+      }
+      if (confirmReset && modal) {
+        confirmReset.addEventListener("click", function () {
+          var keepTheme = state.theme;
+          state = cloneDefault();
+          state.theme = keepTheme;
+          saveState();
+          modal.classList.remove("open");
+          renderAll();
+          showToast("Progreso reiniciado");
+        });
+      }
+
+      var gInput = document.getElementById("glossarySearchInput");
+      if (gInput) {
+        gInput.addEventListener("input", function () {
+          renderGlossary(gInput.value);
+        });
+      }
+    }
+
+    function renderAll() {
+      renderTheme();
+      renderGlobalProgress();
+      switchTab(state.activeTab);
+      renderModulesSidebar();
+      renderActiveLesson();
+      renderAuditView();
+      renderProjectsView();
+      var gInput = document.getElementById("glossarySearchInput");
+      renderGlossary(gInput ? gInput.value : "");
+    }
+
+    initControls();
+    renderAll();
+  })();
+  </script>
+</body>
+</html>
