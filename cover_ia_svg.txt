@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Inteligencia artificial aplicada a pequeñas empresas">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#151C2F"/>
+    </linearGradient>
+    <linearGradient id="ac1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  <!-- Input Business Signals -->
+  <rect x="76" y="110" width="170" height="58" rx="8" fill="#111827" stroke="#22D3EE" stroke-width="1.6"/>
+  <text x="161" y="136" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="13" font-weight="bold">CONSULTAS CLIENTES</text>
+  <text x="161" y="154" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="11">WhatsApp · Web · Email</text>
+
+  <rect x="76" y="196" width="170" height="58" rx="8" fill="#111827" stroke="#818CF8" stroke-width="1.6"/>
+  <text x="161" y="222" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="13" font-weight="bold">CONOCIMIENTO PYME</text>
+  <text x="161" y="240" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="11">Políticas · Catálogo</text>
+
+  <rect x="76" y="282" width="170" height="58" rx="8" fill="#111827" stroke="#FF5500" stroke-width="1.6"/>
+  <text x="161" y="308" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="13" font-weight="bold">TAREAS OPERATIVAS</text>
+  <text x="161" y="326" text-anchor="middle" fill="#FB923C" font-family="monospace" font-size="11">Cotizaciones · Agenda</text>
+
+  <!-- Central Practical AI Engine -->
+  <circle cx="415" cy="225" r="74" fill="#0F172A" stroke="url(#ac1)" stroke-width="2.5"/>
+  <circle cx="415" cy="225" r="54" fill="none" stroke="rgba(34,211,238,0.3)" stroke-dasharray="5 5" stroke-width="1.5"/>
+  <text x="415" y="218" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="bold">IA APLICADA</text>
+  <text x="415" y="239" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="11">Reglas + Contexto</text>
+
+  <!-- Output Practical Results -->
+  <rect x="564" y="138" width="168" height="68" rx="8" fill="#111827" stroke="#10B981" stroke-width="1.8"/>
+  <text x="648" y="166" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="bold">Respuesta Precisa</text>
+  <text x="648" y="186" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="11">24/7 sin fricción</text>
+
+  <rect x="564" y="244" width="168" height="68" rx="8" fill="#111827" stroke="#10B981" stroke-width="1.8"/>
+  <text x="648" y="272" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="bold">Equipo Liberado</text>
+  <text x="648" y="292" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="11">Enfoque en cierre</text>
+
+  <!-- Connectors -->
+  <path d="M246 139 C295 139, 310 195, 341 205" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <line x1="246" y1="225" x2="341" y2="225" stroke="#818CF8" stroke-width="2"/>
+  <path d="M246 311 C295 311, 310 255, 341 245" fill="none" stroke="#FF5500" stroke-width="2"/>
+  <path d="M489 210 C525 210, 530 172, 564 172" fill="none" stroke="#10B981" stroke-width="2"/>
+  <path d="M489 240 C525 240, 530 278, 564 278" fill="none" stroke="#10B981" stroke-width="2"/>
+</svg>
