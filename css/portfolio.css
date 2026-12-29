@@ -571,13 +571,68 @@ section[id] {
 }
 
 .founder-avatar {
-  width: 68px;
-  height: 68px;
-  border-radius: 4px;
+  width: 96px;
+  height: 120px;
+  border-radius: 6px;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 14%;
   border: 1px solid var(--line-strong);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.34);
   flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+  .founder-avatar {
+    width: 116px;
+    height: 145px;
+  }
+}
+
+.about-portrait-figure {
+  margin: 18px 0 6px;
+  width: 100%;
+  max-width: 280px;
+  border: 1px solid var(--line-strong);
+  border-top: 3px solid var(--accent);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg-panel);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.36);
+}
+
+@media (min-width: 768px) {
+  .about-portrait-figure {
+    max-width: 300px;
+  }
+}
+
+.about-portrait-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 12%;
+}
+
+.about-portrait-caption {
+  padding: 10px 12px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.about-portrait-name {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.about-portrait-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--emerald);
 }
 
 .studio-pillars-list {
