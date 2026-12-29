@@ -421,6 +421,23 @@
       }).join("");
     }
   }
+  function initWebPushModule() {
+    if (window.__osirisPushScriptsLoaded) return;
+  
+  window.__osirisPushScriptsLoaded = true;
+    var el = document.querySelector('script[src*="js/blog.js"]');
+    var base = (el && el.src) ? el.src.replace(/\/blog\.js(?:\?.*)?$/, "/") : "./js/";
+    var cfg = document.createElement("script");
+    cfg.src = base + "blog-push-config.js";
+    cfg.defer = true;
+    cfg.onload = function () {
+      var mod = document.createElement("script");
+      mod.src = base + "blog-push.js";
+      mod.defer = true;
+      document.head.appendChild(mod);
+    };
+    document.head.appendChild(cfg);
+  }
 
   function boot() {
     var yr = document.getElementById("blogYear");
@@ -429,6 +446,7 @@
     initMobileMenu();
     initBlogHome();
     initArticlePage();
+    initWebPushModule();
   }
 
   if (document.readyState === "loading") {
