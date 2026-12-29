@@ -1211,7 +1211,12 @@
         <div id="certificados" class="cred-compact-bar">
           <div class="cred-compact-left">
             <div class="cred-thumb" data-zoom-svg="origCertSvg1" title="Ampliar certificado oficial">
-              <svg id="origCertSvg1" viewBox="0 0 1000 536" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Certificado Oficial Google Actívate Iván Osiris Olguín Becerra">
+              <svg id="origCertSvg1" viewBox="0 0 1000 536" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Certificado Oficial Google Actívate Iván Osiris">
+                <defs>
+                  <filter id="certSurnameBlur" x="-15%" y="-35%" width="130%" height="170%">
+                    <feGaussianBlur stdDeviation="6.2" />
+                  </filter>
+                </defs>
                 <rect width="1000" height="536" fill="#ffffff"/>
                 <rect x="0" y="0" width="250" height="12" fill="#4285F4"/>
                 <rect x="250" y="0" width="250" height="12" fill="#EA4335"/>
@@ -1225,7 +1230,8 @@
                 <text x="948" y="82" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#5f6368">Grow with Google</text>
 
                 <text x="52" y="138" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#5f6368">CERTIFICADO OFICIAL DE FINALIZACIÓN</text>
-                <text x="52" y="192" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#202124">Iván Osiris Olguín Becerra</text>
+                <text x="52" y="192" textLength="196" lengthAdjust="spacingAndGlyphs" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#202124">Iván Osiris</text>
+                <text x="264" y="192" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#202124" filter="url(#certSurnameBlur)" aria-hidden="true">Mvrnlo Rsvmnra</text>
                 <line x1="52" y1="214" x2="948" y2="214" stroke="#dadce0" stroke-width="1.5"/>
 
                 <text x="52" y="252" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#3c4043">Se otorga el presente reconocimiento por haber completado y aprobado el examen final del curso:</text>
