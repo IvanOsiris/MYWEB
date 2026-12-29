@@ -733,11 +733,9 @@ input[type="range"] {
   border-top: 1px solid var(--border-strong);
 }
 
-@media (max-width: 767px) {
   .site-footer {
     padding-bottom: 5.25rem;
   }
-}
 
 @media (min-width: 768px) {
   .process-grid-4 {
@@ -751,6 +749,7 @@ input[type="range"] {
   .consent-banner {
     bottom: 1.25rem;
   }
+  .site-footer { padding-bottom: 2.5rem; }
 }
 
 @media (min-width: 1024px) {
@@ -758,3 +757,4 @@ input[type="range"] {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+.primary-nav a { white-space: nowrap; } .brand-link { flex-shrink: 0; }
