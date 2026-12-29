@@ -311,10 +311,8 @@ button {
   opacity: 0.48;
   cursor: not-allowed;
 }
-.btn-sm {
-  padding: 5px 10px;
-  font-size: 12px;
-}
+.btn-sm { padding: 5px 8px; font-size: 11.2px; flex-shrink: 0; }
+@media (min-width: 360px) { .btn-sm { padding: 5px 10px; font-size: 12px; } }
 .btn-primary {
   background: var(--accent);
   border-color: var(--accent);
