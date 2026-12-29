@@ -1,0 +1,17 @@
+{
+  "name": "Blog Oficial de OSIRIS DIGITAL",
+  "short_name": "OSIRIS Blog",
+  "description": "Artículos y guías prácticas sobre inteligencia artificial, automatización empresarial y software B2B.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0A0B0E",
+  "theme_color": "#0A0B0E",
+  "icons": [
+    { "src": "../assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "../assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "../assets/images/portfolio/avatar.jpg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}
