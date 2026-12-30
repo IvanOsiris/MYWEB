@@ -785,3 +785,12 @@ button {
 .toast-banner.visible {
   display: block;
 }
+
+.osiris-logo-dark, .osiris-iso-dark { display: block; height: 28px; width: auto; flex-shrink: 0; }
+.osiris-logo-light, .osiris-iso-light { display: none; height: 28px; width: auto; flex-shrink: 0; }
+.osiris-iso-dark, .osiris-iso-light { width: 34px; height: 34px; }
+[data-theme="paper"] .osiris-logo-dark, [data-theme="paper"] .osiris-iso-dark { display: none; }
+[data-theme="paper"] .osiris-logo-light, [data-theme="paper"] .osiris-iso-light { display: block; }
+.osiris-footer-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.osiris-footer-brand img { height: 24px; }
+.osiris-app-footer { max-width: 1440px; margin: 20px auto 0; padding: 16px 18px 24px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 0.8rem; }
