@@ -1612,3 +1612,10 @@ input[type="range"] {
 
 .site-footer-bar { padding: 20px clamp(14px, 4vw, 38px); background: var(--bg-panel); border-bottom: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 11px; color: var(--ink-sec); }
 .site-footer-bar strong { color: var(--ink); }
+
+.osiris-logo-dark { display: block; height: 28px; width: auto; flex-shrink: 0; }
+.osiris-logo-light { display: none; height: 28px; width: auto; flex-shrink: 0; }
+[data-theme="light"] .osiris-logo-dark { display: none; }
+[data-theme="light"] .osiris-logo-light { display: block; }
+.osiris-footer-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.osiris-footer-brand img { height: 24px; }
