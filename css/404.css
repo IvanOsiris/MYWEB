@@ -50,3 +50,9 @@
       margin-bottom: 4px;
     }
     .card h2 { margin: 0; font-size: 1rem; }
+
+.osiris-logo-dark { display: block; height: 26px; width: auto; flex-shrink: 0; }
+.osiris-footer-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF; }
+.osiris-console-footer { background: #0A0B0E; color: #FFFFFF; border-top: 1px solid rgba(255,255,255,0.12); padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-family: monospace; font-size: 12px; }
+.osiris-console-footer a { color: #FFFFFF; text-decoration: none; }
+.osiris-404-footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 0.82rem; }
