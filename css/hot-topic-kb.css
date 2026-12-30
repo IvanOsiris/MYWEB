@@ -1111,3 +1111,10 @@
 .utility-controls { flex-wrap: wrap; max-width: 100%; }
 .ht-btn-portfolio { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 34px; padding: 6px 11px; border-radius: 0.32rem; border: 1px solid var(--ht-red); background: var(--bg-card-2); color: var(--text-main); font-family: var(--font-mono); font-size: 0.72rem; font-weight: 800; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
 .ht-btn-portfolio:hover { background: var(--ht-red); color: #ffffff; }
+
+.osiris-logo-dark { display: none; height: 26px; width: auto; flex-shrink: 0; }
+.osiris-logo-light { display: block; height: 26px; width: auto; flex-shrink: 0; }
+html.dark .osiris-logo-dark { display: block; }
+html.dark .osiris-logo-light { display: none; }
+.osiris-footer-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; margin-right: 8px; }
+.osiris-footer-brand img { height: 23px; }
