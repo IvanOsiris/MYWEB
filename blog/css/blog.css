@@ -1126,3 +1126,10 @@ section[id], h2[id], h3[id] {
 .osiris-footer-push-btn:hover { color: var(--b-accent); }
 .osiris-drawer-push-btn { width: 100%; text-align: left; color: var(--b-ink); font-weight: 700; font-size: 0.92rem; padding: 11px 14px; border-radius: 6px; border: 1px solid var(--b-line); background: var(--b-bg); cursor: pointer; }
 .osiris-drawer-push-btn:hover { border-color: var(--b-accent); }
+
+.osiris-logo-dark { display: block; height: 28px; width: auto; flex-shrink: 0; }
+.osiris-logo-light { display: none; height: 28px; width: auto; flex-shrink: 0; }
+[data-theme="light"] .osiris-logo-dark { display: none; }
+[data-theme="light"] .osiris-logo-light { display: block; }
+.osiris-footer-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.osiris-footer-brand img { height: 24px; }
