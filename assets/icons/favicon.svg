@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="VOKTRIA isotipo">
-  <rect width="64" height="64" rx="12" fill="#090B10"/>
-  <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#FF4D00" stroke-width="2" stroke-opacity="0.75"/>
-  <circle cx="32" cy="32" r="19" fill="none" stroke="#10B981" stroke-width="1.75" stroke-dasharray="5 3"/>
-  <path d="M16 33h5l3-9 5 18 5-22 5 20 3-7h6" fill="none" stroke="#FF4D00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="49" cy="15" r="3" fill="#10B981"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="OSIRIS Favicon">
+<rect width="1000" height="1000" rx="200" fill="#0A0B0E"/>
+<path d="M 172 292 C 332 186 594 180 880 244 L 850 328 C 588 274 358 278 224 366 Z" fill="#FFFFFF"/>
+<path d="M 104 576 C 206 374 498 318 894 384 L 848 474 C 524 420 294 460 210 576 Z" fill="#FFFFFF"/>
+<path d="M 834 550 C 702 734 388 778 164 660 L 218 578 C 406 674 656 638 756 508 Z" fill="#FFFFFF"/>
+<circle cx="484" cy="548" r="106" fill="#FF5500"/>
 </svg>
