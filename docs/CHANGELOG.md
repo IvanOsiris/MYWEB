@@ -1,4 +1,9 @@
-# Registro de Cambios (CHANGELOG) — VOKTRIA
+# Registro de Cambios (CHANGELOG) — OSIRIS DIGITAL (`MYWEB`)
+
+## [2026-12-31] — Incorporación Oficial de SHOPPING INTELLIGENCE como Sexto Proyecto del Ecosistema
+
+- **Catálogo Principal y Jerarquía Visual (`index.html`, `css/portfolio.css`):** Integrado oficialmente **SHOPPING INTELLIGENCE** (`https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES`) en la posición `06` del ecosistema dentro de una retícula simétrica `3×2` (formalizando el subsitio desplegado `/voktria/` como Proyecto `05` y preservando intactos los Proyectos `01` a `04`). Implementada la variante nativa Mobile-First `.showcase-card-featured` para otorgarle una presencia visual ligeramente superior a `NEXUS CX` sin diferencias exageradas de tamaño ni desalineación de alturas.
+- **Navegación, Descubrimiento y Metadatos (`index.html`, `js/portfolio.js`, `404.html`, `css/404.css`, `README.md`):** Añadido acceso directo en la barra superior de productos (`.proj-pill-featured`), menú desplegable `Demos ▾` (`.drawer-card-featured` en cuadrícula `2×3`), vertical de E-commerce y Logística, grafo estructurado `Schema.org` (`ItemList` de 6 `SoftwareApplication`), registro central `STUDIO_CONFIG.ecosystemProjects` en `js/portfolio.js`, página de recuperación `404.html` y documentación en `README.md`.
 
 ## [2026-12-27] — Integración de AI Captions Studio PWA & Reposicionamiento de Portafolio (PR #5 / #6)
 
