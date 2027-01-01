@@ -79,6 +79,81 @@
         "name": "OSIRIS DIGITAL",
         "inLanguage": ["es-MX", "en-US"],
         "publisher": { "@id": "https://ivanosiris.github.io/MYWEB/#studio" }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://ivanosiris.github.io/MYWEB/#ecosystem-projects",
+        "name": "Catálogo Oficial de Proyectos del Ecosistema OSIRIS DIGITAL",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "AURA · VOKTRIA OS·5.0",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web",
+              "url": "https://ivanosiris.github.io/MYWEB/voktria.html"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "AI Captions Studio (Captions Live v3.0)",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "Web, PWA",
+              "url": "https://ivanosiris.github.io/MYWEB/ai-captions-studio.html"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Hot Topic CS — Knowledge Base & Mini-Agent Solver",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web",
+              "url": "https://ivanosiris.github.io/MYWEB/hot-topic-knowledge-base.html"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "NEXUS CX — Suite de Micro-Apps & Simulador ROI",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web",
+              "url": "https://ivanosiris.github.io/MYWEB/#micro-apps"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "VOKTRIA VOICE-OS — Portal de Soluciones Verticales CX",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web",
+              "url": "https://ivanosiris.github.io/MYWEB/voktria/"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "SHOPPING INTELLIGENCE",
+              "description": "Plataforma inteligente de investigación, comparación multitienda y análisis de productos en México mediante información estructurada y monitoreo automatizado.",
+              "applicationCategory": "ShoppingApplication",
+              "operatingSystem": "Web, PWA",
+              "url": "https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES"
+            }
+          }
+        ]
       }
     ]
   }
@@ -139,8 +214,8 @@
       </div>
     </div>
 
-    <!-- MENÚ RÁPIDO DESPLEGABLE DE LOS 4 PROYECTOS INDEPENDIENTES -->
-    <div id="projectsQuickDrawer" class="projects-drawer" role="region" aria-label="Menú rápido de proyectos demostrativos">
+    <!-- MENÚ RÁPIDO DESPLEGABLE DE LOS 6 PROYECTOS OFICIALES DEL ECOSISTEMA -->
+    <div id="projectsQuickDrawer" class="projects-drawer" role="region" aria-label="Menú rápido de proyectos oficiales del ecosistema">
       <div class="projects-drawer-inner">
         <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
           <span class="mono" style="font-size:11px; font-weight:700; color:var(--accent);" data-es="DEMOSTRACIONES FUNCIONALES E INDEPENDIENTES DE OSIRIS DIGITAL" data-en="INDEPENDENT LIVE SOFTWARE DEMONSTRATIONS BY OSIRIS DIGITAL">DEMOSTRACIONES FUNCIONALES E INDEPENDIENTES DE OSIRIS DIGITAL</span>
@@ -182,6 +257,24 @@
             </div>
             <span class="mono" style="font-size:10.5px; color:var(--amber); font-weight:700;" data-es="Probar Herramientas →" data-en="Try Tools →">Probar Herramientas →</span>
           </button>
+
+          <a href="./voktria/" class="drawer-card drawer-card-voice">
+            <div>
+              <span class="mono drawer-kicker-voice" data-es="05 · PORTAL VERTICAL B2B &amp; VOZ IA" data-en="05 · B2B VERTICAL PORTAL &amp; VOICE AI">05 · PORTAL VERTICAL B2B &amp; VOZ IA</span>
+              <strong class="drawer-card-title">VOKTRIA VOICE-OS (Portal CX)</strong>
+              <span class="drawer-card-desc" data-es="Subsitio B2B de 7 páginas con simulador telefónico IA, comparativa ROI y 5 soluciones por flujo." data-en="7-page B2B subsite featuring a live AI call simulator, ROI benchmarks, and 5 vertical workflows.">Subsitio B2B de 7 páginas con simulador telefónico IA, comparativa ROI y 5 soluciones por flujo.</span>
+            </div>
+            <span class="mono drawer-cta-voice" data-es="Abrir Portal B2B ↗" data-en="Open B2B Portal ↗">Abrir Portal B2B ↗</span>
+          </a>
+
+          <a href="https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES" target="_blank" rel="noopener noreferrer" class="drawer-card drawer-card-featured" data-track-si="drawer">
+            <div>
+              <span class="mono drawer-kicker-featured" data-es="06 · INTELIGENCIA COMERCIAL ★ DESTACADO" data-en="06 · COMMERCIAL INTELLIGENCE ★ FEATURED">06 · INTELIGENCIA COMERCIAL ★ DESTACADO</span>
+              <strong class="drawer-card-title">SHOPPING INTELLIGENCE</strong>
+              <span class="drawer-card-desc" data-es="Investigación, monitoreo automatizado y comparación multitienda de productos en tiempo real (PWA)." data-en="Automated product research, multistore price comparison, and deal analysis platform (PWA).">Investigación, monitoreo automatizado y comparación multitienda de productos en tiempo real (PWA).</span>
+            </div>
+            <span class="mono drawer-cta-featured" data-es="Abrir Plataforma ↗" data-en="Launch Platform ↗">Abrir Plataforma ↗</span>
+          </a>
         </div>
       </div>
     </div>
@@ -209,6 +302,15 @@
           <span class="proj-pill-num">04</span>
           <span>NEXUS CX · Micro-Apps</span>
         </button>
+        <a href="./voktria/" class="proj-pill">
+          <span class="proj-pill-num">05</span>
+          <span data-es="VOKTRIA B2B ↗" data-en="VOKTRIA B2B ↗">VOKTRIA B2B ↗</span>
+        </a>
+        <a href="https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES" target="_blank" rel="noopener noreferrer" class="proj-pill proj-pill-featured" data-track-si="strip">
+          <span class="proj-pill-dot" aria-hidden="true"></span>
+          <span class="proj-pill-num">06</span>
+          <span>SHOPPING INTELLIGENCE ↗</span>
+        </a>
         <a href="./blog/" class="proj-pill">
           <span class="proj-pill-num">BLOG</span>
           <span data-es="Blog Oficial ↗" data-en="Tech Blog ↗">Blog Oficial ↗</span>
@@ -578,6 +680,7 @@
               <div class="ind-quadrant">
                 <span class="ind-quadrant-label" style="color:var(--cyan);" data-es="Ejemplos de aplicaciones" data-en="Application Examples">Ejemplos de aplicaciones</span>
                 <ul class="ind-list">
+                  <li data-es="Plataforma SHOPPING INTELLIGENCE para investigación, monitoreo automatizado y comparación multitienda de productos." data-en="SHOPPING INTELLIGENCE platform for automated product research, price monitoring, and multistore comparison.">Plataforma SHOPPING INTELLIGENCE para investigación, monitoreo automatizado y comparación multitienda de productos.</li>
                   <li data-es="Consola interna de validación de devoluciones y tarifas de envío (como nuestro sistema Hot Topic CS)." data-en="Internal return &amp; shipping tariff solver (demonstrated in our Hot Topic CS system).">Consola interna de validación de devoluciones y tarifas de envío (como nuestro sistema Hot Topic CS).</li>
                   <li data-es="Catálogo mayorista/minorista con cotizador automático de pedidos." data-en="Wholesale/retail digital catalog with instant order quote builder.">Catálogo mayorista/minorista con cotizador automático de pedidos.</li>
                 </ul>
@@ -992,6 +1095,219 @@
               <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding-top:6px;">
                 <button type="button" id="btnOpenCallCenterBanner" class="btn btn-sm btn-accent">
                   <span data-es="Explorar Micro-Apps →" data-en="Explore Micro-Apps →">Explorar Micro-Apps →</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 05: VOKTRIA VOICE-OS — PORTAL DE SOLUCIONES VERTICALES B2B & SIMULADOR IA -->
+          <article id="voktria-voice-portal" class="showcase-card showcase-card-voice reg-tl p-card" data-pcat="apps ai" aria-labelledby="voktriaPortalHeading">
+            <a href="./voktria/" class="showcase-preview" aria-label="Abrir Portal de Soluciones Verticales B2B VOKTRIA VOICE-OS">
+              <div class="showcase-preview-bar">
+                <div class="showcase-bar-id">
+                  <span class="showcase-dot-cyan"></span>
+                  <span class="mono showcase-bar-code">05 // VOKTRIA VOICE-OS · PORTAL B2B</span>
+                </div>
+                <span class="mono showcase-bar-live" data-es="● 7 PÁGINAS VERTICALES · VOZ IA" data-en="● 7 VERTICAL PAGES · VOICE AI">● 7 PÁGINAS VERTICALES · VOZ IA</span>
+              </div>
+              <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista previa del portal B2B VOKTRIA VOICE-OS y simulador telefónico IA">
+                <rect width="640" height="250" fill="#080A0E"/>
+                <rect x="18" y="16" width="256" height="218" rx="4" fill="#10151E" stroke="#1E293B"/>
+                <text x="32" y="40" font-family="monospace" font-size="9.5" font-weight="700" fill="#22D3EE">VOKTRIA // VOICE-OS B2B</text>
+                <text x="32" y="62" font-family="Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F8FAFC">Call Center Automatizado 24/7</text>
+                <rect x="32" y="76" width="228" height="26" rx="3" fill="rgba(34,211,238,0.12)" stroke="#22D3EE"/>
+                <text x="42" y="93" font-family="monospace" font-size="9" font-weight="700" fill="#E2E8F0">01 · E-commerce y Logística</text>
+                <rect x="32" y="108" width="228" height="24" rx="3" fill="#0B0F16" stroke="#263244"/>
+                <text x="42" y="124" font-family="monospace" font-size="9" fill="#94A3B8">02 · CRM 360 y Tickets con SLA</text>
+                <rect x="32" y="138" width="228" height="24" rx="3" fill="#0B0F16" stroke="#263244"/>
+                <text x="42" y="154" font-family="monospace" font-size="9" fill="#94A3B8">03 · Ventas B2B y Retención</text>
+                <rect x="32" y="168" width="228" height="24" rx="3" fill="#0B0F16" stroke="#263244"/>
+                <text x="42" y="184" font-family="monospace" font-size="9" fill="#94A3B8">04 · Operaciones Bilingües ES/EN</text>
+                <rect x="32" y="198" width="228" height="24" rx="3" fill="#0B0F16" stroke="#263244"/>
+                <text x="42" y="214" font-family="monospace" font-size="9" fill="#94A3B8">05 · Capacitación IA y QA 4-Ejes</text>
+                <rect x="290" y="16" width="332" height="134" rx="4" fill="#10151E" stroke="#1E293B"/>
+                <text x="306" y="40" font-family="monospace" font-size="9.5" font-weight="700" fill="#10B981">SIMULADOR TELEFÓNICO CON VOZ NEURONAL</text>
+                <text x="306" y="64" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#F8FAFC">Contestación &lt; 2 seg · Escalamiento con contexto</text>
+                <polyline fill="none" stroke="#22D3EE" stroke-width="2" points="306,106 326,106 336,86 346,122 356,92 368,112 384,106 404,106 416,80 426,126 438,96 452,106 480,106 492,88 504,118 518,106 604,106"/>
+                <rect x="290" y="162" width="332" height="72" rx="4" fill="#0B0F16" stroke="#22D3EE"/>
+                <text x="456" y="193" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#F8FAFC">EXPLORAR SOLUCIONES VERTICALES</text>
+                <text x="456" y="213" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#22D3EE">ABRIR PORTAL B2B →</text>
+              </svg>
+            </a>
+
+            <div class="showcase-body">
+              <div>
+                <div class="showcase-kicker-row">
+                  <span class="mono showcase-kicker-voice"
+                        data-es="PROYECTO 05 · AUTOMATIZACIÓN TELEFÓNICA Y SOLUCIONES B2B"
+                        data-en="PROJECT 05 · VOICE AUTOMATION &amp; B2B VERTICAL SOLUTIONS">PROYECTO 05 · AUTOMATIZACIÓN TELEFÓNICA Y SOLUCIONES B2B</span>
+                </div>
+                <h3 id="voktriaPortalHeading" class="showcase-card-title"
+                    data-es="VOKTRIA VOICE-OS — Portal de Soluciones Verticales CX"
+                    data-en="VOKTRIA VOICE-OS — B2B Vertical CX Solutions Portal">VOKTRIA VOICE-OS — Portal de Soluciones Verticales CX</h3>
+                <p class="showcase-summary"
+                   data-es="Plataforma comercial B2B de 7 páginas especializada en automatización telefónica con agentes de voz IA, arquitecturas por flujo operativo y diagnóstico de madurez tecnológica."
+                   data-en="7-page B2B commercial platform specialized in automated AI voice call centers, workflow-specific CX architectures, and operational maturity diagnostics.">
+                  Plataforma comercial B2B de 7 páginas especializada en automatización telefónica con agentes de voz IA, arquitecturas por flujo operativo y diagnóstico de madurez tecnológica.
+                </p>
+
+                <div class="proj-meta-block">
+                  <div><strong data-es="Problema que resuelve:" data-en="Problem solved:">Problema que resuelve:</strong> <span data-es="Permite a empresas evaluar cómo automatizar llamadas entrantes y salientes 24/7 por industria sin perder contexto al transferir casos complejos a especialistas humanos." data-en="Helps organizations evaluate 24/7 inbound and outbound AI call automation by sector without losing CRM context during warm human handoffs.">Permite a empresas evaluar cómo automatizar llamadas entrantes y salientes 24/7 por industria sin perder contexto al transferir casos complejos a especialistas humanos.</span></div>
+                  <div><strong data-es="Funcionalidades reales:" data-en="Live features:">Funcionalidades reales:</strong> <span data-es="Simulador interactivo de llamadas por escenario, 5 páginas verticales (E-commerce, CRM/SLA, Ventas, B2B y Capacitación QA), comparador de capacidad y selector de 3 temas." data-en="Scenario-driven live call simulator, 5 specialized vertical pages (E-commerce, CRM/SLA, Sales, B2B, and QA Training), capacity benchmarks, and 3-theme engine.">Simulador interactivo de llamadas por escenario, 5 páginas verticales (E-commerce, CRM/SLA, Ventas, B2B y Capacitación QA), comparador de capacidad y selector de 3 temas.</span></div>
+                </div>
+
+                <div class="clean-tags">
+                  <span class="clean-tag" data-es="Arquitectura Hub &amp; Spoke (7 Págs)" data-en="Hub &amp; Spoke Architecture (7 Pages)">Arquitectura Hub &amp; Spoke (7 Págs)</span>
+                  <span class="clean-tag">Web Speech &amp; Audio</span>
+                  <span class="clean-tag">Schema.org JSON-LD</span>
+                  <span class="clean-tag" data-es="3 Sistemas de Tema" data-en="3 Live Theme Systems">3 Sistemas de Tema</span>
+                </div>
+              </div>
+
+              <div class="showcase-actions">
+                <a href="./voktria/" class="btn btn-sm btn-accent">
+                  <span data-es="Explorar Portal B2B ↗" data-en="Explore B2B Portal ↗">Explorar Portal B2B ↗</span>
+                </a>
+                <a href="./voktria/contacto.html" class="btn btn-sm">
+                  <span data-es="Diagnóstico Operativo ↗" data-en="Operational Diagnostic ↗">Diagnóstico Operativo ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 06: SHOPPING INTELLIGENCE (SEXTO PROYECTO OFICIAL · DESTACADO) -->
+          <article id="shopping-intelligence" class="showcase-card showcase-card-featured reg-tl reg-br p-card" data-pcat="apps ai media" aria-labelledby="shoppingIntelligenceHeading">
+            <a href="https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES" target="_blank" rel="noopener noreferrer" class="showcase-preview" data-track-si="preview" aria-label="Abrir plataforma oficial SHOPPING INTELLIGENCE">
+              <div class="showcase-preview-bar">
+                <div class="showcase-bar-id">
+                  <span class="showcase-dot-osiris"></span>
+                  <span class="mono showcase-bar-code">06 // SHOPPING INTELLIGENCE · v3.1</span>
+                </div>
+                <span class="mono showcase-bar-featured" data-es="★ MOTOR EN PRODUCCIÓN · MXN" data-en="★ LIVE PRODUCTION ENGINE · MXN">★ MOTOR EN PRODUCCIÓN · MXN</span>
+              </div>
+              <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista representativa de la plataforma OSIRIS SHOPPING INTELLIGENCE">
+                <defs>
+                  <linearGradient id="siBgGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#110E0D"/>
+                    <stop offset="55%" stop-color="#0A0C10"/>
+                    <stop offset="100%" stop-color="#0D1118"/>
+                  </linearGradient>
+                  <linearGradient id="siPriceArea" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+                    <stop offset="100%" stop-color="#10B981" stop-opacity="0.0"/>
+                  </linearGradient>
+                </defs>
+                <rect width="640" height="250" fill="url(#siBgGrad)"/>
+                <!-- Panel izquierdo con isotipo oficial OSIRIS v3.0 -->
+                <rect x="16" y="16" width="174" height="218" rx="4" fill="#12141C" stroke="rgba(255,85,0,0.42)"/>
+                <g transform="translate(26 24) scale(0.032)">
+                  <path d="M 185 304 C 338 204 592 198 868 258 L 844 330 C 588 278 362 282 232 368 Z" fill="#FFFFFF"/>
+                  <path d="M 118 574 C 216 382 498 328 882 392 L 842 472 C 524 420 296 460 214 574 Z" fill="#FFFFFF"/>
+                  <path d="M 824 550 C 696 722 392 764 176 652 L 222 580 C 406 672 654 638 754 510 Z" fill="#FFFFFF"/>
+                  <circle cx="484" cy="548" r="94" fill="#FF5500"/>
+                </g>
+                <text x="64" y="38" font-family="monospace" font-size="8.5" font-weight="800" fill="#FF5500">OSIRIS // v3.1</text>
+                <text x="64" y="51" font-family="Arial, sans-serif" font-size="9.5" font-weight="800" fill="#F8FAFC">SHOPPING INTEL</text>
+                <rect x="28" y="66" width="150" height="23" rx="3" fill="rgba(255,85,0,0.16)" stroke="#FF5500"/>
+                <text x="36" y="81" font-family="Arial, sans-serif" font-size="9.2" font-weight="700" fill="#F8FAFC">01 · Catálogo &amp; Ofertas</text>
+                <rect x="28" y="95" width="150" height="22" rx="3" fill="#0B0D13" stroke="#262B38"/>
+                <text x="36" y="110" font-family="Arial, sans-serif" font-size="9" fill="#E2E8F0">02 · Comparador Multitienda</text>
+                <rect x="28" y="123" width="150" height="22" rx="3" fill="#0B0D13" stroke="#262B38"/>
+                <text x="36" y="138" font-family="Arial, sans-serif" font-size="9" fill="#CBD5E1">03 · Mi Radar de Precios</text>
+                <rect x="28" y="151" width="150" height="22" rx="3" fill="#0B0D13" stroke="#262B38"/>
+                <text x="36" y="166" font-family="Arial, sans-serif" font-size="9" fill="#CBD5E1">04 · Especial Reyes Magos</text>
+                <rect x="28" y="182" width="150" height="40" rx="3" fill="#0B0D13" stroke="rgba(16,185,129,0.45)"/>
+                <text x="36" y="198" font-family="monospace" font-size="8.5" font-weight="700" fill="#10B981">● 42 CONECTORES ACTIVOS</text>
+                <text x="36" y="213" font-family="monospace" font-size="8.5" fill="#94A3B8">1,100 Productos en MXN</text>
+
+                <!-- Panel superior derecho: Inteligencia y Comparación Multitienda GS1 -->
+                <rect x="204" y="16" width="420" height="102" rx="4" fill="#12141C" stroke="#282E3D"/>
+                <text x="220" y="38" font-family="monospace" font-size="8.6" font-weight="700" fill="#FF5500">INVESTIGACIÓN, COMPARACIÓN GS1 Y SCORING</text>
+                <rect x="526" y="24" width="84" height="20" rx="3" fill="rgba(16,185,129,0.16)" stroke="#10B981"/>
+                <text x="568" y="38" text-anchor="middle" font-family="monospace" font-size="8.8" font-weight="800" fill="#10B981">SCORE 94/100</text>
+                <text x="220" y="61" font-family="Arial, sans-serif" font-size="11.5" font-weight="800" fill="#F8FAFC">Análisis comparativo verificable entre múltiples comercios</text>
+                <rect x="220" y="73" width="186" height="32" rx="3" fill="#0B0D13" stroke="#10B981"/>
+                <text x="230" y="87" font-family="monospace" font-size="8.5" font-weight="700" fill="#10B981">MEJOR OPCIÓN VERIFICADA</text>
+                <text x="230" y="99" font-family="monospace" font-size="9" font-weight="700" fill="#F8FAFC">Ahorro real + Envío calculado</text>
+                <rect x="418" y="73" width="192" height="32" rx="3" fill="#0B0D13" stroke="#282E3D"/>
+                <text x="428" y="87" font-family="monospace" font-size="8.5" fill="#94A3B8">GALERÍA FICHA HD · MI RADAR</text>
+                <text x="428" y="99" font-family="monospace" font-size="9" fill="#E2E8F0">12 Categorías · PWA Offline</text>
+
+                <!-- Panel inferior central: Curva histórica de precios verificada -->
+                <rect x="204" y="130" width="222" height="104" rx="4" fill="#12141C" stroke="#282E3D"/>
+                <text x="218" y="150" font-family="monospace" font-size="8.8" font-weight="700" fill="#94A3B8">HISTORIAL Y TENDENCIA (MXN)</text>
+                <polygon points="218,166 254,168 290,162 326,184 362,196 410,192 410,220 218,220" fill="url(#siPriceArea)"/>
+                <polyline fill="none" stroke="#10B981" stroke-width="2.2" points="218,166 254,168 290,162 326,184 362,196 410,192"/>
+                <circle cx="362" cy="196" r="4" fill="#FF5500" stroke="#FFFFFF" stroke-width="1.2"/>
+                <text x="218" y="216" font-family="monospace" font-size="8.5" font-weight="700" fill="#10B981">▼ Descuento real vs. historial</text>
+
+                <!-- Panel inferior derecho: Llamado de acceso directo destacado -->
+                <rect x="438" y="130" width="186" height="104" rx="4" fill="#14100E" stroke="#FF5500" stroke-width="1.4"/>
+                <text x="531" y="164" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#FF7A33">SEXTO PROYECTO OFICIAL</text>
+                <text x="531" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">SHOPPING INTELLIGENCE</text>
+                <rect x="462" y="196" width="138" height="24" rx="3" fill="#FF5500"/>
+                <text x="531" y="212" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="800" fill="#0A0B0E">ABRIR PLATAFORMA ↗</text>
+              </svg>
+            </a>
+
+            <div class="showcase-body">
+              <div>
+                <div class="showcase-kicker-row">
+                  <span class="mono showcase-kicker-featured"
+                        data-es="PROYECTO 06 · INTELIGENCIA COMERCIAL Y COMPARACIÓN MULTITIENDA"
+                        data-en="PROJECT 06 · COMMERCIAL INTELLIGENCE &amp; MULTISTORE COMPARISON">PROYECTO 06 · INTELIGENCIA COMERCIAL Y COMPARACIÓN MULTITIENDA</span>
+                  <span class="showcase-rank-pill" data-es="★ DESTACADO · PWA" data-en="★ FEATURED · PWA">★ DESTACADO · PWA</span>
+                </div>
+                <h3 id="shoppingIntelligenceHeading" class="showcase-card-title">SHOPPING INTELLIGENCE</h3>
+                <p class="showcase-summary"
+                   data-es="Plataforma inteligente de investigación, comparación y análisis de productos, diseñada para facilitar decisiones de compra mediante información organizada, monitoreo automatizado y herramientas digitales."
+                   data-en="Intelligent product research, comparison, and commercial analysis platform designed to support informed purchasing decisions through structured data, automated monitoring, and digital tools.">
+                  Plataforma inteligente de investigación, comparación y análisis de productos, diseñada para facilitar decisiones de compra mediante información organizada, monitoreo automatizado y herramientas digitales.
+                </p>
+
+                <div class="si-telemetry-row" aria-label="Indicadores operativos verificados de Shopping Intelligence">
+                  <div class="si-telemetry-pill">
+                    <strong>1,100 MXN</strong>
+                    <span data-es="Productos curados" data-en="Curated products">Productos curados</span>
+                  </div>
+                  <div class="si-telemetry-pill">
+                    <strong data-es="42 Tiendas" data-en="42 Connectors">42 Tiendas</strong>
+                    <span data-es="Conectores activos" data-en="Healthy sources">Conectores activos</span>
+                  </div>
+                  <div class="si-telemetry-pill">
+                    <strong>GS1 / EAN</strong>
+                    <span data-es="Cruce multitienda" data-en="Multistore match">Cruce multitienda</span>
+                  </div>
+                </div>
+
+                <div class="proj-meta-block">
+                  <div><strong data-es="Problema que resuelve:" data-en="Problem solved:">Problema que resuelve:</strong> <span data-es="Elimina la búsqueda manual entre comercios aislados y descuentos engañosos centralizando precios reales en pesos mexicanos, disponibilidad e historial verificado." data-en="Eliminates fragmented manual shopping and misleading discounts by centralizing verified MXN pricing, stock availability, and historical trends.">Elimina la búsqueda manual entre comercios aislados y descuentos engañosos centralizando precios reales en pesos mexicanos, disponibilidad e historial verificado.</span></div>
+                  <div><strong data-es="Funcionalidades reales:" data-en="Live features:">Funcionalidades reales:</strong> <span data-es="Monitoreo automatizado en la nube cada 30 min, comparador multitienda en 2+ comercios, scoring explicable 0–100, galería Ficha HD y lista personal Mi Radar." data-en="Automated 30-min cloud monitoring, 2+ store comparator, explainable 0–100 deal scoring, HD product drawer, and Mi Radar personal watchlist.">Monitoreo automatizado en la nube cada 30 min, comparador multitienda en 2+ comercios, scoring explicable 0–100, galería Ficha HD y lista personal Mi Radar.</span></div>
+                </div>
+
+                <div class="clean-tags">
+                  <span class="clean-tag">Python &amp; GitHub Actions</span>
+                  <span class="clean-tag" data-es="Comparador Multitienda GS1" data-en="Multistore GS1 Comparator">Comparador Multitienda GS1</span>
+                  <span class="clean-tag">JavaScript ES6+ / Zero-Backend</span>
+                  <span class="clean-tag">PWA OSIRIS v3.1</span>
+                </div>
+              </div>
+
+              <div class="showcase-actions">
+                <a href="https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES" target="_blank" rel="noopener noreferrer" id="btnOpenShoppingIntelligence" class="btn btn-sm btn-accent" data-track-si="primary_cta">
+                  <span data-es="Abrir Shopping Intelligence ↗" data-en="Open Shopping Intelligence ↗">Abrir Shopping Intelligence ↗</span>
+                </a>
+                <a href="https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES&amp;tab=comparador" target="_blank" rel="noopener noreferrer" class="btn btn-sm" data-track-si="comparator_cta">
+                  <span data-es="Comparador Multitienda ↗" data-en="Multistore Comparator ↗">Comparador Multitienda ↗</span>
+                </a>
+                <button type="button"
+                        class="ctrl-btn"
+                        data-quote-trigger="true"
+                        data-quote-service="software"
+                        data-quote-industry="ecommerce"
+                        data-prompt-es="Hola Iván, exploré SHOPPING INTELLIGENCE en OSIRIS DIGITAL y me interesa cotizar una plataforma de monitoreo comercial, catálogo inteligente o automatización de datos."
+                        data-prompt-en="Hi Iván, I explored SHOPPING INTELLIGENCE on OSIRIS DIGITAL and would like to quote a commercial monitoring, smart catalog, or data automation system.">
+                  <span data-es="Cotizar Sistema Similar →" data-en="Quote Similar System →">Cotizar Sistema Similar →</span>
                 </button>
               </div>
             </div>
