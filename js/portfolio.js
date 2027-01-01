@@ -17,6 +17,16 @@
     email: "ivanolguin333@gmail.com",
     whatsappNumber: "525650208544",
     voktriaDemoUrl: "./voktria.html",
+    voktriaPortalUrl: "./voktria/",
+    shoppingIntelligenceUrl: "https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES",
+    ecosystemProjects: [
+      { position: 1, id: "aura-voktria-os", name: "AURA · VOKTRIA OS·5.0", url: "./voktria.html" },
+      { position: 2, id: "ai-captions-studio", name: "AI Captions Studio (Captions Live v3.0)", url: "./ai-captions-studio.html" },
+      { position: 3, id: "hot-topic-cs-kb", name: "Hot Topic CS — Knowledge Base & Mini-Agent Solver", url: "./hot-topic-knowledge-base.html" },
+      { position: 4, id: "nexus-cx-micro-apps", name: "NEXUS CX — Suite de Micro-Apps & Simulador ROI", url: "./#micro-apps" },
+      { position: 5, id: "voktria-voice-portal", name: "VOKTRIA VOICE-OS — Portal de Soluciones Verticales CX", url: "./voktria/" },
+      { position: 6, id: "shopping-intelligence", name: "SHOPPING INTELLIGENCE", url: "https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES" }
+    ],
     // Opcional: Pega aquí tu URL de Formspree (ej. "https://formspree.io/f/xxxxxx")
     // o Cloudflare Worker para activar además recepción automática en servidor/CRM.
     formWebhookEndpoint: ""
@@ -120,6 +130,16 @@
       var v = btn.getAttribute("data-open-view");
       window.osirisTrackConversion("open_interactive_demo", { demo: v });
       showView(v);
+    });
+  });
+
+  document.querySelectorAll("[data-track-si]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      closeProjectsDrawer();
+      window.osirisTrackConversion("open_shopping_intelligence", {
+        source: el.getAttribute("data-track-si") || "catalog",
+        url: STUDIO_CONFIG.shoppingIntelligenceUrl
+      });
     });
   });
 
