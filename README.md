@@ -15,10 +15,13 @@ Cada sistema mantiene su propia identidad, código y URL independiente sin inter
 | Ruta Publicada | Nombre del Sistema | Descripción Funcional |
 | :--- | :--- | :--- |
 | `/` (`index.html`) | **OSIRIS DIGITAL (Plataforma Comercial)** | Hero comercial, 4 categorías de servicios, 4 verticales por industria, proyectos demostrativos, caso de estudio documentado, 3 paquetes personalizables (`Digital Launch`, `Business Automation`, `Custom Software`), proceso en 5 etapas y sistema de solicitud de cotización B2B. |
-| `/voktria.html` y `/voktria/` | **AURA · VOKTRIA OS·5.0** | Consola interactiva de 12 módulos para Customer Experience (CRM 360, Tickets SLA, Softphone Web Audio DSP, Copiloto IA y Auditoría QA) + subsitio vertical B2B. |
-| `/ai-captions-studio.html` | **AI Captions Studio (`Captions Live v3.0`)** | PWA dual con motor neuronal Whisper ONNX en navegador (WebGPU/WASM), timestamps reales por palabra, traducción simultánea independiente y paquetes ZIP para CapCut y PowerDirector. |
-| `/hot-topic-knowledge-base.html` | **Hot Topic CS — Knowledge Base & Mini-Agent Solver** | Plataforma bilingüe 100% offline de gestión de conocimiento operativo, verificadores de devolución, calculadora de envíos 8×7 y guiones en 1 clic. |
-| `/#micro-apps` | **NEXUS CX — Suite de Micro-Apps & Simulador ROI** | Utilidades interactivas de generación de respuestas con voz (TTS ES/EN), mensajería SMS de seguimiento y modelado dinámico de ingresos recuperables. |
+| `/voktria.html` | **01 · AURA · VOKTRIA OS·5.0** | Consola interactiva de 12 módulos para Customer Experience (CRM 360, Tickets SLA, Softphone Web Audio DSP, Copiloto IA y Auditoría QA). |
+| `/ai-captions-studio.html` | **02 · AI Captions Studio (`Captions Live v3.0`)** | PWA dual con motor neuronal Whisper ONNX en navegador (WebGPU/WASM), timestamps reales por palabra, traducción simultánea independiente y paquetes ZIP para CapCut y PowerDirector. |
+| `/hot-topic-knowledge-base.html` | **03 · Hot Topic CS — Knowledge Base & Mini-Agent Solver** | Plataforma bilingüe 100% offline de gestión de conocimiento operativo, verificadores de devolución, calculadora de envíos 8×7 y guiones en 1 clic. |
+| `/#micro-apps` | **04 · NEXUS CX — Suite de Micro-Apps & Simulador ROI** | Utilidades interactivas de generación de respuestas con voz (TTS ES/EN), mensajería SMS de seguimiento y modelado dinámico de ingresos recuperables. |
+| `/voktria/` | **05 · VOKTRIA VOICE-OS — Portal de Soluciones Verticales CX** | Subsitio comercial B2B de 7 páginas especializado en automatización telefónica con voz IA, simulador en vivo, comparativa ROI y 5 soluciones verticales por industria. |
+| `https://ivanosiris.github.io/shopping-intelligence/?hl=es-ES` | **06 · SHOPPING INTELLIGENCE** | Sexto proyecto oficial del ecosistema: plataforma inteligente de investigación, monitoreo automatizado cada 30 min, comparación multitienda GS1/modelo y análisis de productos en MXN (`PWA OSIRIS v3.1`). |
+| `/blog/` | **Blog Oficial de OSIRIS DIGITAL** | Publicación editorial independiente con buscador instantáneo, filtros por especialidad, SEO técnico (`BlogPosting` JSON-LD) y arquitectura Web Push aislada. |
 | `/Osiris-Digital-Manual-Comercial-y-Mantenimiento.pdf` | **Manual Técnico, de Mantenimiento y Comercial** | Documentación completa de arquitectura, guía paso a paso para editar servicios/proyectos/contactos y estrategia de adquisición de clientes. |
 
 ## Estructura Limpia de Archivos Principales
