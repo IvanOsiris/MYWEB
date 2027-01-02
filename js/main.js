@@ -181,7 +181,7 @@
       });
     });
 
-    document.querySelectorAll('a[href*="voktria.html"]').forEach(function (el) {
+    document.querySelectorAll('a[href*="#simulador"]').forEach(function (el) {
       el.addEventListener('click', function () {
         window.voktriaTrack('open_console_demo', {
           location: el.getAttribute('data-cta-loc') || 'page'
