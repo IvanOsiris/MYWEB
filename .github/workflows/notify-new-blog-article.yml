@@ -1,1 +1,114 @@
+name: Notificar Nuevo Artículo del Blog (Web Push)
 
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'blog/js/articles-data.js'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Modo de ejecución (dry-run valida payload sin enviar)'
+        required: true
+        default: 'dry-run'
+        type: choice
+        options:
+          - dry-run
+          - test
+          - latest
+          - slug
+      slug:
+        description: 'Slug exacto del artículo (requerido solo si mode = slug)'
+        required: false
+        default: ''
+        type: string
+      segment:
+        description: 'Segmento destino en OneSignal'
+        required: false
+        default: 'Subscribed Users'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blog-web-push-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  send-web-push:
+    name: Detectar artículo nuevo y despachar Web Push
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || (github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, '[skip push]'))
+    steps:
+      - name: Descargar repositorio con historial previo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Evaluar cambios y ejecutar envío o validación segura
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_SLUG: ${{ inputs.slug }}
+          INPUT_SEGMENT: ${{ inputs.segment }}
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: |
+          set -euo pipefail
+          SEGMENT="${INPUT_SEGMENT:-Subscribed Users}"
+          HAS_SECRETS="true"
+          if [ -z "${ONESIGNAL_APP_ID:-}" ] || [ -z "${ONESIGNAL_REST_API_KEY:-}" ]; then
+            HAS_SECRETS="false"
+            echo "::notice title=Modo degradado seguro (Dry-Run)::ONESIGNAL_APP_ID u ONESIGNAL_REST_API_KEY aún no están configurados en Repository Secrets. Se valida integridad de articles-data.js sin enviar push real."
+          fi
+
+          if [ "${EVENT_NAME}" = "push" ]; then
+            if [ "${HAS_SECRETS}" = "true" ]; then
+              python3 scripts/send_blog_push.py --diff-before "${BEFORE_SHA}" --segment "${SEGMENT}" --wait-live --wait-timeout 180
+            else
+              python3 scripts/send_blog_push.py --diff-before "${BEFORE_SHA}" --segment "${SEGMENT}" --dry-run
+            fi
+            exit 0
+          fi
+
+          MODE="${INPUT_MODE:-dry-run}"
+          if [ "${MODE}" = "dry-run" ]; then
+            if [ -n "${INPUT_SLUG:-}" ]; then
+              python3 scripts/send_blog_push.py --slug "${INPUT_SLUG}" --segment "${SEGMENT}" --dry-run
+            else
+              python3 scripts/send_blog_push.py --latest --segment "${SEGMENT}" --dry-run
+            fi
+          elif [ "${MODE}" = "test" ]; then
+            if [ "${HAS_SECRETS}" = "true" ]; then
+              python3 scripts/send_blog_push.py --test --segment "${SEGMENT}"
+            else
+              python3 scripts/send_blog_push.py --test --segment "${SEGMENT}" --dry-run
+            fi
+          elif [ "${MODE}" = "latest" ]; then
+            if [ "${HAS_SECRETS}" = "true" ]; then
+              python3 scripts/send_blog_push.py --latest --segment "${SEGMENT}" --wait-live --wait-timeout 180
+            else
+              python3 scripts/send_blog_push.py --latest --segment "${SEGMENT}" --dry-run
+            fi
+          elif [ "${MODE}" = "slug" ]; then
+            if [ -z "${INPUT_SLUG:-}" ]; then
+              echo "::error title=Slug faltante::Debes indicar el campo slug cuando seleccionas mode=slug."
+              exit 1
+            fi
+            if [ "${HAS_SECRETS}" = "true" ]; then
+              python3 scripts/send_blog_push.py --slug "${INPUT_SLUG}" --segment "${SEGMENT}" --wait-live --wait-timeout 180
+            else
+              python3 scripts/send_blog_push.py --slug "${INPUT_SLUG}" --segment "${SEGMENT}" --dry-run
+            fi
+          else
+            echo "::error title=Modo inválido::Modo no reconocido: ${MODE}"
+            exit 1
+          fi
