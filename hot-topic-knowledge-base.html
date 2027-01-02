@@ -281,7 +281,26 @@
             </p>
           </div>
         </div>
-
+        <!-- Verified Documentary Proof (Privacy-Protected Physical Certificate) -->
+        <figure class="ht-evidence-card" aria-labelledby="htEvidenceHeading">
+          <button type="button" class="ht-evidence-thumb-btn" data-open-ht-proof="true" aria-label="Expand Hot Topic Certificate of Completion">
+            <img src="./assets/images/portfolio/hot-topic-certificate-ivan-osiris-600w.jpg" srcset="./assets/images/portfolio/hot-topic-certificate-ivan-osiris-600w.jpg 600w, ./assets/images/portfolio/hot-topic-certificate-ivan-osiris.jpg 1200w" sizes="(min-width: 768px) 250px, 92vw" alt="Certificado oficial Hot Topic New Hire Servicing Training otorgado a Iván Osiris (apellidos difuminados por privacidad)" width="600" height="450" loading="lazy" decoding="async" class="ht-evidence-img" />
+            <span class="ht-evidence-zoom-pill"><span class="t-es">Ampliar Evidencia ⤢</span><span class="t-en">Expand Proof ⤢</span></span>
+          </button>
+          <figcaption class="ht-evidence-body">
+            <span class="ht-evidence-kicker"><span class="t-es">EVIDENCIA DOCUMENTAL VERIFICADA // HOT TOPIC CUSTOMER CARE</span><span class="t-en">VERIFIED DOCUMENTARY EVIDENCE // HOT TOPIC CUSTOMER CARE</span></span>
+            <h3 id="htEvidenceHeading" class="ht-evidence-title"><span class="t-es">Certificate of Completion — New Hire Servicing Training</span><span class="t-en">Certificate of Completion — New Hire Servicing Training</span></h3>
+                        <p class="ht-evidence-desc">
+              <span class="t-es">Constancia oficial emitida por <strong>Hot Topic</strong> a nombre de <strong>Iván Osiris</strong> (4 de diciembre de 2026), que respalda la formación e integración real en la operación de Customer Care donde nacieron esta Knowledge Base y el Mini-Agent Solver.</span>
+              <span class="t-en">Official completion certificate awarded by <strong>Hot Topic</strong> to <strong>Iván Osiris</strong> (December 4, 2026), documenting real frontline Customer Care servicing integration where this Knowledge Base and Mini-Agent Solver originated.</span>
+            </p>
+            <div class="ht-evidence-meta-row">
+              <span class="ht-evidence-badge"><span class="t-es">Titular visible: Iván Osiris (apellidos difuminados por privacidad)</span><span class="t-en">Visible recipient: Iván Osiris (surnames blurred for privacy)</span></span>
+              <button type="button" class="ht-evidence-open-btn" data-open-ht-proof="true"><span class="t-es">Ver Certificado Completo ⤢</span><span class="t-en">Inspect Full Certificate ⤢</span></button>
+            </div>
+          </figcaption>
+        </figure>
+        
         <!-- 6 Demonstrated Competencies -->
         <h3 class="competency-subhead">
           <span class="t-en">Core Professional Competencies Demonstrated</span>
@@ -1523,7 +1542,15 @@
           return;
         }
       });
-
+      var htProofModal = document.getElementById("htProofModal");
+      function openHtProofModal() { if (!htProofModal) return; htProofModal.hidden = false; var cb = document.getElementById("btnCloseHtProof"); if (cb) cb.focus(); }
+      function closeHtProofModal() { if (!htProofModal) return; htProofModal.hidden = true; }
+      document.addEventListener("click", function (ev) {
+        if (ev.target.closest("[data-open-ht-proof]")) { openHtProofModal(); return; }
+        if (ev.target.closest("[data-close-ht-proof]") || ev.target === htProofModal) { closeHtProofModal(); }
+      });
+      document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && htProofModal && !htProofModal.hidden) closeHtProofModal(); });
+      
       // Initialize application state
       renderSurvival();
       var bootLang = "es";
@@ -1532,5 +1559,16 @@
       setMode(window.location.hash === "#live" ? "mode-app" : "mode-case");
     })();
   </script>
-</body>
+  <div id="htProofModal" class="ht-proof-modal" role="dialog" aria-modal="true" aria-labelledby="htProofModalTitle" hidden>
+    <div class="ht-proof-modal-window">
+      <div class="ht-proof-modal-head">
+        <span id="htProofModalTitle" class="ht-proof-modal-title"><span class="t-es">HOT TOPIC · CERTIFICATE OF COMPLETION (IVÁN OSIRIS)</span><span class="t-en">HOT TOPIC · CERTIFICATE OF COMPLETION (IVÁN OSIRIS)</span></span>
+        <button type="button" id="btnCloseHtProof" class="ht-proof-close-btn" data-close-ht-proof="true"><span class="t-es">✕ Cerrar</span><span class="t-en">✕ Close</span></button>
+      </div>
+      <div class="ht-proof-modal-frame">
+        <img src="./assets/images/portfolio/hot-topic-certificate-ivan-osiris.jpg" alt="Certificado oficial Hot Topic New Hire Servicing Training otorgado a Iván Osiris (apellidos difuminados por privacidad)" width="1200" height="900" loading="lazy" decoding="async" class="ht-proof-modal-img" />
+      </div>
+    </div>
+  </div>
+      </body>
 </html>
