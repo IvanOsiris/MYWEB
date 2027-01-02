@@ -1118,3 +1118,27 @@ html.dark .osiris-logo-dark { display: block; }
 html.dark .osiris-logo-light { display: none; }
 .osiris-footer-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; margin-right: 8px; }
 .osiris-footer-brand img { height: 23px; }
+/* ===== VERIFIED DOCUMENTARY PROOF CARD & LIGHTBOX (MOBILE-FIRST) ===== */
+.ht-evidence-card { margin: 0 0 1.45rem 0; padding: 1rem; background: var(--bg-elevated); border: 1px solid var(--ht-red-border); border-left: 4px solid var(--ht-red); border-radius: 0.45rem; display: grid; grid-template-columns: 1fr; gap: 1rem; align-items: center; }
+@media (min-width: 768px) { .ht-evidence-card { grid-template-columns: 248px minmax(0, 1fr); padding: 1.15rem 1.25rem; gap: 1.25rem; } }
+.ht-evidence-thumb-btn { position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--border-strong); border-radius: 0.38rem; background: #ffffff; overflow: hidden; aspect-ratio: 4 / 3; transition: border-color 0.16s ease, transform 0.16s ease; }
+.ht-evidence-thumb-btn:hover, .ht-evidence-thumb-btn:focus-visible { border-color: var(--ht-red-hi); transform: translateY(-1px); outline: 2px solid var(--ht-red-hi); outline-offset: 2px; }
+.ht-evidence-img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ht-evidence-zoom-pill { position: absolute; right: 0.45rem; bottom: 0.45rem; padding: 0.24rem 0.52rem; border-radius: 0.25rem; background: rgba(10, 12, 16, 0.84); color: #f8fafc; font-family: var(--font-mono); font-size: 0.68rem; font-weight: 800; letter-spacing: 0.04em; }
+.ht-evidence-body { min-width: 0; }
+.ht-evidence-kicker { display: block; font-family: var(--font-mono); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ht-red-hi); margin-bottom: 0.28rem; }
+.ht-evidence-title { margin: 0 0 0.42rem 0; font-size: 1rem; font-weight: 800; color: var(--text-main); line-height: 1.3; }
+.ht-evidence-desc { margin: 0 0 0.75rem 0; font-size: 0.86rem; color: var(--text-sub); line-height: 1.56; }
+.ht-evidence-meta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem; }
+.ht-evidence-badge { font-family: var(--font-mono); font-size: 0.71rem; font-weight: 700; color: var(--text-muted); background: var(--bg-card-2); border: 1px solid var(--border); border-radius: 0.28rem; padding: 0.28rem 0.58rem; }
+.ht-evidence-open-btn { flex-shrink: 0; padding: 0.45rem 0.85rem; border-radius: 0.32rem; border: 1px solid var(--ht-red); background: var(--ht-red); color: #ffffff; font-family: var(--font-mono); font-size: 0.73rem; font-weight: 800; letter-spacing: 0.03em; }
+.ht-evidence-open-btn:hover, .ht-evidence-open-btn:focus-visible { background: var(--ht-red-hi); border-color: var(--ht-red-hi); outline: 2px solid var(--ht-red-hi); outline-offset: 2px; }
+.ht-proof-modal { position: fixed; inset: 0; z-index: 120; background: rgba(8, 10, 14, 0.88); display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.ht-proof-modal[hidden] { display: none !important; }
+.ht-proof-modal-window { width: 100%; max-width: 900px; max-height: 92dvh; overflow-y: auto; background: var(--bg-card); border: 1px solid var(--border-strong); border-top: 3px solid var(--ht-red); border-radius: 0.5rem; padding: 0.9rem 1rem 1rem 1rem; box-shadow: var(--shadow); }
+.ht-proof-modal-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.75rem; }
+.ht-proof-modal-title { font-family: var(--font-mono); font-size: 0.76rem; font-weight: 800; letter-spacing: 0.05em; color: var(--text-main); }
+.ht-proof-close-btn { flex-shrink: 0; padding: 0.35rem 0.72rem; border-radius: 0.3rem; border: 1px solid var(--border-strong); background: var(--bg-card-2); color: var(--text-main); font-family: var(--font-mono); font-size: 0.74rem; font-weight: 800; }
+.ht-proof-close-btn:hover, .ht-proof-close-btn:focus-visible { border-color: var(--ht-red-hi); color: var(--ht-red-hi); }
+.ht-proof-modal-frame { background: #ffffff; border-radius: 0.35rem; overflow: hidden; border: 1px solid var(--border); }
+.ht-proof-modal-img { display: block; width: 100%; height: auto; }
